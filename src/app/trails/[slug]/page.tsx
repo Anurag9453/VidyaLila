@@ -494,9 +494,23 @@ function FormattedStudyBody({
       elements.push(
         <div
           key={`code-${i}`}
-          className="rounded-2xl bg-slate-900 text-amber-200 p-4 sm:p-5 text-xs sm:text-sm font-mono overflow-x-auto leading-relaxed border border-slate-800 shadow-sm my-3"
+          className="my-4 overflow-hidden rounded-2xl border-2 border-sky-200/90 bg-gradient-to-br from-sky-50 via-white to-amber-50/70 shadow-[0_4px_0_0_#bae6fd]"
         >
-          <pre>{codeLines.join("\n")}</pre>
+          <div className="flex items-center gap-2 border-b border-sky-100 bg-white/70 px-4 py-1.5 text-[11px] font-black uppercase tracking-wider text-sky-700">
+            <span className="h-2 w-2 rounded-full bg-sky-400" />
+            <span>Figure</span>
+          </div>
+          <div
+            className="overflow-x-auto px-4 py-4 sm:px-5"
+            style={{
+              backgroundImage: "radial-gradient(#bae6fd 0.8px, transparent 0.8px)",
+              backgroundSize: "16px 16px",
+            }}
+          >
+            <pre className="min-w-max font-mono text-xs leading-relaxed text-slate-800 sm:text-sm">
+              {codeLines.join("\n")}
+            </pre>
+          </div>
         </div>
       );
       continue;
@@ -765,6 +779,39 @@ function FormattedStudyBody({
           </ul>
         );
       }
+      continue;
+    }
+
+    // Jaanch / Story check callouts
+    const calloutMatch = trimmed.match(/^(?:\*\*)?(Jaanch|Story check)\b/i);
+    if (calloutMatch) {
+      const isStoryCheck = /story/i.test(calloutMatch[1]);
+      elements.push(
+        <div
+          key={`callout-${i}`}
+          className={`flex items-start gap-3 rounded-2xl border-2 px-4 py-3 ${
+            isStoryCheck
+              ? "border-sky-200 bg-sky-50/80"
+              : "border-emerald-200 bg-emerald-50/80"
+          }`}
+        >
+          <span
+            className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-xl ${
+              isStoryCheck ? "bg-sky-100 text-sky-700" : "bg-emerald-100 text-emerald-700"
+            }`}
+          >
+            {isStoryCheck ? (
+              <Lightbulb className="h-4 w-4" />
+            ) : (
+              <CheckCircle2 className="h-4 w-4" />
+            )}
+          </span>
+          <p className="lesson-reading flex-1 text-[15px] leading-[1.75] text-slate-800 sm:text-[16.5px]">
+            {renderInlineMarkdown(trimmed)}
+          </p>
+        </div>
+      );
+      i++;
       continue;
     }
 
@@ -2782,9 +2829,13 @@ function TrailDetailContent({ slug }: { slug: string }) {
   }>({ isFixed: false, left: 0, width: 255 });
   const [isMobileBarFixed, setIsMobileBarFixed] = useState(false);
   const [activeSectionIdx, setActiveSectionIdx] = useState<number>(0);
+  const [readProgress, setReadProgress] = useState<number>(0);
+  const [maxSectionReached, setMaxSectionReached] = useState<number>(0);
 
   useEffect(() => {
     if (!hasSelectedUnit) return;
+    setMaxSectionReached(0);
+    setReadProgress(0);
 
     const handleScrollOrResize = () => {
       if (sidebarColRef.current) {
@@ -2823,6 +2874,11 @@ function TrailDetailContent({ slug }: { slug: string }) {
         }
       }
       setActiveSectionIdx(currentIdx);
+      setMaxSectionReached((prev) => (currentIdx > prev ? currentIdx : prev));
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      setReadProgress(
+        scrollable > 0 ? Math.min(100, Math.max(0, (window.scrollY / scrollable) * 100)) : 0
+      );
     };
 
     handleScrollOrResize();
@@ -3554,6 +3610,14 @@ function TrailDetailContent({ slug }: { slug: string }) {
                 : activeUnit.summary}
             </div>
 
+            {/* Slim reading progress bar (top of the screen) */}
+            <div className="pointer-events-none fixed inset-x-0 top-0 z-[70] h-1 bg-transparent">
+              <div
+                className="h-full bg-gradient-to-r from-emerald-400 via-sky-400 to-indigo-500 transition-[width] duration-150"
+                style={{ width: `${readProgress}%` }}
+              />
+            </div>
+
             {/* Mobile / Tablet Fixed-on-Scroll Quick Jump Bar (Always visible at top when scrolling on < lg screens) */}
             <div ref={mobileBarAnchorRef} className="lg:hidden min-h-[46px]">
               <div
@@ -3707,6 +3771,9 @@ function TrailDetailContent({ slug }: { slug: string }) {
                               : "bg-slate-50/90 border-slate-200 text-slate-700 hover:bg-slate-100"
                           }`}
                         >
+                          {sIdx < maxSectionReached && (
+                            <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-600" />
+                          )}
                           {badgeLabel && (
                             <span className="shrink-0 rounded-md bg-white/90 border border-slate-200 px-1.5 py-0.5 text-[10px] font-black text-indigo-700">
                               {badgeLabel}

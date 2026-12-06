@@ -163,7 +163,7 @@ export function Navbar() {
   return (
     <>
       <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
-        <div className="mx-auto flex w-full max-w-[1920px] items-center justify-between gap-2 px-3.5 py-2.5 sm:px-6 sm:py-3.5 md:px-10 lg:px-16">
+        <div className="mx-auto flex w-full max-w-[1920px] items-center justify-between gap-2 px-3.5 py-2.5 sm:px-6 sm:py-3.5 md:px-8 lg:px-8 2xl:px-16">
           {/* Brand Logo: Peacock Feather (Morpankh) + Open Book Crest */}
           <Link
             href="/"
@@ -185,21 +185,22 @@ export function Navbar() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`flex items-center gap-2 rounded-xl px-3.5 lg:px-4 py-2 text-xs lg:text-sm font-bold transition-all ${
+                  title={item.label}
+                  className={`flex shrink-0 items-center gap-2 whitespace-nowrap rounded-xl px-3 lg:px-3.5 xl:px-4 py-2 text-xs lg:text-sm font-bold transition-all hover:-translate-y-0.5 ${
                     isActive
                       ? "bg-slate-900 text-white shadow-sm"
                       : "text-slate-600 hover:bg-slate-100 hover:text-slate-900"
                   }`}
                 >
                   <Icon className="h-4 w-4" />
-                  <span>{item.label}</span>
+                  <span className={isActive ? "inline" : "hidden 2xl:inline"}>{item.label}</span>
                 </Link>
               );
             })}
           </nav>
 
           {/* Instant Course Search Bar (Desktop) */}
-          <CourseSearchBar className="hidden lg:block w-52 xl:w-72 shrink-0" />
+          <CourseSearchBar className="hidden 2xl:block w-72 shrink-0" />
 
           {/* Right Controls */}
           <div className="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
@@ -254,7 +255,7 @@ export function Navbar() {
                 <Link
                   href="/leaderboard"
                   title="Scholar XP"
-                  className="flex items-center gap-1 rounded-xl bg-emerald-50 border border-emerald-200 px-2 sm:px-2.5 py-1 sm:py-1.5 text-[11px] sm:text-xs font-bold text-emerald-800 hover:bg-emerald-100 transition"
+                  className="flex lg:hidden xl:flex items-center gap-1 rounded-xl bg-emerald-50 border border-emerald-200 px-2 sm:px-2.5 py-1 sm:py-1.5 text-[11px] sm:text-xs font-bold text-emerald-800 hover:bg-emerald-100 transition"
                 >
                   <span>{currentRank.badgeEmoji}</span>
                   <span>{profile.xp.toLocaleString()}</span>
@@ -325,7 +326,7 @@ export function Navbar() {
         </div>
 
         {/* Instant Course Search Bar (Mobile & Tablet) */}
-        <div className="lg:hidden border-t border-slate-100 px-3.5 py-2 sm:px-6 md:px-10 bg-white/90">
+        <div className="2xl:hidden border-t border-slate-100 px-3.5 py-2 sm:px-6 md:px-10 bg-white/90">
           <CourseSearchBar className="w-full" />
         </div>
       </header>

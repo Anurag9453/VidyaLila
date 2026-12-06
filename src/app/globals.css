@@ -41,6 +41,20 @@ code, pre, .font-mono {
   }
 }
 
+@keyframes confettiFall {
+  0% {
+    transform: translateY(-20px) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(420px) rotate(540deg);
+    opacity: 0;
+  }
+}
+
 @keyframes shimmerSweep {
   0% {
     transform: translateX(-100%);
@@ -60,6 +74,19 @@ code, pre, .font-mono {
   }
   .animate-float {
     animation: floatSlow 4s ease-in-out infinite;
+  }
+  .confetti-piece {
+    position: absolute;
+    top: 0;
+    width: 8px;
+    height: 14px;
+    border-radius: 2px;
+    animation: confettiFall 2.4s ease-in forwards;
+    pointer-events: none;
+  }
+  .bento-card:hover,
+  .game-card:hover {
+    transform: translateY(-3px);
   }
   .lesson-reading {
     font-family: var(--font-reading), "STIX Two Math", "Cambria Math", Georgia, serif;

@@ -12,6 +12,20 @@ export function CelebrationModal() {
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 backdrop-blur-sm p-4 animate-in fade-in duration-200">
       <div className="relative w-full max-w-md overflow-hidden rounded-3xl border-4 border-amber-400 bg-white p-6 text-center shadow-[0_12px_0_0_#f59e0b]">
+        {/* Confetti burst */}
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+          {Array.from({ length: 22 }).map((_, n) => (
+            <span
+              key={n}
+              className="confetti-piece"
+              style={{
+                left: `${(n * 37) % 100}%`,
+                backgroundColor: ["#f59e0b", "#10b981", "#6366f1", "#ef4444", "#0ea5e9"][n % 5],
+                animationDelay: `${(n % 7) * 0.12}s`,
+              }}
+            />
+          ))}
+        </div>
         <button
           onClick={dismissCelebration}
           className="absolute right-4 top-4 rounded-full bg-slate-100 p-2 text-slate-500 hover:bg-slate-200 hover:text-slate-800 transition"

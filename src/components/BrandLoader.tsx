@@ -48,18 +48,18 @@ export function BrandLoaderUI({
           </span>
         </div>
 
-        {/* Brand Name & Heritage Tagline */}
+        {/* Brand Name & Tagline */}
         <div className="mt-5 space-y-1">
           <div className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 border border-emerald-200 px-3 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-emerald-700">
             <BookOpen className="h-3 w-3" />
-            <span>Vidya (Knowledge) • Lila (Playful Mastery)</span>
+            <span>Solve • Master • Level Up</span>
           </div>
 
           <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 pt-1">
-            Vidya<span className="text-emerald-600">Lila</span>
+            Solvi<span className="text-[#58CC02]">Quest</span>
           </h2>
           <p className="text-xs font-bold text-slate-500">
-            Story-Driven Self-Study &amp; Live Subject Quizzes
+            Interactive Science &amp; Maths Quests • Practice Arena
           </p>
         </div>
 

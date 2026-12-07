@@ -8,13 +8,13 @@
 
 html,
 body {
-  background-color: #f8fafc;
+  background-color: #fafbf8;
   background-image:
-    radial-gradient(at 12% 8%, rgba(99, 102, 241, 0.09) 0px, transparent 48%),
-    radial-gradient(at 88% 12%, rgba(16, 185, 129, 0.09) 0px, transparent 48%),
-    radial-gradient(at 50% 90%, rgba(245, 158, 11, 0.07) 0px, transparent 50%),
-    radial-gradient(#cbd5e1 0.85px, transparent 0.85px);
-  background-size: 100% 100%, 100% 100%, 100% 100%, 24px 24px;
+    radial-gradient(at 10% 6%, rgba(88, 204, 2, 0.06) 0px, transparent 42%),
+    radial-gradient(at 90% 8%, rgba(28, 176, 246, 0.07) 0px, transparent 44%),
+    radial-gradient(at 50% 92%, rgba(255, 200, 0, 0.07) 0px, transparent 46%),
+    radial-gradient(#cbd5e1 0.9px, transparent 0.9px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 26px 26px;
   background-attachment: fixed;
   color: #1e293b;
   font-family: var(--font-ui), "Segoe UI Symbol", "Apple Symbols", "Noto Sans Math", "STIX Two Math", system-ui, -apple-system, sans-serif;
@@ -95,19 +95,35 @@ code, pre, .font-mono {
   }
   .btn-3d-emerald {
     font-family: var(--font-display), sans-serif;
-    @apply rounded-xl sm:rounded-2xl bg-gradient-to-b from-emerald-400 to-emerald-500 border-2 border-emerald-600 border-b-[4px] text-white font-bold shadow-sm hover:from-emerald-300 hover:to-emerald-400 active:translate-y-[2px] active:border-b-2 transition-all;
+    background-color: #58cc02;
+    border: 2px solid #46a302;
+    border-bottom-width: 5px;
+    @apply rounded-2xl text-white font-extrabold tracking-tight hover:brightness-105 active:translate-y-[3px] active:border-b-2 transition-all duration-100;
+  }
+  .btn-3d-sky {
+    font-family: var(--font-display), sans-serif;
+    background-color: #1cb0f6;
+    border: 2px solid #148ec9;
+    border-bottom-width: 5px;
+    @apply rounded-2xl text-white font-extrabold tracking-tight hover:brightness-105 active:translate-y-[3px] active:border-b-2 transition-all duration-100;
   }
   .btn-3d-amber {
     font-family: var(--font-display), sans-serif;
-    @apply rounded-xl sm:rounded-2xl bg-gradient-to-b from-amber-300 to-amber-400 border-2 border-amber-500 border-b-[4px] text-slate-900 font-bold shadow-sm hover:from-amber-200 hover:to-amber-300 active:translate-y-[2px] active:border-b-2 transition-all;
+    background-color: #ffc800;
+    border: 2px solid #e5a400;
+    border-bottom-width: 5px;
+    @apply rounded-2xl text-slate-900 font-extrabold tracking-tight hover:brightness-105 active:translate-y-[3px] active:border-b-2 transition-all duration-100;
   }
   .btn-3d-indigo {
     font-family: var(--font-display), sans-serif;
-    @apply rounded-xl sm:rounded-2xl bg-gradient-to-b from-indigo-500 to-indigo-600 border-2 border-indigo-700 border-b-[4px] text-white font-bold shadow-sm hover:from-indigo-400 hover:to-indigo-500 active:translate-y-[2px] active:border-b-2 transition-all;
+    background-color: #6366f1;
+    border: 2px solid #4338ca;
+    border-bottom-width: 5px;
+    @apply rounded-2xl text-white font-extrabold tracking-tight hover:brightness-105 active:translate-y-[3px] active:border-b-2 transition-all duration-100;
   }
   .btn-3d-white {
     font-family: var(--font-display), sans-serif;
-    @apply rounded-xl sm:rounded-2xl bg-white border-2 border-slate-200 border-b-[4px] text-slate-700 font-bold shadow-sm hover:bg-slate-50 active:translate-y-[2px] active:border-b-2 transition-all;
+    @apply rounded-2xl bg-white border-2 border-slate-200 border-b-[5px] text-slate-700 font-extrabold hover:bg-slate-50 active:translate-y-[3px] active:border-b-2 transition-all duration-100;
   }
 }
 

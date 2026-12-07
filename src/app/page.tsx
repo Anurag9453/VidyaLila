@@ -30,6 +30,7 @@ import {
 } from "lucide-react";
 import { PaymentModal, PassPackageType } from "@/components/PaymentModal";
 import { SkillTreeMap } from "@/components/SkillTreeMap";
+import { LilaMascot } from "@/components/LilaMascot";
 
 function HomeContent() {
   const searchParams = useSearchParams();
@@ -256,74 +257,79 @@ function HomeContent() {
         </div>
       )}
 
-      {/* LIVELY INTERACTIVE BENTO HERO & STUDENT QUEST HUB (Step 1) */}
+      {/* PLAYFUL DUOLINGO × BRILLIANT.ORG HERO & SCHOLAR QUEST HUB (Step 1) */}
       {currentStep === 1 && (
-        <section className="relative overflow-hidden rounded-3xl border-2 border-indigo-200/80 bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 p-6 sm:p-9 text-white shadow-[0_12px_32px_-8px_rgba(30,27,75,0.45)]">
-          {/* Decorative Ambient Aurora Orbs */}
-          <div className="pointer-events-none absolute -top-24 -left-24 h-72 w-72 rounded-full bg-indigo-500/25 blur-3xl" />
-          <div className="pointer-events-none absolute -bottom-24 -right-24 h-72 w-72 rounded-full bg-emerald-500/20 blur-3xl" />
-          <div className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-64 w-96 rounded-full bg-amber-400/10 blur-3xl" />
+        <section className="relative overflow-hidden rounded-[2rem] border-2 border-slate-200 bg-white p-6 sm:p-9 shadow-[0_8px_0_0_#e2e8f0]">
+          {/* Soft Playful Pastel Accents */}
+          <div className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-emerald-200/35 blur-3xl" />
+          <div className="pointer-events-none absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-sky-200/35 blur-3xl" />
+          <div className="pointer-events-none absolute top-1/3 left-1/2 -translate-x-1/2 h-48 w-80 rounded-full bg-amber-200/25 blur-3xl" />
 
           <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-7">
-            {/* Left Column: Dynamic Headline & Live Feature Pills */}
-            <div className="max-w-2xl space-y-4">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center gap-2 rounded-full bg-emerald-500/20 border border-emerald-400/40 px-3.5 py-1 text-[11px] font-black uppercase tracking-wider text-emerald-300">
-                  <span className="h-2 w-2 rounded-full bg-emerald-400 animate-ping" />
-                  <span>Live Global STEM Arena • 🇬🇧 English &amp; 🇮🇳 Hinglish</span>
-                </span>
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-400/20 border border-amber-300/40 px-3 py-1 text-[11px] font-black uppercase tracking-wider text-amber-300">
-                  <Gamepad2 className="h-3.5 w-3.5" />
-                  <span>4-in-1 Concept Game Arcade in Every Topic</span>
-                </span>
-              </div>
+            {/* Left Column: Mascot + Playful Headline & Live Feature Pills */}
+            <div className="flex flex-col sm:flex-row sm:items-center gap-6 max-w-2xl">
+              <LilaMascot
+                size="lg"
+                mood="cheering"
+                speech={isHinglish ? "Chalo XP jeetein! ⚡" : "Let's level up! ⚡"}
+                className="shrink-0 self-center sm:self-auto"
+              />
 
-              <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.12]">
-                Master Physics, Chemistry &amp; Maths{" "}
-                <span className="bg-gradient-to-r from-amber-300 via-emerald-300 to-sky-300 bg-clip-text text-transparent">
-                  Like an Interactive Game.
-                </span>
-              </h1>
-
-              <p className="text-sm sm:text-base text-indigo-100/90 font-medium leading-relaxed">
-                Pick your grade below to dive into story-driven visual chapters, defuse concept vaults in the 4-in-1 Game Arcade, and climb the Global Leaderboard.
-              </p>
-
-              {/* Platform Live Counters */}
-              <div className="flex flex-wrap items-center gap-2.5 pt-1">
-                <div className="inline-flex items-center gap-2 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 px-3.5 py-2 text-xs font-extrabold text-white">
-                  <BookOpen className="h-4 w-4 text-sky-300" />
-                  <span>{modules.length} Interactive Chapters</span>
-                </div>
-                <div className="inline-flex items-center gap-2 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 px-3.5 py-2 text-xs font-extrabold text-white">
-                  <Zap className="h-4 w-4 text-amber-300" />
-                  <span>
-                    {modules.reduce((acc, m) => acc + m.units.length, 0)}+ Visual Topics
+              <div className="space-y-4">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="inline-flex items-center gap-2 rounded-full bg-emerald-50 border-2 border-emerald-200 px-3.5 py-1 text-[11px] font-black uppercase tracking-wider text-emerald-800">
+                    <span className="h-2 w-2 rounded-full bg-[#58CC02] animate-ping" />
+                    <span>Class 9–12 Live • 🇬🇧 English &amp; 🇮🇳 Hinglish</span>
                   </span>
                 </div>
-                <div className="inline-flex items-center gap-2 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 px-3.5 py-2 text-xs font-extrabold text-white">
-                  <Gamepad2 className="h-4 w-4 text-emerald-300" />
-                  <span>
-                    {modules.reduce((acc, m) => acc + m.units.length * 4, 0)}+ Mini-Games
+
+                <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-slate-900 leading-[1.1]">
+                  Learn Science &amp; Maths{" "}
+                  <span className="text-[#58CC02]">
+                    Like a Daily Game.
                   </span>
+                </h1>
+
+                <p className="text-sm sm:text-base text-slate-600 font-medium leading-relaxed">
+                  Bite-sized visual stories, interactive 10-question checkpoints, 50-question practice arenas, and streaks that make studying genuinely fun.
+                </p>
+
+                {/* Platform Live Counters */}
+                <div className="flex flex-wrap items-center gap-2 pt-1">
+                  <div className="inline-flex items-center gap-1.5 rounded-2xl bg-sky-50 border-2 border-sky-200 px-3.5 py-1.5 text-xs font-extrabold text-sky-900">
+                    <BookOpen className="h-4 w-4 text-[#1CB0F6]" />
+                    <span>{modules.length} Chapters</span>
+                  </div>
+                  <div className="inline-flex items-center gap-1.5 rounded-2xl bg-amber-50 border-2 border-amber-200 px-3.5 py-1.5 text-xs font-extrabold text-amber-900">
+                    <Zap className="h-4 w-4 text-amber-500 fill-amber-400" />
+                    <span>
+                      {modules.reduce((acc, m) => acc + m.units.length, 0)}+ Topics
+                    </span>
+                  </div>
+                  <div className="inline-flex items-center gap-1.5 rounded-2xl bg-emerald-50 border-2 border-emerald-200 px-3.5 py-1.5 text-xs font-extrabold text-emerald-900">
+                    <Gamepad2 className="h-4 w-4 text-[#58CC02]" />
+                    <span>
+                      {modules.reduce((acc, m) => acc + m.units.length * 4, 0)}+ Games
+                    </span>
+                  </div>
                 </div>
               </div>
             </div>
 
-            {/* Right Column: Interactive Student Live Status & Daily Quest Card */}
-            <div className="w-full lg:w-[370px] shrink-0 rounded-3xl bg-white/10 backdrop-blur-xl border-2 border-white/20 p-5 space-y-4 shadow-xl">
+            {/* Right Column: Tactile Duolingo-Style Daily Quest & Streak Card */}
+            <div className="w-full lg:w-[370px] shrink-0 rounded-3xl bg-slate-50/90 border-2 border-slate-200 p-5 space-y-4 shadow-[0_6px_0_0_#e2e8f0]">
               <div className="flex items-center justify-between gap-3">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 text-2xl shadow-md animate-float">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-100 border-2 border-amber-300 text-2xl shadow-xs">
                     {currentRank.badgeEmoji}
                   </div>
                   <div>
-                    <span className="text-[10px] font-black uppercase tracking-wider text-indigo-200">
+                    <span className="text-[10px] font-black uppercase tracking-wider text-slate-400">
                       {isAuthenticated ? profile.name : "Scholar Status"}
                     </span>
-                    <h3 className="text-base font-black text-white flex items-center gap-1.5">
+                    <h3 className="text-base font-black text-slate-900 flex items-center gap-1.5">
                       <span>{currentRank.name} Tier</span>
-                      <span className="rounded-lg bg-emerald-500/30 border border-emerald-400/40 px-2 py-0.5 text-[11px] text-emerald-200">
+                      <span className="rounded-lg bg-emerald-100 border border-emerald-300 px-2 py-0.5 text-[11px] text-emerald-800">
                         {profile.xp.toLocaleString()} XP
                       </span>
                     </h3>
@@ -331,26 +337,26 @@ function HomeContent() {
                 </div>
 
                 <div className="text-right">
-                  <span className="inline-flex items-center gap-1 rounded-xl bg-orange-500/25 border border-orange-400/40 px-2.5 py-1 text-xs font-black text-orange-200">
-                    <Flame className="h-3.5 w-3.5 text-orange-400 fill-orange-400" />
+                  <span className="inline-flex items-center gap-1 rounded-xl bg-orange-100 border-2 border-orange-300 px-2.5 py-1 text-xs font-black text-orange-700">
+                    <Flame className="h-3.5 w-3.5 text-orange-500 fill-orange-500" />
                     <span>{profile.streak || 1}d</span>
                   </span>
                 </div>
               </div>
 
-              {/* XP Progress Bar to Next Tier */}
+              {/* Duolingo-style Thick Green XP Progress Bar */}
               <div className="space-y-1.5">
-                <div className="flex items-center justify-between text-[11px] font-extrabold text-indigo-200">
-                  <span>Progress to {nextRank ? `${nextRank.badgeEmoji} ${nextRank.name}` : "Max Tier"}</span>
-                  <span className="text-amber-300">
+                <div className="flex items-center justify-between text-[11px] font-extrabold text-slate-500">
+                  <span>Next: {nextRank ? `${nextRank.badgeEmoji} ${nextRank.name}` : "Max Tier"}</span>
+                  <span className="text-emerald-700">
                     {nextRank
                       ? `${Math.max(0, nextRank.minXp - profile.xp).toLocaleString()} XP to go`
                       : "Grandmaster Unlocked!"}
                   </span>
                 </div>
-                <div className="h-2.5 w-full rounded-full bg-slate-950/60 p-0.5 overflow-hidden border border-white/10">
+                <div className="h-3.5 w-full rounded-full bg-slate-200 p-0.5 overflow-hidden">
                   <div
-                    className="h-full rounded-full bg-gradient-to-r from-emerald-400 via-amber-300 to-sky-400 transition-all duration-500"
+                    className="h-full rounded-full bg-[#58CC02] transition-all duration-500"
                     style={{
                       width: `${
                         nextRank
@@ -372,22 +378,22 @@ function HomeContent() {
                 </div>
               </div>
 
-              {/* Quick Interactive Action Buttons */}
+              {/* Quick Tactile 3D Action Buttons */}
               <div className="grid grid-cols-2 gap-2.5 pt-1">
                 <button
                   type="button"
                   onClick={() => setShowDailyTrickModal(true)}
                   className="btn-3d-amber px-3 py-2.5 text-xs font-black flex items-center justify-center gap-1.5 cursor-pointer"
                 >
-                  <Flame className="h-4 w-4 text-orange-600 fill-orange-500" />
-                  <span>{hasPlayedDailyTrickToday ? "Daily Trick ✓" : "Daily Trick (+15🪙)"}</span>
+                  <Flame className="h-4 w-4 text-orange-700 fill-orange-500" />
+                  <span>{hasPlayedDailyTrickToday ? "Daily Trick ✓" : "Daily Trick +15🪙"}</span>
                 </button>
                 <Link
-                  href="/leaderboard"
-                  className="rounded-xl sm:rounded-2xl bg-white/15 hover:bg-white/25 border-2 border-white/25 px-3 py-2.5 text-xs font-extrabold text-white flex items-center justify-center gap-1.5 transition"
+                  href="/practice"
+                  className="btn-3d-sky px-3 py-2.5 text-xs font-black flex items-center justify-center gap-1.5"
                 >
-                  <Trophy className="h-4 w-4 text-amber-300" />
-                  <span>Global Ranks</span>
+                  <Swords className="h-4 w-4" />
+                  <span>Practice Arena</span>
                 </Link>
               </div>
             </div>

@@ -2799,6 +2799,8 @@ function TrailDetailContent({ slug }: { slug: string }) {
   const [testCompletedNow, setTestCompletedNow] = useState(false);
   const [activeQuizIdx, setActiveQuizIdx] = useState(0);
   const [quizViewMode, setQuizViewMode] = useState<"CAROUSEL" | "ALL">("CAROUSEL");
+  const [lessonViewMode, setLessonViewMode] = useState<"CARDS" | "FULL">("CARDS");
+  const [activeSectionStep, setActiveSectionStep] = useState(0);
 
   const resetTestState = () => {
     setSelectedAnswers({});
@@ -2809,6 +2811,7 @@ function TrailDetailContent({ slug }: { slug: string }) {
     setLastWrongCount(0);
     setTestCompletedNow(false);
     setActiveQuizIdx(0);
+    setActiveSectionStep(0);
   };
 
   useEffect(() => {
@@ -3753,13 +3756,21 @@ function TrailDetailContent({ slug }: { slug: string }) {
                       const badgeLabel = partMatch ? partMatch[1] : null;
                       const cleanLabel = partMatch ? partMatch[2] : heading;
                       const sType = detectSectionType(heading, sIdx);
-                      const isActiveSec = activeSectionIdx === sIdx;
+                      const isActiveSec =
+                        lessonViewMode === "CARDS"
+                          ? activeSectionStep === sIdx
+                          : activeSectionIdx === sIdx;
 
                       return (
                         <button
                           key={sIdx}
                           type="button"
                           onClick={() => {
+                            if (lessonViewMode === "CARDS") {
+                              setActiveSectionStep(sIdx);
+                              window.scrollTo({ top: 180, behavior: "smooth" });
+                              return;
+                            }
                             const el = document.getElementById(`study-section-${sIdx}`);
                             if (el) {
                               el.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -3833,17 +3844,138 @@ function TrailDetailContent({ slug }: { slug: string }) {
 
               {/* Main Study Content Sections + Game Arcade + Unit Practice Test */}
               <div className="space-y-6 sm:space-y-8 min-w-0">
-                {activeUnit.contentSections.map((sec, idx) => (
-                  <React.Fragment key={idx}>
-                    <StudySectionCard
-                      section={sec}
-                      index={idx}
-                      isHinglish={isHinglish}
-                      isConstructions={mod.slug.includes("constructions")}
-                    />
-                    {idx === 0 && <UnitVisualDiagram unitId={activeUnit.id} />}
-                  </React.Fragment>
-                ))}
+                {/* Brilliant.org × Duolingo Reading Mode & Progress Bar */}
+                {activeUnit.contentSections.length > 1 && (
+                  <div className="rounded-3xl bg-white border-2 border-slate-200 px-4 py-3.5 sm:px-5 shadow-[0_5px_0_0_#e2e8f0] flex flex-wrap items-center justify-between gap-3">
+                    <div className="flex-1 min-w-[200px] space-y-1.5">
+                      <div className="flex items-center justify-between text-[11px] font-black uppercase tracking-wider text-slate-500">
+                        <span>
+                          {lessonViewMode === "CARDS"
+                            ? `Step ${Math.min(activeSectionStep + 1, activeUnit.contentSections.length)} of ${activeUnit.contentSections.length}`
+                            : `${activeUnit.contentSections.length} Study Sections`}
+                        </span>
+                        <span className="text-[#46A302]">
+                          {lessonViewMode === "CARDS"
+                            ? `${Math.round(((Math.min(activeSectionStep + 1, activeUnit.contentSections.length)) / activeUnit.contentSections.length) * 100)}%`
+                            : "Full Lesson View"}
+                        </span>
+                      </div>
+                      <div className="h-3 w-full rounded-full bg-slate-200 overflow-hidden p-0.5">
+                        <div
+                          className="h-full rounded-full bg-[#58CC02] transition-all duration-300"
+                          style={{
+                            width: `${
+                              lessonViewMode === "CARDS"
+                                ? Math.round(
+                                    ((Math.min(
+                                      activeSectionStep + 1,
+                                      activeUnit.contentSections.length
+                                    )) /
+                                      activeUnit.contentSections.length) *
+                                      100
+                                  )
+                                : 100
+                            }%`,
+                          }}
+                        />
+                      </div>
+                    </div>
+
+                    <div className="inline-flex items-center rounded-2xl bg-slate-100 border-2 border-slate-200 p-1 text-xs font-extrabold shrink-0">
+                      <button
+                        type="button"
+                        onClick={() => setLessonViewMode("CARDS")}
+                        className={`rounded-xl px-3 py-1.5 transition cursor-pointer ${
+                          lessonViewMode === "CARDS"
+                            ? "bg-white text-slate-900 shadow-xs"
+                            : "text-slate-500 hover:text-slate-900"
+                        }`}
+                      >
+                        ✨ Focus Cards
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setLessonViewMode("FULL")}
+                        className={`rounded-xl px-3 py-1.5 transition cursor-pointer ${
+                          lessonViewMode === "FULL"
+                            ? "bg-white text-slate-900 shadow-xs"
+                            : "text-slate-500 hover:text-slate-900"
+                        }`}
+                      >
+                        📄 Full Page
+                      </button>
+                    </div>
+                  </div>
+                )}
+
+                {activeUnit.contentSections.map((sec, idx) => {
+                  if (lessonViewMode === "CARDS" && idx !== activeSectionStep) {
+                    return null;
+                  }
+                  return (
+                    <React.Fragment key={idx}>
+                      <StudySectionCard
+                        section={sec}
+                        index={idx}
+                        isHinglish={isHinglish}
+                        isConstructions={mod.slug.includes("constructions")}
+                      />
+                      {idx === 0 && <UnitVisualDiagram unitId={activeUnit.id} />}
+                    </React.Fragment>
+                  );
+                })}
+
+                {/* Brilliant.org-Style Step-by-Step Continue Controls */}
+                {lessonViewMode === "CARDS" && activeUnit.contentSections.length > 1 && (
+                  <div className="flex items-center justify-between gap-3 rounded-3xl bg-white border-2 border-slate-200 px-5 py-4 shadow-[0_5px_0_0_#e2e8f0]">
+                    <button
+                      type="button"
+                      disabled={activeSectionStep === 0}
+                      onClick={() => {
+                        setActiveSectionStep((s) => Math.max(0, s - 1));
+                        window.scrollTo({ top: 180, behavior: "smooth" });
+                      }}
+                      className="btn-3d-white px-4 py-2.5 text-xs sm:text-sm inline-flex items-center gap-1.5 disabled:opacity-40 cursor-pointer"
+                    >
+                      <ChevronLeft className="h-4 w-4" />
+                      <span>Back</span>
+                    </button>
+
+                    <span className="hidden sm:inline text-xs font-extrabold text-slate-500">
+                      Card <strong className="text-slate-900">{activeSectionStep + 1}</strong> /{" "}
+                      {activeUnit.contentSections.length}
+                    </span>
+
+                    {activeSectionStep < activeUnit.contentSections.length - 1 ? (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setActiveSectionStep((s) =>
+                            Math.min(activeUnit.contentSections.length - 1, s + 1)
+                          );
+                          window.scrollTo({ top: 180, behavior: "smooth" });
+                        }}
+                        className="btn-3d-emerald px-6 py-2.5 text-xs sm:text-sm inline-flex items-center gap-1.5 cursor-pointer"
+                      >
+                        <span>Continue</span>
+                        <ChevronRight className="h-4 w-4" />
+                      </button>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          document
+                            .getElementById("unit-practice-test")
+                            ?.scrollIntoView({ behavior: "smooth" });
+                        }}
+                        className="btn-3d-emerald px-6 py-2.5 text-xs sm:text-sm inline-flex items-center gap-1.5 cursor-pointer"
+                      >
+                        <span>Start Checkpoint Quiz 🎯</span>
+                        <ChevronRight className="h-4 w-4" />
+                      </button>
+                    )}
+                  </div>
+                )}
 
                 {/* INTERACTIVE UNIT CONCEPT GAME ARCADE (4 Mini-Games • English Questions • Bonus XP) */}
                 <UnitGameArcade unit={activeUnit} />

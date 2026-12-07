@@ -1,6 +1,6 @@
-# 🦚 VidyaLila — CBSE & ICSE Self-Study & Live Subject Quiz Platform
+# 🦚 SolviQuest — CBSE & ICSE Self-Study & Live Subject Quiz Platform
 
-**VidyaLila** (*Vidya* = Knowledge + *Lila* = Playful Mastery) is an interactive learning and live quiz platform for **Class 9–12 (CBSE & ICSE)** built with **Next.js 14 (App Router, TypeScript, Tailwind CSS)** and **Supabase (PostgreSQL + Auth)**.
+**SolviQuest** (*Solve* + *Quest* — Interactive Global STEM Mastery) is an interactive learning and live quiz platform for **Class 9–12 (CBSE & ICSE)** built with **Next.js 14 (App Router, TypeScript, Tailwind CSS)** and **Supabase (PostgreSQL + Auth)**.
 
 ---
 
@@ -30,8 +30,8 @@
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone https://github.com/Anurag9453/VidyaLila.git
-cd VidyaLila
+git clone https://github.com/Anurag9453/SolviQuest.git
+cd SolviQuest
 npm install
 ```
 

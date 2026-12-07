@@ -20,7 +20,7 @@ export async function POST(request: Request) {
         body: JSON.stringify({
           amount: amountInr * 100, // Razorpay expects amount in paise
           currency: "INR",
-          receipt: `vidyalila_${orderType}_${Date.now()}`,
+          receipt: `solviquest_${orderType}_${Date.now()}`,
           notes: {
             orderType,
             contestId: contestId || "ALL",

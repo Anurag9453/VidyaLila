@@ -16,7 +16,7 @@ export const DEFAULT_COUPONS: CouponDefinition[] = [
   {
     code: "WELCOME20",
     title: "20% OFF Welcome Scholar Coupon",
-    description: "Instant 20% discount on any Vidya Credit Pack or Full-Class Comprehensive Pack",
+    description: "Instant 20% discount on any Quest Credit Pack or Full-Class Comprehensive Pack",
     discountType: "PERCENT",
     discountValue: 20,
     scope: "ALL",
@@ -24,7 +24,7 @@ export const DEFAULT_COUPONS: CouponDefinition[] = [
     active: true,
   },
   {
-    code: "VIDYA10",
+    code: "QUEST10",
     title: "10% OFF Student Coupon",
     description: "Flat 10% discount on all credit packages worldwide",
     discountType: "PERCENT",

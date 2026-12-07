@@ -312,7 +312,7 @@ function SupportDeskContent() {
                 Grievance Officer will verify your account/payment logs within{" "}
                 <strong className="text-amber-300">24–48 hours</strong>. If credits were deducted due
                 to a technical issue, they will be credited directly back to your{" "}
-                <strong className="text-amber-300">Vidya Credit Wallet</strong>.
+                <strong className="text-amber-300">Quest Credit Wallet</strong>.
               </p>
 
               <div className="mt-4 pt-3 border-t border-emerald-800/80 flex flex-wrap items-center justify-between gap-2 text-xs text-emerald-200">

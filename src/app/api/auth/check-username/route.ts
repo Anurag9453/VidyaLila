@@ -4,9 +4,9 @@ import { isSupabaseConfigured } from "@/lib/supabase";
 import { LEADERBOARD_DATA } from "@/lib/mock-data";
 
 const RESERVED_HANDLES = new Set<string>([
-  "@vidyabot",
+  "@solvibot",
   "@admin",
-  "@vidyalila",
+  "@solviquest",
   "@guest_scholar",
   "@support",
   ...LEADERBOARD_DATA.map((entry) => entry.username.toLowerCase()),

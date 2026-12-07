@@ -33,7 +33,7 @@ export async function POST(req: Request) {
     // 1. Immediate High-Priority Alert in Server Terminal
     const alertMessage = [
       `=============================================================`,
-      `🚨 [HOT LEAD ALERT] PAYMENT FAILURE ON VIDYALILA!`,
+      `🚨 [HOT LEAD ALERT] PAYMENT FAILURE ON SOLVIQUEST!`,
       `=============================================================`,
       `👤 Student: ${userName || "Anonymous Scholar"} (${userUsername || "@scholar"})`,
       `📞 Phone:   ${cleanPhone ? `+91 ${cleanPhone}` : "⚠️ NOT PROVIDED"}`,

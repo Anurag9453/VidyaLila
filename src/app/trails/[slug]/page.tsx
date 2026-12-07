@@ -3242,7 +3242,7 @@ function TrailDetailContent({ slug }: { slug: string }) {
               </div>
 
               <p className="text-[11px] text-indigo-200/90 leading-relaxed">
-                🛡️ <strong>100% Wallet Credit Protection:</strong> If a chapter or live exam ever has a technical issue, 100% of your spent credits are restored directly to your Vidya Credit Wallet.
+                🛡️ <strong>100% Wallet Credit Protection:</strong> If a chapter or live exam ever has a technical issue, 100% of your spent credits are restored directly to your Quest Credit Wallet.
               </p>
             </div>
           </div>

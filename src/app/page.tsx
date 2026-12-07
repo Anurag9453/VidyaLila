@@ -677,7 +677,7 @@ function HomeContent() {
             <div className="space-y-1">
               <div className="inline-flex items-center gap-1.5 rounded-full bg-white/15 border border-white/25 px-3 py-0.5 text-[11px] font-extrabold text-amber-300 uppercase tracking-wider">
                 <span>🪙</span>
-                <span>Vidya Credit Chapter Economy</span>
+                <span>Quest Credit Chapter Economy</span>
               </div>
               <h3 className="text-lg sm:text-xl font-extrabold">
                 First 2 Chapters of Every Subject are 100% Free!

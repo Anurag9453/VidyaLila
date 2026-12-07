@@ -1,5 +1,5 @@
 -- ============================================================================
--- VIDYALILA - COMPLETE SUPABASE POSTGRESQL SCHEMA
+-- SOLVIQUEST - COMPLETE SUPABASE POSTGRESQL SCHEMA
 -- Covers: Profiles, Pass Wallet, Bilingual Modules/Units, Unit Progress (GP),
 -- Dual-Track Subject Quizzes, Goodie Rewards, Payments & Academic Error Reports
 -- ============================================================================
@@ -21,7 +21,7 @@ create table if not exists public.profiles (
   board text not null default 'CBSE' check (board in ('CBSE', 'ICSE')),
   class_grade int not null default 9 check (class_grade between 9 and 12),
   city text default 'Delhi',
-  school_name text default 'VidyaLila Academy',
+  school_name text default 'SolviQuest Academy',
   role text not null default 'student' check (role in ('student', 'writer', 'admin')),
   -- Gyan Points (GP): Strictly earned ONLY from free study units & unit tests
   xp_points int not null default 0,
@@ -333,7 +333,7 @@ begin
     coalesce(new.raw_user_meta_data->>'board', 'CBSE'),
     grade_val,
     coalesce(new.raw_user_meta_data->>'city', 'Delhi'),
-    coalesce(new.raw_user_meta_data->>'school_name', 'VidyaLila Academy'),
+    coalesce(new.raw_user_meta_data->>'school_name', 'SolviQuest Academy'),
     coalesce((new.raw_user_meta_data->>'xp_points')::int, 0)
   )
   on conflict (id) do update set
@@ -354,7 +354,7 @@ create trigger on_auth_user_created
   for each row execute procedure public.handle_new_user();
 
 -- ----------------------------------------------------------------------------
--- 9. COLLABORATIVE DOUBT CHANNELS & @VIDYABOT MESSAGES
+-- 9. COLLABORATIVE DOUBT CHANNELS & @SOLVIBOT MESSAGES
 -- ----------------------------------------------------------------------------
 create table if not exists public.discussion_messages (
   id uuid default uuid_generate_v4() primary key,

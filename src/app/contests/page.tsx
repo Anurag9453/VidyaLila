@@ -442,7 +442,7 @@ function ContestArenaContent() {
             <div className="space-y-1">
               <div className="flex items-center gap-2 text-[11px] font-black uppercase tracking-widest text-amber-400">
                 <ShieldCheck className="h-4 w-4" />
-                <span>VIDYALILA NATIONAL COMPUTER-BASED TEST (CBT) PORTAL</span>
+                <span>SOLVIQUEST NATIONAL COMPUTER-BASED TEST (CBT) PORTAL</span>
               </div>
               <h1 className="text-xl sm:text-2xl font-black text-white">
                 {instructionTarget.title}
@@ -1515,13 +1515,13 @@ function ContestArenaContent() {
             </p>
           </div>
 
-          {/* Student's Available Vidya Credit Wallet */}
+          {/* Student's Available Quest Credit Wallet */}
           <div className="lg:col-span-5">
             <div className="rounded-2xl border-2 border-amber-300 bg-gradient-to-br from-amber-50/80 via-white to-indigo-50/40 p-4 sm:p-5 space-y-3">
               <div className="flex items-center justify-between">
                 <span className="text-xs font-extrabold uppercase tracking-wider text-indigo-900 flex items-center gap-1">
                   <span>🪙</span>
-                  <span>Vidya Credit Wallet</span>
+                  <span>Quest Credit Wallet</span>
                 </span>
                 <button
                   onClick={() => {
@@ -1557,7 +1557,7 @@ function ContestArenaContent() {
               <p className="text-[11px] font-bold text-slate-600 leading-snug">
                 🛡️ <strong>100% Wallet Credit Protection:</strong> Use
                 credits on any Chapter (100 Cr) or Live Test. Any credit spent on a
-                cancelled or rescheduled test is restored 100% back into your Vidya
+                cancelled or rescheduled test is restored 100% back into your Quest
                 Credit Wallet.
               </p>
             </div>

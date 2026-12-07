@@ -13,7 +13,7 @@ interface BrandLogoProps {
 /**
  * SolviQuest Official Brand Crest:
  * "The Peacock Feather (Morpankh) + Open Book"
- * - Open Book at the base represents Vidya (Structured Board Knowledge & Wisdom)
+ * - Open Book at the base represents structured STEM Knowledge & Wisdom
  * - Rising Peacock Feather with Golden Spark represents Lila (Playful, Effortless Mastery)
  */
 export function BrandCrestIcon({

@@ -583,7 +583,7 @@ function AuthAndSettingsContent() {
               <div className="space-y-1">
                 <span className="inline-flex items-center gap-1.5 rounded-lg border border-amber-300 bg-amber-100 px-2.5 py-0.5 text-[10px] font-extrabold uppercase text-amber-900">
                   <span>🪙</span>
-                  <span>VIDYA CREDITS WALLET &amp; PASSBOOK</span>
+                  <span>QUEST CREDITS WALLET &amp; PASSBOOK</span>
                 </span>
                 <h2 className="text-lg sm:text-xl font-extrabold text-slate-900">
                   🪙 {(profile.credits ?? 300).toLocaleString()} Quest Credits Available
@@ -655,7 +655,7 @@ function AuthAndSettingsContent() {
 
             {/* Credit Refund Policy Note */}
             <div className="rounded-xl bg-amber-50 border border-amber-200 p-3 text-[11px] font-bold text-amber-900 leading-relaxed">
-              🛡️ <strong>Vidya Credit Protection Policy:</strong> All packages add digital Quest Credits (🪙) to your account. If a live exam or chapter ever experiences a technical issue or rescheduling, 100% of your spent credits are automatically restored to your Vidya Credit Wallet above.
+              🛡️ <strong>Quest Credit Protection Policy:</strong> All packages add digital Quest Credits (🪙) to your account. If a live exam or chapter ever experiences a technical issue or rescheduling, 100% of your spent credits are automatically restored to your Quest Credit Wallet above.
             </div>
 
             {/* Recent Credit Transactions Passbook */}

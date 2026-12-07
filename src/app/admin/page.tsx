@@ -218,7 +218,7 @@ export default function AdminPortalPage() {
       c.discountType === "PERCENT"
         ? `${c.discountValue}% OFF`
         : `Flat ₹${c.discountValue} OFF`;
-    const msg = `🎁 Welcome to SolviQuest! Use your special scholarship coupon code *${c.code}* at checkout to get an instant *${discountLabel}* on your Vidya Credit Pack or Full-Class Comprehensive Pack!`;
+    const msg = `🎁 Welcome to SolviQuest! Use your special scholarship coupon code *${c.code}* at checkout to get an instant *${discountLabel}* on your Quest Credit Pack or Full-Class Comprehensive Pack!`;
     if (typeof navigator !== "undefined" && navigator.clipboard) {
       navigator.clipboard.writeText(msg).catch(() => {});
     }
@@ -593,7 +593,7 @@ export default function AdminPortalPage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `admin-vidyalila-students-${new Date()
+    a.download = `admin-solviquest-students-${new Date()
       .toISOString()
       .slice(0, 10)}.csv`;
     a.click();
@@ -1642,10 +1642,10 @@ export default function AdminPortalPage() {
               <span>Instant Wallet Credit Refund &amp; Scholarship Tool</span>
             </span>
             <h2 className="text-lg sm:text-xl font-extrabold text-slate-900">
-              Issue Instant Vidya Credit Refunds (Zero Cash Refund Liability)
+              Issue Instant Quest Credit Refunds (Zero Cash Refund Liability)
             </h2>
             <p className="text-xs font-semibold text-slate-600">
-              Need to refund a student for a cancelled test, accidental chapter unlock, or technical glitch? Credit their Vidya Credit Wallet directly in 1 click.
+              Need to refund a student for a cancelled test, accidental chapter unlock, or technical glitch? Credit their Quest Credit Wallet directly in 1 click.
             </p>
           </div>
           <div className="rounded-2xl bg-white border border-amber-200 px-4 py-2.5 text-xs font-bold text-slate-700 shrink-0">

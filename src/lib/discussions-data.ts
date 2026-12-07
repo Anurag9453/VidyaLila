@@ -305,12 +305,12 @@ export function sanitizeAndModerateMessage(raw: string): {
 }
 
 // ----------------------------------------------------------------------------
-// @VIDYABOT SOCRATIC HINGLISH TUTOR ENGINE
+// @SOLVIBOT SOCRATIC HINGLISH TUTOR ENGINE
 // ----------------------------------------------------------------------------
 export function shouldTriggerSolviBot(messageText: string, forceBot?: boolean): boolean {
   if (forceBot) return true;
   const lower = messageText.toLowerCase();
-  if (lower.includes("@vidyabot") || lower.includes("vidyabot")) return true;
+  if (lower.includes("@solvibot") || lower.includes("solvibot")) return true;
   // Also auto-help if the student is clearly asking a conceptual question
   const questionPatterns = [
     /\?/,
@@ -495,7 +495,7 @@ export const INITIAL_DISCUSSION_MESSAGES: DiscussionMessage[] = [
     questionRef: null,
     senderId: null,
     senderName: "@SolviBot",
-    senderUsername: "@vidyabot",
+    senderUsername: "@solvibot",
     senderAvatar: "🤖",
     senderRole: "bot",
     content:
@@ -560,7 +560,7 @@ export const INITIAL_DISCUSSION_MESSAGES: DiscussionMessage[] = [
     questionRef: null,
     senderId: null,
     senderName: "@SolviBot",
-    senderUsername: "@vidyabot",
+    senderUsername: "@solvibot",
     senderAvatar: "🤖",
     senderRole: "bot",
     content:
@@ -599,7 +599,7 @@ export const INITIAL_DISCUSSION_MESSAGES: DiscussionMessage[] = [
     questionRef: null,
     senderId: null,
     senderName: "@SolviBot",
-    senderUsername: "@vidyabot",
+    senderUsername: "@solvibot",
     senderAvatar: "🤖",
     senderRole: "bot",
     content:

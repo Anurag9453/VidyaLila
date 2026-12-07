@@ -122,7 +122,7 @@ export default function TermsAndDisclaimerPage() {
               Instant Credit Refund Shield
             </p>
             <p className="text-[11px] font-medium text-slate-500">
-              100% Vidya Credit wallet protection on any technical disruption or
+              100% Quest Credit wallet protection on any technical disruption or
               ambiguous quiz question.
             </p>
           </div>
@@ -248,7 +248,7 @@ export default function TermsAndDisclaimerPage() {
             Physics, and Chemistry) are <strong>100% Free Starter Chapters</strong>.
             Upon creating a free scholar account, every new registered user
             receives <strong>🪙 300 Free Welcome Credits</strong>. Additional
-            chapters and live skill assessments can be unlocked using Vidya
+            chapters and live skill assessments can be unlocked using Quest
             Credits:
           </p>
           <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm font-medium text-slate-600">
@@ -339,7 +339,7 @@ export default function TermsAndDisclaimerPage() {
               spend Quest Credits (🪙) to unlock a chapter or enter a live quiz
               and experience a verified technical defect, server interruption,
               or quiz cancellation, <strong>100% of the spent Quest Credits</strong>{" "}
-              are refunded directly back into your Vidya Credit Wallet so you
+              are refunded directly back into your Quest Credit Wallet so you
               can reuse them at any time.
             </li>
             <li>

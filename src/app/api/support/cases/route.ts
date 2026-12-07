@@ -7,7 +7,7 @@ const SERVER_SUPPORT_CASES: SupportCase[] = [];
 
 const CATEGORY_LABELS: Record<SupportCase["category"], string> = {
   PAYMENT_ISSUE: "Payment / UPI Debit / Credit Recharge Issue",
-  CHAPTER_UNLOCK: "Chapter Unlock / Vidya Credits Deduction Issue",
+  CHAPTER_UNLOCK: "Chapter Unlock / Quest Credits Deduction Issue",
   TEST_TECHNICAL: "Live Test / Contest Technical Glitch",
   GRIEVANCE_PRIVACY: "Formal Grievance / DPDP Parent Privacy Request",
 };
@@ -53,8 +53,8 @@ export async function POST(req: Request) {
           resolutionNote:
             body.resolutionNote ||
             (credits > 0
-              ? `Resolved & credited +${credits} Vidya Credits to student wallet.`
-              : "Resolved by VidyaLila Support Desk."),
+              ? `Resolved & credited +${credits} Quest Credits to student wallet.`
+              : "Resolved by SolviQuest Support Desk."),
           creditsRefunded:
             credits > 0 ? credits : SERVER_SUPPORT_CASES[idx].creditsRefunded,
           updatedAt: new Date().toISOString(),
@@ -88,7 +88,7 @@ export async function POST(req: Request) {
             : "Medium";
 
         const fullDescription = [
-          `[VidyaLila Support Case Reference: ${caseItem.caseNumber}]`,
+          `[SolviQuest Support Case Reference: ${caseItem.caseNumber}]`,
           `Category: ${CATEGORY_LABELS[caseItem.category] || caseItem.category}`,
           `Student Name: ${caseItem.studentName} (${caseItem.studentUsername})`,
           `Class & Board: Class ${caseItem.classGrade} (${caseItem.board})`,
@@ -109,9 +109,9 @@ export async function POST(req: Request) {
 
         const formData = new URLSearchParams();
         formData.append("orgid", sfOrgId);
-        formData.append("retURL", "https://vidyalila.com/support");
-        formData.append("name", caseItem.studentName || "VidyaLila Scholar");
-        formData.append("email", caseItem.studentEmail || "student@vidyalila.com");
+        formData.append("retURL", "https://solviquest.com/support");
+        formData.append("name", caseItem.studentName || "SolviQuest Scholar");
+        formData.append("email", caseItem.studentEmail || "student@solviquest.com");
         formData.append("phone", caseItem.studentPhone || "");
         formData.append(
           "subject",
@@ -177,7 +177,7 @@ export async function POST(req: Request) {
         `☁️ Salesforce: ${
           salesforceSynced
             ? "SYNCED TO SALESFORCE SERVICE CLOUD (Web-to-Case)"
-            : "Saved in VidyaLila Admin (Add SALESFORCE_ORG_ID in .env.local for Salesforce auto-sync)"
+            : "Saved in SolviQuest Admin (Add SALESFORCE_ORG_ID in .env.local for Salesforce auto-sync)"
         }`,
         `=============================================================`,
       ]

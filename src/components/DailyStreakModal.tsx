@@ -270,8 +270,8 @@ export function DailyStreakModal() {
             {isPracticeMode
               ? "You already completed today's Daily Streak Challenge! Practice more concept brain-teasers below — your next +15 🪙 reward unlocks tomorrow."
               : isHinglish
-              ? "Har roz apna study streak banaye rakhein! Aaj ke concept question ka sahi jawab dein aur paayein +15 🪙 Vidya Credits!"
-              : "Keep your daily learning streak alive! Answer today's concept question correctly on your first attempt to earn +15 🪙 Vidya Credits!"}
+              ? "Har roz apna study streak banaye rakhein! Aaj ke concept question ka sahi jawab dein aur paayein +15 🪙 Quest Credits!"
+              : "Keep your daily learning streak alive! Answer today's concept question correctly on your first attempt to earn +15 🪙 Quest Credits!"}
           </p>
         </div>
 
@@ -373,7 +373,7 @@ export function DailyStreakModal() {
                       <Trophy className="h-5 w-5 text-amber-500" />
                       <span>
                         {earnedCreditsThisShot > 0
-                          ? `Excellent! +${earnedCreditsThisShot} 🪙 Vidya Credits Added!`
+                          ? `Excellent! +${earnedCreditsThisShot} 🪙 Quest Credits Added!`
                           : "Spot On! Concept Mastered! 🎉"}
                       </span>
                     </>

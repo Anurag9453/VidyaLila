@@ -40,7 +40,7 @@ const CATEGORY_OPTIONS: {
     id: "PAYMENT_ISSUE",
     title: "Payment / UPI Debit Issue",
     subtitle:
-      "Money deducted via UPI/Card/NetBanking but Vidya Credits were not added, or duplicate debit.",
+      "Money deducted via UPI/Card/NetBanking but Quest Credits were not added, or duplicate debit.",
     sla: "High Priority • 24h Resolution",
     icon: <CreditCard className="w-5 h-5 text-amber-600" />,
     badgeColor: "border-amber-300 bg-amber-50/70 text-amber-900",
@@ -49,7 +49,7 @@ const CATEGORY_OPTIONS: {
     id: "CHAPTER_UNLOCK",
     title: "Chapter Unlock / Credit Deduction",
     subtitle:
-      "50 Vidya Credits were spent to unlock a chapter, or Full-Class pack purchased, but chapter still shows locked.",
+      "50 Quest Credits were spent to unlock a chapter, or Full-Class pack purchased, but chapter still shows locked.",
     sla: "High Priority • Instant Credit Restore",
     icon: <Lock className="w-5 h-5 text-indigo-600" />,
     badgeColor: "border-indigo-300 bg-indigo-50/70 text-indigo-900",
@@ -240,7 +240,7 @@ function SupportDeskContent() {
             className="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-300 hover:text-white mb-5 transition"
           >
             <ArrowLeft className="w-4 h-4" />
-            Back to VidyaLila Learning Trails
+            Back to SolviQuest Learning Trails
           </Link>
 
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
@@ -255,7 +255,7 @@ function SupportDeskContent() {
               <p className="text-slate-300 text-sm sm:text-base mt-2 max-w-2xl">
                 Facing an issue with <strong className="text-white">Razorpay / UPI payments</strong>,{" "}
                 <strong className="text-white">Chapter Unlocks</strong>, or{" "}
-                <strong className="text-white">Vidya Credits</strong>? Submit a ticket below. Every
+                <strong className="text-white">Quest Credits</strong>? Submit a ticket below. Every
                 verified technical or unlock issue is backed by our{" "}
                 <span className="text-amber-300 font-bold">
                   100% Wallet Credit Restoration & RBI Source-Refund Guarantee
@@ -274,7 +274,7 @@ function SupportDeskContent() {
               <ul className="text-xs text-slate-200 space-y-1.5">
                 <li>• Automated Case ID (<code className="text-amber-300">VL-CASE-XXXXXX</code>)</li>
                 <li>• 24h Acknowledgement • 48h Credit Restore</li>
-                <li>• Direct Sync with VidyaLila Service Desk</li>
+                <li>• Direct Sync with SolviQuest Service Desk</li>
               </ul>
             </div>
           </div>
@@ -532,7 +532,7 @@ function SupportDeskContent() {
                   onChange={(e) => setSubject(e.target.value)}
                   placeholder={
                     category === "PAYMENT_ISSUE"
-                      ? "e.g. Paid ₹499 via UPI but 1,200 Vidya Credits not showing in account"
+                      ? "e.g. Paid ₹499 via UPI but 1,200 Quest Credits not showing in account"
                       : category === "CHAPTER_UNLOCK"
                       ? "e.g. Spent 50 credits on Laws of Motion but chapter is still locked"
                       : "e.g. Brief summary of your issue or grievance"
@@ -607,7 +607,7 @@ function SupportDeskContent() {
                 {profile.credits}
               </div>
               <span className="text-[10px] font-bold text-amber-700 uppercase">
-                Vidya Credits
+                Quest Credits
               </span>
             </div>
           </div>
@@ -714,7 +714,7 @@ function SupportDeskContent() {
             <div className="space-y-2.5 text-xs text-slate-200 leading-relaxed">
               <p>
                 <strong className="text-white">1. Chapter Unlock / Technical Glitch:</strong> If
-                your Vidya Credits (`50 🪙`) were deducted but a chapter did not unlock or a test
+                your Quest Credits (`50 🪙`) were deducted but a chapter did not unlock or a test
                 glitched, our Admin team restores your credits in 1 click directly to your wallet.
               </p>
               <p>

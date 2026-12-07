@@ -52,7 +52,7 @@ function formatPlanBadge(
   if (plan === "MONTHLY") {
     return {
       label: "💎 Scholar Pack (₹999)",
-      creditsText: `🪙 ~${approxCredits.toLocaleString()} Vidya Credits`,
+      creditsText: `🪙 ~${approxCredits.toLocaleString()} Quest Credits`,
       pillClass: "bg-indigo-100 border-indigo-300 text-indigo-900",
       tierWeight: 3,
     };
@@ -60,7 +60,7 @@ function formatPlanBadge(
   if (plan === "WEEKLY") {
     return {
       label: "📘 Subject Pack (₹499)",
-      creditsText: `🪙 ~${approxCredits.toLocaleString()} Vidya Credits`,
+      creditsText: `🪙 ~${approxCredits.toLocaleString()} Quest Credits`,
       pillClass: "bg-sky-100 border-sky-300 text-sky-900",
       tierWeight: 2,
     };
@@ -68,7 +68,7 @@ function formatPlanBadge(
   if (plan === "ONE_DAY") {
     return {
       label: "🪙 Starter Pack (₹199)",
-      creditsText: `🪙 ~${approxCredits.toLocaleString()} Vidya Credits`,
+      creditsText: `🪙 ~${approxCredits.toLocaleString()} Quest Credits`,
       pillClass: "bg-amber-100 border-amber-300 text-amber-900",
       tierWeight: 1,
     };
@@ -218,7 +218,7 @@ export default function AdminPortalPage() {
       c.discountType === "PERCENT"
         ? `${c.discountValue}% OFF`
         : `Flat ₹${c.discountValue} OFF`;
-    const msg = `🎁 Welcome to VidyaLila! Use your special scholarship coupon code *${c.code}* at checkout to get an instant *${discountLabel}* on your Vidya Credit Pack or Full-Class Comprehensive Pack!`;
+    const msg = `🎁 Welcome to SolviQuest! Use your special scholarship coupon code *${c.code}* at checkout to get an instant *${discountLabel}* on your Vidya Credit Pack or Full-Class Comprehensive Pack!`;
     if (typeof navigator !== "undefined" && navigator.clipboard) {
       navigator.clipboard.writeText(msg).catch(() => {});
     }
@@ -353,7 +353,7 @@ export default function AdminPortalPage() {
           board: profile.board || "CBSE",
           preferredLanguage: profile.preferredLanguage || "HINGLISH",
           city: profile.city || "Delhi",
-          school: profile.school || "VidyaLila Academy",
+          school: profile.school || "SolviQuest Academy",
           hasProPass: Boolean(profile.hasProPass || profile.proPassPlan),
           proPassPlan: profile.proPassPlan || null,
           dailyPassesRemaining: profile.dailyPassesRemaining || 0,
@@ -401,7 +401,7 @@ export default function AdminPortalPage() {
                 board: p.board || "CBSE",
                 preferredLanguage: p.preferredLanguage || "HINGLISH",
                 city: p.city || "Delhi",
-                school: p.school || "VidyaLila Academy",
+                school: p.school || "SolviQuest Academy",
                 hasProPass: Boolean(p.hasProPass || p.proPassPlan),
                 proPassPlan: p.proPassPlan || null,
                 dailyPassesRemaining: p.dailyPassesRemaining || 0,
@@ -603,7 +603,7 @@ export default function AdminPortalPage() {
   return (
     <div className="mx-auto max-w-[1600px] py-4 sm:py-6 space-y-6">
       {/* ====================================================================
-          TOP COMMAND HEADER: admin.vidyalila.com
+          TOP COMMAND HEADER: admin.solviquest.com
          ==================================================================== */}
       <section className="rounded-3xl border-2 border-slate-900 bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 p-6 sm:p-8 text-white shadow-[0_8px_0_0_#0f172a]">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
@@ -611,7 +611,7 @@ export default function AdminPortalPage() {
             <div className="flex flex-wrap items-center gap-2">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 px-3 py-1 text-xs font-extrabold text-emerald-300">
                 <ShieldCheck className="h-3.5 w-3.5" />
-                admin.vidyalila.com
+                admin.solviquest.com
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/20 px-3 py-1 text-[11px] font-bold text-slate-200">
                 <Database className="h-3 w-3 text-sky-400" />
@@ -839,7 +839,7 @@ export default function AdminPortalPage() {
                   : { label: "⚡ Basic Pass ₹49", color: "text-amber-700 bg-amber-100 border-amber-300" };
 
               const formattedWaMessage = encodeURIComponent(
-                `Hi ${lead.userName}! I am the founder of VidyaLila. I noticed your pass recharge for ${planBadge.label} was interrupted due to: "${lead.failureReason}". Would you like me to share a direct UPI QR code or help you complete your pass activation?`
+                `Hi ${lead.userName}! I am the founder of SolviQuest. I noticed your pass recharge for ${planBadge.label} was interrupted due to: "${lead.failureReason}". Would you like me to share a direct UPI QR code or help you complete your pass activation?`
               );
 
               return (
@@ -1116,7 +1116,7 @@ export default function AdminPortalPage() {
                 c.status === "RESOLVED" || c.status === "RESOLVED_CREDITED";
               const cleanPhone = (c.studentPhone || "").replace(/[^0-9]/g, "");
               const waText = encodeURIComponent(
-                `Hi ${c.studentName}! Regarding your VidyaLila Support Case ${c.caseNumber} ("${c.subject}"): `
+                `Hi ${c.studentName}! Regarding your SolviQuest Support Case ${c.caseNumber} ("${c.subject}"): `
               );
 
               return (
@@ -1205,7 +1205,7 @@ export default function AdminPortalPage() {
                               resolveSupportCase(
                                 c.id,
                                 caseResolutionNotes[c.id] ||
-                                  "Verified chapter unlock / technical issue. Restored +100 Vidya Credits to your wallet.",
+                                  "Verified chapter unlock / technical issue. Restored +100 Quest Credits to your wallet.",
                                 100
                               )
                             }
@@ -1219,7 +1219,7 @@ export default function AdminPortalPage() {
                               resolveSupportCase(
                                 c.id,
                                 caseResolutionNotes[c.id] ||
-                                  "Issue verified and resolved by VidyaLila Support Desk.",
+                                  "Issue verified and resolved by SolviQuest Support Desk.",
                                 0
                               )
                             }

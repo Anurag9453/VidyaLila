@@ -11,7 +11,7 @@ interface BrandLogoProps {
 }
 
 /**
- * VidyaLila Official Brand Crest:
+ * SolviQuest Official Brand Crest:
  * "The Peacock Feather (Morpankh) + Open Book"
  * - Open Book at the base represents Vidya (Structured Board Knowledge & Wisdom)
  * - Rising Peacock Feather with Golden Spark represents Lila (Playful, Effortless Mastery)
@@ -181,7 +181,7 @@ export function BrandLogo({
           <span
             className={`font-extrabold tracking-tight text-slate-900 ${sizeConfig.text}`}
           >
-            Vidya<span className="text-emerald-600">Lila</span>
+            Solvi<span className="text-[#58CC02]">Quest</span>
           </span>
           {subtitle && (
             <span

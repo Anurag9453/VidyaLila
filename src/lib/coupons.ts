@@ -62,7 +62,7 @@ export const DEFAULT_COUPONS: CouponDefinition[] = [
   {
     code: "SCHOLAR50",
     title: "50% OFF Special Scholarship Grant",
-    description: "50% scholarship discount code issued by VidyaLila Academic Team",
+    description: "50% scholarship discount code issued by SolviQuest Academic Team",
     discountType: "PERCENT",
     discountValue: 50,
     scope: "ALL",

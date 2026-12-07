@@ -756,7 +756,7 @@ function ContestArenaContent() {
               Locking Examination Responses &amp; Generating Official Receipt...
             </p>
             <p className="text-xs font-semibold text-indigo-700">
-              Syncing your answer sheet with the VidyaLila Evaluation Server.
+              Syncing your answer sheet with the SolviQuest Evaluation Server.
               Please do not close this window.
             </p>
           </div>
@@ -1661,7 +1661,7 @@ function ContestArenaContent() {
             <p className="text-xs sm:text-sm font-extrabold text-slate-900 flex items-center gap-1.5">
               <Trophy className="h-4 w-4 text-amber-500" />
               <span>
-                Merit Scholarship Rewards: Top Rankers Win Free Vidya Credits (🪙)!
+                Merit Scholarship Rewards: Top Rankers Win Free Quest Credits (🪙)!
               </span>
             </p>
             <span className="rounded-md bg-emerald-100 px-2.5 py-0.5 text-[10px] font-extrabold uppercase text-emerald-900">

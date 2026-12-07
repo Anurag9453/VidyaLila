@@ -170,7 +170,7 @@ export async function POST(req: NextRequest) {
         board: (meta.board as string) === "ICSE" ? "ICSE" : "CBSE",
         class_grade: validGrade,
         city: (meta.city as string) || "Delhi",
-        school_name: (meta.school_name as string) || "VidyaLila Academy",
+        school_name: (meta.school_name as string) || "SolviQuest Academy",
         xp_points: 0,
         earned_badges: [
           { name: "Welcome Scholar", emoji: "🌱", date: "Just now" },
@@ -260,7 +260,7 @@ export async function POST(req: NextRequest) {
         preferredLanguage: resolvedLanguage,
         hasCompletedOnboarding: resolvedOnboardingCompleted,
         city: (profileRow.city as string) || "Delhi",
-        school: (profileRow.school_name as string) || "VidyaLila Academy",
+        school: (profileRow.school_name as string) || "SolviQuest Academy",
         role: (profileRow.role as "student" | "admin") || "student",
         xp:
           typeof profileRow.xp_points === "number" ? profileRow.xp_points : 0,

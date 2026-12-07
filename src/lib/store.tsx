@@ -298,7 +298,7 @@ const DEFAULT_PROFILE: StudentProfile = {
   classGrade: 9,
   preferredLanguage: "HINGLISH",
   city: "Global",
-  school: "VidyaLila Academy",
+  school: "SolviQuest Academy",
   role: "student",
   xp: 0,
   rating: 1500,
@@ -311,7 +311,7 @@ const DEFAULT_PROFILE: StudentProfile = {
       type: "WELCOME_BONUS",
       amount: WELCOME_CREDITS,
       balanceAfter: WELCOME_CREDITS,
-      description: "🎁 Welcome Scholar Bonus (+300 Free Vidya Credits)",
+      description: "🎁 Welcome Scholar Bonus (+300 Free Quest Credits)",
       date: "On Joining",
     },
   ],
@@ -998,7 +998,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
             preferredLanguage: resolvedLang,
             hasCompletedOnboarding: hasOnboarded,
             city: data.city || "Global",
-            school: data.school_name || "VidyaLila Academy",
+            school: data.school_name || "SolviQuest Academy",
             role: (data.role as "student" | "admin") || "student",
             xp: typeof data.xp_points === "number" ? data.xp_points : 0,
             rating: typeof data.contest_rating === "number" ? data.contest_rating : 1500,
@@ -1065,7 +1065,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
             preferredLanguage: resolvedLang,
             hasCompletedOnboarding: hasOnboarded,
             city: (meta.city as string) || "Global",
-            school: (meta.school_name as string) || "VidyaLila Academy",
+            school: (meta.school_name as string) || "SolviQuest Academy",
             xp: 0,
           },
           meta
@@ -1526,7 +1526,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
             preferred_language: chosenLang,
             onboarding_completed: true,
             city: payload.city.trim() || "Delhi",
-            school_name: payload.school.trim() || "VidyaLila Academy",
+            school_name: payload.school.trim() || "SolviQuest Academy",
             xp_points: 0,
           },
         },
@@ -1546,7 +1546,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
             board: payload.board,
             class_grade: payload.classGrade,
             city: payload.city.trim() || "Delhi",
-            school_name: payload.school.trim() || "VidyaLila Academy",
+            school_name: payload.school.trim() || "SolviQuest Academy",
             xp_points: 0,
           },
           { onConflict: "id" }
@@ -1564,7 +1564,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
           preferredLanguage: chosenLang,
           hasCompletedOnboarding: true,
           city: payload.city.trim() || "Delhi",
-          school: payload.school.trim() || "VidyaLila Academy",
+          school: payload.school.trim() || "SolviQuest Academy",
           xp: 0,
           streak: 1,
           completedUnitIds: [],
@@ -1597,7 +1597,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
       return {
         ok: true,
-        message: "Account created in Supabase! Welcome to VidyaLila.",
+        message: "Account created in Supabase! Welcome to SolviQuest.",
       };
     }
 
@@ -1626,7 +1626,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         preferredLanguage: chosenLang,
         hasCompletedOnboarding: true,
         city: payload.city.trim() || "Delhi",
-        school: payload.school.trim() || "VidyaLila Academy",
+        school: payload.school.trim() || "SolviQuest Academy",
         xp: 0,
         streak: 1,
         completedUnitIds: [],
@@ -1654,7 +1654,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
       return {
         ok: true,
-        message: "Account created! Welcome to VidyaLila.",
+        message: "Account created! Welcome to SolviQuest.",
       };
     } catch {
       return { ok: false, error: "Could not save account. Please try again." };
@@ -1928,7 +1928,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         : "Unit Test Passed! Awesome Job! 🎉",
       subtitle: bonusBadge
         ? `You finished every unit in ${targetModule?.title} and earned a +100 XP Chapter Completion Bonus!`
-        : "Your XP has been credited to your VidyaLila Scholar profile.",
+        : "Your XP has been credited to your SolviQuest Scholar profile.",
       xpEarned: totalEarned,
       badgeEmoji: bonusBadge ? bonusBadge.emoji : "⚡",
     });
@@ -2038,7 +2038,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       return {
         ok: false,
         error:
-          "Please Sign In to your account first to unlock chapters using your Vidya Credits.",
+          "Please Sign In to your account first to unlock chapters using your Quest Credits.",
       };
     }
     const mod = modules.find(
@@ -2056,7 +2056,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     if (currentCredits < CHAPTER_UNLOCK_COST) {
       return {
         ok: false,
-        error: `You need ${CHAPTER_UNLOCK_COST} Vidya Credits to unlock "${mod.title}" (you have ${currentCredits} Credits).`,
+        error: `You need ${CHAPTER_UNLOCK_COST} Quest Credits to unlock "${mod.title}" (you have ${currentCredits} Credits).`,
         remainingCredits: currentCredits,
       };
     }
@@ -2089,7 +2089,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     saveProfile(nextProfile);
     setCelebration({
       title: `Enrolled! 🎉 "${mod.title}"`,
-      subtitle: `Added to My Learnings • Spent 🪙 ${CHAPTER_UNLOCK_COST} Vidya Credits for Permanent Lifetime Access! Remaining Balance: 🪙 ${nextCredits.toLocaleString()} Credits.`,
+      subtitle: `Added to My Learnings • Spent 🪙 ${CHAPTER_UNLOCK_COST} Quest Credits for Permanent Lifetime Access! Remaining Balance: 🪙 ${nextCredits.toLocaleString()} Credits.`,
       xpEarned: 0,
       badgeEmoji: mod.badgeEmoji || "🎓",
     });
@@ -2263,13 +2263,13 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
           ? zeroWasteRefundCredits > 0
             ? `👑 All Class ${classToUnlock} Chapters Unlocked + ${(1000 + zeroWasteRefundCredits).toLocaleString()} Credits!`
             : `👑 All Class ${classToUnlock} PCM Chapters Unlocked + 1,000 Test Credits!`
-          : `🪙 +${pack.credits.toLocaleString()} Vidya Credits Added (${pack.label})!`,
+          : `🪙 +${pack.credits.toLocaleString()} Quest Credits Added (${pack.label})!`,
       subtitle:
         plan === "COMPREHENSIVE"
           ? zeroWasteRefundCredits > 0
             ? `Includes 🎁 +${zeroWasteRefundCredits.toLocaleString()} Zero-Waste Refund Credits for your ${alreadyUnlockedPaidCount} already-unlocked chapter(s)! Total Wallet Balance: 🪙 ${nextCredits.toLocaleString()} Credits.`
             : `Every Class ${classToUnlock} Maths, Physics & Chemistry chapter is now 100% unlocked permanently, plus you have 🪙 ${nextCredits.toLocaleString()} Credits in your wallet for Live Tests!`
-          : `Your wallet now has 🪙 ${nextCredits.toLocaleString()} Vidya Credits. Use them anytime to unlock chapters (${CHAPTER_UNLOCK_COST} Credits) or enter live tests (20–100 Credits)!`,
+          : `Your wallet now has 🪙 ${nextCredits.toLocaleString()} Quest Credits. Use them anytime to unlock chapters (${CHAPTER_UNLOCK_COST} Credits) or enter live tests (20–100 Credits)!`,
       xpEarned: 0,
       badgeEmoji:
         plan === "COMPREHENSIVE"
@@ -2398,7 +2398,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     }
 
     setCelebration({
-      title: `🪙 +${amount} Vidya Credits Refunded / Granted!`,
+      title: `🪙 +${amount} Quest Credits Refunded / Granted!`,
       subtitle: `${cleanReason} • Credits have been added directly to ${
         targetEmailOrUsername || profile.username
       }'s Vidya Credit Wallet.`,
@@ -2418,7 +2418,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     const ratio = total > 0 ? score / total : 0;
     const ratingDelta = Math.round((ratio - 0.5) * 80) + 15;
 
-    // Top-Ranker Goodies: Reward Free Vidya Credits to Top Performers!
+    // Top-Ranker Goodies: Reward Free Quest Credits to Top Performers!
     let goodieCreditsAdded = 0;
     let goodieLabel = "";
     const cType = contest?.type || "DAILY";
@@ -2428,30 +2428,30 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       if (cType === "MONTHLY") {
         goodieCreditsAdded = 500;
         goodieLabel =
-          "🎁 Top-3 Goodie Won: +500 Free Vidya Credits (Worth ₹199 Starter Pack)!";
+          "🎁 Top-3 Goodie Won: +500 Free Quest Credits (Worth ₹199 Starter Pack)!";
       } else if (cType === "WEEKLY") {
         goodieCreditsAdded = 200;
         goodieLabel =
-          "🎁 Top-3 Goodie Won: +200 Free Vidya Credits (Unlocks 2 Full Chapters)!";
+          "🎁 Top-3 Goodie Won: +200 Free Quest Credits (Unlocks 2 Full Chapters)!";
       } else {
         goodieCreditsAdded = 50;
         goodieLabel =
-          "🎁 Top-3 Goodie Won: +50 Free Vidya Credits!";
+          "🎁 Top-3 Goodie Won: +50 Free Quest Credits!";
       }
     } else if (ratio >= 0.75) {
       // Top 10 Ranker Bracket (75%+ Accuracy)
       if (cType === "MONTHLY") {
         goodieCreditsAdded = 200;
         goodieLabel =
-          "🎁 Top-10 Goodie Won: +200 Free Vidya Credits!";
+          "🎁 Top-10 Goodie Won: +200 Free Quest Credits!";
       } else if (cType === "WEEKLY") {
         goodieCreditsAdded = 60;
         goodieLabel =
-          "🎁 Top-10 Goodie Won: +60 Free Vidya Credits!";
+          "🎁 Top-10 Goodie Won: +60 Free Quest Credits!";
       } else {
         goodieCreditsAdded = 20;
         goodieLabel =
-          "🎁 Top-10 Goodie Won: +20 Free Vidya Credits (Free Daily Test Refund)!";
+          "🎁 Top-10 Goodie Won: +20 Free Quest Credits (Free Daily Test Refund)!";
       }
     }
 
@@ -2563,7 +2563,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
           }).`
         : `Contest Rating ${ratingDelta >= 0 ? `+${ratingDelta}` : ratingDelta} (Now ${
             profile.rating + ratingDelta
-          }). Score 75%+ next time to win Free Vidya Credits!`,
+          }). Score 75%+ next time to win Free Quest Credits!`,
       xpEarned: 0,
       badgeEmoji: goodieLabel ? "🎁" : "⚔️",
     });
@@ -2636,7 +2636,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     setCelebration({
       title: "Report Logged for Academic Review! 🛡️",
       subtitle:
-        "Thank you for helping keep VidyaLila 100% accurate. Our Academic Review team will verify it.",
+        "Thank you for helping keep SolviQuest 100% accurate. Our Academic Review team will verify it.",
       xpEarned: 0,
       badgeEmoji: "🛡️",
     });
@@ -2752,8 +2752,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
           resolutionNote:
             resolutionNote.trim() ||
             (cleanCredits > 0
-              ? `Resolved & credited +${cleanCredits} Vidya Credits to student wallet.`
-              : "Resolved by VidyaLila Support Desk."),
+              ? `Resolved & credited +${cleanCredits} Quest Credits to student wallet.`
+              : "Resolved by SolviQuest Support Desk."),
           creditsRefunded: cleanCredits > 0 ? cleanCredits : c.creditsRefunded,
           updatedAt: new Date().toISOString(),
         };

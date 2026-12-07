@@ -320,7 +320,7 @@ function DoubtsLoungeContent() {
           userKey,
           content: inputText,
           parentId: replyingTo ? replyingTo.id : null,
-          askVidyaBot: askBot,
+          askSolviBot: askBot,
         }),
       });
 
@@ -412,11 +412,11 @@ function DoubtsLoungeContent() {
               </span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
-              VidyaLila Study Lounge &amp; Doubt Hub 💬
+              SolviQuest Study Lounge &amp; Doubt Hub 💬
             </h1>
             <p className="text-xs sm:text-sm font-medium text-slate-300 max-w-3xl">
               Students can join <strong className="text-amber-300">only one Study Group at a time</strong> after Admin approval. Collaborate respectfully in Hinglish or ask{" "}
-              <strong className="text-indigo-300">@VidyaBot</strong> for Socratic hints — foul language strictly results in being{" "}
+              <strong className="text-indigo-300">@SolviBot</strong> for Socratic hints — foul language strictly results in being{" "}
               <strong className="text-rose-300">barred</strong> by the Admin.
             </p>
           </div>
@@ -965,7 +965,7 @@ function DoubtsLoungeContent() {
                 </h3>
                 <p className="text-xs sm:text-sm font-semibold text-slate-600 leading-relaxed">
                   {myMembership?.barredReason ||
-                    "Using foul or disrespectful language is strictly prohibited in VidyaLila Study Groups. The Admin has barred your account from entering or chatting in any group."}
+                    "Using foul or disrespectful language is strictly prohibited in SolviQuest Study Groups. The Admin has barred your account from entering or chatting in any group."}
                 </p>
               </div>
             </div>
@@ -1050,7 +1050,7 @@ function DoubtsLoungeContent() {
                     <p className="text-xs sm:text-sm font-medium text-slate-600 leading-relaxed">
                       At a time, you can only join <strong>one Study Group</strong>. Before entering{" "}
                       <strong>{activeChannel.name}</strong>, send a request below. Once the Admin approves it, you will get permission to enter the group and start chatting with peers &amp;{" "}
-                      <strong>@VidyaBot</strong>!
+                      <strong>@SolviBot</strong>!
                     </p>
 
                     {hasOtherActiveGroup && (
@@ -1129,7 +1129,7 @@ function DoubtsLoungeContent() {
                     </h3>
                     <p className="text-xs sm:text-sm font-medium text-slate-600 max-w-md mx-auto">
                       Be the first to ask a conceptual question below.{" "}
-                      <strong>@VidyaBot</strong> is ready to jump in with a Hinglish hint!
+                      <strong>@SolviBot</strong> is ready to jump in with a Hinglish hint!
                     </p>
                   </div>
                 ) : (
@@ -1397,7 +1397,7 @@ function DoubtsLoungeContent() {
                   </div>
                 )}
 
-                {/* Topic Tag Selector + Quick Math Symbols + @VidyaBot Toggle */}
+                {/* Topic Tag Selector + Quick Math Symbols + @SolviBot Toggle */}
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex flex-wrap items-center gap-2">
                     {!replyingTo && (
@@ -1441,7 +1441,7 @@ function DoubtsLoungeContent() {
                     }`}
                   >
                     <Bot className="h-3.5 w-3.5" />
-                    <span>{askBot ? "@VidyaBot Hint: ON" : "@VidyaBot: OFF"}</span>
+                    <span>{askBot ? "@SolviBot Hint: ON" : "@SolviBot: OFF"}</span>
                   </button>
                 </div>
 
@@ -1453,7 +1453,7 @@ function DoubtsLoungeContent() {
                     placeholder={
                       replyingTo
                         ? `Write a respectful explanation for ${replyingTo.senderName} (+5 XP when upvoted)...`
-                        : `Ask a Class ${selectedGrade} doubt or tag @VidyaBot (No foul language allowed)...`
+                        : `Ask a Class ${selectedGrade} doubt or tag @SolviBot (No foul language allowed)...`
                     }
                     className="flex-1 rounded-2xl border-2 border-slate-200 bg-slate-50 px-4 py-3 text-xs sm:text-sm font-semibold text-slate-900 focus:border-indigo-500 focus:bg-white focus:outline-none resize-none"
                   />
@@ -1484,7 +1484,7 @@ export default function DoubtsPage() {
     <Suspense
       fallback={
         <div className="game-card p-8 text-center text-sm font-bold text-slate-600">
-          Loading Study Lounge &amp; @VidyaBot...
+          Loading Study Lounge &amp; @SolviBot...
         </div>
       }
     >

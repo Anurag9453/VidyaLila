@@ -672,7 +672,7 @@ function HomeContent() {
          ==================================================================== */}
       {currentStep === 3 && selectedClass && selectedSubject && (
         <section className="space-y-6">
-          {/* Vidya Credits Wallet Banner */}
+          {/* Quest Credits Wallet Banner */}
           <div className="rounded-3xl bg-gradient-to-r from-indigo-600 via-violet-600 to-purple-600 p-5 sm:p-6 text-white shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="space-y-1">
               <div className="inline-flex items-center gap-1.5 rounded-full bg-white/15 border border-white/25 px-3 py-0.5 text-[11px] font-extrabold text-amber-300 uppercase tracking-wider">

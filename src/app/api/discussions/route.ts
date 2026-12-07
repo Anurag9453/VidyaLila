@@ -4,9 +4,9 @@ import {
   DiscussionMessage,
   INITIAL_DISCUSSION_MESSAGES,
   QuestionReference,
-  generateVidyaBotReply,
+  generateSolviBotReply,
   sanitizeAndModerateMessage,
-  shouldTriggerVidyaBot,
+  shouldTriggerSolviBot,
 } from "@/lib/discussions-data";
 import { ClassGrade } from "@/lib/mock-data";
 import {
@@ -95,7 +95,7 @@ export async function POST(req: Request) {
       senderRole = "student",
       content = "",
       parentId = null,
-      askVidyaBot = false,
+      askSolviBot = false,
       userKey: rawUserKey,
     } = body as {
       channelId?: string;
@@ -109,7 +109,7 @@ export async function POST(req: Request) {
       senderRole?: "student" | "admin";
       content: string;
       parentId?: string | null;
-      askVidyaBot?: boolean;
+      askSolviBot?: boolean;
       userKey?: string;
     };
 
@@ -229,10 +229,10 @@ export async function POST(req: Request) {
       // Non-fatal if table is not yet created in cloud DB
     }
 
-    // 3. Check if @VidyaBot should reply with a Socratic Hinglish hint
+    // 3. Check if @SolviBot should reply with a Socratic Hinglish hint
     let savedBotMsg: DiscussionMessage | null = null;
-    if (shouldTriggerVidyaBot(modResult.cleaned, askVidyaBot)) {
-      const botText = generateVidyaBotReply({
+    if (shouldTriggerSolviBot(modResult.cleaned, askSolviBot)) {
+      const botText = generateSolviBotReply({
         studentName: senderName,
         messageText: modResult.cleaned,
         classGrade,
@@ -250,7 +250,7 @@ export async function POST(req: Request) {
         chapterTag,
         questionRef: null,
         senderId: null,
-        senderName: "@VidyaBot",
+        senderName: "@SolviBot",
         senderUsername: "@vidyabot",
         senderAvatar: "🤖",
         senderRole: "bot",
@@ -275,7 +275,7 @@ export async function POST(req: Request) {
             chapter_tag: chapterTag,
             question_ref: null,
             sender_id: null,
-            sender_name: "@VidyaBot",
+            sender_name: "@SolviBot",
             sender_username: "@vidyabot",
             sender_avatar: "🤖",
             sender_role: "bot",

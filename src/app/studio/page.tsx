@@ -224,7 +224,7 @@ export default function WriterStudioPage() {
                 optD || "Option D",
               ],
               correctIndex: correctIdx,
-              explanation: "Verified by VidyaLila Subject Matter Expert team.",
+              explanation: "Verified by SolviQuest Subject Matter Expert team.",
             },
           ],
         },
@@ -325,7 +325,7 @@ export default function WriterStudioPage() {
               ],
               correctIndex: cqCorrect,
               explanation:
-                "Verified by VidyaLila Academic Review Team.",
+                "Verified by SolviQuest Academic Review Team.",
             },
           ]
         : autoPulledQuestions.length > 0
@@ -375,7 +375,7 @@ export default function WriterStudioPage() {
               Admin CMS Studio Lock 🔒
             </h1>
             <p className="text-xs font-medium text-slate-500 leading-relaxed">
-              This area is restricted to the VidyaLila Founder and authorized Content Writers for publishing chapters, quizzes, and reviewing academic error reports.
+              This area is restricted to the SolviQuest Founder and authorized Content Writers for publishing chapters, quizzes, and reviewing academic error reports.
             </p>
           </div>
 

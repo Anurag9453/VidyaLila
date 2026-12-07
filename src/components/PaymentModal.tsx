@@ -231,9 +231,9 @@ export const PASS_PACKAGES: {
     durationLabel: "/ 400 credits",
     dailyCount: 20,
     competitionCount: 4,
-    summary: "400 Vidya Credits (Unlocks 4 Full Chapters or 20 Daily Tests)",
+    summary: "400 Quest Credits (Unlocks 4 Full Chapters or 20 Daily Tests)",
     perks: [
-      "400 Instant Vidya Credits added to your wallet",
+      "400 Instant Quest Credits added to your wallet",
       "Unlock any 4 Chapters permanently (100 Credits / chapter)",
       "Or enter up to 20 Daily Tests (20 Credits) / 8 Weekly Tests (50 Credits)",
       "Credits never expire — spend on any subject or test",
@@ -263,9 +263,9 @@ export const PASS_PACKAGES: {
     dailyCount: 60,
     competitionCount: 12,
     summary:
-      "1,200 Vidya Credits (Unlocks 12 Chapters / 1 Full Subject + Live Tests)",
+      "1,200 Quest Credits (Unlocks 12 Chapters / 1 Full Subject + Live Tests)",
     perks: [
-      "1,200 Vidya Credits (Enough to unlock an entire Subject like Physics or Chemistry!)",
+      "1,200 Quest Credits (Enough to unlock an entire Subject like Physics or Chemistry!)",
       "Unlock 12 Full PCM Chapters permanently (100 Credits / chapter)",
       "Use remaining credits for Daily (20), Weekly (50) & Monthly (100) Exams",
       "Instant credit refunds back to wallet if a test ever has an issue",
@@ -295,9 +295,9 @@ export const PASS_PACKAGES: {
     dailyCount: 130,
     competitionCount: 26,
     summary:
-      "2,600 Vidya Credits (Unlocks 26 Chapters Across PCM + Live Tests)",
+      "2,600 Quest Credits (Unlocks 26 Chapters Across PCM + Live Tests)",
     perks: [
-      "2,600 Vidya Credits added directly to your wallet",
+      "2,600 Quest Credits added directly to your wallet",
       "Unlock 26 Full Chapters across Maths, Physics & Chemistry",
       "Or mix & match Chapters (100 Cr) + Live Exams (20–100 Cr)",
       "Unlocks the 'Champion Credit Scholar 👑' Profile Badge",
@@ -331,7 +331,7 @@ export const PASS_PACKAGES: {
       "Instantly Unlocks ALL ~45 PCM Chapters of Your Class + 1,000 Bonus Test Credits",
     perks: [
       "100% Instant Unlock of ALL ~45 Maths, Physics & Chemistry Chapters for your Class!",
-      "PLUS +1,000 Bonus Vidya Credits in your wallet for Daily, Weekly & Monthly Exams",
+      "PLUS +1,000 Bonus Quest Credits in your wallet for Daily, Weekly & Monthly Exams",
       "Total Value: 5,500 Credits (Best Full-Year Value Worldwide!)",
       "Includes all future chapters added to your selected Class automatically",
     ],
@@ -680,7 +680,7 @@ export function PaymentModal({
           key: activeRzpKey,
           amount: orderData.amountPaise,
           currency: orderData.currency || currency,
-          name: "VidyaLila Global",
+          name: "SolviQuest Global",
           description: `${activePkg.name} (${formattedActivePrice}) • ${activePkg.summary}`,
           order_id: createdOrderId,
           prefill: {
@@ -829,7 +829,7 @@ export function PaymentModal({
           <div className="flex flex-wrap items-center justify-between gap-2 pr-8">
             <div className="flex flex-wrap items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-amber-300">
               <Globe className="h-4 w-4" />
-              <span>Vidya Credits Global Checkout • 130+ Countries</span>
+              <span>Quest Credits Global Checkout • 130+ Countries</span>
             </div>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 border border-white/25 px-3 py-1 text-xs font-extrabold text-white">
               <span>🪙</span>
@@ -837,13 +837,13 @@ export function PaymentModal({
             </span>
           </div>
           <h3 className="mt-1.5 text-xl sm:text-2xl font-extrabold pr-6">
-            Top Up Your Vidya Credits 🪙
+            Top Up Your Quest Credits 🪙
           </h3>
           <p className="mt-1 text-xs font-medium text-indigo-100">
             {chapterTitle
               ? `Unlocking Chapter "${chapterTitle}" (100 Credits) — Pay in ${currency} via ${activeCurrencyMeta.methodsLabel}!`
               : contestTitle
-              ? `Entering "${contestTitle}" — Top up your Vidya Credits to unlock live board exams & study chapters!`
+              ? `Entering "${contestTitle}" — Top up your Quest Credits to unlock live board exams & study chapters!`
               : `Pay seamlessly from anywhere in the world (${activeCurrencyMeta.methodsLabel}).`}
           </p>
 
@@ -1037,7 +1037,7 @@ export function PaymentModal({
                       <>
                         <p className="flex items-center gap-1 text-indigo-950 font-extrabold">
                           <span>🪙</span>
-                          <span>{pkg.credits.toLocaleString()} Vidya Credits</span>
+                          <span>{pkg.credits.toLocaleString()} Quest Credits</span>
                         </p>
                         <p className="flex items-center gap-1">
                           <Calendar className="h-3 w-3 text-indigo-600 shrink-0" />
@@ -1195,7 +1195,7 @@ export function PaymentModal({
                   <div>
                     <strong>Zero-Waste Upgrade Bonus Applied:</strong> You have already unlocked{" "}
                     <strong>{alreadyUnlockedCount} paid chapter(s)</strong> in Class {selectedClassForComp}. We will automatically refund{" "}
-                    <strong>+{zeroWasteRefundCredits.toLocaleString()} Vidya Credits</strong> back to your wallet on top of the 1,000 base credits (Total:{" "}
+                    <strong>+{zeroWasteRefundCredits.toLocaleString()} Quest Credits</strong> back to your wallet on top of the 1,000 base credits (Total:{" "}
                     <strong>🪙 {(1000 + zeroWasteRefundCredits).toLocaleString()} Test Credits</strong>)!
                   </div>
                 </div>
@@ -1376,10 +1376,10 @@ export function PaymentModal({
               </div>
               <div className="space-y-1">
                 <h4 className="text-base font-extrabold text-slate-900">
-                  Sign In Required to Top Up Vidya Credits
+                  Sign In Required to Top Up Quest Credits
                 </h4>
                 <p className="text-xs font-semibold text-slate-600">
-                  Your Vidya Credits and unlocked chapters are permanently linked to your scholar account across all devices worldwide.
+                  Your Quest Credits and unlocked chapters are permanently linked to your scholar account across all devices worldwide.
                 </p>
               </div>
               <div className="flex flex-wrap items-center justify-center gap-2.5 pt-1">

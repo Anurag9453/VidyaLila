@@ -221,7 +221,7 @@ export async function GET() {
         school:
           (prof.school_name as string) ||
           (meta.school_name as string) ||
-          "VidyaLila Academy",
+          "SolviQuest Academy",
         hasProPass: Boolean(prof.has_pro_pass) || Boolean(proPassPlan),
         proPassPlan,
         dailyPassesRemaining:

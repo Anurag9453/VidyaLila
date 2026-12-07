@@ -48,8 +48,8 @@ export default function TermsAndDisclaimerPage() {
         </h1>
 
         <p className="text-xs sm:text-sm font-medium text-slate-600 leading-relaxed">
-          Welcome to <strong>VidyaLila</strong>. This document governs your use
-          of the VidyaLila learning platform worldwide and is compliant with the{" "}
+          Welcome to <strong>SolviQuest</strong>. This document governs your use
+          of the SolviQuest learning platform worldwide and is compliant with the{" "}
           <strong>Digital Personal Data Protection (DPDP) Act, 2023 (India)</strong>,{" "}
           the <strong>EU &amp; UK General Data Protection Regulation (GDPR / UK-GDPR)</strong>,{" "}
           the <strong>US Children&apos;s Online Privacy Protection Act (COPPA)</strong>,{" "}
@@ -71,7 +71,7 @@ export default function TermsAndDisclaimerPage() {
             href="#credits"
             className="rounded-xl bg-slate-100 hover:bg-indigo-50 border border-slate-200 hover:border-indigo-300 px-3 py-1.5 text-slate-700 hover:text-indigo-700 transition"
           >
-            4. Vidya Credits (🪙) &amp; Pricing
+            4. Quest Credits (🪙) &amp; Pricing
           </a>
           <a
             href="#refunds"
@@ -145,7 +145,7 @@ export default function TermsAndDisclaimerPage() {
             </h2>
           </div>
           <p className="text-xs sm:text-sm font-medium text-slate-600 leading-relaxed">
-            VidyaLila is an independent supplementary self-study, conceptual
+            SolviQuest is an independent supplementary self-study, conceptual
             revision, and skill-practice platform designed to make learning
             engaging. The story-driven Hinglish explanations, formulas, worked
             examples, and practice questions on this website are{" "}
@@ -168,7 +168,7 @@ export default function TermsAndDisclaimerPage() {
             </h2>
           </div>
           <p className="text-xs sm:text-sm font-medium text-slate-600 leading-relaxed">
-            VidyaLila is an independent educational platform and is{" "}
+            SolviQuest is an independent educational platform and is{" "}
             <strong>
               not affiliated with, endorsed by, sponsored by, or officially
               connected to
@@ -183,8 +183,8 @@ export default function TermsAndDisclaimerPage() {
           </p>
           <p className="text-xs sm:text-sm font-medium text-slate-600 leading-relaxed">
             All original stories, characters, Hinglish pedagogical explanations,
-            custom diagrams, software code, and question banks on VidyaLila are
-            the exclusive intellectual property of VidyaLila. Unauthorized
+            custom diagrams, software code, and question banks on SolviQuest are
+            the exclusive intellectual property of SolviQuest. Unauthorized
             scraping, commercial reproduction, or redistribution is strictly
             prohibited.
           </p>
@@ -201,7 +201,7 @@ export default function TermsAndDisclaimerPage() {
             </h2>
           </div>
           <p className="text-xs sm:text-sm font-medium text-slate-600 leading-relaxed">
-            Every chapter unit and MCQ on VidyaLila undergoes multi-step
+            Every chapter unit and MCQ on SolviQuest undergoes multi-step
             verification and automated mathematical/scientific validation.
             However, educational content may occasionally contain inadvertent
             typographical, formatting, or calculation errors. All study
@@ -219,18 +219,18 @@ export default function TermsAndDisclaimerPage() {
             activities at home.
           </p>
           <p className="text-xs sm:text-sm font-medium text-slate-600 leading-relaxed">
-            Under no circumstances shall VidyaLila, its founder, or its content
+            Under no circumstances shall SolviQuest, its founder, or its content
             contributors be held legally or financially liable for any student’s
             school/board examination marks, academic grades, rankings, or any
             indirect or consequential damages arising from the use of this
-            platform. In all cases involving paid packages, VidyaLila’s maximum
+            platform. In all cases involving paid packages, SolviQuest’s maximum
             aggregate liability to any user or parent is strictly limited to the
             actual amount paid by that user for the active transaction (₹199,
             ₹499, ₹999, or ₹1,999).
           </p>
         </div>
 
-        {/* 4. Closed-System Vidya Credits (🪙) & Pricing Policy */}
+        {/* 4. Closed-System Quest Credits (🪙) & Pricing Policy */}
         <div
           id="credits"
           className="scroll-mt-24 rounded-3xl border-2 border-slate-200 bg-white p-6 sm:p-7 shadow-[0_4px_0_0_#e2e8f0] space-y-3"
@@ -240,7 +240,7 @@ export default function TermsAndDisclaimerPage() {
               <Award className="h-5 w-5" />
             </span>
             <h2 className="text-lg font-extrabold text-slate-900">
-              4. Vidya Credits (🪙) Economy, Pricing &amp; Closed-System Nature
+              4. Quest Credits (🪙) Economy, Pricing &amp; Closed-System Nature
             </h2>
           </div>
           <p className="text-xs sm:text-sm font-medium text-slate-600 leading-relaxed">
@@ -269,42 +269,42 @@ export default function TermsAndDisclaimerPage() {
               <ul className="list-disc pl-5 mt-1 space-y-1">
                 <li>
                   <strong>🪙 Starter Pack (₹199):</strong> Adds{" "}
-                  <strong>400 Vidya Credits</strong> to your account wallet.
+                  <strong>400 Quest Credits</strong> to your account wallet.
                 </li>
                 <li>
                   <strong>📘 Subject Pack (₹499):</strong> Adds{" "}
-                  <strong>1,200 Vidya Credits</strong> to your account wallet.
+                  <strong>1,200 Quest Credits</strong> to your account wallet.
                 </li>
                 <li>
                   <strong>💎 Scholar Pack (₹999):</strong> Adds{" "}
-                  <strong>2,600 Vidya Credits</strong> to your account wallet.
+                  <strong>2,600 Quest Credits</strong> to your account wallet.
                 </li>
                 <li>
                   <strong>👑 Comprehensive Class Pack (₹1,999):</strong>{" "}
                   Instantly unlocks <strong>all Mathematics, Physics &amp; Chemistry chapters</strong>{" "}
                   of your selected class (Class 9 or Class 10) permanently, plus
-                  adds <strong>1,000 Bonus Vidya Credits</strong> for Live Tests.
+                  adds <strong>1,000 Bonus Quest Credits</strong> for Live Tests.
                 </li>
               </ul>
             </li>
             <li>
               <strong>Closed-System Digital Credits (RBI Exemption Notice):</strong>{" "}
-              Vidya Credits (🪙) are closed-loop, in-app educational units
-              usable solely on the VidyaLila platform for accessing study
-              chapters and academic skill tests. Vidya Credits{" "}
+              Quest Credits (🪙) are closed-loop, in-app educational units
+              usable solely on the SolviQuest platform for accessing study
+              chapters and academic skill tests. Quest Credits{" "}
               <strong>
                 cannot be withdrawn as cash/fiat currency, cannot be transferred
                 to any bank account or third party, carry no monetary redemption
-                value outside VidyaLila
+                value outside SolviQuest
               </strong>
               , and do not constitute a banking deposit or open/semi-closed
               Prepaid Payment Instrument (PPI).
             </li>
             <li>
               <strong>Pure Academic Skill Assessments (Non-Gambling):</strong>{" "}
-              All live quizzes on VidyaLila are curriculum-based tests of
+              All live quizzes on SolviQuest are curriculum-based tests of
               academic skill and knowledge. Top-ranker goodies are awarded
-              strictly as promotional Vidya Credits (🪙) for further study and
+              strictly as promotional Quest Credits (🪙) for further study and
               never as cash/monetary gambling payouts.
             </li>
           </ul>
@@ -324,21 +324,21 @@ export default function TermsAndDisclaimerPage() {
             </h2>
           </div>
           <p className="text-xs sm:text-sm font-medium text-slate-600 leading-relaxed">
-            Because digital Vidya Credits (🪙) and chapter unlocks are delivered
+            Because digital Quest Credits (🪙) and chapter unlocks are delivered
             instantaneously to your account upon payment verification,{" "}
             <strong>
               completed purchases of Credit Packs and Comprehensive Class Packs
               are final and non-refundable in cash
             </strong>
-            . Instead, VidyaLila operates a transparent{" "}
+            . Instead, SolviQuest operates a transparent{" "}
             <strong>100% Wallet Credit Refund Guarantee</strong>:
           </p>
           <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm font-medium text-slate-600">
             <li>
               <strong>100% Credit Refund on Technical Issues:</strong> If you
-              spend Vidya Credits (🪙) to unlock a chapter or enter a live quiz
+              spend Quest Credits (🪙) to unlock a chapter or enter a live quiz
               and experience a verified technical defect, server interruption,
-              or quiz cancellation, <strong>100% of the spent Vidya Credits</strong>{" "}
+              or quiz cancellation, <strong>100% of the spent Quest Credits</strong>{" "}
               are refunded directly back into your Vidya Credit Wallet so you
               can reuse them at any time.
             </li>
@@ -354,7 +354,7 @@ export default function TermsAndDisclaimerPage() {
               <strong>RBI Duplicate / Failed Payment Safeguard (Source Refund):</strong>{" "}
               If your bank account, UPI, or card is debited more than once for
               the same order (duplicate deduction), or if your money is debited
-              on Razorpay but Vidya Credits are not credited to your account
+              on Razorpay but Quest Credits are not credited to your account
               within 24 hours, please contact our Grievance Officer with your
               Razorpay Payment ID / UPI Reference. Verified duplicate or
               unfulfilled debits are either credited to your wallet immediately
@@ -379,7 +379,7 @@ export default function TermsAndDisclaimerPage() {
             </h2>
           </div>
           <p className="text-xs sm:text-sm font-medium text-slate-600 leading-relaxed">
-            VidyaLila is committed to protecting the privacy and safety of
+            SolviQuest is committed to protecting the privacy and safety of
             students and parents worldwide in accordance with the{" "}
             <strong>Digital Personal Data Protection (DPDP) Act, 2023 (India)</strong>,{" "}
             the <strong>European Union &amp; United Kingdom General Data Protection Regulation (GDPR / UK-GDPR)</strong>,{" "}
@@ -388,7 +388,7 @@ export default function TermsAndDisclaimerPage() {
           <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm font-medium text-slate-600">
             <li>
               <strong>Age Requirement (13+ Years) &amp; Parental Consent (COPPA / GDPR Art. 8 / DPDP Sec. 9):</strong>{" "}
-              VidyaLila is designed for high-school scholars in{" "}
+              SolviQuest is designed for high-school scholars in{" "}
               <strong>Class 9 to Class 12 (Ages 14–18)</strong>. Users must be at
               least <strong>13 years of age</strong> to create an account (in
               compliance with US COPPA). Students under 18 years of age (or under
@@ -424,7 +424,7 @@ export default function TermsAndDisclaimerPage() {
             <li>
               <strong>Zero Child Behavioral Tracking &amp; Zero Data Selling:</strong>{" "}
               In strict compliance with Section 9(3) of the DPDP Act, 2023, GDPR
-              Recital 38, and COPPA, VidyaLila <strong>never</strong> conducts
+              Recital 38, and COPPA, SolviQuest <strong>never</strong> conducts
               behavioral monitoring, profiling, or targeted third-party
               advertising directed at students. We{" "}
               <strong>never sell, rent, or trade</strong> student or parent
@@ -435,7 +435,7 @@ export default function TermsAndDisclaimerPage() {
               <strong>PCI-DSS Level 1 Payment Isolation:</strong> All domestic
               (INR) and international (USD, GBP, EUR, AED, SGD) payments are
               processed directly by <strong>Razorpay</strong> on PCI-DSS Level 1
-              compliant vaults. VidyaLila never collects, sees, or stores your
+              compliant vaults. SolviQuest never collects, sees, or stores your
               credit/debit card numbers, CVV, bank logins, or UPI PINs on its
               database.
             </li>
@@ -480,7 +480,7 @@ export default function TermsAndDisclaimerPage() {
                 <span>Designated Grievance &amp; Compliance Officer</span>
               </p>
               <p className="text-slate-600 font-medium">
-                <strong>Platform / Entity:</strong> VidyaLila Education (India)
+                <strong>Platform / Entity:</strong> SolviQuest Education (India)
               </p>
               <p className="text-slate-600 font-medium">
                 <strong>Designation:</strong> Founder &amp; Grievance Redressal Officer
@@ -490,10 +490,10 @@ export default function TermsAndDisclaimerPage() {
                 <span>
                   <strong>Support &amp; Grievance Email:</strong>{" "}
                   <a
-                    href="mailto:support@vidyalila.com"
+                    href="mailto:support@solviquest.com"
                     className="text-indigo-600 font-bold underline"
                   >
-                    support@vidyalila.com
+                    support@solviquest.com
                   </a>
                 </span>
               </p>
@@ -535,7 +535,7 @@ export default function TermsAndDisclaimerPage() {
 
           <p className="text-[11px] font-medium text-slate-400 pt-1">
             Last Updated: November 2026 • By creating an account, unlocking
-            chapters, or purchasing Vidya Credits on VidyaLila, you and your
+            chapters, or purchasing Quest Credits on SolviQuest, you and your
             Parent/Legal Guardian acknowledge and agree to all terms above.
           </p>
         </div>

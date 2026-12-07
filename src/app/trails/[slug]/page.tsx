@@ -2782,7 +2782,7 @@ function TrailDetailContent({ slug }: { slug: string }) {
   >("TYPO");
   const [reportDescription, setReportDescription] = useState("");
 
-  // Contextual Doubt Drawer & @VidyaBot state
+  // Contextual Doubt Drawer & @SolviBot state
   const [doubtDrawerOpen, setDoubtDrawerOpen] = useState(false);
   const [activeQuestionRef, setActiveQuestionRef] = useState<QuestionReference | null>(null);
 
@@ -3066,7 +3066,7 @@ function TrailDetailContent({ slug }: { slug: string }) {
               </div>
               <div className="space-y-1.5">
                 <div className="inline-flex items-center gap-1.5 rounded-full bg-amber-100 border border-amber-300 px-3 py-0.5 text-[11px] font-extrabold text-amber-900 uppercase tracking-wider">
-                  <span>🪙 100 Vidya Credits Required</span>
+                  <span>🪙 100 Quest Credits Required</span>
                 </div>
                 <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
                   {mod.title}
@@ -3207,7 +3207,7 @@ function TrailDetailContent({ slug }: { slug: string }) {
                 <>
                   <div className="rounded-2xl bg-amber-400/15 border border-amber-300/35 p-4 space-y-1.5 text-xs">
                     <p className="font-extrabold text-amber-300 text-sm">
-                      🔐 Sign In Required to Use Vidya Credits
+                      🔐 Sign In Required to Use Quest Credits
                     </p>
                     <p className="text-indigo-100 leading-relaxed">
                       Please sign into your scholar account first. Every new
@@ -3578,7 +3578,7 @@ function TrailDetailContent({ slug }: { slug: string }) {
                   </button>
                 </div>
 
-                {/* Contextual Peer & @VidyaBot Discussion Drawer Button */}
+                {/* Contextual Peer & @SolviBot Discussion Drawer Button */}
                 <button
                   type="button"
                   onClick={() => {
@@ -3594,7 +3594,7 @@ function TrailDetailContent({ slug }: { slug: string }) {
                   className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 border border-indigo-700 px-3.5 py-2 text-xs font-extrabold text-white shadow-xs transition"
                 >
                   <Bot className="h-3.5 w-3.5" />
-                  <span>Ask @VidyaBot / Discuss</span>
+                  <span>Ask @SolviBot / Discuss</span>
                 </button>
 
                 {/* 1-Click Report Typo / Error Button */}
@@ -4277,7 +4277,7 @@ function TrailDetailContent({ slug }: { slug: string }) {
                       <div className="flex items-center gap-2 shrink-0">
                         <button
                           type="button"
-                          title="Discuss this question with peers or ask @VidyaBot for a Socratic hint"
+                          title="Discuss this question with peers or ask @SolviBot for a Socratic hint"
                           onClick={() => {
                             setActiveQuestionRef({
                               moduleSlug: mod.slug,
@@ -4571,7 +4571,7 @@ function TrailDetailContent({ slug }: { slug: string }) {
         </div>
       )}
 
-      {/* Contextual Peer & @VidyaBot Slide-Over Drawer */}
+      {/* Contextual Peer & @SolviBot Slide-Over Drawer */}
       <DoubtDrawer
         isOpen={doubtDrawerOpen}
         onClose={() => setDoubtDrawerOpen(false)}

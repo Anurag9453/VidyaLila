@@ -307,7 +307,7 @@ export function sanitizeAndModerateMessage(raw: string): {
 // ----------------------------------------------------------------------------
 // @VIDYABOT SOCRATIC HINGLISH TUTOR ENGINE
 // ----------------------------------------------------------------------------
-export function shouldTriggerVidyaBot(messageText: string, forceBot?: boolean): boolean {
+export function shouldTriggerSolviBot(messageText: string, forceBot?: boolean): boolean {
   if (forceBot) return true;
   const lower = messageText.toLowerCase();
   if (lower.includes("@vidyabot") || lower.includes("vidyabot")) return true;
@@ -319,7 +319,7 @@ export function shouldTriggerVidyaBot(messageText: string, forceBot?: boolean): 
   return questionPatterns.some((pat) => pat.test(lower));
 }
 
-export function generateVidyaBotReply(params: {
+export function generateSolviBotReply(params: {
   studentName: string;
   messageText: string;
   classGrade: ClassGrade;
@@ -339,7 +339,7 @@ export function generateVidyaBotReply(params: {
     return (
       `Namaste **${firstName}**! 👋 Chalo **${questionRef.unitTitle || chapterTag}** ke is question ko step-by-step todte hain:\n\n` +
       `> **Question Focus**: ${questionRef.questionPrompt}\n\n` +
-      `- **💡 @VidyaBot Socratic Hint**: Seedha final option tick karne se pehle socho — ${hintText}\n` +
+      `- **💡 @SolviBot Socratic Hint**: Seedha final option tick karne se pehle socho — ${hintText}\n` +
       `- **🤔 Next Step for You & Peers**: Agar hum given values ko formula/property mein rakhein, toh kaunsa option sabse pehle eliminate hota hai? Neeche reply karke batao!`
     );
   }
@@ -450,7 +450,7 @@ export function generateVidyaBotReply(params: {
 
   // Generic Socratic Hinglish response for any class/topic
   return (
-    `Namaste **${firstName}**! 🤖 Main hoon **@VidyaBot** (Class ${classGrade} • **${chapterTag}**).\n\n` +
+    `Namaste **${firstName}**! 🤖 Main hoon **@SolviBot** (Class ${classGrade} • **${chapterTag}**).\n\n` +
     `- **💡 Socratic Hint**: Is problem ko solve karne ke liye sabse pehle **Given values** ko ek line mein likho, aur dekho humein **Find** kya karna hai.\n` +
     `- **📐 Step-by-Step Approach**: Jab bhi question tricky lage, usko chhote parts mein todo — pehle basic definition/property lagao, phir calculation karo.\n` +
     `- **🤔 Open to Class ${classGrade} Peers**: Doston, **${firstName}** ke is doubt par aapka kya approach hai? Jo sabse saaf Hinglish explanation dega use milega **+5 GP (Helpful Solution)**! 🚀`
@@ -480,7 +480,7 @@ export const INITIAL_DISCUSSION_MESSAGES: DiscussionMessage[] = [
     senderUsername: "@riya_9th",
     senderAvatar: "🌟",
     senderRole: "student",
-    content: "Doston, Figure 5.1 mein BD = 8 cm kaatne ke baad hum DC ka perpendicular bisector hi kyun banate hain? BC ka kyun nahi? @VidyaBot",
+    content: "Doston, Figure 5.1 mein BD = 8 cm kaatne ke baad hum DC ka perpendicular bisector hi kyun banate hain? BC ka kyun nahi? @SolviBot",
     parentId: null,
     upvotes: 6,
     upvotedBy: ["seed-user-2", "seed-user-3"],
@@ -494,13 +494,13 @@ export const INITIAL_DISCUSSION_MESSAGES: DiscussionMessage[] = [
     chapterTag: "Constructions",
     questionRef: null,
     senderId: null,
-    senderName: "@VidyaBot",
+    senderName: "@SolviBot",
     senderUsername: "@vidyabot",
     senderAvatar: "🤖",
     senderRole: "bot",
     content:
       "Namaste **Riya**! 👋 Bahut hi zabardast conceptual sawaal hai!\n\n" +
-      "- **💡 @VidyaBot Socratic Hint**: Humein chahiye ki ray **BD** par ek aisa point **A** mile jisse **AD = AC** ho jaaye (kyunki tabhi `AB + AD = AB + AC = 8 cm` banega!).\n" +
+      "- **💡 @SolviBot Socratic Hint**: Humein chahiye ki ray **BD** par ek aisa point **A** mile jisse **AD = AC** ho jaaye (kyunki tabhi `AB + AD = AB + AC = 8 cm` banega!).\n" +
       "- **📐 Perpendicular Bisector Property**: Kisi segment ke perpendicular bisector par baitha har point uske dono ends se barabar doori par hota hai. Kyunki humein **A** ki doori **D** aur **C** se barabar chahiye (`AD = AC`), isliye hum **DC** ka perpendicular bisector banate hain!\n" +
       "- **🤔 Think About This**: Agar hum BC ka bisector banate, toh `AB = AC` ho jaata (jo sirf isosceles triangle mein hota hai).",
     parentId: "msg-seed-9-1",
@@ -559,7 +559,7 @@ export const INITIAL_DISCUSSION_MESSAGES: DiscussionMessage[] = [
     chapterTag: "Triangles",
     questionRef: null,
     senderId: null,
-    senderName: "@VidyaBot",
+    senderName: "@SolviBot",
     senderUsername: "@vidyabot",
     senderAvatar: "🤖",
     senderRole: "bot",
@@ -584,7 +584,7 @@ export const INITIAL_DISCUSSION_MESSAGES: DiscussionMessage[] = [
     senderUsername: "@ananya_10",
     senderAvatar: "💎",
     senderRole: "student",
-    content: "Concave mirror numerical mein jab image 'real and inverted' di ho, toh magnification m ko negative lena hai ya positive? @VidyaBot",
+    content: "Concave mirror numerical mein jab image 'real and inverted' di ho, toh magnification m ko negative lena hai ya positive? @SolviBot",
     parentId: null,
     upvotes: 5,
     upvotedBy: [],
@@ -598,7 +598,7 @@ export const INITIAL_DISCUSSION_MESSAGES: DiscussionMessage[] = [
     chapterTag: "Light: Reflection & Refraction",
     questionRef: null,
     senderId: null,
-    senderName: "@VidyaBot",
+    senderName: "@SolviBot",
     senderUsername: "@vidyabot",
     senderAvatar: "🤖",
     senderRole: "bot",

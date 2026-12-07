@@ -44,7 +44,7 @@ export async function POST(req: Request) {
         title: (coupon.title || `${coupon.discountValue}% OFF Student Coupon`).trim(),
         description: (
           coupon.description ||
-          `Special ${coupon.discountValue}% discount code for VidyaLila scholars`
+          `Special ${coupon.discountValue}% discount code for SolviQuest scholars`
         ).trim(),
         discountType: coupon.discountType === "FLAT_INR" ? "FLAT_INR" : "PERCENT",
         discountValue: Math.max(1, Number(coupon.discountValue) || 10),

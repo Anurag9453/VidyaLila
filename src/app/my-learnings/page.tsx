@@ -88,8 +88,8 @@ export default function MyLearningsPage() {
             </h1>
             <p className="text-sm sm:text-base text-slate-600 max-w-2xl">
               {isHinglish
-                ? "Jitne bhi chapters mein tumne Vidya Credits se Enroll kiya hai, wo sab yahan hamesha ke liye save rehte hain — seedha kholo aur padhai jari rakho!"
-                : "Every chapter you enroll in using your Vidya Credits appears right here with lifetime access and progress tracking."}
+                ? "Jitne bhi chapters mein tumne Quest Credits se Enroll kiya hai, wo sab yahan hamesha ke liye save rehte hain — seedha kholo aur padhai jari rakho!"
+                : "Every chapter you enroll in using your Quest Credits appears right here with lifetime access and progress tracking."}
             </p>
           </div>
 
@@ -185,7 +185,7 @@ export default function MyLearningsPage() {
             </h2>
             <p className="text-sm text-slate-600">
               Try the first 2 Free Starter chapters in every subject, then sign
-              in to enroll in any Chapter 3+ using your Vidya Credits and build
+              in to enroll in any Chapter 3+ using your Quest Credits and build
               your personal library here.
             </p>
           </div>

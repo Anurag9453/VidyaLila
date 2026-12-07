@@ -405,7 +405,7 @@ export function DoubtDrawer({
           userKey,
           content: inputText,
           parentId: replyingTo ? replyingTo.id : null,
-          askVidyaBot: askBot,
+          askSolviBot: askBot,
         }),
       });
 
@@ -561,7 +561,7 @@ export function DoubtDrawer({
               </h4>
               <p className="text-xs sm:text-sm font-semibold text-slate-600">
                 {myMembership?.barredReason ||
-                  "Foul or disrespectful language is strictly prohibited in VidyaLila Study Groups. The Admin has barred your account from participating."}
+                  "Foul or disrespectful language is strictly prohibited in SolviQuest Study Groups. The Admin has barred your account from participating."}
               </p>
             </div>
           </div>
@@ -620,7 +620,7 @@ export function DoubtDrawer({
                   </div>
 
                   <p className="text-xs sm:text-sm font-medium text-slate-600 leading-relaxed">
-                    At a time, you can only join <strong>one Class Study Group</strong>. Send a request below — once the Admin approves it, you can enter the group and start chatting with peers &amp; <strong>@VidyaBot</strong>.
+                    At a time, you can only join <strong>one Class Study Group</strong>. Send a request below — once the Admin approves it, you can enter the group and start chatting with peers &amp; <strong>@SolviBot</strong>.
                   </p>
 
                   {hasOtherActiveGroup && (
@@ -689,7 +689,7 @@ export function DoubtDrawer({
                     Start the first discussion for {chapterTag}!
                   </h4>
                   <p className="text-xs font-medium text-slate-600 max-w-sm mx-auto">
-                    Ask your doubt in Hinglish or English below. <strong>@VidyaBot</strong> will immediately drop a conceptual Socratic hint, and Class {classGrade} peers can chime in!
+                    Ask your doubt in Hinglish or English below. <strong>@SolviBot</strong> will immediately drop a conceptual Socratic hint, and Class {classGrade} peers can chime in!
                   </p>
                 </div>
               ) : (
@@ -880,7 +880,7 @@ export function DoubtDrawer({
                 </div>
               )}
 
-              {/* Quick Math Symbols + @VidyaBot Toggle */}
+              {/* Quick Math Symbols + @SolviBot Toggle */}
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-1 overflow-x-auto pb-0.5">
                   {QUICK_MATH_SYMBOLS.map((sym) => (
@@ -906,7 +906,7 @@ export function DoubtDrawer({
                   }`}
                 >
                   <Bot className="h-3.5 w-3.5" />
-                  <span>{askBot ? "@VidyaBot Hint: ON" : "@VidyaBot: OFF"}</span>
+                  <span>{askBot ? "@SolviBot Hint: ON" : "@SolviBot: OFF"}</span>
                 </button>
               </div>
 

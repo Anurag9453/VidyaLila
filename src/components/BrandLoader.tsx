@@ -15,7 +15,7 @@ const ROUTE_LOADING_MESSAGES: Record<string, string> = {
 };
 
 export function BrandLoaderUI({
-  message = "Preparing Your VidyaLila Study Arena...",
+  message = "Preparing Your SolviQuest Study Arena...",
   progress = 85,
 }: {
   message?: string;
@@ -120,7 +120,7 @@ export function BrandLoader() {
     ROUTE_LOADING_MESSAGES[pathname] ||
     (pathname.startsWith("/trails")
       ? "Opening Chapter Trail & Unit Checkpoint Quiz..."
-      : "Preparing Your VidyaLila Study Arena...");
+      : "Preparing Your SolviQuest Study Arena...");
 
   return <BrandLoaderUI message={activeMessage} progress={progress} />;
 }

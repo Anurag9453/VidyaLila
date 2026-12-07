@@ -50,7 +50,7 @@ function getPlanDetails(
       name: `${planLabel} — Exhausted`,
       badge: "CREDITS EXHAUSTED • TOP UP REQUIRED",
       summary:
-        "You have consumed all Vidya Credits in your wallet. Top up anytime to unlock more chapters or live tests!",
+        "You have consumed all Quest Credits in your wallet. Top up anytime to unlock more chapters or live tests!",
       badgeStyle: "bg-rose-100 border-rose-300 text-rose-900",
       cardStyle: "border-rose-300 bg-rose-50/50",
     };
@@ -301,7 +301,7 @@ function AuthAndSettingsContent() {
         classGrade,
         preferredLanguage,
         city: city || "Global",
-        school: school || "VidyaLila Scholar",
+        school: school || "SolviQuest Scholar",
       });
       setSubmitting(false);
       if (!res.ok) {
@@ -495,7 +495,7 @@ function AuthAndSettingsContent() {
                     const val = Number(e.target.value) as ClassGrade;
                     if (val === 11 || val === 12) {
                       setClassSettingsAlert(
-                        `Class ${val} syllabus is coming soon! VidyaLila is currently live for Class 9 and 10.`
+                        `Class ${val} syllabus is coming soon! SolviQuest is currently live for Class 9 and 10.`
                       );
                       return;
                     }
@@ -577,7 +577,7 @@ function AuthAndSettingsContent() {
             </div>
           </div>
 
-          {/* Unified Vidya Credits Wallet & Passbook Section */}
+          {/* Unified Quest Credits Wallet & Passbook Section */}
           <div className="rounded-2xl border-2 border-amber-300 bg-gradient-to-br from-amber-50/70 via-white to-indigo-50/40 p-5 sm:p-6 space-y-5">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div className="space-y-1">
@@ -586,7 +586,7 @@ function AuthAndSettingsContent() {
                   <span>VIDYA CREDITS WALLET &amp; PASSBOOK</span>
                 </span>
                 <h2 className="text-lg sm:text-xl font-extrabold text-slate-900">
-                  🪙 {(profile.credits ?? 300).toLocaleString()} Vidya Credits Available
+                  🪙 {(profile.credits ?? 300).toLocaleString()} Quest Credits Available
                 </h2>
                 <p className="text-xs font-semibold text-slate-600">
                   Spend credits to permanently unlock additional chapters (100 Credits) or enter Live Daily (20 Cr), Weekly (50 Cr) &amp; Monthly (100 Cr) Board Exams.
@@ -602,7 +602,7 @@ function AuthAndSettingsContent() {
                 className="btn-3d-amber px-4 py-2.5 text-xs inline-flex items-center gap-1.5 shrink-0 cursor-pointer"
               >
                 <Sparkles className="h-3.5 w-3.5" />
-                <span>+ Buy More Vidya Credits</span>
+                <span>+ Buy More Quest Credits</span>
               </button>
             </div>
 
@@ -655,7 +655,7 @@ function AuthAndSettingsContent() {
 
             {/* Credit Refund Policy Note */}
             <div className="rounded-xl bg-amber-50 border border-amber-200 p-3 text-[11px] font-bold text-amber-900 leading-relaxed">
-              🛡️ <strong>Vidya Credit Protection Policy:</strong> All packages add digital Vidya Credits (🪙) to your account. If a live exam or chapter ever experiences a technical issue or rescheduling, 100% of your spent credits are automatically restored to your Vidya Credit Wallet above.
+              🛡️ <strong>Vidya Credit Protection Policy:</strong> All packages add digital Quest Credits (🪙) to your account. If a live exam or chapter ever experiences a technical issue or rescheduling, 100% of your spent credits are automatically restored to your Vidya Credit Wallet above.
             </div>
 
             {/* Recent Credit Transactions Passbook */}
@@ -824,7 +824,7 @@ function AuthAndSettingsContent() {
 
             <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
               {mode === "SIGNIN"
-                ? "Sign In to VidyaLila"
+                ? "Sign In to SolviQuest"
                 : "Create Your Scholar Account"}
             </h1>
             <p className="text-xs sm:text-sm font-medium text-slate-500">
@@ -1211,7 +1211,7 @@ function AuthAndSettingsContent() {
                 {submitting
                   ? "Please wait..."
                   : mode === "SIGNIN"
-                  ? "Sign In to VidyaLila"
+                  ? "Sign In to SolviQuest"
                   : "Create Free Account"}
               </span>
               <ArrowRight className="h-4 w-4" />

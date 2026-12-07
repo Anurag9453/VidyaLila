@@ -18,7 +18,7 @@ const PLAN_CONFIG = {
     },
     dailyPasses: 20,
     compPasses: 4,
-    label: "🪙 Starter Pack (400 Vidya Credits • 4 Chapters)",
+    label: "🪙 Starter Pack (400 Quest Credits • 4 Chapters)",
   },
   WEEKLY: {
     amountInr: 499,
@@ -32,7 +32,7 @@ const PLAN_CONFIG = {
     },
     dailyPasses: 60,
     compPasses: 12,
-    label: "📘 Subject Pack (1,200 Vidya Credits • 12 Chapters)",
+    label: "📘 Subject Pack (1,200 Quest Credits • 12 Chapters)",
   },
   MONTHLY: {
     amountInr: 999,
@@ -46,7 +46,7 @@ const PLAN_CONFIG = {
     },
     dailyPasses: 130,
     compPasses: 26,
-    label: "💎 Scholar Pack (2,600 Vidya Credits • 26 Chapters)",
+    label: "💎 Scholar Pack (2,600 Quest Credits • 26 Chapters)",
   },
   COMPREHENSIVE: {
     amountInr: 1999,

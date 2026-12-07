@@ -265,7 +265,7 @@ export function Navbar() {
                 <div className="flex items-center gap-1 rounded-xl bg-amber-50 border border-amber-300 px-2.5 py-1 sm:py-1.5 text-[11px] sm:text-xs font-extrabold text-amber-900">
                   <Link
                     href="/auth"
-                    title="View Vidya Credits Wallet & Passbook in User Settings"
+                    title="View Quest Credits Wallet & Passbook in User Settings"
                     className="flex items-center gap-1 hover:text-indigo-700 transition"
                   >
                     <span>🪙</span>
@@ -275,7 +275,7 @@ export function Navbar() {
                   <button
                     type="button"
                     onClick={() => setShowPassModal(true)}
-                    title="Buy More Vidya Credits"
+                    title="Buy More Quest Credits"
                     className="ml-1 rounded-lg bg-amber-400 hover:bg-amber-500 text-slate-950 px-1.5 py-0.5 text-[10px] font-black transition cursor-pointer"
                   >
                     + Buy
@@ -370,7 +370,7 @@ export function Navbar() {
             <div className="text-center space-y-2">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 border border-emerald-200 px-3 py-1 text-[11px] font-extrabold text-emerald-800">
                 <Sparkles className="h-3.5 w-3.5 text-emerald-600" />
-                Welcome to VidyaLila, {profile.name.split(" ")[0]}!
+                Welcome to SolviQuest, {profile.name.split(" ")[0]}!
               </span>
               <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">
                 Set Your Unique Scholar Profile

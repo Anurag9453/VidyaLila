@@ -123,18 +123,18 @@ export async function POST(req: Request) {
     let salesforceLeadSynced = false;
     if (sfOrgId) {
       try {
-        const nameParts = (userName || "VidyaLila Scholar").trim().split(/\s+/);
+        const nameParts = (userName || "SolviQuest Scholar").trim().split(/\s+/);
         const firstName = nameParts.length > 1 ? nameParts.slice(0, -1).join(" ") : "Scholar";
         const lastName = nameParts.length > 1 ? nameParts[nameParts.length - 1] : nameParts[0] || "Scholar";
 
         const leadForm = new URLSearchParams();
         leadForm.append("oid", sfOrgId);
-        leadForm.append("retURL", "https://vidyalila.com/");
+        leadForm.append("retURL", "https://solviquest.com/");
         leadForm.append("first_name", firstName);
         leadForm.append("last_name", lastName);
-        leadForm.append("email", userEmail || "student@vidyalila.com");
+        leadForm.append("email", userEmail || "student@solviquest.com");
         leadForm.append("phone", cleanPhone ? `+91 ${cleanPhone}` : "");
-        leadForm.append("company", `VidyaLila Student (${userUsername || "@scholar"})`);
+        leadForm.append("company", `SolviQuest Student (${userUsername || "@scholar"})`);
         leadForm.append("lead_source", "Razorpay Checkout Failure");
         leadForm.append("rating", "Hot");
         leadForm.append(

@@ -46,7 +46,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "VidyaLila | Interactive Story-Driven Study Units & Live Quiz Arena",
+  title: "SolviQuest | Interactive Story-Driven Study Units & Live Quiz Arena",
   description:
     "Interactive global school learning platform offering free chapter-wise study units, XP rewards, scholar ranks, and live daily & monthly quizzes for Grade / Class 9-12.",
 };
@@ -77,7 +77,7 @@ export default function RootLayout({
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div className="flex items-center gap-2 font-extrabold text-slate-800">
                   <BrandCrestIcon className="h-6 w-6 rounded-lg" />
-                  <span>VidyaLila • Supplementary Self-Study &amp; Skill Practice Platform</span>
+                  <span>SolviQuest • Supplementary Self-Study &amp; Skill Practice Platform</span>
                 </div>
 
                 <div className="flex flex-wrap items-center gap-4 font-bold text-slate-600">
@@ -103,7 +103,7 @@ export default function RootLayout({
               </div>
 
               <p className="text-[11px] leading-relaxed text-slate-400">
-                <strong>Educational Disclaimer:</strong> VidyaLila is an independent supplementary self-study platform offering story-driven Hinglish conceptual lessons and quizzes. All lessons are provided for conceptual clarity on an &ldquo;as-is&rdquo; basis.
+                <strong>Educational Disclaimer:</strong> SolviQuest is an independent supplementary self-study platform offering story-driven Hinglish conceptual lessons and quizzes. All lessons are provided for conceptual clarity on an &ldquo;as-is&rdquo; basis.
               </p>
             </div>
           </footer>

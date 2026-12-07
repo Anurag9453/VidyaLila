@@ -9,7 +9,7 @@ function OAuthCallbackHandler() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const [statusText, setStatusText] = useState(
-    "Verifying your Google Account with VidyaLila Backend..."
+    "Verifying your Google Account with SolviQuest Backend..."
   );
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 

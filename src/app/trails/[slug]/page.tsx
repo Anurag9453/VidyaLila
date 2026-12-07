@@ -2797,6 +2797,8 @@ function TrailDetailContent({ slug }: { slug: string }) {
   const [hasSubmittedAtLeastOnce, setHasSubmittedAtLeastOnce] = useState(false);
   const [lastWrongCount, setLastWrongCount] = useState(0);
   const [testCompletedNow, setTestCompletedNow] = useState(false);
+  const [activeQuizIdx, setActiveQuizIdx] = useState(0);
+  const [quizViewMode, setQuizViewMode] = useState<"CAROUSEL" | "ALL">("CAROUSEL");
 
   const resetTestState = () => {
     setSelectedAnswers({});
@@ -2806,6 +2808,7 @@ function TrailDetailContent({ slug }: { slug: string }) {
     setHasSubmittedAtLeastOnce(false);
     setLastWrongCount(0);
     setTestCompletedNow(false);
+    setActiveQuizIdx(0);
   };
 
   useEffect(() => {
@@ -2943,6 +2946,15 @@ function TrailDetailContent({ slug }: { slug: string }) {
     setLockedCorrectByQ(nextLockedCorrect);
     setSelectedAnswers(nextSelected);
     setLastWrongCount(wrongCountThisTurn);
+
+    if (wrongCountThisTurn > 0) {
+      const firstWrongIdx = activeUnit.checkpointQuestions.findIndex(
+        (q) => !nextLockedCorrect[q.id]
+      );
+      if (firstWrongIdx >= 0) {
+        setActiveQuizIdx(firstWrongIdx);
+      }
+    }
 
     if (wrongCountThisTurn === 0) {
       // All questions are now 100% correct! Calculate final score
@@ -4038,9 +4050,74 @@ function TrailDetailContent({ slug }: { slug: string }) {
               </div>
             )}
 
-            {/* Questions List */}
+            {/* Carousel Navigator Strip + View Toggle */}
+            <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-slate-50/90 border border-slate-200 px-3.5 py-2.5">
+              <div className="flex flex-wrap items-center gap-1.5">
+                {activeUnit.checkpointQuestions.map((q, idx) => {
+                  const isCurrent = quizViewMode === "CAROUSEL" && idx === activeQuizIdx;
+                  const isLocked = Boolean(lockedCorrectByQ[q.id]);
+                  const hasWrong = (wrongAttemptsByQ[q.id] || 0) > 0 && !isLocked;
+                  const isPicked = selectedAnswers[q.id] !== undefined;
+
+                  let pillCls = "bg-white border-slate-200 text-slate-600 hover:bg-slate-100";
+                  if (isLocked) {
+                    pillCls = "bg-emerald-500 border-emerald-600 text-white";
+                  } else if (hasWrong) {
+                    pillCls = "bg-amber-400 border-amber-500 text-slate-950";
+                  } else if (isPicked) {
+                    pillCls = "bg-indigo-600 border-indigo-700 text-white";
+                  }
+
+                  return (
+                    <button
+                      key={q.id}
+                      type="button"
+                      onClick={() => {
+                        setQuizViewMode("CAROUSEL");
+                        setActiveQuizIdx(idx);
+                      }}
+                      className={`h-8 w-8 rounded-xl border text-xs font-black transition cursor-pointer ${pillCls} ${
+                        isCurrent ? "ring-2 ring-slate-900 ring-offset-2 scale-105" : ""
+                      }`}
+                    >
+                      {idx + 1}
+                    </button>
+                  );
+                })}
+              </div>
+
+              <div className="inline-flex items-center rounded-xl bg-white border border-slate-200 p-0.5 text-[11px] font-extrabold shrink-0">
+                <button
+                  type="button"
+                  onClick={() => setQuizViewMode("CAROUSEL")}
+                  className={`rounded-lg px-2.5 py-1 transition cursor-pointer ${
+                    quizViewMode === "CAROUSEL"
+                      ? "bg-slate-900 text-white"
+                      : "text-slate-500 hover:text-slate-900"
+                  }`}
+                >
+                  Carousel
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setQuizViewMode("ALL")}
+                  className={`rounded-lg px-2.5 py-1 transition cursor-pointer ${
+                    quizViewMode === "ALL"
+                      ? "bg-slate-900 text-white"
+                      : "text-slate-500 hover:text-slate-900"
+                  }`}
+                >
+                  Show All
+                </button>
+              </div>
+            </div>
+
+            {/* Questions List (Carousel shows 1 focused card at a time; Show All stacks all) */}
             <div className="space-y-5">
               {activeUnit.checkpointQuestions.map((q, qIdx) => {
+                if (quizViewMode === "CAROUSEL" && qIdx !== activeQuizIdx) {
+                  return null;
+                }
                 const chosen = selectedAnswers[q.id];
                 const wrongCount = wrongAttemptsByQ[q.id] || 0;
                 const triedWrongs = triedWrongOptionsByQ[q.id] || [];
@@ -4171,6 +4248,38 @@ function TrailDetailContent({ slug }: { slug: string }) {
                 );
               })}
             </div>
+
+            {/* Carousel Left / Right Controls */}
+            {quizViewMode === "CAROUSEL" && totalQuestions > 1 && (
+              <div className="flex items-center justify-between gap-3 pt-1">
+                <button
+                  type="button"
+                  disabled={activeQuizIdx === 0}
+                  onClick={() => setActiveQuizIdx((i) => Math.max(0, i - 1))}
+                  className="btn-3d-white px-4 py-2.5 text-xs font-extrabold inline-flex items-center gap-1.5 disabled:opacity-40 cursor-pointer"
+                >
+                  <ChevronLeft className="h-4 w-4" />
+                  <span>Prev Question</span>
+                </button>
+
+                <span className="text-xs font-extrabold text-slate-500">
+                  Question <strong className="text-slate-900">{activeQuizIdx + 1}</strong> of{" "}
+                  <strong className="text-slate-900">{totalQuestions}</strong>
+                </span>
+
+                <button
+                  type="button"
+                  disabled={activeQuizIdx >= totalQuestions - 1}
+                  onClick={() =>
+                    setActiveQuizIdx((i) => Math.min(totalQuestions - 1, i + 1))
+                  }
+                  className="btn-3d-indigo px-4 py-2.5 text-xs font-extrabold inline-flex items-center gap-1.5 disabled:opacity-40 cursor-pointer"
+                >
+                  <span>Next Question</span>
+                  <ChevronRight className="h-4 w-4" />
+                </button>
+              </div>
+            )}
 
             {/* Bottom Action Bar: Button is greyed out until ALL questions are answered, then turns green */}
             <div className="flex flex-wrap items-center justify-between gap-4 pt-2 border-t border-slate-100">

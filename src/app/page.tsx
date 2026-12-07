@@ -65,7 +65,7 @@ function HomeContent() {
   const paramSubject = searchParams.get("subject") as CoreSubject | null;
 
   const [selectedClass, setSelectedClass] = useState<ClassGrade | null>(
-    [9, 10, 11, 12].includes(paramClass) ? paramClass : null
+    [9, 10].includes(paramClass) ? paramClass : null
   );
   const [selectedSubject, setSelectedSubject] = useState<CoreSubject | null>(
     paramSubject && ["Physics", "Chemistry", "Mathematics"].includes(paramSubject)
@@ -78,7 +78,7 @@ function HomeContent() {
   useEffect(() => {
     const c = Number(searchParams.get("class")) as ClassGrade;
     const s = searchParams.get("subject") as CoreSubject | null;
-    if ([9, 10, 11, 12].includes(c)) {
+    if ([9, 10].includes(c)) {
       setSelectedClass(c);
     } else if (!searchParams.get("class")) {
       setSelectedClass(null);
@@ -130,22 +130,22 @@ function HomeContent() {
       title: "Grade 11 / Class 11",
       subtitle: "Year 12 / Senior High • Vectors, Chemical Bonding & Calculus",
       emoji: "🚀",
-      bg: "bg-indigo-50/70",
-      border: "border-indigo-200 hover:border-indigo-400",
-      shadow: "shadow-[0_6px_0_0_#c7d2fe]",
-      iconBg: "bg-indigo-600",
-      isLocked: false,
+      bg: "bg-slate-100/90",
+      border: "border-slate-300",
+      shadow: "shadow-[0_4px_0_0_#cbd5e1]",
+      iconBg: "bg-slate-400",
+      isLocked: true,
     },
     {
       grade: 12,
       title: "Grade 12 / Class 12",
       subtitle: "Year 13 / AP / A-Level • Electrostatics, Solutions & Integrals",
       emoji: "👑",
-      bg: "bg-purple-50/70",
-      border: "border-purple-200 hover:border-purple-400",
-      shadow: "shadow-[0_6px_0_0_#e9d5ff]",
-      iconBg: "bg-purple-600",
-      isLocked: false,
+      bg: "bg-slate-100/90",
+      border: "border-slate-300",
+      shadow: "shadow-[0_4px_0_0_#cbd5e1]",
+      iconBg: "bg-slate-400",
+      isLocked: true,
     },
   ];
 
@@ -198,6 +198,12 @@ function HomeContent() {
   });
 
   const handleSelectClass = (grade: ClassGrade) => {
+    if (grade === 11 || grade === 12) {
+      setComingSoonAlert(
+        `Class ${grade} chapters & tests are coming soon! We are currently live for Class 9 and Class 10.`
+      );
+      return;
+    }
     setComingSoonAlert(null);
     setSelectedClass(grade);
     setSelectedSubject(null);
@@ -279,7 +285,7 @@ function HomeContent() {
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="inline-flex items-center gap-2 rounded-full bg-emerald-50 border-2 border-emerald-200 px-3.5 py-1 text-[11px] font-black uppercase tracking-wider text-emerald-800">
                     <span className="h-2 w-2 rounded-full bg-[#58CC02] animate-ping" />
-                    <span>Class 9–12 Live • 🇬🇧 English &amp; 🇮🇳 Hinglish</span>
+                    <span>Class 9 &amp; 10 Live • 🇬🇧 English &amp; 🇮🇳 Hinglish</span>
                   </span>
                 </div>
 
@@ -500,7 +506,7 @@ function HomeContent() {
                       </h3>
                       <p className="text-xs sm:text-sm font-medium text-slate-600 mt-1.5 line-clamp-2 leading-relaxed">
                         {item.isLocked
-                          ? "Grade 12 syllabus is coming soon! Live chapters currently for Grade 9, 10 & 11."
+                          ? `Grade ${item.grade} syllabus is coming soon! Live chapters currently for Grade 9 & 10.`
                           : item.subtitle}
                       </p>
                     </div>

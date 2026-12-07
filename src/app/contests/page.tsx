@@ -1575,10 +1575,10 @@ function ContestArenaContent() {
               </span>
             </p>
 
-            {/* Class Filter (All Classes 9–12 Live) */}
+            {/* Class Filter (Class 9 & 10 Live, 11 & 12 Coming Soon) */}
             <div className="flex items-center gap-1.5 text-xs font-bold">
               {([9, 10, 11, 12] as ClassGrade[]).map((grade) => {
-                const isLocked = false;
+                const isLocked = grade === 11 || grade === 12;
                 return (
                   <button
                     key={grade}

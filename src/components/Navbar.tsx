@@ -461,14 +461,14 @@ export function Navbar() {
                   <span>2. Select Your Class</span>
                 </label>
                 <span className="text-[10px] font-bold text-slate-400">
-                  Live for Class 9, 10, 11 &amp; 12
+                  Live for Class 9 &amp; 10
                 </span>
               </div>
 
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
                 {([9, 10, 11, 12] as ClassGrade[]).map((grade) => {
                   const active = onboardClass === grade;
-                  const isLocked = false;
+                  const isLocked = grade === 11 || grade === 12;
 
                   return (
                     <button

@@ -101,6 +101,7 @@ export default function PracticeHubPage() {
     const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
 
     return modules.filter((mod) => {
+      if (mod.classGrade === 11 || mod.classGrade === 12) return false;
       if (selectedClass !== "ALL" && mod.classGrade !== selectedClass) {
         return false;
       }
@@ -321,20 +322,31 @@ export default function PracticeHubPage() {
             <span className="text-[11px] font-black uppercase tracking-wider text-slate-400 mr-1">
               Class:
             </span>
-            {(["ALL", 9, 10, 11, 12] as const).map((g) => (
-              <button
-                key={String(g)}
-                type="button"
-                onClick={() => setSelectedClass(g)}
-                className={`rounded-xl px-3 py-1.5 text-xs font-extrabold transition ${
-                  selectedClass === g
-                    ? "bg-slate-900 text-white shadow-xs"
-                    : "bg-slate-50 border border-slate-200 text-slate-600 hover:bg-slate-100"
-                }`}
-              >
-                {g === "ALL" ? "All" : `Class ${g}`}
-              </button>
-            ))}
+            {(["ALL", 9, 10, 11, 12] as const).map((g) => {
+              const isLocked = g === 11 || g === 12;
+              return (
+                <button
+                  key={String(g)}
+                  type="button"
+                  disabled={isLocked}
+                  title={isLocked ? `Class ${g} coming soon` : undefined}
+                  onClick={() => !isLocked && setSelectedClass(g)}
+                  className={`rounded-xl px-3 py-1.5 text-xs font-extrabold transition ${
+                    isLocked
+                      ? "bg-slate-100 border border-slate-200 text-slate-400 opacity-60 cursor-not-allowed"
+                      : selectedClass === g
+                      ? "bg-slate-900 text-white shadow-xs"
+                      : "bg-slate-50 border border-slate-200 text-slate-600 hover:bg-slate-100"
+                  }`}
+                >
+                  {g === "ALL"
+                    ? "All (9 & 10)"
+                    : isLocked
+                    ? `Class ${g} 🔒`
+                    : `Class ${g}`}
+                </button>
+              );
+            })}
           </div>
 
           {/* Subject */}

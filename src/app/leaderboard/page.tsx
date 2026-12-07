@@ -869,13 +869,13 @@ function LeaderboardContent() {
         {/* CLASS & SUBJECT FILTERS + CURRENT MONTH TEST PICKER */}
         <div className="space-y-4 rounded-2xl bg-slate-50 border-2 border-slate-200 p-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            {/* Class Filter (All Classes 9–12 Live) */}
+            {/* Class Filter (Class 9 & 10 Live, 11 & 12 Coming Soon) */}
             <div className="flex flex-wrap items-center gap-1.5">
               <span className="text-[11px] font-black uppercase tracking-wider text-slate-500 mr-1">
                 Class:
               </span>
               {(["ALL", 9, 10, 11, 12] as const).map((g) => {
-                const isLocked = false;
+                const isLocked = g === 11 || g === 12;
                 const active = selectedClass === g;
                 return (
                   <button

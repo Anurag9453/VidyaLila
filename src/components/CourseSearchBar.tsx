@@ -64,6 +64,7 @@ export function CourseSearchBar({ className = "" }: { className?: string }) {
     const hits: SearchHit[] = [];
 
     for (const mod of modules) {
+      if (mod.classGrade === 11 || mod.classGrade === 12) continue;
       const titleLower = mod.title.toLowerCase();
       const subLower = (mod.subtitle || "").toLowerCase();
       const subHiLower = (mod.subtitleHinglish || "").toLowerCase();

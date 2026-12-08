@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-equation-of-a-line",
+  "chapterTitle": "Equation of a Line",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 5,
+  "difficulty": "Intermediate",
+  "durationMinutes": 50,
+  "questions": [
+    {
+      "id": "class-10-equation-of-a-line-s5-q1",
+      "question": "In a physics lab, a wooden ramp rises vertically by 60 cm over a horizontal run of 0.6√3 m. What is the angle of inclination θ of the ramp with the horizontal floor?",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "75°"
+      ],
+      "correctIndex": 0,
+      "explanation": "Convert the rise to metres: 60 cm = 0.6 m. Then slope m = rise ÷ run = 0.6 ÷ (0.6√3) = 1/√3, and since tan θ = 1/√3, the angle of inclination is θ = 30°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: How Steep Is a Line? Slope"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q2",
+      "question": "A civil engineer places three survey markers along a proposed straight pipeline at grid coordinates A(2, 5), B(6, k), and C(10, 17). For all three markers to lie on the same straight line, what must be the value of k?",
+      "options": [
+        "9",
+        "11",
+        "12",
+        "13"
+      ],
+      "correctIndex": 1,
+      "explanation": "For collinear points, slope of AB equals slope of AC: (k − 5) ÷ (6 − 2) = (17 − 5) ÷ (10 − 2). This gives (k − 5) ÷ 4 = 3/2, so k − 5 = 6 and k = 11.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: How Steep Is a Line? Slope"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q3",
+      "question": "An electric scooter's battery percentage y is plotted against distance travelled x (in km). The straight-line graph passes through (4, 86) and (16, 50). What does the slope of this line represent?",
+      "options": [
+        "The battery increases by 3% per km travelled",
+        "The scooter travels 3 km for every 1% of battery used",
+        "The battery drops by 3 percentage points for every 1 km travelled",
+        "The scooter started with 36% battery before moving"
+      ],
+      "correctIndex": 2,
+      "explanation": "Slope m = (50 − 86) ÷ (16 − 4) = −36 ÷ 12 = −3. The negative sign shows a decrease, meaning the battery drops by 3 percentage points for every 1 km travelled.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: How Steep Is a Line? Slope"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q4",
+      "question": "A snowboarder descends a straight slope making an angle of 135° with the positive x-axis on an elevation map.\nAssertion (A): The slope of the snowboarder's path is −1.\nReason (R): A line making an obtuse angle θ with the positive x-axis has a negative slope given by m = tan θ.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "For an obtuse inclination angle θ = 135°, the slope is m = tan 135° = −tan 45° = −1. Thus both the assertion and reason are true, and R directly explains A.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: How Steep Is a Line? Slope"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q5",
+      "question": "During a power outage, the temperature T (in °C) inside a freezer after t hours satisfies the linear equation 2T − 5t + 30 = 0. After how many hours does the freezer temperature reach 0 °C?",
+      "options": [
+        "4 hours",
+        "5 hours",
+        "6 hours",
+        "15 hours"
+      ],
+      "correctIndex": 2,
+      "explanation": "To find the t-intercept, set T = 0 in 2T − 5t + 30 = 0. This gives −5t + 30 = 0, so 5t = 30 and t = 6 hours.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: y = mx + c: A Line's Identity Card"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q6",
+      "question": "A courier company models its delivery fee y (in USD) for a parcel weighing x kg using the equation 3y − 12x = 45. If the company doubles its per-kilogram rate while keeping the base handling fee unchanged, what is the new equation?",
+      "options": [
+        "y = 8x + 30",
+        "y = 8x + 15",
+        "y = 4x + 30",
+        "y = 24x + 15"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rearranging 3y − 12x = 45 into y = mx + c gives y = 4x + 15, where the per-kilogram rate is m = 4 and the base fee is c = 15. Doubling m while keeping c unchanged yields y = 8x + 15.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: y = mx + c: A Line's Identity Card"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q7",
+      "question": "In a physics experiment, a student records the total length L (in cm) of a spring for different hanging masses M (in kg): (0, 12), (2, 17), (4, 22), and (6, 27). Which equation relates L and M, and what does the intercept 12 represent?",
+      "options": [
+        "L = 5M + 12; 12 cm is the extension per kg",
+        "L = 2.5M + 12; 12 cm is the natural unstretched length of the spring",
+        "L = 2.5M + 17; 17 cm is the natural unstretched length of the spring",
+        "L = 12M + 2.5; 12 cm is the maximum safe length of the spring"
+      ],
+      "correctIndex": 1,
+      "explanation": "The constant slope is m = (17 − 12) ÷ (2 − 0) = 2.5 cm/kg, and the intercept at M = 0 is c = 12 cm. Therefore L = 2.5M + 12, where 12 cm is the natural unstretched length of the spring.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: y = mx + c: A Line's Identity Card"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q8",
+      "question": "As a weather balloon rises, the air temperature T (in °C) at altitude h (in km) follows the line 2T + 13h = 52. What is the rate of temperature change per km of altitude, and what is the temperature at sea level (h = 0)?",
+      "options": [
+        "−13 °C/km and 52 °C",
+        "6.5 °C/km and 26 °C",
+        "−6.5 °C/km and 52 °C",
+        "−6.5 °C/km and 26 °C"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rewriting 2T + 13h = 52 in slope-intercept form gives T = −6.5h + 26. The slope −6.5 °C/km is the rate of temperature change per km, and the T-intercept 26 °C is the sea-level temperature.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: y = mx + c: A Line's Identity Card"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q9",
+      "question": "A Mars rover moves in a straight line from waypoint P(−2, 7) to waypoint Q(4, −5) on a flat terrain grid. What is the equation of the rover's path?",
+      "options": [
+        "2x + y − 3 = 0",
+        "2x − y + 11 = 0",
+        "x + 2y − 12 = 0",
+        "2x + y + 3 = 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "The slope is m = (−5 − 7) ÷ (4 − (−2)) = −12 ÷ 6 = −2. Using point-slope form with (4, −5): y + 5 = −2(x − 4), which simplifies to 2x + y − 3 = 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Building the Equation: Point-Slope and Two-Point Forms"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q10",
+      "question": "An architect designs a straight diagonal support beam that meets the horizontal floor at (6, 0) and the vertical wall at (0, 4). Which equation represents the line of the support beam?",
+      "options": [
+        "3x + 2y = 12",
+        "2x − 3y = 12",
+        "2x + 3y = 12",
+        "4x + 6y = 12"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using the intercept form x/a + y/b = 1 with a = 6 and b = 4 gives x/6 + y/4 = 1. Multiplying every term by 12 yields 2x + 3y = 12.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Building the Equation: Point-Slope and Two-Point Forms"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q11",
+      "question": "On a radar display, a landing aircraft passes through the point (3, 5) while descending along a straight glide path inclined at 135° to the positive x-axis. What is the equation of its glide path?",
+      "options": [
+        "x − y + 2 = 0",
+        "x + y − 2 = 0",
+        "x − y − 8 = 0",
+        "x + y − 8 = 0"
+      ],
+      "correctIndex": 3,
+      "explanation": "The slope is m = tan 135° = −1. Substituting (3, 5) into y − y₁ = m(x − x₁) gives y − 5 = −1(x − 3), which rearranges to x + y − 8 = 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Building the Equation: Point-Slope and Two-Point Forms"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q12",
+      "question": "A custom digital thermometer gives a reading of 20 units at 0 °C and 140 units at 60 °C, with a linear relationship between reading R and temperature C. What temperature corresponds to a reading of 80 units?",
+      "options": [
+        "25 °C",
+        "30 °C",
+        "35 °C",
+        "40 °C"
+      ],
+      "correctIndex": 1,
+      "explanation": "From (0, 20) and (60, 140), the slope is m = (140 − 20) ÷ (60 − 0) = 2, giving R = 2C + 20. Setting R = 80 gives 2C + 20 = 80, so C = 30 °C.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Building the Equation: Point-Slope and Two-Point Forms"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q13",
+      "question": "On a city transit map, two straight railway tracks are represented by the lines 3x − 4y + 7 = 0 and kx − 8y + 15 = 0. For the two tracks to run strictly parallel without intersecting, what must be the value of k?",
+      "options": [
+        "6",
+        "−6",
+        "4",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "Parallel lines have equal slopes: m₁ = 3/4 and m₂ = k/8. Setting 3/4 = k/8 gives k = 6 (and the constant terms differ, so the tracks are distinct and parallel).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Parallel and Perpendicular Lines"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q14",
+      "question": "A main highway runs along the line 2x + 5y − 10 = 0 on a regional map. A new access road must be built perpendicular to the highway and pass through a town located at (4, −1). What is the equation of the access road?",
+      "options": [
+        "2x + 5y − 3 = 0",
+        "5x + 2y − 18 = 0",
+        "5x − 2y − 22 = 0",
+        "5x − 2y + 22 = 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "The highway 2x + 5y − 10 = 0 has slope m₁ = −2/5, so a perpendicular road has slope m₂ = 5/2. Passing through (4, −1): y + 1 = (5/2)(x − 4), which simplifies to 5x − 2y − 22 = 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Parallel and Perpendicular Lines"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q15",
+      "question": "Three checkpoint pylons on a drone racing field are placed at A(1, 2), B(5, 4), and C(3, 8). Which statement accurately describes the turn at pylon B?",
+      "options": [
+        "The drones continue straight because A, B, and C are collinear",
+        "The drones make an exact 90° turn at B because the product of the slopes of AB and BC is −1",
+        "The drones make a 45° turn at B because the slopes are reciprocals with the same sign",
+        "Path AB is parallel to path BC because their slopes are equal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Slope of AB = (4 − 2) ÷ (5 − 1) = 1/2, and slope of BC = (8 − 4) ÷ (3 − 5) = −2. Since (1/2) × (−2) = −1, AB ⊥ BC, meaning the drones make an exact 90° turn at B.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Parallel and Perpendicular Lines"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q16",
+      "question": "One row of solar panels on a farm lies along the line 4x − 3y + 9 = 0. A second row must be installed parallel to the first row, passing through the anchor point (3, 1). What is the equation of the second row?",
+      "options": [
+        "3x + 4y − 13 = 0",
+        "4x − 3y + 9 = 0",
+        "4x + 3y − 15 = 0",
+        "4x − 3y − 9 = 0"
+      ],
+      "correctIndex": 3,
+      "explanation": "A line parallel to 4x − 3y + 9 = 0 has the same slope 4/3, so its form is 4x − 3y = k. Substituting (3, 1) gives k = 4(3) − 3(1) = 9, so the equation is 4x − 3y − 9 = 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Parallel and Perpendicular Lines"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q17",
+      "question": "A small bakery has daily costs modeled by C = 3x + 120 (in USD) and daily revenue modeled by R = 7x (in USD), where x is the number of cakes sold. At what point (x, y) do the cost and revenue lines intersect?",
+      "options": [
+        "(30, 210)",
+        "(20, 140)",
+        "(40, 240)",
+        "(12, 84)"
+      ],
+      "correctIndex": 0,
+      "explanation": "At the break-even intersection, revenue equals cost: 7x = 3x + 120, which gives 4x = 120 and x = 30. Substituting x = 30 into y = 7x gives y = 210, so the point is (30, 210).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Where Lines Meet: Intersection, Bisector, Triangle"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q18",
+      "question": "Two ranger cabins in a national park are located at A(2, 1) and B(6, 5). A straight boundary fence is built so that every point on it is equidistant from both cabins. What is the equation of this fence?",
+      "options": [
+        "x − y − 1 = 0",
+        "x + y − 7 = 0",
+        "x + y + 7 = 0",
+        "x − y + 1 = 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "The midpoint of AB is M((2 + 6) ÷ 2, (1 + 5) ÷ 2) = (4, 3), and the slope of AB is (5 − 1) ÷ (6 − 2) = 1. The perpendicular bisector has slope −1 through (4, 3): y − 3 = −1(x − 4), giving x + y − 7 = 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Where Lines Meet: Intersection, Bisector, Triangle"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q19",
+      "question": "A triangular courtyard is enclosed by two perpendicular walls along the x-axis and y-axis, and a diagonal walkway given by the equation 3x + 4y = 24 (coordinates in metres). What is the area of the courtyard?",
+      "options": [
+        "12 m²",
+        "18 m²",
+        "24 m²",
+        "48 m²"
+      ],
+      "correctIndex": 2,
+      "explanation": "The walkway 3x + 4y = 24 meets the x-axis at (8, 0) and the y-axis at (0, 6). The enclosed right triangle has area = (1/2) × base × height = (1/2) × 8 × 6 = 24 m².",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Where Lines Meet: Intersection, Bisector, Triangle"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q20",
+      "question": "Three ground communication dishes form a triangle with vertices A(1, 7), B(−3, 1), and C(5, 3). A cable runs from dish A directly to the midpoint of the segment joining B and C. What is the equation of this median?",
+      "options": [
+        "y = 1",
+        "x + y = 8",
+        "x − y = −6",
+        "x = 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "The midpoint of BC is M((−3 + 5) ÷ 2, (1 + 3) ÷ 2) = (1, 2). Since both A(1, 7) and M(1, 2) share the same x-coordinate of 1, the median is the vertical line x = 1.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Where Lines Meet: Intersection, Bisector, Triangle"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q21",
+      "question": "A triangular steel roof frame has vertices P(2, 5), Q(−1, 1), and R(5, −3). What is the equation of the altitude dropped from vertex P perpendicular to side QR?",
+      "options": [
+        "3x − 2y + 4 = 0",
+        "2x + 3y − 19 = 0",
+        "3x + 2y − 16 = 0",
+        "2x − 3y + 11 = 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "The slope of QR is (−3 − 1) ÷ (5 − (−1)) = −2/3, so the altitude perpendicular to QR has slope 3/2. Passing through P(2, 5): y − 5 = (3/2)(x − 2), which simplifies to 3x − 2y + 4 = 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Where Lines Meet: Intersection, Bisector, Triangle"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q22",
+      "question": "Tank A holds 200 L of water and drains at 15 L/min, while Tank B holds 50 L of water and is filled at 10 L/min. After how many minutes will both tanks contain the same volume of water, and what will that volume be?",
+      "options": [
+        "5 minutes, 125 L",
+        "6 minutes, 110 L",
+        "8 minutes, 130 L",
+        "10 minutes, 150 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tank A has volume V = 200 − 15t and Tank B has V = 50 + 10t. Setting them equal gives 200 − 15t = 50 + 10t, so 25t = 150, t = 6 minutes, and V = 50 + 10(6) = 110 L.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Word Problems and Chapter Summary"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q23",
+      "question": "On a maritime chart, two shipping lanes given by x + y = 7 and 2x − y = 5 intersect at a buoy. A patrol boat must travel through this buoy along a straight path parallel to the coastline 3x − 2y + 8 = 0. What is the equation of the patrol boat's path?",
+      "options": [
+        "3x − 2y + 6 = 0",
+        "2x + 3y − 17 = 0",
+        "3x − 2y − 6 = 0",
+        "3x + 2y − 18 = 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "Adding x + y = 7 and 2x − y = 5 gives 3x = 12, so the buoy is at (4, 3). A line parallel to 3x − 2y + 8 = 0 through (4, 3) satisfies 3x − 2y = 3(4) − 2(3) = 6, giving 3x − 2y − 6 = 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Word Problems and Chapter Summary"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q24",
+      "question": "Two home electricity plans charge a fixed monthly fee plus a rate per kWh: Plan A charges 20 USD fixed plus 0.25 USD per kWh, while Plan B charges 38 USD fixed plus 0.10 USD per kWh. Beyond what monthly usage does Plan B become cheaper than Plan A?",
+      "options": [
+        "90 kWh",
+        "100 kWh",
+        "110 kWh",
+        "120 kWh"
+      ],
+      "correctIndex": 3,
+      "explanation": "Set the two linear cost models equal: 0.25x + 20 = 0.10x + 38, which gives 0.15x = 18 and x = 120 kWh. Because Plan B has a lower per-kWh slope (0.10 < 0.25), it becomes cheaper beyond 120 kWh.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Word Problems and Chapter Summary"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q25",
+      "question": "On a coordinate map of a city park, three walking paths are modeled by the lines y = 2x, y = −2x + 12, and the x-axis (y = 0), with coordinates in metres. What is the area of the triangular lawn enclosed by these three paths?",
+      "options": [
+        "12 m²",
+        "24 m²",
+        "36 m²",
+        "18 m²"
+      ],
+      "correctIndex": 3,
+      "explanation": "The lines meet the x-axis at (0, 0) and (6, 0), giving a base of 6 m, and intersect each other where 2x = −2x + 12, giving vertex (3, 6) with height 6 m. Thus area = (1/2) × 6 × 6 = 18 m².",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Word Problems and Chapter Summary"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q26",
+      "question": "A mountain cable car ascends in a straight line from a base station at 350 m above sea level to a summit station at 1.55 km above sea level over a horizontal distance of 1.2√3 km. What are the slope m and inclination angle θ of the cable?",
+      "options": [
+        "m = √3 and θ = 60°",
+        "m = 1 and θ = 45°",
+        "m = 1/√3 and θ = 30°",
+        "m = 1/(2√3) and θ = 30°"
+      ],
+      "correctIndex": 2,
+      "explanation": "Convert both elevations to kilometres: rise = 1.55 km − 0.35 km = 1.2 km. Then slope m = rise ÷ run = 1.2 ÷ (1.2√3) = 1/√3, and since tan θ = 1/√3, the inclination angle is θ = 30°.",
+      "difficulty": "Intermediate",
+      "topicTag": "How Steep Is a Line? Slope"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q27",
+      "question": "In an electronics lab, a student plots voltage V (in volts, vertical axis) against current I (in amperes, horizontal axis) for a fixed resistor. The straight line passes through (0.2 A, 1.5 V) and (0.6 A, 4.5 V). If the student replaces this resistor with one having twice the resistance, what will be the slope of the new V–I line?",
+      "options": [
+        "15 V/A",
+        "7.5 V/A",
+        "3.75 V/A",
+        "30 V/A"
+      ],
+      "correctIndex": 0,
+      "explanation": "The slope of the V–I line gives the resistance: R = (4.5 − 1.5) ÷ (0.6 − 0.2) = 3.0 ÷ 0.4 = 7.5 V/A. Doubling the resistance doubles the slope to 2 × 7.5 = 15 V/A.",
+      "difficulty": "Intermediate",
+      "topicTag": "How Steep Is a Line? Slope"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q28",
+      "question": "Three buoys marking a straight swimming lane in a lake are anchored at coordinates A(−2, 3), B(2, k), and C(6, −5) on a survey grid. For the lane to be perfectly straight, what must be the value of k, and what is the slope of the lane?",
+      "options": [
+        "k = 1, slope = −1",
+        "k = −1, slope = 1",
+        "k = 0, slope = −2",
+        "k = −1, slope = −1"
+      ],
+      "correctIndex": 3,
+      "explanation": "For A, B, and C to be collinear, the slope of AB must equal the slope of AC: slope of AC = (−5 − 3) ÷ (6 − (−2)) = −8 ÷ 8 = −1. Setting (k − 3) ÷ (2 − (−2)) = −1 gives k − 3 = −4, so k = −1.",
+      "difficulty": "Intermediate",
+      "topicTag": "How Steep Is a Line? Slope"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q29",
+      "question": "An automated warehouse crane moves a crate strictly vertically from (4, 2) to (4, 10) on a coordinate grid, then strictly horizontally from (4, 10) to (12, 10).\nAssertion (A): The slope of the first segment is undefined, while the slope of the second segment is 0.\nReason (R): A vertical line has zero horizontal run (division by zero), whereas a horizontal line has zero vertical rise.\nWhich of the following is correct?",
+      "options": [
+        "Both A and R are true, and R is not the correct explanation of A.",
+        "Both A and R are true, and R is the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 1,
+      "explanation": "From (4, 2) to (4, 10), the horizontal run is 4 − 4 = 0, so the slope is undefined. From (4, 10) to (12, 10), the vertical rise is 10 − 10 = 0, so the slope is 0; thus both A and R are true, and R correctly explains A.",
+      "difficulty": "Intermediate",
+      "topicTag": "How Steep Is a Line? Slope"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q30",
+      "question": "An accountant models the resale value V (in thousands of USD) of a delivery van after t years using the equation 3t + 2V − 48 = 0. What is the van's annual depreciation rate, and after how many years does its modeled value reach 0?",
+      "options": [
+        "3,000 USD/year; 16 years",
+        "1,500 USD/year; 24 years",
+        "1,500 USD/year; 16 years",
+        "2,000 USD/year; 12 years"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rearranging 3t + 2V − 48 = 0 into slope-intercept form gives V = −1.5t + 24, so the value drops by 1.5 thousand USD (1,500 USD) per year. Setting V = 0 gives 3t = 48, so the modeled value reaches 0 after t = 16 years.",
+      "difficulty": "Intermediate",
+      "topicTag": "y = mx + c: A Line's Identity Card"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q31",
+      "question": "A smart water heater raises water temperature T (in °C) over time t (in minutes) according to T = 2.5t + 20. If the user starts with water that is 5 °C warmer and switches to Eco mode, which halves the heating rate, what is the new equation and how long will it take to reach 65 °C?",
+      "options": [
+        "T = 1.25t + 25; 32 minutes",
+        "T = 1.25t + 25; 52 minutes",
+        "T = 1.25t + 15; 40 minutes",
+        "T = 5t + 25; 8 minutes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Starting 5 °C warmer raises the intercept from 20 to 25, and halving the heating rate changes the slope from 2.5 to 1.25, giving T = 1.25t + 25. Setting T = 65 gives 1.25t = 40, so t = 32 minutes.",
+      "difficulty": "Intermediate",
+      "topicTag": "y = mx + c: A Line's Identity Card"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q32",
+      "question": "During a chemistry lab, a student records the mass M (in grams) of a beaker containing evaporating ethanol at time t (in minutes): at t = 2 min, M = 144 g; at t = 5 min, M = 135 g; at t = 9 min, M = 123 g. If evaporation continues at the same constant rate, what is the initial total mass at t = 0, and if the empty beaker weighs 120 g, when will all the ethanol have evaporated?",
+      "options": [
+        "150 g; 50 minutes",
+        "147 g; 9 minutes",
+        "156 g; 12 minutes",
+        "150 g; 10 minutes"
+      ],
+      "correctIndex": 3,
+      "explanation": "The constant rate of change is m = (135 − 144) ÷ (5 − 2) = −3 g/min, so M = −3t + c; substituting (2, 144) gives c = 150 g as the initial total mass. All ethanol evaporates when M = 120 g (empty beaker), so 120 = −3t + 150, giving t = 10 minutes.",
+      "difficulty": "Intermediate",
+      "topicTag": "y = mx + c: A Line's Identity Card"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q33",
+      "question": "On a long highway trip, the remaining fuel y (in litres) in a car's tank after driving x km is modeled by the equation kx + 20y − 1000 = 0. If the car runs completely out of fuel after 625 km, what is the value of k and what is the car's fuel consumption per 100 km?",
+      "options": [
+        "k = 1.6; 0.08 L per 100 km",
+        "k = 1.6; 8 L per 100 km",
+        "k = 0.625; 6.25 L per 100 km",
+        "k = 1.6; 16 L per 100 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "Setting y = 0 at x = 625 gives 625k − 1000 = 0, so k = 1000 ÷ 625 = 1.6. Rewriting as y = −0.08x + 50 shows a consumption rate of 0.08 L/km, which equals 8 L per 100 km.",
+      "difficulty": "Intermediate",
+      "topicTag": "y = mx + c: A Line's Identity Card"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q34",
+      "question": "An architect sketches a straight garden walkway on a site plan so that it passes through a fountain at (2, 3) and is inclined at 60° to the positive x-axis. Which equation represents the centreline of this walkway?",
+      "options": [
+        "√3x − y − (3 + 2√3) = 0",
+        "x − √3y + (3√3 − 2) = 0",
+        "√3x − y + (3 − 2√3) = 0",
+        "√3x + y − (3 + 2√3) = 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "The slope is m = tan 60° = √3. Using point-slope form through (2, 3) gives y − 3 = √3(x − 2), which simplifies to √3x − y + (3 − 2√3) = 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Building the Equation: Point-Slope and Two-Point Forms"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q35",
+      "question": "A landscape designer lays a straight stone path across a rectangular corner garden such that the path passes through a tree at (3, 4) and cuts off equal positive intercepts on the x- and y-axes. What is the equation of the stone path?",
+      "options": [
+        "x + y − 7 = 0",
+        "x − y + 1 = 0",
+        "4x + 3y − 24 = 0",
+        "3x + 4y − 25 = 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "A line with equal intercepts a on both axes has the intercept form x/a + y/a = 1, or x + y = a. Substituting the point (3, 4) gives a = 3 + 4 = 7, so the equation is x + y − 7 = 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Building the Equation: Point-Slope and Two-Point Forms"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q36",
+      "question": "An autonomous underwater glider descends in a straight line from P(12, −40) to Q(37, −140), where x is horizontal distance (in m) and y is vertical elevation relative to sea level (in m). What is the equation of its path, and at what horizontal distance x was it at sea level (y = 0)?",
+      "options": [
+        "y = −4x − 8; x = −2 m",
+        "y = 4x − 88; x = 22 m",
+        "y = −0.25x − 37; x = −148 m",
+        "y = −4x + 8; x = 2 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "The slope from P(12, −40) to Q(37, −140) is m = (−140 − (−40)) ÷ (37 − 12) = −100 ÷ 25 = −4. Using point-slope form gives y + 40 = −4(x − 12), or y = −4x + 8; setting y = 0 gives x = 2 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Building the Equation: Point-Slope and Two-Point Forms"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q37",
+      "question": "On a coordinate blueprint of a skatepark, a straight rail passes through the anchor point (4, 3). Its x-intercept is twice its y-intercept (both non-zero). What is the equation of the rail?",
+      "options": [
+        "2x + y − 11 = 0",
+        "x + 2y − 10 = 0",
+        "x − 2y + 2 = 0",
+        "x + 2y − 5 = 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let the y-intercept be b and the x-intercept be 2b, so x/(2b) + y/b = 1, or x + 2y = 2b. Substituting (4, 3) gives 4 + 2(3) = 2b, so 2b = 10 and the equation is x + 2y − 10 = 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Building the Equation: Point-Slope and Two-Point Forms"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q38",
+      "question": "On an airport layout map, the main runway lies along the line 5x − 2y + 14 = 0. A straight connector taxiway must be built perpendicular to the main runway and pass through the terminal gate at (3, −1). What is the equation of the taxiway?",
+      "options": [
+        "5x − 2y − 17 = 0",
+        "2x − 5y − 11 = 0",
+        "2x + 5y − 1 = 0",
+        "2x + 5y + 1 = 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "The runway 5x − 2y + 14 = 0 has slope m₁ = 5/2, so a perpendicular taxiway has slope m₂ = −2/5. Using point-slope form through (3, −1) gives y + 1 = (−2/5)(x − 3), which simplifies to 2x + 5y − 1 = 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Parallel and Perpendicular Lines"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q39",
+      "question": "Two underground utility pipes on a city grid follow the lines (p − 1)x + 3y − 12 = 0 and 2x − 6y + 5 = 0. For what value of p are the two pipes parallel, and for what value of p are they perpendicular?",
+      "options": [
+        "Parallel for p = 0; perpendicular for p = 10",
+        "Parallel for p = 2; perpendicular for p = −8",
+        "Parallel for p = 0; perpendicular for p = −8",
+        "Parallel for p = 10; perpendicular for p = 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "The slopes of the two lines are m₁ = −(p − 1)/3 and m₂ = 2/6 = 1/3. For parallel lines, −(p − 1)/3 = 1/3 gives p = 0; for perpendicular lines, [−(p − 1)/3](1/3) = −1 gives p − 1 = 9, so p = 10.",
+      "difficulty": "Intermediate",
+      "topicTag": "Parallel and Perpendicular Lines"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q40",
+      "question": "A solar greenhouse has four corner posts at A(1, 1), B(5, 3), C(4, 5), and D(0, 3) on a coordinate grid. Using the slopes of its sides, what type of quadrilateral is ABCD?",
+      "options": [
+        "A square, because all adjacent sides are perpendicular and equal",
+        "A rhombus that is not a square, because opposite sides are parallel",
+        "A trapezium with only one pair of parallel sides",
+        "A rectangle that is not a square, because opposite sides are parallel, adjacent sides are perpendicular, and adjacent sides have unequal lengths"
+      ],
+      "correctIndex": 3,
+      "explanation": "The slopes are m(AB) = m(CD) = 1/2 and m(BC) = m(DA) = −2, so opposite sides are parallel and adjacent sides are perpendicular since (1/2)(−2) = −1. Because AB = √20 and BC = √5 are unequal, ABCD is a rectangle that is not a square.",
+      "difficulty": "Intermediate",
+      "topicTag": "Parallel and Perpendicular Lines"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q41",
+      "question": "A farmhouse is located at P(2, 7) on a regional map, and a straight water main runs along the line x − 2y + 2 = 0. To minimize pipe cost, a connector pipe is laid perpendicular to the water main from P. At which point does the connector pipe meet the water main?",
+      "options": [
+        "(2, 2)",
+        "(4, 3)",
+        "(6, 4)",
+        "(0, 1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "The water main x − 2y + 2 = 0 has slope 1/2, so the perpendicular connector through (2, 7) has slope −2 and equation y − 7 = −2(x − 2), or y = −2x + 11. Substituting into x − 2y + 2 = 0 gives x − 2(−2x + 11) + 2 = 0, so 5x = 20, x = 4, and y = 3.",
+      "difficulty": "Intermediate",
+      "topicTag": "Parallel and Perpendicular Lines"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q42",
+      "question": "Two 5G cell towers stand at P(−1, 4) and Q(5, −2) on a city map. A straight boundary line separates the zone closer to tower P from the zone closer to tower Q (every point on the line is equidistant from P and Q). What is the equation of this boundary line?",
+      "options": [
+        "x − y − 1 = 0",
+        "x + y − 3 = 0",
+        "x − y + 1 = 0",
+        "x + y − 1 = 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "The boundary is the perpendicular bisector of PQ: midpoint M is ((−1 + 5)/2, (4 − 2)/2) = (2, 1), and slope of PQ is (−2 − 4) ÷ (5 − (−1)) = −1, so the perpendicular slope is 1. Through (2, 1), y − 1 = 1(x − 2) simplifies to x − y − 1 = 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Where Lines Meet: Intersection, Bisector, Triangle"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q43",
+      "question": "Three straight walking trails in a botanical garden are modeled by 2x − y − 1 = 0, x + 3y − 11 = 0, and kx + y − 13 = 0. If all three trails meet at a single central gazebo, what must be the value of k?",
+      "options": [
+        "k = 3",
+        "k = 4",
+        "k = 6",
+        "k = 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Solving 2x − y − 1 = 0 (y = 2x − 1) with x + 3y − 11 = 0 gives x + 3(2x − 1) = 11, so 7x = 14, x = 2, and y = 3. Substituting (2, 3) into kx + y − 13 = 0 gives 2k + 3 − 13 = 0, so k = 5.",
+      "difficulty": "Intermediate",
+      "topicTag": "Where Lines Meet: Intersection, Bisector, Triangle"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q44",
+      "question": "A triangular vineyard has corners at A(−2, 3), B(4, 1), and C(2, 7) on a farm survey grid. A straight drainage channel is dug from corner C perpendicular to the opposite edge AB. What is the equation of this drainage channel (altitude from C)?",
+      "options": [
+        "x + 3y − 23 = 0",
+        "3x − y + 1 = 0",
+        "3x − y − 1 = 0",
+        "5x − y − 3 = 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "The slope of AB is (1 − 3) ÷ (4 − (−2)) = −1/3, so the altitude from C perpendicular to AB has slope 3. Using point-slope form through C(2, 7) gives y − 7 = 3(x − 2), which simplifies to 3x − y + 1 = 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Where Lines Meet: Intersection, Bisector, Triangle"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q45",
+      "question": "A wildlife sanctuary is bounded by a triangle with watchtowers at A(−2, 1), B(4, −3), and C(2, 9). A patrol trail runs straight from watchtower A to the midpoint of side BC. What is the equation of this patrol trail (median from A)?",
+      "options": [
+        "5x + 2y + 8 = 0",
+        "2x − 5y − 9 = 0",
+        "2x − 5y + 9 = 0",
+        "x − 6y + 8 = 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "The midpoint of BC is M = ((4 + 2)/2, (−3 + 9)/2) = (3, 3). The slope of median AM from A(−2, 1) to M(3, 3) is (3 − 1) ÷ (3 − (−2)) = 2/5, giving y − 1 = (2/5)(x + 2), or 2x − 5y + 9 = 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Where Lines Meet: Intersection, Bisector, Triangle"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q46",
+      "question": "An architect designs a triangular glass skylight bounded on a blueprint (in metres) by the lines x = 2, y = 1, and 3x + 4y = 34. What is the area of the skylight?",
+      "options": [
+        "24 m²",
+        "48 m²",
+        "35 m²",
+        "14 m²"
+      ],
+      "correctIndex": 0,
+      "explanation": "The lines intersect at A(2, 1), B(2, 7), and C(10, 1), forming a right-angled triangle at A with base AC = 10 − 2 = 8 m and height AB = 7 − 1 = 6 m. Its area is (1/2) × 8 × 6 = 24 m².",
+      "difficulty": "Intermediate",
+      "topicTag": "Where Lines Meet: Intersection, Bisector, Triangle"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q47",
+      "question": "A small factory can ship goods using Rail Freight, which charges a fixed booking fee of 180 USD plus 4 USD per km, or Road Freight, which charges 60 USD plus 7 USD per km. At what distance do both options cost the same, and how much does the factory save by choosing the cheaper option for a 60 km shipment?",
+      "options": [
+        "40 km; 120 USD saved",
+        "30 km; 60 USD saved",
+        "40 km; 40 USD saved",
+        "40 km; 60 USD saved"
+      ],
+      "correctIndex": 3,
+      "explanation": "Setting Rail cost equal to Road cost gives 4x + 180 = 7x + 60, so 3x = 120 and x = 40 km. At 60 km, Rail costs 4(60) + 180 = 420 USD while Road costs 7(60) + 60 = 480 USD, saving 60 USD.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems and Chapter Summary"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q48",
+      "question": "On a harbor navigation chart, two channel markers define intersecting shipping lines x + 2y − 5 = 0 and 3x − y − 1 = 0. A new safety boundary must pass through their intersection point and run parallel to the shoreline 2x + 3y − 12 = 0. What is the equation of the safety boundary?",
+      "options": [
+        "3x − 2y + 1 = 0",
+        "2x + 3y − 8 = 0",
+        "2x + 3y − 7 = 0",
+        "2x − 3y + 4 = 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Solving x + 2y = 5 and y = 3x − 1 gives x + 2(3x − 1) = 5, so x = 1 and y = 2. A line parallel to 2x + 3y − 12 = 0 has the form 2x + 3y + k = 0; substituting (1, 2) gives k = −8, so 2x + 3y − 8 = 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems and Chapter Summary"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q49",
+      "question": "In a 12 km charity run, Runner A starts from the starting line (0 km) at 08:00 and runs at a steady 10 km/h, while Runner B starts 1.5 km ahead at the same time and jogs at a steady 7 km/h. After how many minutes does Runner A overtake Runner B, and how far from the finish line are they when this happens?",
+      "options": [
+        "30 minutes; 5 km from the finish line",
+        "45 minutes; 4.5 km from the finish line",
+        "30 minutes; 7 km from the finish line",
+        "20 minutes; 8.5 km from the finish line"
+      ],
+      "correctIndex": 2,
+      "explanation": "The runners' positions are d = 10t and d = 7t + 1.5; setting them equal gives 3t = 1.5, so t = 0.5 h = 30 minutes. At that moment they are at d = 10(0.5) = 5 km from the start, which is 12 − 5 = 7 km from the finish line.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems and Chapter Summary"
+    },
+    {
+      "id": "class-10-equation-of-a-line-s5-q50",
+      "question": "On a solar farm layout (in metres), two cable trenches follow the lines x − y + 2 = 0 and x + y − 8 = 0, while a straight service road runs along the x-axis (y = 0). What is the angle between the two cable trenches, and what is the area of the triangular patch enclosed by the two trenches and the service road?",
+      "options": [
+        "90°; 50 m²",
+        "60°; 25 m²",
+        "90°; 15 m²",
+        "90°; 25 m²"
+      ],
+      "correctIndex": 3,
+      "explanation": "The trenches have slopes m₁ = 1 and m₂ = −1, so m₁ × m₂ = −1 and the angle between them is 90°. They meet the x-axis at (−2, 0) and (8, 0) (base = 10 m) and intersect at (3, 5) (height = 5 m), giving area = (1/2) × 10 × 5 = 25 m².",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems and Chapter Summary"
+    }
+  ]
+}

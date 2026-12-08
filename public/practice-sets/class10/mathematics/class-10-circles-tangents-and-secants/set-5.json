@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-circles-tangents-and-secants",
+  "chapterTitle": "Circles: Tangents and Secants",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 5,
+  "difficulty": "Intermediate",
+  "durationMinutes": 50,
+  "questions": [
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q1",
+      "question": "A communications satellite orbits at an altitude h above Earth's surface (modelled as a sphere of radius 6400 km). A straight radio beam from the satellite just grazes Earth's horizon at a tangent distance of 4800 km. What is the satellite's altitude h above Earth's surface?",
+      "options": [
+        "1600 km",
+        "3200 km",
+        "8000 km",
+        "11200 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since the horizon beam is tangent to Earth, OP² = R² + PT² = 6400² + 4800² = 8000², giving OP = 8000 km. Subtracting Earth's radius gives the altitude h = 8000 − 6400 = 1600 km.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Touching Line: Tangent and Radius"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q2",
+      "question": "A circular plaza has an inner fountain of radius 6 m and a concentric outer walkway of radius 10 m. A straight stone bench touches the inner fountain at one point and has both ends on the outer walkway. What is the total length of the bench?",
+      "options": [
+        "8 m",
+        "12 m",
+        "16 m",
+        "20 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "The radius to the point of contact is perpendicular to the bench and bisects this chord of the outer circle. Half the bench length is √(10² − 6²) = √64 = 8 m, so the total length is 2 × 8 = 16 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Touching Line: Tangent and Radius"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q3",
+      "question": "In an optics lab, a laser emitter at P aims a beam that grazes a cylindrical glass rod of constant radius r. The recorded distances from the rod's centre O to P and tangent lengths PT are: Trial 1 (OP = 13 cm, PT = 5 cm), Trial 2 (OP = 15 cm, PT = x cm), and Trial 3 (OP = 20 cm, PT = y cm). What is the value of x + y?",
+      "options": [
+        "17 cm",
+        "19 cm",
+        "21 cm",
+        "25 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "From Trial 1, the rod's radius is r = √(13² − 5²) = 12 cm. Using PT = √(OP² − r²), we get x = √(15² − 12²) = 9 cm and y = √(20² − 12²) = 16 cm, so x + y = 9 + 16 = 25 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Touching Line: Tangent and Radius"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q4",
+      "question": "A bicycle wheel of diameter 70 cm rests on a flat surface. A laser level placed 0.37 m from the wheel's axle O projects a beam that touches the tyre tangentially at point T. What is the distance from the laser level to point T?",
+      "options": [
+        "2 cm",
+        "6 cm",
+        "10 cm",
+        "12 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "Convert to centimetres: radius r = 70 ÷ 2 = 35 cm and OP = 0.37 m = 37 cm. Since the tangent is perpendicular to the radius at T, PT = √(37² − 35²) = √144 = 12 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Touching Line: Tangent and Radius"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q5",
+      "question": "A circular rose garden is enclosed tightly by a quadrilateral wooden fence ABCD so that all four sides touch the circular border. If AB = 14 m, BC = 11 m, and CD = 9 m, what is the total perimeter of the fence?",
+      "options": [
+        "34 m",
+        "44 m",
+        "46 m",
+        "50 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "For a quadrilateral circumscribed about a circle, opposite sides have equal sums: AB + CD = BC + AD, so 14 + 9 = 11 + AD, giving AD = 12 m. The total perimeter is 14 + 11 + 9 + 12 = 46 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Two Tangents from an External Point: Equal Lengths"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q6",
+      "question": "A triangular roof gable ABC has sides AB = 10 m, BC = 12 m, and AC = 14 m. A circular stained-glass window is inscribed inside the triangle, touching AB, BC, and AC at points P, Q, and R respectively. What is the length of segment AP?",
+      "options": [
+        "4 m",
+        "6 m",
+        "8 m",
+        "10 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tangents from each vertex to the inscribed circle are equal, so AP = s − BC where the semi-perimeter s = (10 + 12 + 14) ÷ 2 = 18 m. Therefore, AP = 18 − 12 = 6 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Two Tangents from an External Point: Equal Lengths"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q7",
+      "question": "Two spotlights mounted at point P shine beams that graze opposite sides of a circular stage (centre O) at points A and B. If the angle between the two beams at P is 50°, what is the measure of ∠OAB?",
+      "options": [
+        "25°",
+        "40°",
+        "50°",
+        "65°"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since ∠APB + ∠AOB = 180°, we have ∠AOB = 180° − 50° = 130°. In isosceles △OAB (OA = OB), ∠OAB = (180° − 130°) ÷ 2 = 25°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Two Tangents from an External Point: Equal Lengths"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q8",
+      "question": "A right-angled metal mounting bracket has perpendicular legs measuring 8 cm and 15 cm. A circular rubber gasket is fitted tightly inside the bracket so that it touches all three sides. What is the radius of the gasket?",
+      "options": [
+        "2 cm",
+        "3 cm",
+        "4 cm",
+        "6 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "The hypotenuse of the right-angled bracket is √(8² + 15²) = 17 cm. For an incircle in a right triangle, the radius is r = (a + b − c) ÷ 2 = (8 + 15 − 17) ÷ 2 = 3 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Two Tangents from an External Point: Equal Lengths"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q9",
+      "question": "Two straight guardrails PA and PB from corner post P touch a circular pond at A and B, with PA = 18 m. A straight wooden footbridge CD is built tangent to the pond at E, with C on PA and D on PB. What is the perimeter of △PCD?",
+      "options": [
+        "18 m",
+        "27 m",
+        "36 m",
+        "54 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "By equal tangents from external points, CA = CE and DB = DE. Thus the perimeter of △PCD = PC + (CE + ED) + PD = (PC + CA) + (PD + DB) = PA + PB = 18 + 18 = 36 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Two Tangents from an External Point: Equal Lengths"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q10",
+      "question": "Two straight tension cables AB and CD cross at point E inside a circular skylight frame. Measurements show AE = 6 m, EB = 8 m, and the entire cable CD is 16 m long with CE < ED. What is the length of segment CE?",
+      "options": [
+        "4 m",
+        "6 m",
+        "8 m",
+        "12 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the intersecting chords theorem, AE × EB = CE × ED, so CE(16 − CE) = 6 × 8 = 48. Solving CE² − 16·CE + 48 = 0 gives (CE − 4)(CE − 12) = 0, so the shorter segment CE = 4 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Products of Lines and Circles: Tangent-Secant and Chords"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q11",
+      "question": "From an intersection P outside a circular roundabout, a straight tangent service lane PT touches the roundabout at T, while an access road enters at A and exits at B. If the outside portion PA = 9 m and the chord AB = 16 m, what is the length of the tangent lane PT?",
+      "options": [
+        "12 m",
+        "15 m",
+        "18 m",
+        "25 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the tangent-secant theorem, PT² = PA × PB, where the full secant PB = PA + AB = 9 + 16 = 25 m. Therefore, PT = √(9 × 25) = √225 = 15 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Products of Lines and Circles: Tangent-Secant and Chords"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q12",
+      "question": "A weather station at P sends two straight radar beams across a circular storm cell. The first beam enters at A (PA = 8 km) and travels 10 km inside the storm to exit at B; the second beam enters at C (PC = 6 km) and exits at D. What distance CD does the second beam travel inside the storm?",
+      "options": [
+        "12 km",
+        "16 km",
+        "18 km",
+        "24 km"
+      ],
+      "correctIndex": 2,
+      "explanation": "By the secant-secant theorem, PA × PB = PC × PD, so 8 × (8 + 10) = 6 × PD, giving PD = 144 ÷ 6 = 24 km. Subtracting the external segment gives CD = 24 − 6 = 18 km.",
+      "difficulty": "Intermediate",
+      "topicTag": "Products of Lines and Circles: Tangent-Secant and Chords"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q13",
+      "question": "A surveyor stands at point P outside a circular lake. The straight tangent sightline from P to the shoreline measures 24 m, and the shortest straight distance from P to the water's edge (along the line toward the lake's centre) is 16 m. What is the radius of the circular lake?",
+      "options": [
+        "10 m",
+        "12 m",
+        "18 m",
+        "20 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "The secant through the centre has external segment PA = 16 m and full length PB = 16 + 2r. By the tangent-secant theorem, 24² = 16(16 + 2r), so 36 = 16 + 2r and r = 10 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Products of Lines and Circles: Tangent-Secant and Chords"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q14",
+      "question": "A circular stained-glass window rests on a horizontal tangent stone sill XY at point A. A triangular metal frame ABC is inscribed in the window with B on the Y side, AB = BC, and ∠BAY = 54°. What is the measure of ∠ABC?",
+      "options": [
+        "36°",
+        "54°",
+        "72°",
+        "108°"
+      ],
+      "correctIndex": 2,
+      "explanation": "By the alternate segment theorem, ∠ACB = ∠BAY = 54°. Since AB = BC, △ABC is isosceles with ∠BAC = ∠ACB = 54°, so ∠ABC = 180° − 54° − 54° = 72°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Angle Between a Tangent and a Chord: Alternate Segment Theorem"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q15",
+      "question": "A circular Ferris wheel has a horizontal boarding platform tangent to the wheel at its lowest point A (line XY, with Y to the right). Cabins A, D, B, and C lie in order around the rim, with D on the minor arc AB and C on the major arc AB. If ∠BAY = 68°, what is the measure of ∠ADB?",
+      "options": [
+        "34°",
+        "68°",
+        "102°",
+        "112°"
+      ],
+      "correctIndex": 3,
+      "explanation": "By the alternate segment theorem, the angle in the major arc is ∠ACB = ∠BAY = 68°. Since ADBC is a cyclic quadrilateral, opposite angles are supplementary, so ∠ADB = 180° − 68° = 112°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Angle Between a Tangent and a Chord: Alternate Segment Theorem"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q16",
+      "question": "A laser beam from emitter P splits into two tangents PA and PB to a circular mirror, touching it at A and B with ∠APB = 46°. If a sensor C is placed on the major arc AB of the mirror, what is the measure of ∠ACB?",
+      "options": [
+        "46°",
+        "67°",
+        "113°",
+        "134°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since tangents PA and PB are equal, △PAB is isosceles and ∠PAB = (180° − 46°) ÷ 2 = 67°. By the alternate segment theorem, the inscribed angle ∠ACB = ∠PAB = 67°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Angle Between a Tangent and a Chord: Alternate Segment Theorem"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q17",
+      "question": "A straight coastal road XY is tangent to a circular harbour at pier A, and a buoy B sits on the harbour's circular boundary such that ∠BAY = 55°. Consider two statements: Statement I: Any buoy C placed on the major arc AB forms an inscribed angle ∠ACB = 55°. Statement II: Moving buoy C closer to B along the major arc AB changes ∠ACB because the lengths of chords AC and BC change. Which option is correct?",
+      "options": [
+        "Both Statement I and Statement II are true.",
+        "Both Statement I and Statement II are false.",
+        "Statement I is true, but Statement II is false.",
+        "Statement I is false, but Statement II is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "By the alternate segment theorem, ∠ACB = ∠BAY = 55° for every point C on the major arc AB. Moving C along the major arc changes chord lengths AC and BC, but angles in the same segment remain equal, making Statement II false.",
+      "difficulty": "Intermediate",
+      "topicTag": "Angle Between a Tangent and a Chord: Alternate Segment Theorem"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q18",
+      "question": "In a washing machine's belt-drive system, two circular pulleys of radii 14 cm and 6 cm have their centres 17 cm apart. What is the length of a straight belt segment forming a direct common tangent between the two pulleys?",
+      "options": [
+        "8 cm",
+        "9 cm",
+        "12 cm",
+        "15 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "The length of a direct common tangent is √(d² − (R − r)²). Substituting d = 17 cm and R − r = 14 − 6 = 8 cm gives √(17² − 8²) = √225 = 15 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Relationships Between Two Circles: Common Tangents and Touching Circles"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q19",
+      "question": "Two circular rollers in a printing press have radii 7 cm and 5 cm, and their centres are 20 cm apart. A paper sheet runs along a crossed path forming a transverse common tangent between the rollers. What is the length of this tangent segment?",
+      "options": [
+        "8 cm",
+        "16 cm",
+        "18 cm",
+        "19.9 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "The length of a transverse common tangent is √(d² − (R + r)²). Substituting d = 20 cm and R + r = 7 + 5 = 12 cm gives √(20² − 12²) = √256 = 16 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Relationships Between Two Circles: Common Tangents and Touching Circles"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q20",
+      "question": "Two circular gears of radii 16 cm and 9 cm touch externally at a single point. A straight metal brace is bolted so that it forms a direct common tangent to both gears. What is the distance between the two points of contact?",
+      "options": [
+        "12 cm",
+        "18 cm",
+        "24 cm",
+        "25 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "For two externally touching circles, the distance between centres is d = R + r and the direct common tangent length simplifies to 2√(Rr). Thus the distance is 2√(16 × 9) = 2 × 12 = 24 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Relationships Between Two Circles: Common Tangents and Touching Circles"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q21",
+      "question": "Two circular magnetic discs of radii 9 cm and 4 cm lie flat on a table with their centres 15 cm apart. One disc is slid toward the other until their centres are 5 cm apart. How does the number of possible common tangents change from the initial to the final position?",
+      "options": [
+        "Decreases from 4 to 0",
+        "Decreases from 3 to 1",
+        "Decreases from 4 to 2",
+        "Decreases from 4 to 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Initially d = 15 cm > R + r = 13 cm, so the separate discs have 4 common tangents. Finally d = 5 cm = R − r, so the discs touch internally and share exactly 1 common tangent.",
+      "difficulty": "Intermediate",
+      "topicTag": "Relationships Between Two Circles: Common Tangents and Touching Circles"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q22",
+      "question": "An arched railway bridge forms a circular arc with a horizontal span (chord) of 24 m and a maximum height of 8 m above the chord at its midpoint. What is the radius of this circular arc?",
+      "options": [
+        "13 m",
+        "16 m",
+        "18 m",
+        "26 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Extending the 8 m height into a diameter of length 2r and applying the intersecting chords theorem gives 12 × 12 = 8 × (2r − 8). Thus 2r − 8 = 18, giving 2r = 26 and r = 13 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q23",
+      "question": "A survey drone hovers at point P, 15 m from the centre O of a circular landing pad of radius 9 m. Two laser beams from P touch the pad tangentially at A and B. What is the length of the chord AB connecting the two touch points?",
+      "options": [
+        "7.2 m",
+        "9.6 m",
+        "12.0 m",
+        "14.4 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "First, tangent length PA = √(15² − 9²) = 12 m. In right △OAP, the altitude AM to hypotenuse OP satisfies OA × PA = OP × AM, so AM = (9 × 12) ÷ 15 = 7.2 m, and chord AB = 2 × 7.2 = 14.4 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q24",
+      "question": "Two circular fountains of radii 8 m and 2 m touch externally at point T. A straight walkway AB is a direct common tangent to both fountains at A and B, while a second walkway TC along the common internal tangent at T meets AB at C. What is the length of walkway TC?",
+      "options": [
+        "2 m",
+        "4 m",
+        "6 m",
+        "8 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "The direct common tangent length is AB = 2√(Rr) = 2√(8 × 2) = 8 m. Because CA = CT and CB = CT (equal tangents from C to each fountain), C is the midpoint of AB, so TC = 8 ÷ 2 = 4 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q25",
+      "question": "A circular running track has centre O. A straight sprint lane PT of length 12 m is tangent to the track at T, while a straight path from P passes through O, entering the track at A (PA = 6 m) and exiting at B. What is the area of △OPT?",
+      "options": [
+        "54 m²",
+        "72 m²",
+        "108 m²",
+        "144 m²"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the tangent-secant theorem, 12² = 6 × PB, so PB = 24 m and diameter AB = 24 − 6 = 18 m (radius OT = 9 m). Since OT ⊥ PT, the area of right △OPT is (1 ÷ 2) × 9 × 12 = 54 m².",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q26",
+      "question": "A lighthouse stands at the centre O of a circular island seawall. A rescue boat at point P is 2.6 km from O, and its straight searchlight beam just grazes the seawall at point T, with PT = 2400 m. What is the diameter of the island's seawall?",
+      "options": [
+        "1.0 km",
+        "1.5 km",
+        "2.0 km",
+        "2.5 km"
+      ],
+      "correctIndex": 2,
+      "explanation": "Convert OP = 2.6 km to 2600 m. Since the radius OT is perpendicular to the tangent PT, r = √(OP² − PT²) = √(2600² − 2400²) = √1000000 = 1000 m = 1.0 km, so the diameter is 2r = 2.0 km.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Touching Line: Tangent and Radius"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q27",
+      "question": "In a physics lab, a student measures the distance OP from the centre O of a circular wooden disc to an optical sensor P and the tangent length PT to the disc's rim across four trials: Trial 1 (OP = 10 cm, PT = 8 cm), Trial 2 (OP = 7.5 cm, PT = 4.5 cm), Trial 3 (OP = 12 cm, PT = 10 cm), and Trial 4 (OP = 6.5 cm, PT = 2.5 cm). If three trials are accurate, which trial has a measurement error and what is the disc's true radius?",
+      "options": [
+        "Trial 3; radius = 6 cm",
+        "Trial 2; radius = 6 cm",
+        "Trial 4; radius = 5 cm",
+        "Trial 3; radius = 8 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since OP² − PT² = r² must remain constant for the same disc, Trials 1, 2, and 4 all give OP² − PT² = 36 (so r = 6 cm), whereas Trial 3 gives 12² − 10² = 44 ≠ 36.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Touching Line: Tangent and Radius"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q28",
+      "question": "An underground circular water pipe has an outer diameter of 26 cm and a uniform wall thickness of 1 cm. A straight reinforcement wire is stretched across the outer circular cross-section so that it is tangent to the inner circular wall. What is the total length of this wire?",
+      "options": [
+        "5 cm",
+        "12 cm",
+        "20 cm",
+        "10 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "The outer radius is R = 26 ÷ 2 = 13 cm and the inner radius is r = 13 − 1 = 12 cm. The tangent wire is bisected at its point of contact, so half its length is √(13² − 12²) = 5 cm, giving a total wire length of 2 × 5 = 10 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Touching Line: Tangent and Radius"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q29",
+      "question": "A research vessel approaches a circular coral atoll of radius r. When the vessel is 4r from the atoll's centre O, its tangent sightline to the shoreline has length PT₁; after sailing to a distance of 2r from O, the tangent sightline has length PT₂. What is the ratio PT₁ : PT₂?",
+      "options": [
+        "2 : 1",
+        "√5 : 1",
+        "3 : 1",
+        "5 : 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using PT = √(OP² − r²), we get PT₁ = √((4r)² − r²) = r√15 and PT₂ = √((2r)² − r²) = r√3. Thus the ratio PT₁ : PT₂ = r√15 : r√3 = √5 : 1.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Touching Line: Tangent and Radius"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q30",
+      "question": "Two taut steel guy-wires PA and PB run from a ground anchor P to touch a circular concrete silo (centre O, radius 10 m) at points A and B. If the angle between the two wires at the anchor is ∠APB = 60°, what is the straight-line distance AB between the two points of contact?",
+      "options": [
+        "10 m",
+        "20 m",
+        "10√2 m",
+        "10√3 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since PA = PB and ∠APB = 60°, △PAB is equilateral, so AB = PA. In right △OAP, ∠OPA = 30°, giving PA = OA ÷ tan 30° = 10√3 m, and therefore AB = 10√3 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Two Tangents from an External Point: Equal Lengths"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q31",
+      "question": "A circular brass dial fits tightly inside a four-sided wooden clock frame ABCD so that all four inner edges touch the dial. The edge lengths are AB = (2x + 3) cm, BC = (x + 5) cm, CD = (3x − 1) cm, and DA = 13 cm. What is the perimeter of the clock frame?",
+      "options": [
+        "44 cm",
+        "22 cm",
+        "36 cm",
+        "48 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "For a circumscribed quadrilateral, AB + CD = BC + DA, so (2x + 3) + (3x − 1) = (x + 5) + 13, which gives 4x = 16 and x = 4. The opposite-side sum is 22 cm, so the perimeter is 2 × 22 = 44 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Two Tangents from an External Point: Equal Lengths"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q32",
+      "question": "A triangular sail ABC has a circular emblem inscribed inside it, touching sides AB, BC, and CA at points P, Q, and R respectively. If the perimeter of △ABC is 42 m and side BC measures 15 m, what is the length of segment AP?",
+      "options": [
+        "12 m",
+        "13.5 m",
+        "6 m",
+        "9 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let AP = AR = x, BP = BQ = y, and CQ = CR = z. The perimeter is 2(x + y + z) = 42 m, so x + y + z = 21 m; since BC = y + z = 15 m, AP = x = 21 − 15 = 6 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Two Tangents from an External Point: Equal Lengths"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q33",
+      "question": "Two straight laser guide-rails PA and PB from a corner turret P touch a circular inspection turntable at A and B, with PA = 18 cm. A third straight tangent rail CD touches the turntable at point E on the minor arc AB, intersecting PA at C and PB at D. What is the perimeter of △PCD?",
+      "options": [
+        "18 cm",
+        "36 cm",
+        "54 cm",
+        "Cannot be determined without the turntable's radius"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal tangents from external points give CA = CE and DB = DE. Therefore, the perimeter of △PCD is PC + CE + ED + PD = (PC + CA) + (DB + PD) = PA + PB = 18 + 18 = 36 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Two Tangents from an External Point: Equal Lengths"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q34",
+      "question": "Inside a circular bamboo embroidery hoop, two taut straight threads AB and CD cross at point E. Measurements show AE = 6 cm, EB = 8 cm, and the total length of thread CD is 16 cm. If CE < ED, what is the length of segment CE?",
+      "options": [
+        "3 cm",
+        "4 cm",
+        "6 cm",
+        "12 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the intersecting chords theorem, AE × EB = CE × ED, so 6 × 8 = x(16 − x), giving x² − 16x + 48 = 0 and (x − 4)(x − 12) = 0. Since CE < ED, CE = 4 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Products of Lines and Circles: Tangent-Secant and Chords"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q35",
+      "question": "From a viewing platform P outside a circular wildlife enclosure, a straight tangent path PT touches the boundary at T with PT = 12 m. A straight secant path from P passes directly through the enclosure's centre O, entering at A (closest to P) and exiting at B. If PA = 8 m, what is the radius of the enclosure?",
+      "options": [
+        "10 m",
+        "9 m",
+        "6 m",
+        "5 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "By the tangent-secant theorem, PT² = PA × PB, so 144 = 8 × PB and PB = 18 m. Because PAB passes through the centre O, diameter AB = PB − PA = 18 − 8 = 10 m, giving a radius of 5 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Products of Lines and Circles: Tangent-Secant and Chords"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q36",
+      "question": "From a junction box P outside a circular underground tunnel cross-section, two straight sensor beams cut across the tunnel. Beam 1 has external segment PA = 60 cm and internal chord AB = 1.4 m, while Beam 2 has external segment PC = 80 cm and internal chord CD. What is the length of chord CD?",
+      "options": [
+        "70 cm",
+        "105 cm",
+        "150 cm",
+        "90 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Convert AB = 1.4 m to 140 cm, so PB = 60 + 140 = 200 cm. By the two-secants theorem, PA × PB = PC × PD gives 60 × 200 = 80 × PD, so PD = 150 cm and chord CD = 150 − 80 = 70 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Products of Lines and Circles: Tangent-Secant and Chords"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q37",
+      "question": "A drone at point P aims a tangent laser PT to a circular reflector and fires a secant beam PAB across it (with A between P and B). If the drone moves to a new position P' such that the external segment P'A' doubles while the total secant length P'B' halves (still intersecting the same circle), how does the new tangent length P'T' compare to PT?",
+      "options": [
+        "It doubles",
+        "It halves",
+        "It remains unchanged",
+        "It increases by a factor of √2"
+      ],
+      "correctIndex": 2,
+      "explanation": "By the tangent-secant theorem, (P'T')² = P'A' × P'B' = (2 × PA) × (0.5 × PB) = PA × PB = PT². Taking square roots gives P'T' = PT, so the tangent length remains unchanged.",
+      "difficulty": "Intermediate",
+      "topicTag": "Products of Lines and Circles: Tangent-Secant and Chords"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q38",
+      "question": "A circular decorative mirror rests on a horizontal tangent shelf XY, touching it at point A. A triangular wire frame ABC is inscribed in the mirror's rim such that chord AB makes an angle of 58° with the tangent ray AX (on the side of B), and ∠ABC = 74°. What is the measure of ∠BAC?",
+      "options": [
+        "48°",
+        "58°",
+        "32°",
+        "64°"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the Alternate Segment Theorem, ∠ACB = ∠BAX = 58°. Using the angle sum of △ABC, ∠BAC = 180° − 74° − 58° = 48°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Angle Between a Tangent and a Chord: Alternate Segment Theorem"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q39",
+      "question": "A circular clock face rests on a horizontal tangent rail PQ at point A. Points A, C, B, and D lie in that order around the rim so that C is on the minor arc AB and D is on the major arc AB. If the acute angle between chord AB and the tangent ray AP (on the same side as C) is 68°, what is the measure of ∠ACB?",
+      "options": [
+        "68°",
+        "136°",
+        "112°",
+        "22°"
+      ],
+      "correctIndex": 2,
+      "explanation": "By the Alternate Segment Theorem, ∠ADB (on the major arc) equals the angle between tangent AP and chord AB, which is 68°. Since ACBD is a cyclic quadrilateral, ∠ACB = 180° − 68° = 112°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Angle Between a Tangent and a Chord: Alternate Segment Theorem"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q40",
+      "question": "A straight tangent spectator barrier XY touches a circular ice-skating rink (centre O) at point A. A straight lane line forms a chord AB across the rink, making an acute angle of 37° with the tangent barrier. What is the measure of the central angle ∠AOB?",
+      "options": [
+        "37°",
+        "74°",
+        "53°",
+        "106°"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the Alternate Segment Theorem, the inscribed angle subtended by chord AB in the alternate segment is 37°. Since the central angle is twice the inscribed angle on the same arc, ∠AOB = 2 × 37° = 74°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Angle Between a Tangent and a Chord: Alternate Segment Theorem"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q41",
+      "question": "A circular manhole cover touches a straight curb XY at point A. A triangular metal grate ABC is inscribed in the cover's rim so that chord BC is parallel to the curb XY. If chord AB makes an angle of 62° with the tangent curb XY, what is the measure of ∠BAC?",
+      "options": [
+        "62°",
+        "118°",
+        "28°",
+        "56°"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since BC ∥ XY, alternate interior angles give ∠ABC = 62°, and the Alternate Segment Theorem gives ∠ACB = 62°. Thus, in △ABC, ∠BAC = 180° − 62° − 62° = 56°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Angle Between a Tangent and a Chord: Alternate Segment Theorem"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q42",
+      "question": "In a conveyor belt system, two circular drums of radii 10 cm and 3 cm are linked by a straight direct common tangent belt segment measuring 24 cm between their points of contact. What is the distance between the centres of the two drums?",
+      "options": [
+        "23 cm",
+        "31 cm",
+        "25 cm",
+        "17 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using the direct common tangent formula L² = d² − (R − r)², we have d² = L² + (R − r)² = 24² + (10 − 3)² = 576 + 49 = 625, so d = 25 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Relationships Between Two Circles: Common Tangents and Touching Circles"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q43",
+      "question": "Two circular industrial pulleys of radii 9 cm and 6 cm are mounted with their centres 25 cm apart. A crossed drive belt runs along the transverse common tangent between them. What is the length of this transverse common tangent segment between the two points of contact?",
+      "options": [
+        "20 cm",
+        "10 cm",
+        "24.8 cm",
+        "15 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "For a transverse common tangent, T = √(d² − (R + r)²) = √(25² − (9 + 6)²) = √(625 − 225) = √400 = 20 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Relationships Between Two Circles: Common Tangents and Touching Circles"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q44",
+      "question": "Two circular Wi-Fi coverage zones of radii 60 m and 40 m are mapped on a flat campus. As a portable router is moved closer to a fixed router, the distance between their centres changes from 150 m to 100 m, and finally to 20 m. How does the number of common tangents to the two circular boundaries change across these three positions?",
+      "options": [
+        "4 → 2 → 0",
+        "3 → 2 → 1",
+        "4 → 3 → 2",
+        "4 → 3 → 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Here R + r = 100 m and R − r = 20 m. At d = 150 m (> R + r) the circles are separate (4 common tangents), at d = 100 m (= R + r) they touch externally (3 common tangents), and at d = 20 m (= R − r) they touch internally (1 common tangent).",
+      "difficulty": "Intermediate",
+      "topicTag": "Relationships Between Two Circles: Common Tangents and Touching Circles"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q45",
+      "question": "Two circular ceramic pipes rest side by side on a flat horizontal warehouse floor, touching each other externally while both touch the floor. The larger pipe has a radius of 18 cm, and the distance along the floor between their two points of contact is 24 cm. What is the radius of the smaller pipe?",
+      "options": [
+        "6 cm",
+        "8 cm",
+        "12 cm",
+        "10 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "For two externally touching circles, the direct common tangent length is L = 2√(Rr). Substituting L = 24 cm and R = 18 cm gives 12 = √(18r), so 18r = 144 and r = 8 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Relationships Between Two Circles: Common Tangents and Touching Circles"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q46",
+      "question": "Two straight stone paths PA and PB from a park gate P are tangent to a circular botanical conservatory (centre O, radius 9 m) at points A and B. If the gate P is 15 m from the centre O, what is the total area of the quadrilateral PAOB?",
+      "options": [
+        "54 m²",
+        "108 m²",
+        "135 m²",
+        "90 m²"
+      ],
+      "correctIndex": 1,
+      "explanation": "In right △OAP, PA = √(OP² − OA²) = √(15² − 9²) = 12 m, so Area(△OAP) = ½ × 9 × 12 = 54 m². By symmetry, Area(PAOB) = 2 × 54 = 108 m².",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q47",
+      "question": "Two straight conveyor guides PA and PB from a diverter P touch a circular sorting table (centre O, radius 6 cm) at points A and B. If PA = 8 cm, what is the length of the straight chord AB connecting the two points of contact?",
+      "options": [
+        "4.8 cm",
+        "8.0 cm",
+        "10.0 cm",
+        "9.6 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "In right △OAP, OP = √(6² + 8²) = 10 cm. Since OP is the perpendicular bisector of AB at M, equating areas of △OAP gives ½ × 6 × 8 = ½ × 10 × AM, so AM = 4.8 cm and chord AB = 2 × 4.8 = 9.6 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q48",
+      "question": "From a lifeguard station P, two straight rescue ropes PA and PB are stretched tangent to a circular swimming buoy ring (centre O) at points A and B. A swimmer is at point C on the minor arc AB such that ∠ACB = 115°. What is the angle ∠APB between the two rescue ropes?",
+      "options": [
+        "50°",
+        "65°",
+        "130°",
+        "70°"
+      ],
+      "correctIndex": 0,
+      "explanation": "For any point D on the major arc AB, cyclic quadrilateral ACBD gives ∠ADB = 180° − 115° = 65°, so the central angle ∠AOB = 2 × 65° = 130°. Since ∠APB + ∠AOB = 180°, ∠APB = 180° − 130° = 50°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q49",
+      "question": "Two circular decorative tiles of radii 9 cm and 5 cm touch each other internally at point T. A straight line through their centres meets the larger tile again at A and the smaller tile again at B. A straight tangent drawn from A to the smaller tile touches it at point C. What is the length of segment AC?",
+      "options": [
+        "6 cm",
+        "10 cm",
+        "12 cm",
+        "8 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "The diameters along the line of centres are TA = 18 cm (larger) and TB = 10 cm (smaller), so AB = 18 − 10 = 8 cm. By the tangent-secant theorem on the smaller tile, AC² = AB × AT = 8 × 18 = 144, giving AC = 12 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-circles-tangents-and-secants-s5-q50",
+      "question": "A civil engineer wants to determine the radius r of a circular concrete water storage tank without measuring across it. From a stake P outside the tank, the straight tangent distance PT to the tank wall is 15 m, and the shortest distance PA from P to the tank wall (pointing directly toward the tank's centre) is 9 m. What is the radius of the tank?",
+      "options": [
+        "8 m",
+        "12 m",
+        "16 m",
+        "6 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since PA lies along the line through centre O, OP = 9 + r. By the tangent-radius theorem, (9 + r)² = r² + 15², which simplifies to 81 + 18r = 225, giving 18r = 144 and r = 8 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    }
+  ]
+}

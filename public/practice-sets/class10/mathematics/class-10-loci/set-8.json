@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-loci",
+  "chapterTitle": "Loci",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 8,
+  "difficulty": "Advanced",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": "class-10-loci-s8-q1",
+      "question": "An automated lawnmower edges around a straight 12 m garden flowerbed border (a finite line segment AB) on a flat lawn, staying at an exact shortest distance of 2 m from the border at all times. What is the complete geometric shape and total length of its path?",
+      "options": [
+        "Two parallel segments joined by two semicircles; total length (24 + 4π) m",
+        "A sharp-cornered rectangle of dimensions 16 m × 4 m; total length 40 m",
+        "Two parallel segments on opposite sides of the border; total length 24 m",
+        "Two parallel segments joined by two quarter-circles; total length (24 + 2π) m"
+      ],
+      "correctIndex": 0,
+      "explanation": "At a fixed distance of 2 m from a 12 m finite segment AB, the locus consists of two 12 m parallel segments on opposite sides plus two semicircular arcs of radius 2 m centred at A and B, giving total length 2(12) + 2π(2) = (24 + 4π) m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: A Path Defined by a Rule — What Is a Locus?"
+    },
+    {
+      "id": "class-10-loci-s8-q2",
+      "question": "An urban planner draws only a 50 m segment of the perpendicular bisector between two subway stations P and Q, claiming it is the complete locus of points on the map equidistant from P and Q because \"every point on my 50 m segment is equidistant from P and Q.\" Which logical flaw invalidates this claim?",
+      "options": [
+        "There is no logical flaw because every point on the 50 m segment satisfies the rule.",
+        "The claimed segment must pass through both stations P and Q to be valid.",
+        "The planner forgot to exclude the midpoint of segment PQ from the locus.",
+        "The planner failed the converse check: points outside the 50 m segment along the infinite perpendicular bisector are also equidistant from P and Q."
+      ],
+      "correctIndex": 3,
+      "explanation": "A true locus requires a two-way check: every point in the set must satisfy the rule, and every point satisfying the rule must lie in the set (the converse); here, points beyond the 50 m segment on the infinite perpendicular bisector also satisfy the rule.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: A Path Defined by a Rule — What Is a Locus?"
+    },
+    {
+      "id": "class-10-loci-s8-q3",
+      "question": "A rigid 2.6 m window-cleaning pole leans against a vertical wall and a horizontal floor. As its base slides outward along the floor while its top remains in contact with the wall, what locus does the midpoint of the pole trace in the vertical plane?",
+      "options": [
+        "A straight line segment joining points 1.3 m up the wall and 1.3 m along the floor",
+        "A full circle of radius 1.3 m centred at the wall-floor corner",
+        "A quarter-circle arc of radius 2.6 m centred at the wall-floor corner",
+        "A quarter-circle arc of radius 1.3 m centred at the wall-floor corner"
+      ],
+      "correctIndex": 2,
+      "explanation": "In the right-angled triangle formed by the wall, floor, and 2.6 m pole, the median from the right-angled corner O to the hypotenuse equals half the hypotenuse (1.3 m); restricted to the room's quadrant, the midpoint traces a quarter-circle arc of radius 1.3 m centred at O.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: A Path Defined by a Rule — What Is a Locus?"
+    },
+    {
+      "id": "class-10-loci-s8-q4",
+      "question": "A circular robotic vacuum cleaner of radius 60 cm completes one full lap around the inside of a 10 m × 8 m rectangular room, keeping its outer rim continuously in contact with at least one wall. What is the total path length traced by the centre of the vacuum cleaner?",
+      "options": [
+        "36.0 m",
+        "31.2 m",
+        "(31.2 + 1.2π) m",
+        "33.6 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "The circular vacuum's centre remains 60 cm = 0.6 m from each wall and reaches a sharp inner corner at (0.6 m, 0.6 m) without rounding, tracing an inner rectangle of dimensions (10 − 1.2) m × (8 − 1.2) m = 8.8 m × 6.8 m with perimeter 2(8.8 + 6.8) = 31.2 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: A Path Defined by a Rule — What Is a Locus?"
+    },
+    {
+      "id": "class-10-loci-s8-q5",
+      "question": "A Ferris wheel has a circular rim of radius 15 m. An inspection drone flies in the vertical plane of the wheel, maintaining an exact shortest distance of 18 m from the circular rim. What is the complete locus of valid positions for the drone?",
+      "options": [
+        "Two concentric circles of radii 3 m and 33 m centred at the wheel's centre",
+        "Two concentric circles of radii 18 m and 33 m centred at the wheel's centre",
+        "A single circle of radius 18 m centred at the wheel's centre",
+        "A single circle of radius 33 m centred at the wheel's centre"
+      ],
+      "correctIndex": 3,
+      "explanation": "For a circle of radius R = 15 m, the shortest distance from any interior point to the rim is at most 15 m, so no interior point can be 18 m from the rim; only the outer concentric circle of radius 15 + 18 = 33 m satisfies the condition.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: A Path Defined by a Rule — What Is a Locus?"
+    },
+    {
+      "id": "class-10-loci-s8-q6",
+      "question": "Two straight, effectively infinite shipping lanes cross in open ocean at an acute angle of 64°. A rescue vessel must patrol a path that keeps it equidistant from both shipping lanes regardless of which sector it enters. Which geometric figure describes its complete locus?",
+      "options": [
+        "A single straight line bisecting the 64° angle between the shipping lanes",
+        "Two parallel straight lines passing through the intersection point",
+        "Two mutually perpendicular straight lines bisecting the 64° and 116° angles",
+        "A circle centred at the intersection point of the two shipping lanes"
+      ],
+      "correctIndex": 2,
+      "explanation": "The locus of points equidistant from two intersecting straight lines consists of the angle bisectors of both pairs of vertical angles (64° and 116°), forming two mutually perpendicular straight lines (32° + 58° = 90°).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equal Distance: From Two Points and From Two Lines"
+    },
+    {
+      "id": "class-10-loci-s8-q7",
+      "question": "In a warehouse, two straight conveyor belts run parallel to each other at a separation of 6 m, and a robotic scanner moves along a path equidistant from both belts. Read the two statements below and choose the correct option.\nAssertion (A): The locus of the scanner is a single straight line parallel to both belts and 3 m from each.\nReason (R): The locus of points equidistant from any two coplanar straight lines is always a single straight line halfway between them.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "Assertion A is true because the locus equidistant from two parallel lines 6 m apart is the parallel midline 3 m from each; however, Reason R is false because two intersecting coplanar lines produce two perpendicular angle bisectors, not a single line.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equal Distance: From Two Points and From Two Lines"
+    },
+    {
+      "id": "class-10-loci-s8-q8",
+      "question": "On a flat sports field, two corner flags A and B are 40 m apart. A sprinkler S moves along the perpendicular bisector of segment AB so that its distance from flag A increases from 20 m to 25 m. By how much does its perpendicular distance from the line AB increase?",
+      "options": [
+        "5 m",
+        "15 m",
+        "20 m",
+        "25 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "At SA = 20 m, S sits at the midpoint M of AB (0 m from line AB); at SA = 25 m, right triangle SMA (with MA = 20 m) gives perpendicular distance SM = √(25² − 20²) = 15 m, an increase of 15 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equal Distance: From Two Points and From Two Lines"
+    },
+    {
+      "id": "class-10-loci-s8-q9",
+      "question": "On a drone-delivery coordinate grid (scaled in kilometres), Warehouse P is at (1, 5) and Warehouse Q is at (7, 1). A charging pad is placed on the x-axis at (x, 0) so that it is equidistant from P and Q. What is the value of x?",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "−2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Setting CP² = CQ² for C(x, 0), P(1, 5), and Q(7, 1) gives (x − 1)² + 25 = (x − 7)² + 1, which simplifies to −2x + 26 = −14x + 50, so 12x = 24 and x = 2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equal Distance: From Two Points and From Two Lines"
+    },
+    {
+      "id": "class-10-loci-s8-q10",
+      "question": "Two straight laser beams intersect at point O at angles of 60° and 120°. Sensor S₁ lies on the bisector of the 60° angle at a perpendicular distance of 2.5 cm from each beam, while Sensor S₂ lies on the bisector of the 120° angle at a perpendicular distance of 6√3 cm from each beam. What is the straight-line distance between S₁ and S₂?",
+      "options": [
+        "7 cm",
+        "13 cm",
+        "17 cm",
+        "13√2 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using 30°-60°-90° triangle ratios from the crossing point O, OS₁ = 2.5 ÷ sin 30° = 5 cm and OS₂ = 6√3 ÷ sin 60° = 12 cm; since the two angle bisectors are perpendicular, S₁S₂ = √(5² + 12²) = 13 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equal Distance: From Two Points and From Two Lines"
+    },
+    {
+      "id": "class-10-loci-s8-q11",
+      "question": "Three seismic sensors A, B, and C lie in order along a straight fault line, with AB = 10 km and BC = 14 km. A monitoring station must be placed on the flat ground so that it is equidistant from A and B, and simultaneously equidistant from B and C. How many valid locations exist?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "Infinitely many"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because A, B, and C are collinear, the perpendicular bisectors of AB and BC are both perpendicular to line AC at distinct midpoints (5 km and 17 km from A), making them parallel lines that never intersect.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Both Conditions Together: Intersection of Loci"
+    },
+    {
+      "id": "class-10-loci-s8-q12",
+      "question": "Two robotic arms have fixed pivots A and B placed 2.5 m apart on a factory floor. Arm 1's welding tip moves strictly along a circle of radius 13 m centred at A, while Arm 2's sensor tip moves strictly along a circle of radius 9 m centred at B. At how many points in the plane can the two tips meet?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "Infinitely many"
+      ],
+      "correctIndex": 0,
+      "explanation": "The circles of radii r₁ = 13 m and r₂ = 9 m have centres separated by d = 2.5 m; since d < |r₁ − r₂| = 4 m, the smaller circle lies completely inside the larger circle without touching it, giving 0 common points.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Both Conditions Together: Intersection of Loci"
+    },
+    {
+      "id": "class-10-loci-s8-q13",
+      "question": "Two streetlights A and B stand 10 m apart along a straight road, and a straight footpath crosses the road at A at an angle of 60°. A designer wants to place a bench in the plane that is equidistant from A and B, and also equidistant from the infinite road line and the infinite footpath line. How many such locations exist?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "The locus equidistant from A and B is the perpendicular bisector of AB (perpendicular to the road), while the locus equidistant from the two intersecting infinite lines consists of two angle bisectors passing through A at 30° and 120° to the road; both cross the perpendicular bisector at distinct points.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Both Conditions Together: Intersection of Loci"
+    },
+    {
+      "id": "class-10-loci-s8-q14",
+      "question": "Two Wi-Fi routers R₁ and R₂ are placed 10 m apart, with circular boundary ranges of radii 6 m and 8 m respectively. Two sensors are placed at the two points where the two boundary circles intersect. What is the exact distance between the two sensors?",
+      "options": [
+        "4.0 m",
+        "4.8 m",
+        "9.6 m",
+        "10.0 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since 6² + 8² = 10², triangle R₁R₂S (where S is an intersection point) is right-angled at S with area ½ × 6 × 8 = 24 m², giving altitude h = 24 ÷ 5 = 4.8 m to R₁R₂; the distance between the two intersection points is 2h = 9.6 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Both Conditions Together: Intersection of Loci"
+    },
+    {
+      "id": "class-10-loci-s8-q15",
+      "question": "Two parallel railway tracks are 12 m apart, and a signal box B sits between them at a distance of 2 m from one track. A safety sensor must be placed equidistant from both tracks and at an exact distance of 5 m from signal box B. What is the distance between the two valid sensor positions?",
+      "options": [
+        "3 m",
+        "6 m",
+        "8 m",
+        "10 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "The locus equidistant from the two tracks is the midline 6 m from each track, which lies 6 − 2 = 4 m from signal box B; a circle of radius 5 m centred at B cuts this midline at two points separated by 2√(5² − 4²) = 6 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Both Conditions Together: Intersection of Loci"
+    },
+    {
+      "id": "class-10-loci-s8-q16",
+      "question": "Three emergency beacons sit at the vertices of a triangular island whose sides measure 5 km, 6 km, and 9 km. An engineer plans to locate a supply hub equidistant from all three beacons. Where is this hub located relative to the triangular island?",
+      "options": [
+        "Strictly inside the triangular island",
+        "At the midpoint of the 9 km side",
+        "At the vertex opposite the 9 km side",
+        "Strictly outside the triangular island, beyond the 9 km side"
+      ],
+      "correctIndex": 3,
+      "explanation": "The point equidistant from all three vertices is the circumcentre; because 9² = 81 > 5² + 6² = 61, the angle opposite the 9 km side is obtuse, placing the circumcentre strictly outside the triangle beyond the 9 km side.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Triangles and Loci: First Look at the Circumcentre and Incentre"
+    },
+    {
+      "id": "class-10-loci-s8-q17",
+      "question": "A triangular park is bounded by three straight paths measuring 60 m, 80 m, and 100 m. A drinking fountain is placed equidistant from all three corners, and a flagpole is placed equidistant from all three bounding paths. What is the exact distance between the fountain and the flagpole?",
+      "options": [
+        "10√5 m",
+        "30 m",
+        "20√2 m",
+        "10√13 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since 60² + 80² = 100², the park is a right triangle: placing the right angle at (0, 0), the circumcentre is at the hypotenuse midpoint (30, 40) and the incentre has inradius r = (60 + 80 − 100) ÷ 2 = 20 m at (20, 20), giving distance √((30 − 20)² + (40 − 20)²) = √500 = 10√5 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Triangles and Loci: First Look at the Circumcentre and Incentre"
+    },
+    {
+      "id": "class-10-loci-s8-q18",
+      "question": "An architectural courtyard is shaped like an isosceles triangle with sides 13 m, 13 m, and 10 m. Which statement accurately describes the relationship between its circumcentre and its incentre?",
+      "options": [
+        "They coincide at a single point because the triangle has a line of symmetry.",
+        "The incentre lies on the symmetry line, while the circumcentre lies on the 10 m base.",
+        "Neither point lies on the symmetry line because the base is shorter than the equal sides.",
+        "They are distinct points, both lying on the perpendicular bisector of the 10 m base."
+      ],
+      "correctIndex": 3,
+      "explanation": "In an isosceles triangle that is not equilateral, both the circumcentre and the incentre lie on the axis of symmetry (the perpendicular bisector of the 10 m base), but they only coincide when all three sides are equal.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Triangles and Loci: First Look at the Circumcentre and Incentre"
+    },
+    {
+      "id": "class-10-loci-s8-q19",
+      "question": "Three cellular towers form an equilateral triangle of side length 6 km. A central control unit is placed at the point equidistant from all three towers. How much farther is the control unit from each tower than it is from each straight line connecting two towers?",
+      "options": [
+        "0 km",
+        "√3 km",
+        "2√3 km",
+        "3 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "In an equilateral triangle of side 6 km, the altitude is 3√3 km and the coincident circumcentre/incentre divides it in a 2 : 1 ratio, giving circumradius R = 2√3 km and inradius r = √3 km, so R − r = √3 km.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Triangles and Loci: First Look at the Circumcentre and Incentre"
+    },
+    {
+      "id": "class-10-loci-s8-q20",
+      "question": "Three straight highways intersect pairwise to form a scalene triangle ABC. An advertising agency wants to place a billboard in the plane so that it is equidistant from all three infinite highway lines (not necessarily inside the triangle). How many such locations exist in the entire plane?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Two angle bisectors (internal and external) at one vertex intersect the two angle bisectors at a second vertex in 2 × 2 = 4 points—1 incentre inside the triangle and 3 excentres outside—each equidistant from all three infinite highway lines.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Triangles and Loci: First Look at the Circumcentre and Incentre"
+    },
+    {
+      "id": "class-10-loci-s8-q21",
+      "question": "Two buoys A and B are 160 m apart in a calm harbour. A diver must anchor a sonar beacon S so that S is equidistant from A and B, within 100 m of buoy A, and at least 40 m from the straight line passing through A and B. What is the total length of the locus of all valid positions for beacon S?",
+      "options": [
+        "20 m",
+        "40 m",
+        "60 m",
+        "120 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "On the perpendicular bisector through the midpoint M of AB (80 m from A), SA ≤ 100 m limits |SM| to √(100² − 80²) = 60 m, while staying at least 40 m from line AB restricts |SM| to 40 ≤ |SM| ≤ 60 m on both sides of AB, giving two 20 m segments for a total length of 40 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Wrap-up"
+    },
+    {
+      "id": "class-10-loci-s8-q22",
+      "question": "A rectangular backyard ABCD measures 12 m along AB and 10 m along AD. A dog is tethered to corner A by a 10 m leash and must stay strictly closer to fence AD than to fence AB (remaining inside the yard). What is the area of the region where the dog can roam?",
+      "options": [
+        "12.5 m²",
+        "12.5π m²",
+        "25π m²",
+        "50π m²"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 10 m leash creates a quarter-circle of radius 10 m entirely inside the 12 m × 10 m yard, and the locus closer to edge AD than edge AB lies on one side of the 45° angle bisector, yielding a 45° sector of area (45 ÷ 360) × π × 10² = 12.5π m².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Wrap-up"
+    },
+    {
+      "id": "class-10-loci-s8-q23",
+      "question": "Two deep-space probes P and Q are 1.2 × 10⁵ km apart. A relay satellite S maintains equal distance from P and Q while staying at a fixed distance of 1.0 × 10⁵ km from probe P. What is the perpendicular distance of the satellite from the line segment PQ?",
+      "options": [
+        "4.0 × 10⁴ km",
+        "6.0 × 10⁴ km",
+        "8.0 × 10⁴ km",
+        "1.6 × 10⁵ km"
+      ],
+      "correctIndex": 2,
+      "explanation": "The satellite lies on the perpendicular bisector of PQ through its midpoint M, so PM = 0.6 × 10⁵ km; by Pythagoras in right triangle SMP, SM = √(1.0² − 0.6²) × 10⁵ = 0.8 × 10⁵ = 8.0 × 10⁴ km.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Wrap-up"
+    },
+    {
+      "id": "class-10-loci-s8-q24",
+      "question": "A planner wants to build a kiosk strictly inside a right-angled triangular park ABC (∠A = 90°, AB = 900 m, AC = 1200 m) so that the kiosk is equidistant from paths AB and AC, and also equidistant from park gates B and C. How many valid locations exist inside the park?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "Infinitely many"
+      ],
+      "correctIndex": 0,
+      "explanation": "Setting A(0, 0), B(900, 0), C(0, 1200), the internal angle bisector of ∠A (y = x) and the perpendicular bisector of BC (8y − 6x = 2100) intersect at (1050 m, 1050 m), which lies on the circumcircle outside side BC (4x + 3y = 7350 > 3600), leaving 0 valid sites inside the park.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Wrap-up"
+    },
+    {
+      "id": "class-10-loci-s8-q25",
+      "question": "In a science museum's circular hall of radius 10 m centred at O, a fixed mirror stands at point M, 6 m east of O. As a laser spot P travels once around the entire circular wall, a detector D tracks the exact midpoint of segment MP. What is the locus and total path length traced by detector D?",
+      "options": [
+        "A circle of radius 5 m centred midway between O and M; path length 10π m",
+        "A circle of radius 8 m centred at M; path length 16π m",
+        "A circle of radius 3 m centred midway between O and M; path length 6π m",
+        "A circle of radius 10 m centred at M; path length 20π m"
+      ],
+      "correctIndex": 0,
+      "explanation": "If C is the midpoint of OM, then by the midpoint theorem in triangle OMP, CD = ½(OP) = 5 m is constant regardless of P's position on the 10 m circle, so D traces a circle of radius 5 m and length 2π(5) = 10π m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Wrap-up"
+    },
+    {
+      "id": "class-10-loci-s8-q26",
+      "question": "On a flat architectural blueprint (an infinite 2D plane), a straight infinitely long power cable runs along line L. A designer draws a single line M parallel to L at a distance of 3 m and labels M as 'the locus of all points in the plane at a distance of 3 m from L'. Applying the two-way locus check, what is wrong with this label?",
+      "options": [
+        "Only the first check fails, because some points on line M are farther than 3 m from cable L.",
+        "Only the second check fails, because points 3 m from L on the opposite side satisfy the distance rule but do not lie on M.",
+        "Both checks fail, because the locus of points at a fixed distance from a line is a circle.",
+        "Neither check fails; since cable L is infinitely long, a single parallel line M is the complete locus."
+      ],
+      "correctIndex": 1,
+      "explanation": "The two-way locus check requires both that every point on M satisfies the condition (true here) and that every point satisfying the condition lies on M, which fails because points 3 m from L on the opposite side are missing from M.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: A Path Defined by a Rule — What Is a Locus?"
+    },
+    {
+      "id": "class-10-loci-s8-q27",
+      "question": "A utility crew marks a flat safety boundary consisting of all points on the ground at an exact distance of 3 m from a straight 50 m underground cable trench (treated as a finite line segment AB of length 50 m). What is the exact total perimeter of this closed safety boundary?",
+      "options": [
+        "(100 + 6π) m",
+        "(100 + 12π) m",
+        "(100 + 3π) m",
+        "124 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "The boundary at distance 3 m from a 50 m segment consists of two parallel 50 m segments plus two semicircles of radius 3 m (forming one full circle), giving a total perimeter of 2(50) + 2π(3) = (100 + 6π) m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: A Path Defined by a Rule — What Is a Locus?"
+    },
+    {
+      "id": "class-10-loci-s8-q28",
+      "question": "A circular maintenance robot of radius 0.5 m rolls externally along the outer perimeter of a square concrete platform of side 6 m, remaining in continuous contact with the platform's edges and corners on the flat floor. What is the exact length of the path traced by the robot's centre in one complete lap?",
+      "options": [
+        "24 m",
+        "28 m",
+        "(24 + π) m",
+        "(24 + 2π) m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Along the four 6 m edges the centre travels 4 × 6 = 24 m, and around each 90° corner it pivots along a quarter-circle arc of radius 0.5 m; the four quarter-circles form one full circle of circumference 2π(0.5) = π m, giving (24 + π) m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: A Path Defined by a Rule — What Is a Locus?"
+    },
+    {
+      "id": "class-10-loci-s8-q29",
+      "question": "A circular archery target of radius 50 cm has centre O. A rigid straight rod of length 60 cm is placed flat on the target so that both of its ends always touch the outer circular rim. As the rod is rotated through every possible position around the target, what is the locus of its midpoint M?",
+      "options": [
+        "A straight line segment of length 80 cm passing through O",
+        "A circle centred at O with radius 20 cm",
+        "A circle centred at O with radius 30 cm",
+        "A circle centred at O with radius 40 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "The perpendicular from centre O to the 60 cm chord bisects it into two 30 cm halves; by Pythagoras, OM = √(50² − 30²) = 40 cm for every orientation, so M traces a circle centred at O of radius 40 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: A Path Defined by a Rule — What Is a Locus?"
+    },
+    {
+      "id": "class-10-loci-s8-q30",
+      "question": "In a clockmaker's flat assembly tray, a circular gear of radius 3 cm must remain tangent to a fixed circular ring of radius 10 cm centred at O (either on the outside or on the inside of the ring). What is the complete locus of the gear's centre C?",
+      "options": [
+        "A single circle centred at O with radius 13 cm",
+        "Two concentric circles centred at O with radii 7 cm and 13 cm",
+        "The shaded ring-shaped region between circles of radii 7 cm and 13 cm centred at O",
+        "Two concentric circles centred at O with radii 3 cm and 10 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because 3 cm < 10 cm, the gear can touch the ring either externally (OC = 10 + 3 = 13 cm) or internally (OC = 10 − 3 = 7 cm), so the complete locus of C consists of two concentric circles centred at O.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: A Path Defined by a Rule — What Is a Locus?"
+    },
+    {
+      "id": "class-10-loci-s8-q31",
+      "question": "Two straight roads meet at a 60° angle at junction O. A circular roundabout of radius 12 m is built strictly inside the 60° wedge so that both straight roads are tangent to its outer kerb. How far is the centre C of the roundabout from junction O?",
+      "options": [
+        "24 m",
+        "12 m",
+        "12√3 m",
+        "8√3 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Equidistant from both roads, centre C lies on the 30° angle bisector of the 60° wedge; in the right triangle formed with the radius 12 m to a tangency point, sin 30° = 12 ÷ OC, giving OC = 24 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equal Distance: From Two Points and From Two Lines"
+    },
+    {
+      "id": "class-10-loci-s8-q32",
+      "question": "On a flat garden grid, two finite wall segments meet at a right angle at O(0, 0): wall OA runs 2 m east to A(2, 0) and wall OB runs 10 m north to B(0, 10). A gardener places a lamp P at (8, 8) on the 45° angle bisector of ∠AOB and claims P is equidistant from both wall segments (measured to the closest point on each segment). Is the gardener correct?",
+      "options": [
+        "Yes; because P lies on the 45° angle bisector, it is 8 m from both wall segments.",
+        "Yes; because P lies on the 45° angle bisector, it is 10 m from both wall segments.",
+        "No; P is 8 m from wall OB but 10 m from wall OA, a difference of 2 m.",
+        "No; P is 8√2 m from wall OB and 8 m from wall OA."
+      ],
+      "correctIndex": 2,
+      "explanation": "P(8, 8) meets segment OB perpendicularly at (0, 8) at distance 8 m, but its perpendicular foot (8, 0) misses segment OA (which ends at A(2, 0)), so the closest point on OA is A at distance √((8 − 2)² + 8²) = 10 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equal Distance: From Two Points and From Two Lines"
+    },
+    {
+      "id": "class-10-loci-s8-q33",
+      "question": "On a coordinate harbour map (1 unit = 1 km), two straight parallel shipping canals follow the lines 3x + 4y = 10 and 3x + 4y = 30. What is the equation of the locus of a patrol boat equidistant from both canals, and what is its perpendicular distance from each canal?",
+      "options": [
+        "Line 3x + 4y = 20; 4 km from each canal",
+        "Line 3x + 4y = 20; 10 km from each canal",
+        "Line 3x + 4y = 15; 2 km from each canal",
+        "Line 3x + 4y = 20; 2 km from each canal"
+      ],
+      "correctIndex": 3,
+      "explanation": "The equidistant midline averages the constants, giving 3x + 4y = (10 + 30) ÷ 2 = 20; the total separation between the canals is |30 − 10| ÷ √(3² + 4²) = 20 ÷ 5 = 4 km, so the boat stays 2 km from each canal.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equal Distance: From Two Points and From Two Lines"
+    },
+    {
+      "id": "class-10-loci-s8-q34",
+      "question": "Two drone charging pads A and B sit 10 m apart on a flat roof. While the locus of points on the roof equidistant from A and B is a straight line, a drone can hover anywhere in 3D space around the roof. What is the geometric shape of the complete 3D locus of points equidistant from A and B?",
+      "options": [
+        "A flat plane perpendicular to segment AB passing through its midpoint",
+        "A single vertical straight line passing through the midpoint of AB",
+        "A circular cylinder whose central axis is segment AB",
+        "A sphere whose diameter is segment AB"
+      ],
+      "correctIndex": 0,
+      "explanation": "In three-dimensional space, the set of all points equidistant from two fixed points A and B is the flat plane perpendicular to segment AB passing through its midpoint.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equal Distance: From Two Points and From Two Lines"
+    },
+    {
+      "id": "class-10-loci-s8-q35",
+      "question": "Two coastal radar stations A and B stand 10 km apart on a flat sea. A survey vessel S navigates so that the difference of the squares of its distances from A and B is always 20 km² (that is, SA² − SB² = 20). What is the shape and position of the vessel's locus?",
+      "options": [
+        "A circle of radius √20 km centred at the midpoint of AB",
+        "A straight line perpendicular to AB, passing through the point on AB that is 6 km from A and 4 km from B",
+        "The perpendicular bisector of AB, passing 5 km from both A and B",
+        "A curved branch wrapping around B without ever crossing line AB"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dropping perpendicular SF to line AB gives SA² − SB² = FA² − FB² = (FA − FB)(FA + FB) = 20; with FA + FB = 10 km, FA − FB = 2 km, so F is fixed at 6 km from A and 4 km from B, and S can move freely along the perpendicular through F.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equal Distance: From Two Points and From Two Lines"
+    },
+    {
+      "id": "class-10-loci-s8-q36",
+      "question": "Two straight, effectively infinite irrigation canals L₁ and L₂ cross at junction O at an angle of 60°. A water-quality sensor must be installed in the surrounding flat field so that it is equidistant from both canals and lies at a perpendicular distance of 5 m from canal L₁. How many valid locations exist in the entire plane?",
+      "options": [
+        "1 valid location",
+        "2 valid locations",
+        "3 valid locations",
+        "4 valid locations"
+      ],
+      "correctIndex": 3,
+      "explanation": "Points equidistant from two infinite intersecting lines form two perpendicular angle bisectors, and points 5 m from canal L₁ form two parallel lines; since neither bisector is parallel to L₁, each parallel line meets both bisectors, giving 2 × 2 = 4 points.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Both Conditions Together: Intersection of Loci"
+    },
+    {
+      "id": "class-10-loci-s8-q37",
+      "question": "A circular marine sanctuary centred at O has an outer boundary of radius 10 km and an inner restricted core of radius 6 km. A straight ferry lane crosses the outer boundary at two distinct points without touching or entering the inner core. Which inequalities accurately describe the perpendicular distance d from O to the lane and the length L of the lane inside the sanctuary?",
+      "options": [
+        "6 km < d < 10 km and 0 km < L < 16 km",
+        "6 km ≤ d ≤ 10 km and 0 km ≤ L ≤ 16 km",
+        "6 km < d < 10 km and 8 km < L < 16 km",
+        "4 km < d < 10 km and 0 km < L < 20 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "Crossing the 10 km outer circle twice requires d < 10 km, while avoiding and not touching the 6 km inner core requires d > 6 km; the chord length L = 2√(10² − d²) then ranges strictly between 0 and 2√(100 − 36) = 16 km.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Both Conditions Together: Intersection of Loci"
+    },
+    {
+      "id": "class-10-loci-s8-q38",
+      "question": "Two circular flowerbeds on a flat lawn have centres P and Q separated by 10 m, with radii 3 m and 4 m respectively (so they do not overlap). A gardener wants to place a spotlight S outside both flowerbeds so that S is 4 m from the nearest point on P's rim and 3 m from the nearest point on Q's rim. How many valid positions exist for S, and where do they lie?",
+      "options": [
+        "0 points, because 4 + 3 < 10 so the conditions cannot meet",
+        "1 point, lying directly on segment PQ between the two rims",
+        "2 points, both lying on the perpendicular bisector of PQ",
+        "2 points, both lying strictly closer to Q than to P"
+      ],
+      "correctIndex": 2,
+      "explanation": "Outside circle P (radius 3 m) at 4 m from its rim means SP = 3 + 4 = 7 m, and outside circle Q (radius 4 m) at 3 m from its rim means SQ = 4 + 3 = 7 m; since 7 + 7 = 14 > 10 = PQ, the two circles of radius 7 m intersect at 2 points on the perpendicular bisector of PQ.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Both Conditions Together: Intersection of Loci"
+    },
+    {
+      "id": "class-10-loci-s8-q39",
+      "question": "Two straight parallel canal banks L₁ and L₂ are 10 m apart. Dock A on bank L₁ and Dock B on bank L₂ sit directly opposite each other so that segment AB is perpendicular to both banks. An automated buoy S must remain equidistant from the two banks and equidistant from Docks A and B. How many valid positions exist for buoy S?",
+      "options": [
+        "0 positions, because the two loci are parallel and distinct",
+        "Infinitely many positions, forming the entire midline between banks L₁ and L₂",
+        "Exactly 1 position, at the midpoint of segment AB",
+        "Exactly 2 positions, one on each side of segment AB"
+      ],
+      "correctIndex": 1,
+      "explanation": "The locus equidistant from L₁ and L₂ is the midline halfway between them; because AB is perpendicular to both banks, the perpendicular bisector of AB is that exact same midline, so the two loci coincide completely.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Both Conditions Together: Intersection of Loci"
+    },
+    {
+      "id": "class-10-loci-s8-q40",
+      "question": "Three circular robotic work-zones A, B, and C have centres lying in order along a straight line on a factory floor, with AB = 7 m and BC = 5 m. Zone A has radius 4 m, Zone B has radius 3 m, and Zone C has radius 6 m. How many distinct points on the floor lie on the circular boundaries of at least two of the three zones?",
+      "options": [
+        "1 point",
+        "2 points",
+        "3 points",
+        "4 points"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pair (A, B) has distance 7 = 4 + 3 (externally tangent: 1 point); pair (B, C) has 6 − 3 < 5 < 6 + 3 (intersecting: 2 points); pair (A, C) has distance 12 > 4 + 6 (disjoint: 0 points), giving 1 + 2 + 0 = 3 distinct points.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Both Conditions Together: Intersection of Loci"
+    },
+    {
+      "id": "class-10-loci-s8-q41",
+      "question": "Three weather stations A, B, and C form a triangle on a flat plateau with AB = 7 km, BC = 8 km, and AC = 12 km. An engineer plans to fence the triangular region ABC and place a central hub inside or on the boundary of the fenced triangle that is equidistant from all three stations. Can such a hub be placed inside or on the boundary of triangle ABC?",
+      "options": [
+        "Yes; the circumcentre always lies inside any triangle, because all three perpendicular bisectors meet inside it.",
+        "Yes; the point lies at the midpoint of the longest side AC, 6 km from A and C.",
+        "No; an obtuse triangle has no point equidistant from all three vertices anywhere in the plane.",
+        "No; because 7² + 8² < 12², the triangle is obtuse at B, so its unique circumcentre lies strictly outside the fenced region."
+      ],
+      "correctIndex": 3,
+      "explanation": "Since 7² + 8² = 49 + 64 = 113 < 144 = 12², angle B is obtuse; the unique circumcentre of any obtuse triangle lies strictly outside the triangle across from the obtuse angle, so no point inside or on the boundary works.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Triangles and Loci: First Look at the Circumcentre and Incentre"
+    },
+    {
+      "id": "class-10-loci-s8-q42",
+      "question": "A triangular park has vertices at A(2, 6), B(0, 0), and C(10, 0) on a flat metre grid. A designer wants to place a bench P equidistant from corners B and C, and also on the internal angle bisector of ∠A (equidistant from boundary paths AB and AC). Where does the required intersection lie?",
+      "options": [
+        "Strictly inside the park, at the midpoint between the incentre and circumcentre",
+        "On boundary path BC, at its midpoint (5, 0)",
+        "Strictly outside the park beyond side BC (with y < 0), so no valid location exists inside the park",
+        "At two points inside the park, symmetric about side BC"
+      ],
+      "correctIndex": 2,
+      "explanation": "The perpendicular bisector of BC is x = 5; since AB = √40 < 10 = AC, the internal angle bisector of ∠A meets BC at D with BD < DC (so x_D < 5), meaning the entire segment AD inside the park stays in x < 5 and meets x = 5 only outside the park (y < 0).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Triangles and Loci: First Look at the Circumcentre and Incentre"
+    },
+    {
+      "id": "class-10-loci-s8-q43",
+      "question": "Three straight access roads enclose a triangular nature reserve whose sides measure 100 m, 170 m, and 210 m. A ranger kiosk is built at the incentre I of the triangle so that it lies at the exact same perpendicular distance r from all three roads. What is the exact value of r?",
+      "options": [
+        "17.5 m",
+        "35 m",
+        "70 m",
+        "105 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "The semi-perimeter is s = (100 + 170 + 210) ÷ 2 = 240 m, giving Heron's area √(240 × 140 × 70 × 30) = 8400 m²; splitting the triangle into three triangles from the incentre gives r = Area ÷ s = 8400 ÷ 240 = 35 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Triangles and Loci: First Look at the Circumcentre and Incentre"
+    },
+    {
+      "id": "class-10-loci-s8-q44",
+      "question": "In a triangular plaza ABC, the incentre I (equidistant from all three sides) also lies on the perpendicular bisector of side BC. Which conclusion must be true about triangle ABC?",
+      "options": [
+        "Triangle ABC must be isosceles with AB = AC, though it need not be equilateral.",
+        "Triangle ABC must be equilateral (AB = BC = AC).",
+        "Triangle ABC must be right-angled at A (∠A = 90°).",
+        "The incentre I must coincide with the circumcentre of triangle ABC."
+      ],
+      "correctIndex": 0,
+      "explanation": "Since I lies on the perpendicular bisector of BC, IB = IC, so in △IBC we have ∠IBC = ∠ICB; because BI and CI bisect ∠B and ∠C, ∠B = ∠C and thus AB = AC, though the triangle need not be equilateral.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Triangles and Loci: First Look at the Circumcentre and Incentre"
+    },
+    {
+      "id": "class-10-loci-s8-q45",
+      "question": "Three fire lookout towers A, B, and C stand on a flat plain with AB = BC = 10 km and ∠ABC = 120°. A supply helicopter pad H is built at the circumcentre of triangle ABC so that it is equidistant from all three towers. What is the exact distance from pad H to each tower?",
+      "options": [
+        "5 km",
+        "5√3 km",
+        "20 ÷ √3 km",
+        "10 km"
+      ],
+      "correctIndex": 3,
+      "explanation": "By symmetry, circumcentre H lies on the angle bisector of ∠ABC, so ∠ABH = 60°; since HA = HB = R, triangle ABH is isosceles with a 60° base angle and is therefore equilateral, giving HA = HB = HC = AB = 10 km.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Triangles and Loci: First Look at the Circumcentre and Incentre"
+    },
+    {
+      "id": "class-10-loci-s8-q46",
+      "question": "A robotic scrubber operates inside a flat rectangular hallway measuring 14 m long (0 ≤ x ≤ 14) by 10 m wide (0 ≤ y ≤ 10). It must travel strictly along the locus of points equidistant from the two 14 m walls, while staying outside a circular safety barrier of radius 5 m centred at a pillar at (7, 2). What is the total length of the valid path remaining inside the hallway?",
+      "options": [
+        "6 m",
+        "4 m",
+        "9 m",
+        "10 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "The equidistant path between the long walls is the 14 m midline y = 5; the circle of radius 5 m centred at (7, 2) is 3 m from y = 5 and cuts off a chord of length 2√(5² − 3²) = 8 m, leaving 14 − 8 = 6 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Wrap-up"
+    },
+    {
+      "id": "class-10-loci-s8-q47",
+      "question": "Two radio towers A and B stand 24 km apart on a flat plain, both located 7 km north of a straight east-west highway L. A solar repeater S must be placed equidistant from A and B and at a perpendicular distance of 2 km from highway L. What are all possible distances from repeater S to tower A?",
+      "options": [
+        "Only 13 km",
+        "13 km or 15 km",
+        "12 km or 14 km",
+        "13 km or √193 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "S lies on the perpendicular bisector midway (12 km horizontally) from A and B and 2 km either north or south of L, giving vertical gaps of 7 − 2 = 5 km or 7 + 2 = 9 km to A; Pythagoras gives √(12² + 5²) = 13 km or √(12² + 9²) = 15 km.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Wrap-up"
+    },
+    {
+      "id": "class-10-loci-s8-q48",
+      "question": "A circular fountain basin has a rim of radius 20 m centred at a central spout O. A maintenance sensor S must be placed in the plane of the basin so that it is equidistant from spout O and the circular rim (measured to the nearest point on the rim), and also exactly 10 m from an inlet valve V located directly on the rim. How many valid positions exist for sensor S?",
+      "options": [
+        "0 valid positions",
+        "1 valid position",
+        "2 valid positions",
+        "Infinitely many valid positions"
+      ],
+      "correctIndex": 1,
+      "explanation": "Points equidistant from O and the 20 m rim satisfy r = 20 − r, forming a circle centred at O of radius 10 m; points 10 m from V form a circle centred at V of radius 10 m, and since OV = 20 = 10 + 10, the two circles touch externally at 1 point.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Wrap-up"
+    },
+    {
+      "id": "class-10-loci-s8-q49",
+      "question": "A drone base station stands at O(0, 0) on a flat survey grid (1 unit = 1 km), and a straight river flows along the line y = 8. A patrol drone follows all points that are equidistant from two beacons at A(−6, 4) and B(6, 4), at most 10 km from base O, and strictly south of the river (y < 8). What is the total length of this valid patrol path?",
+      "options": [
+        "8 km",
+        "10 km",
+        "18 km",
+        "20 km"
+      ],
+      "correctIndex": 2,
+      "explanation": "The perpendicular bisector of A(−6, 4) and B(6, 4) is the line x = 0; staying at most 10 km from O(0, 0) restricts y to −10 ≤ y ≤ 10, and staying south of y = 8 gives −10 ≤ y < 8, a segment of length 8 − (−10) = 18 km.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Wrap-up"
+    },
+    {
+      "id": "class-10-loci-s8-q50",
+      "question": "Which of the following statements about loci in a two-dimensional plane is ALWAYS true?",
+      "options": [
+        "The locus of all points equidistant from two infinite intersecting lines is a single straight line bisecting the acute angle between them.",
+        "If two circles of radii r₁ and r₂ have centres separated by distance d < r₁ + r₂, they must intersect at two distinct points.",
+        "For every triangle, the incentre is equidistant from all three vertices.",
+        "For any non-degenerate triangle in a plane, if its circumcentre lies strictly outside the triangle, then the triangle must be obtuse-angled."
+      ],
+      "correctIndex": 3,
+      "explanation": "Only an obtuse triangle has its circumcentre strictly outside (acute has it inside, right has it on the hypotenuse); the other statements miss the second perpendicular bisector, the lower bound d > |r₁ − r₂| for intersecting circles, and the distinction between sides and vertices.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Wrap-up"
+    }
+  ]
+}

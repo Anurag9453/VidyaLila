@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-areas-related-to-circles",
+  "chapterTitle": "Areas Related to Circles",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 9,
+  "difficulty": "Advanced",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": "class-10-areas-related-to-circles-s9-q1",
+      "question": "A smart garden sprinkler waters a sector-shaped lawn of area 154 m² enclosed by 50 m of boundary edging (two straight radii and one curved arc). If the sprinkler's radial range exceeds 12 m, what is the central angle of the watered sector? (Use π = 22/7.)",
+      "options": [
+        "45°",
+        "90°",
+        "120°",
+        "145.8°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using A = ½ × L × r and perimeter 2r + L = 50 gives L = 50 − 2r, so ½(50 − 2r)r = 154, which simplifies to r² − 25r + 154 = 0, yielding r = 11 m or r = 14 m. Since r > 12 m, we take r = 14 m and L = 22 m, giving θ = [22 ÷ (2 × 22/7 × 14)] × 360° = 90°.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q2",
+      "question": "On an airport terminal wall clock, the minute hand is 21 cm long and the hour hand is 14 cm long. Between 2:10 PM and 2:45 PM, what is the ratio of the area swept by the minute hand to the area swept by the hour hand?",
+      "options": [
+        "9 : 4",
+        "18 : 1",
+        "27 : 1",
+        "54 : 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "In 35 minutes, the minute hand sweeps 35 × 6° = 210° while the hour hand sweeps 35 × 0.5° = 17.5°, giving an angle ratio of 12 : 1. Since area is proportional to θ × r², the area ratio is 12 × (21 ÷ 14)² = 12 × (9/4) = 27 : 1.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q3",
+      "question": "A bakery cuts two circular cheesecakes of radii R and r into slices. A 72° slice from the larger cheesecake has the exact same outer crust arc length as a 108° slice from the smaller cheesecake. If the larger slice has an area of 135 cm², what is the area of the smaller slice?",
+      "options": [
+        "60 cm²",
+        "90 cm²",
+        "108 cm²",
+        "202.5 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equating arc lengths gives (72°/360°) × 2πR = (108°/360°) × 2πr, so (1/5)R = (3/10)r and hence r/R = 2/3. Because both slices share the same arc length L and A = ½ × L × r, the area ratio equals r/R = 2/3, giving (2/3) × 135 = 90 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q4",
+      "question": "An architect has exactly 48 m of brass edging to frame a sector-shaped stained-glass skylight (covering both straight radial edges and the curved outer arc). What is the maximum possible area of the skylight, and at what arc length does it occur?",
+      "options": [
+        "128 m², 16 m",
+        "144 m², 24 m",
+        "192 m², 16 m",
+        "288 m², 24 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "With fixed perimeter 2r + L = 48, we have L = 48 − 2r, so the area is A = ½ × L × r = r(24 − r) = 144 − (r − 12)². This reaches its maximum of 144 m² when r = 12 m, giving an arc length of L = 48 − 2(12) = 24 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q5",
+      "question": "A car's rear windshield wiper of length 28 cm sweeps an angle of 135°. A designer evaluates a longer wiper of length 42 cm that must sweep the exact same glass area:\nAssertion (A): The new wiper needs to sweep a central angle of 60°.\nReason (R): For a fixed sector area, the central angle θ is inversely proportional to r², whereas the arc length L is inversely proportional to r.\nChoose the correct option.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "For constant sector area A, θ = 360A ÷ (πr²) is inversely proportional to r² and L = 2A ÷ r is inversely proportional to r, so Reason (R) is true. Multiplying radius by 42/28 = 3/2 scales the required angle by (2/3)² = 4/9, giving 135° × 4/9 = 60°, so Assertion (A) is true and R correctly explains A.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q6",
+      "question": "Water flows through a horizontal cylindrical drainage pipe of internal diameter 24 cm. At low flow, the water surface forms a horizontal chord that subtends 120° at the pipe's centre. What is the cross-sectional area of the water (minor segment)?",
+      "options": [
+        "(48π − 72) cm²",
+        "(48π + 36√3) cm²",
+        "(192π − 144√3) cm²",
+        "(48π − 36√3) cm²"
+      ],
+      "correctIndex": 3,
+      "explanation": "The pipe's radius is r = 24 ÷ 2 = 12 cm. The minor segment area equals the 120° sector minus the central isosceles triangle: (120°/360°)π(12²) − ½(12²)sin 120° = 48π − 36√3 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q7",
+      "question": "A museum lobby features a circular glass porthole of radius 21 cm divided by a straight brass strut that subtends 90° at the centre. What is the total length of framing required around the entire boundary of the larger piece (the major segment)? (Use π = 22/7 and √2 = 1.41.)",
+      "options": [
+        "62.61 cm",
+        "99.00 cm",
+        "128.61 cm",
+        "141.00 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "The major segment's boundary consists of the 270° major arc plus the 90° chord. Its perimeter is (270°/360°) × 2 × (22/7) × 21 + 21√2 = 99 + 21(1.41) = 128.61 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q8",
+      "question": "A circular pizza of radius 10 cm is sliced cleanly along a straight chord that subtends an angle of 90° at the centre. What is the difference between the area of the larger piece (major segment) and that of the smaller piece (minor segment)? (Use π = 3.14.)",
+      "options": [
+        "157 cm²",
+        "207 cm²",
+        "257 cm²",
+        "285.5 cm²"
+      ],
+      "correctIndex": 2,
+      "explanation": "Minor segment = ¼πr² − ½r² = (0.785 − 0.5) × 100 = 28.5 cm², while major segment = circle − minor = 314 − 28.5 = 285.5 cm² (i.e., ¾πr² + ½r²). Their difference is 285.5 − 28.5 = 257 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q9",
+      "question": "On a circular satellite dish cover of radius 12 cm, two parallel reinforcing strips are placed on the same side of the centre, forming chords that subtend 60° and 120° at the centre. What is the area of the region lying strictly between the two chords?",
+      "options": [
+        "24π cm²",
+        "(24π − 18√3) cm²",
+        "(24π − 36√3) cm²",
+        "(24π + 36√3) cm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because both chords are on the same side of the centre, the strip area equals Segment(120°) − Segment(60°). Since Δ(120°) and Δ(60°) both have area (√3/4)r² = 36√3 cm², the triangle terms cancel completely, leaving (1/3 − 1/6)π(12²) = 24π cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q10",
+      "question": "On a circular dartboard of radius r, a chord AB of length r√3 and a chord CD of length r cut off minor segments on opposite sides of the board. What is the ratio of the area of the minor segment cut off by AB to that cut off by CD?",
+      "options": [
+        "2 : 1",
+        "(4π − 3√3) : (2π − 3√3)",
+        "(2π − √3) : (π − √3)",
+        "(4π − 3√3) : (2π + 3√3)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chord AB = r√3 subtends 120°, giving minor segment area (π/3 − √3/4)r² = [(4π − 3√3)/12]r², while chord CD = r forms an equilateral triangle and subtends 60°, giving [(2π − 3√3)/12]r². Thus the ratio is (4π − 3√3) : (2π − 3√3).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q11",
+      "question": "A jeweller designs a pendant by inscribing a square inside a circle of radius 10 cm, and then inscribing a second, smaller circle inside that square. What is the area of the region inside the square that lies outside the smaller circle? (Use π = 3.14.)",
+      "options": [
+        "21.5 cm²",
+        "43 cm²",
+        "114 cm²",
+        "157 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "The square's diagonal equals the outer circle's diameter (20 cm), so its side is 20 ÷ √2 = 10√2 cm and its area is (10√2)² = 200 cm². The inscribed circle has diameter 10√2 cm (radius 5√2 cm) and area 3.14 × 50 = 157 cm², leaving 200 − 157 = 43 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q12",
+      "question": "A square patio tile of side 14 cm has four congruent semicircles drawn inside it using each of the four sides as diameters, creating a four-petal flower pattern in the middle. What is the total area of the four petals? (Use π = 22/7.)",
+      "options": [
+        "42 cm²",
+        "84 cm²",
+        "112 cm²",
+        "154 cm²"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each semicircle has radius 7 cm and area ½ × (22/7) × 7² = 77 cm², so the four semicircles have total area 308 cm². By inclusion-exclusion, they cover the 196 cm² square once and the four petals twice, so Area(4 petals) = 308 − 196 = 112 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q13",
+      "question": "Two identical circular stage spotlights of radius 6 m project overlapping discs of light onto a floor such that the edge of each disc passes directly through the centre of the other. What is the area of the doubly-illuminated lens-shaped overlap?",
+      "options": [
+        "(12π − 9√3) m²",
+        "(12π − 18√3) m²",
+        "(24π − 9√3) m²",
+        "(24π − 18√3) m²"
+      ],
+      "correctIndex": 3,
+      "explanation": "Because each circle passes through the other's centre, the centres and intersection points form two equilateral triangles of side 6 m, so the common chord subtends 120° at each centre. The lens consists of two 120° minor segments: 2 × [(1/3)π(6²) − (√3/4)(6²)] = 24π − 18√3 m².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q14",
+      "question": "A carpenter crafts a wooden plaque shaped like a right-angled triangle ABC (right-angled at B) with legs AB = 6 cm and BC = 8 cm. Semicircles are drawn outward on legs AB and BC, while a third semicircle is drawn on hypotenuse AC covering the triangle. What is the total area of the two crescent-shaped regions lying outside the hypotenuse semicircle and inside the two smaller semicircles?",
+      "options": [
+        "12 cm²",
+        "24 cm²",
+        "(12.5π − 24) cm²",
+        "(25π − 24) cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the Pythagorean theorem, AC = √(6² + 8²) = 10 cm, so Area(semicircle on AB) + Area(semicircle on BC) = ½π(3² + 4²) = ½π(5²) = Area(semicircle on AC). Hence the crescent lunes' total area equals Area(ΔABC) = ½ × 6 × 8 = 24 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q15",
+      "question": "Inside a square courtyard ABCD of side 12 m, two quarter-circle lawn zones of radius 12 m are laid with centres at adjacent corners A and B. What is the area of the paved portion inside the courtyard that lies outside both quarter-circles?",
+      "options": [
+        "(144 − 24π − 36√3) m²",
+        "(144 − 24π + 36√3) m²",
+        "(144 − 48π + 36√3) m²",
+        "(144 − 36π − 36√3) m²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let the square be ABCD of side r = 12 m; the two quarter-circles centred at A and B meet at a point forming an equilateral triangle of side 12 m with A and B. Their overlap is two 60° sectors minus the equilateral triangle (48π − 36√3), so their union is 36π + 36π − (48π − 36√3) = 24π + 36√3, leaving 144 − 24π − 36√3 m² outside both.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q16",
+      "question": "Three identical cylindrical fibre-optic cables of radius 6 cm are bundled tightly so that each touches the other two. A thin circular guide wire fits snugly into the central triangular gap, touching all three cables simultaneously. What is the radius of the guide wire?",
+      "options": [
+        "(2√3 − 3) cm",
+        "(6 − 2√3) cm",
+        "(4√3 − 6) cm",
+        "(6√3 − 6) cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "The centres of the three 6 cm cables form an equilateral triangle of side 12 cm, whose centroid is at distance (2/3) × (√3/2 × 12) = 4√3 cm from each vertex. Since the central guide wire touches each cable, its radius is r = 4√3 − 6 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q17",
+      "question": "Three cylindrical pipes of radius 7 cm are strapped together so that each touches the other two, and the enclosed triangular gap between them is filled with waterproof sealant. What is the cross-sectional area of the sealant? (Use π = 22/7 and √3 = 1.73.)",
+      "options": [
+        "7.77 cm²",
+        "14.77 cm²",
+        "49.77 cm²",
+        "84.77 cm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "The pipe centres form an equilateral triangle of side 14 cm with area (√3/4)(14²) = 49(1.73) = 84.77 cm². Subtracting three 60° sectors (together one semicircle of radius 7 cm, area ½ × 22/7 × 49 = 77 cm²) gives 84.77 − 77 = 7.77 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q18",
+      "question": "Six identical cylindrical pipes, each of radius 7 cm, are stacked in a tight triangular bundle (3 in the bottom row, 2 in the middle, 1 on top) and bound by a single tight loop of steel strap. What is the total length of the strap? (Use π = 22/7.)",
+      "options": [
+        "84 cm",
+        "86 cm",
+        "128 cm",
+        "170 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "The centres of the outer pipes form an equilateral triangle of side 4r = 28 cm (two diameters per side), giving 3 × 28 = 84 cm of straight strap along the three sides. At the three corners, the strap wraps around three 120° arcs totalling one full circumference, 2 × (22/7) × 7 = 44 cm, for a total of 84 + 44 = 128 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q19",
+      "question": "An open conveyor belt wraps tightly around a motor drum of radius 28 cm and a smaller pulley of radius 7 cm whose centres are 42 cm apart. What is the exact total length of the belt?",
+      "options": [
+        "(42π + 42√3) cm",
+        "(28π + 42√3) cm",
+        "(35π + 84) cm",
+        "(42π + 84) cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dropping a perpendicular from the small pulley's centre to the large drum's radius gives a right triangle with hypotenuse d = 42 cm and leg R − r = 21 cm, so cos α = 21/42 = ½ (α = 60°) and each straight tangent segment is √(42² − 21²) = 21√3 cm (total 42√3 cm). The contact arcs are 240° on the large drum and 120° on the small pulley, summing to (2/3)(56π) + (1/3)(14π) = 42π cm, so total belt length is (42π + 42√3) cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q20",
+      "question": "A 400 m athletic track consists of two parallel 90 m straightaways joined by two semicircular ends. A uniform 7 m wide synthetic running surface is laid completely outside this inner boundary. What is the total area of the synthetic running surface? (Use π = 22/7.)",
+      "options": [
+        "1414 m²",
+        "1694 m²",
+        "2324 m²",
+        "2954 m²"
+      ],
+      "correctIndex": 3,
+      "explanation": "From the 400 m inner perimeter, 2(90) + 2πr = 400 gives 2 × (22/7) × r = 220, so the inner semicircular radius is r = 35 m and the outer radius is R = 42 m. The 7 m track area equals two straight strips plus the semicircular rings: 2(90 × 7) + (22/7)(42² − 35²) = 1260 + 22(77) = 1260 + 1694 = 2954 m².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q21",
+      "question": "A circular plaza fountain has an inner basin of radius 5 m surrounded by a ring-shaped walkway of outer radius 10 m. A 72° sector of the walkway is tiled with mosaic costing €400 per m², while the remaining 288° is paved with granite costing €250 per m². What is the total material cost for the walkway? (Use π = 3.14.)",
+      "options": [
+        "€21,980",
+        "€87,135",
+        "€87,920",
+        "€65,940"
+      ],
+      "correctIndex": 3,
+      "explanation": "The ring walkway has area π(10² − 5²) = 75π m². A 72° sector is 1/5 of the ring (15π m² at €400/m² = €6,000π) and the remaining 288° is 4/5 of the ring (60π m² at €250/m² = €15,000π), so the total cost is 21,000 × 3.14 = €65,940.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q22",
+      "question": "A delivery van's tyres have an outer diameter of 70 cm. During an emergency stop, the van decelerates uniformly from 72 km/h to a complete halt in 11 seconds without skidding. How many complete revolutions does each wheel make during braking? (Use π = 22/7.)",
+      "options": [
+        "50",
+        "25",
+        "100",
+        "125"
+      ],
+      "correctIndex": 0,
+      "explanation": "The initial speed is 72 km/h = 20 m/s, so braking uniformly to rest in 11 s covers ½ × (20 + 0) × 11 = 110 m. Each tyre has diameter 0.70 m and circumference (22/7) × 0.70 = 2.2 m, making 110 ÷ 2.2 = 50 revolutions.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q23",
+      "question": "A goat is tethered to the outside corner of a rectangular stone barn measuring 14 m by 7 m using a 21 m rope, with open grass surrounding the barn. What is the maximum area of grass the goat can graze? (Use π = 22/7.)",
+      "options": [
+        "1039.5 m²",
+        "1193.5 m²",
+        "1288 m²",
+        "1232 m²"
+      ],
+      "correctIndex": 3,
+      "explanation": "Outside the corner, the goat sweeps a 270° sector of radius 21 m; beyond the 14 m wall it wraps around to sweep a 90° sector of radius 7 m, and beyond the 7 m wall it wraps around to sweep a 90° sector of radius 14 m (with no overlap). Total area = (22/7) × [¾(441) + ¼(196) + ¼(49)] = (22/7) × 392 = 1232 m².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q24",
+      "question": "An optics lab cuts one shaped piece from each of four circular filter blanks as recorded below:\n• Filter W: radius 10 cm, 90° sector\n• Filter X: radius 12 cm, 120° minor segment\n• Filter Y: radius 7 cm, 180° semicircle\n• Filter Z: radius 5 cm, major segment of a 60° chord\nWhich filter yields the piece with the largest area? (Use π = 3.14 and √3 = 1.73.)",
+      "options": [
+        "Filter W",
+        "Filter Y",
+        "Filter X",
+        "Filter Z"
+      ],
+      "correctIndex": 2,
+      "explanation": "Computing each cut area with π = 3.14 and √3 = 1.73: Filter W = ¼(3.14)(100) = 78.50 cm²; Filter X = (1/3)(3.14)(144) − (1.73/4)(144) = 150.72 − 62.28 = 88.44 cm²; Filter Y = ½(3.14)(49) = 76.93 cm²; Filter Z = (3.14)(25) − [(1/6)(3.14)(25) − (1.73/4)(25)] ≈ 76.23 cm². Filter X has the largest area.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q25",
+      "question": "A circular botanical pond has a concentric circular lotus island at its centre. A straight boardwalk of length 12√3 m spans the pond from edge to edge, just grazing (tangent to) the island's boundary, and subtends an angle of 120° at the pond's centre. What is the area of the water surface lying outside the island on the island's side of the boardwalk?",
+      "options": [
+        "60π m²",
+        "(60π − 36√3) m²",
+        "(96π + 36√3) m²",
+        "(60π + 36√3) m²"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since chord 12√3 = 2R sin 60° = R√3, the pond's radius is R = 12 m, and the boardwalk's distance from the centre is R cos 60° = 6 m, so the tangent island has radius r = 6 m. The water surface on the island's side equals the annular ring minus the 120° minor segment: π(12² − 6²) − [48π − 36√3] = (60π + 36√3) m².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q26",
+      "question": "A marine biologist uses a floating containment boom of total length 72 m to enclose a sector-shaped kelp nursery bay (bounded by two straight radial ropes and one curved circular boom). What is the maximum possible water surface area that can be enclosed, and what central angle θ corresponds to this maximum?",
+      "options": [
+        "324 m²; (180/π)°",
+        "324 m²; (360/π)°",
+        "162 m²; (360/π)°",
+        "648 m²; (720/π)°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since perimeter P = 2r + L = 72 m, we have L = 72 − 2r, so area A = ½ × L × r = r(36 − r) = 324 − (r − 18)². Thus A reaches its maximum of 324 m² when r = 18 m and L = 36 m, giving central angle θ = (L ÷ 2πr) × 360° = (36 ÷ 36π) × 360° = (360/π)°.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q27",
+      "question": "Two robotic laser scanner arms of lengths 28 cm and 7 cm share a central pivot on a metrology table and start pointing due North. The longer arm rotates clockwise at 12° per second while the shorter arm rotates anticlockwise at 8° per second. After 12 seconds, what is the difference between the areas of the minor sectors bounded by the two arms in their respective discs of radii 28 cm and 7 cm? (Take π = 22/7)",
+      "options": [
+        "308 cm²",
+        "462 cm²",
+        "770 cm²",
+        "1540 cm²"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rotating in opposite directions gives a relative angular speed of 12°/s + 8°/s = 20°/s, so after 12 s the arms separate by 240° and enclose a minor angle of 360° − 240° = 120°. The difference in minor sector areas is (120/360) × (22/7) × (28² − 7²) = ⅓ × (22/7) × 735 = 770 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q28",
+      "question": "Consider a drone surveillance zone shaped as a circular sector of fixed perimeter 20 cm:\nAssertion (A): The sector achieves its maximum possible area when its arc length equals its radius (L = r).\nReason (R): For a sector of radius r and arc length L, the area is A = ½ × L × r and the perimeter is P = 2r + L.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "Reason (R) correctly states A = ½ × L × r and P = 2r + L. Substituting L = 20 − 2r gives A = 10r − r², which peaks at r = 5 cm where L = 10 cm = 2r (not L = r), so Assertion (A) is false.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q29",
+      "question": "Two metal fan guards are cut as sectors from aluminium sheets. Sector P has an area of 48π cm² and an arc length of 8π cm. Sector Q has the same central angle as Sector P, and its total perimeter is 3/2 times the total perimeter of Sector P. What is the area of Sector Q?",
+      "options": [
+        "108π cm²",
+        "72π cm²",
+        "96π cm²",
+        "216π cm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "For Sector P, A = ½ × L × r gives 48π = ½ × 8π × r, so r = 12 cm. Since Sector Q has the same central angle, it is geometrically similar to P with linear scale factor 3/2, so its area scales by (3/2)² = 9/4, giving (9/4) × 48π = 108π cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q30",
+      "question": "A circular turbine disc of radius R is partitioned into three sectors A, B, and C whose areas are in the ratio 4 : 5 : 9. Sector C is then machined down to a smaller radius r (keeping its central angle unchanged) until its new area equals the area of Sector A. What is the ratio of the arc length of the machined Sector C to the arc length of Sector A?",
+      "options": [
+        "2 : 3",
+        "4 : 9",
+        "3 : 2",
+        "9 : 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Central angles are in the ratio 4 : 5 : 9, so θ_C / θ_A = 9/4; equating the new area of C to A gives (9/4) r² = R², so r : R = 2 : 3. Since A = ½ × L × r and both sectors now have equal area, L_C' / L_A = R / r = 3 : 2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q31",
+      "question": "A circular ceramic dining plate of radius 14 cm has a straight gold-leaf chord drawn at a perpendicular distance of 7√2 cm from the centre, dividing the plate into a minor segment and a major segment. Taking π = 22/7, what is the exact perimeter of the major segment?",
+      "options": [
+        "66 cm",
+        "(22 + 14√2) cm",
+        "(66 + 7√2) cm",
+        "(66 + 14√2) cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "From cos(θ/2) = (7√2) ÷ 14 = √2/2, we get θ/2 = 45° and θ = 90°, so the chord length is 2 × 14 × sin 45° = 14√2 cm. The major arc subtends 270° with length (270/360) × 2 × (22/7) × 14 = 66 cm, giving a major segment perimeter of (66 + 14√2) cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q32",
+      "question": "A circular suspension-bridge anchor plate of radius r is cut along a straight chord whose perpendicular distance from the centre of the plate is r/2. What is the exact ratio of the area of the minor segment to the area of the major segment?",
+      "options": [
+        "(4π − 3√3) : (8π + 3√3)",
+        "(4π − 3√3) : (8π − 3√3)",
+        "(2π − 3√3) : (10π + 3√3)",
+        "(4π − 3) : (8π + 3)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since cos(θ/2) = (r/2) ÷ r = ½, we have θ/2 = 60° and θ = 120°. The minor segment area is (π/3 − ½ sin 120°) r² = ((4π − 3√3)/12) r², and subtracting from πr² gives the major segment area ((8π + 3√3)/12) r², yielding the ratio (4π − 3√3) : (8π + 3√3).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q33",
+      "question": "A circular metal cam plate of radius 6 cm has two straight cuts made from a point A on its rim along chords AB and AC on opposite sides of the diameter through A. Chord AB subtends 60° at the centre and chord AC subtends 120° at the centre, and both minor segments are trimmed away. What is the exact area of the remaining piece of the cam plate?",
+      "options": [
+        "18(π − √3) cm²",
+        "18(π + √3) cm²",
+        "18π cm²",
+        "9(2π + √3) cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "For r = 6 cm, the 60° minor segment has area (π/6 − √3/4)(36) = 6π − 9√3 cm² and the 120° minor segment has area (π/3 − √3/4)(36) = 12π − 9√3 cm². Subtracting their sum (18π − 18√3) cm² from the circle area 36π cm² leaves 18(π + √3) cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q34",
+      "question": "In a botanical garden, a circular stone fountain basin has a straight wooden footbridge spanning a chord that subtends 90° at the centre. If the minor segment of water on the outer side of the bridge has an area of 114 m², what is the radius of the circular basin? (Take π = 3.14)",
+      "options": [
+        "10 m",
+        "15 m",
+        "20 m",
+        "40 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "The area of a 90° minor segment is (π/4 − ½) r² = (3.14/4 − 0.5) r² = 0.285 r². Setting 0.285 r² = 114 gives r² = 114 ÷ 0.285 = 400, so r = 20 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q35",
+      "question": "A circular stained-glass rose window of radius 10 cm has an equilateral triangle ABC inscribed inside it. The three congruent minor segments between the sides of triangle ABC and the outer rim are filled with amber glass, while the circle inscribed inside triangle ABC is filled with ruby glass. What is the exact ratio of the total area of the amber glass to the area of the ruby glass?",
+      "options": [
+        "(4π − 3√3) : π",
+        "(4π − √3) : π",
+        "(2π − 3√3) : π",
+        "3√3 : π"
+      ],
+      "correctIndex": 0,
+      "explanation": "For an equilateral triangle inscribed in a circle of radius R = 10 cm, triangle area is 3 × ½ × R² sin 120° = (3√3/4) R², so the three amber minor segments total ((4π − 3√3)/4) R². The inscribed ruby circle has radius r = R/2 = 5 cm and area (π/4) R², giving the ratio (4π − 3√3) : π.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q36",
+      "question": "A landscape designer places the largest possible circular fountain inside a quarter-circle (quadrant) stone patio of radius R so that it touches both straight edges and the curved outer arc. What exact fraction of the quadrant patio's area is occupied by the circular fountain?",
+      "options": [
+        "3 − 2√2",
+        "12 − 8√2",
+        "8√2 − 11",
+        "6 − 4√2"
+      ],
+      "correctIndex": 1,
+      "explanation": "If the inscribed circle has radius r, its centre lies at distance r√2 from the quadrant's corner, so r√2 + r = R gives r = R(√2 − 1). Dividing the circle area πR²(√2 − 1)² = πR²(3 − 2√2) by the quadrant area ¼πR² yields 4(3 − 2√2) = 12 − 8√2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q37",
+      "question": "A decorative architectural arch panel is bounded by a large semicircle on diameter AB = 20 cm and two inner semicircles drawn on AC = 16 cm and CB = 4 cm (with C between A and B). A vertical strut CD perpendicular to AB meets the outer semicircle at D. What fraction of the area of a circle of radius CD is the area of the shaded arch panel?",
+      "options": [
+        "1",
+        "1/2",
+        "1/8",
+        "1/4"
+      ],
+      "correctIndex": 3,
+      "explanation": "The shaded panel area is ½π(10²) − ½π(8²) − ½π(2²) = 50π − 32π − 2π = 16π cm². Since △ADB is right-angled at D, CD² = AC × CB = 16 × 4 = 64, so a circle of radius CD = 8 cm has area 64π cm², giving a fraction of 16π ÷ 64π = 1/4.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q38",
+      "question": "A square kitchen floor tile ABCD of side 14 cm is patterned with two semicircular glazed motifs drawn inside the tile using adjacent sides AB and BC as diameters. The remaining matte area outside both semicircles is left unglazed. Using π = 22/7, what is the area of the unglazed portion of the tile?",
+      "options": [
+        "14 cm²",
+        "42 cm²",
+        "70 cm²",
+        "126 cm²"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each semicircle has radius 7 cm and area ½ × (22/7) × 49 = 77 cm², and their overlap is a lens inside the 7 cm × 7 cm corner sub-square of area 2 × (¼ × (22/7) × 49 − ½ × 49) = 28 cm². Thus the union covers 77 + 77 − 28 = 126 cm², leaving 196 − 126 = 70 cm² unglazed.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q39",
+      "question": "An arched semicircular stained-glass window has radius 10 cm, and a square skylight frame PQRS is inscribed inside it with base PQ along the straight diameter and vertices R and S on the curved arc. Taking π = 3.14, what is the area of the glass region inside the semicircle and outside the square frame?",
+      "options": [
+        "77 cm²",
+        "57 cm²",
+        "80 cm²",
+        "107 cm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "By symmetry, the semicircle centre O is the midpoint of base PQ, so for a square of side s, (s/2)² + s² = R² = 100, giving (5/4) s² = 100 and s² = 80 cm². Subtracting from the semicircle area ½ × 3.14 × 10² = 157 cm² gives 157 − 80 = 77 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q40",
+      "question": "Three identical rotary lawn sprinklers are positioned at the vertices of an equilateral triangular courtyard ABC of side 10 m, and each waters a circular disc of radius 10 m. What is the exact area of the central region watered by all three sprinklers?",
+      "options": [
+        "(50π − 25√3) m²",
+        "50(π − √3) m²",
+        "50(π + √3) m²",
+        "25(2π − 3√3) m²"
+      ],
+      "correctIndex": 1,
+      "explanation": "The triple-overlap region (a Reuleaux triangle) equals three 60° sectors minus twice the equilateral triangle △ABC: 3 × (1/6)π(10²) − 2 × (√3/4)(10²) = 50π − 50√3 = 50(π − √3) m².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q41",
+      "question": "Four identical cylindrical power conduits of radius 5 cm are arranged in a 2 × 2 square formation so that each touches two adjacent conduits. A stabilizing steel rod is fitted into the central space touching all four conduits, and a tension strap wraps tightly around the outside of the bundle. What are the radius of the central stabilizing rod and the total length of the tension strap?",
+      "options": [
+        "5(√2 − 1) cm; (20 + 10π) cm",
+        "5√2 cm; (40 + 10π) cm",
+        "10(√2 − 1) cm; (40 + 5π) cm",
+        "5(√2 − 1) cm; (40 + 10π) cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "The centres of the four outer conduits form a square of side 10 cm and diagonal 10√2 cm, so 2r₀ + 10 = 10√2 gives central rod radius r₀ = 5(√2 − 1) cm. The outer strap consists of four 10 cm straight spans and four quarter-circle arcs of radius 5 cm, totalling (40 + 10π) cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q42",
+      "question": "A crossed (figure-8) drive belt wraps tightly around two coplanar pulleys of radii 14 cm and 7 cm whose centres are 42 cm apart. Taking π = 22/7, what is the exact total length of the crossed belt?",
+      "options": [
+        "(42√3 + 88) cm",
+        "(42√3 + 44) cm",
+        "(42√3 + 66) cm",
+        "(21√3 + 88) cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "For a crossed belt, sin α = (R + r) ÷ d = (14 + 7) ÷ 42 = ½, so α = 30°; each straight span has length √(42² − 21²) = 21√3 cm (42√3 cm total). Each pulley wraps over 180° + 2α = 240°, giving curved length (240/360) × 2 × (22/7) × (14 + 7) = 88 cm, for a total of (42√3 + 88) cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q43",
+      "question": "Four identical cylindrical pipes of radius r can be packed tightly in two ways: a 2 × 2 square cluster (Formation A) or a diamond cluster where two pipes touch diagonally so the centres form a 60°–120° rhombus (Formation B). Which statement comparing the tight outer strap length L and the enclosed internal air-gap area G between the four pipes is true?",
+      "options": [
+        "L_A > L_B and G_A > G_B",
+        "L_A = L_B and G_A = G_B",
+        "L_A = L_B and G_A > G_B",
+        "L_A > L_B and G_A = G_B"
+      ],
+      "correctIndex": 2,
+      "explanation": "In both formations, the tight strap consists of four straight segments of length 2r plus exterior corner arcs summing to 360° (2πr), so L_A = L_B = 8r + 2πr. However, the square gap area is G_A = (4 − π)r² ≈ 0.86r², whereas the 60°–120° rhombus gap is G_B = (2√3 − π)r² ≈ 0.32r², so G_A > G_B.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q44",
+      "question": "An oval cycling track encloses an inner field consisting of a central rectangle flanked by two semicircular ends, such that the combined area of the two semicircular ends equals the area of the central rectangle. If the inner perimeter of the track is 264 m, what is the length of each straightaway? (Take π = 22/7)",
+      "options": [
+        "28 m",
+        "44 m",
+        "22 m",
+        "88 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "The two semicircular ends together have area πr², and equating this to the central rectangle area 2rs gives s = πr/2. Substituting into the perimeter 2s + 2πr = 264 yields 3πr = 264, so with π = 22/7 we obtain r = 28 m and s = (22/7) × 28 ÷ 2 = 44 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q45",
+      "question": "Two cylindrical drainage pipes of radii 18 cm and 6 cm rest on a flat horizontal warehouse floor and touch each other externally. What is the exact cross-sectional area of the enclosed gap trapped between the two pipes and the floor?",
+      "options": [
+        "(144√3 − 90π) cm²",
+        "(144√3 − 114π) cm²",
+        "(288√3 − 66π) cm²",
+        "(144√3 − 66π) cm²"
+      ],
+      "correctIndex": 3,
+      "explanation": "With centre-to-centre distance 18 + 6 = 24 cm and vertical offset 18 − 6 = 12 cm, the floor span is 12√3 cm and cos θ = 12 ÷ 24 = ½ gives sector angles of 60° (in the 18 cm pipe) and 120° (in the 6 cm pipe). Subtracting the two sectors (54π + 12π = 66π cm²) from the trapezium area ½(18 + 6) × 12√3 = 144√3 cm² leaves (144√3 − 66π) cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q46",
+      "question": "An autonomous floor-scrubbing robot is anchored by an 18 m power cable to one corner A of a solid equilateral triangular kiosk ABC of side 12 m standing on an open marble concourse. Assuming the cable cannot pass through the kiosk, what is the exact total area of the concourse floor the robot can reach?",
+      "options": [
+        "294π m²",
+        "270π m²",
+        "282π m²",
+        "306π m²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Outside the 60° corner at A, the robot sweeps a 300° sector of radius 18 m, giving (5/6)π(18²) = 270π m². Beyond corners B and C, 18 − 12 = 6 m of cable wraps around two non-overlapping 120° exterior sectors, adding 2 × (1/3)π(6²) = 24π m² for a total of 294π m².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q47",
+      "question": "A delivery truck whose left and right wheel centres are 2.1 m apart makes a 180° U-turn around a curved roundabout with an inner wheel turning radius of 7 m. If every tyre has an outer diameter of 70 cm, how many more full revolutions do the outer wheels make compared to the inner wheels during this turn? (Take π = 22/7)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "In a 180° turn, the inner wheel (radius 7 m) travels π × 7 = 22 m while the outer wheel (radius 9.1 m) travels π × 9.1 = 28.6 m, an extra distance of 6.6 m. Dividing by one tyre circumference (22/7) × 0.70 = 2.2 m gives 6.6 ÷ 2.2 = 3 more revolutions.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q48",
+      "question": "A metalworks plant stamps circular brass washers of outer radius 14 cm and inner radius 7 cm in a 5 × 2 grid from a rectangular brass sheet measuring 140 cm by 56 cm. If the brass sheet has a uniform mass of 5 g per cm², what is the total mass (in kg) of all the scrap brass (both outer offcuts and inner punched discs) left from one sheet? (Take π = 22/7)",
+      "options": [
+        "8.4 kg",
+        "16.1 kg",
+        "7.7 kg",
+        "23.1 kg"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 140 cm × 56 cm sheet has area 7840 cm² and yields (140 ÷ 28) × (56 ÷ 28) = 10 washers, each of area (22/7)(14² − 7²) = 462 cm² (4620 cm² total). The scrap area is 7840 − 4620 = 3220 cm², whose mass at 5 g/cm² is 16,100 g = 16.1 kg.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q49",
+      "question": "Two circular radio-antenna coverage zones on a flat plain intersect orthogonally (so the radii to each intersection point are perpendicular). Tower A has a range of 6 km and Tower B has a range of 6√3 km. What is the exact area of the overlapping region covered by both towers?",
+      "options": [
+        "(30π − 18√3) km²",
+        "(42π − 36√3) km²",
+        "(30π − 72√3) km²",
+        "(30π − 36√3) km²"
+      ],
+      "correctIndex": 3,
+      "explanation": "In the right triangle formed by the two centres and an intersection point (legs 6 km and 6√3 km), the angles at the centres are 60° and 30°, so the common chord subtends 120° in the smaller circle and 60° in the larger circle. Summing the two sectors (12π + 18π = 30π km²) and subtracting the kite formed by the two right triangles (2 × ½ × 6 × 6√3 = 36√3 km²) gives (30π − 36√3) km².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s9-q50",
+      "question": "A rotating radar beam sweeps an annular sector (a fan-shaped band between two concentric circles) whose inner curved arc is 11 m long, outer curved arc is 22 m long, and radial thickness (R − r) is 7 m. Using π = 22/7, what are the area of this annular sector and its central angle θ?",
+      "options": [
+        "38.5 m²; 90°",
+        "231 m²; 180°",
+        "115.5 m²; 45°",
+        "115.5 m²; 90°"
+      ],
+      "correctIndex": 3,
+      "explanation": "Subtracting the arc lengths gives (θ/360) × 2π(R − r) = 22 − 11 = 11 m; with R − r = 7 m and π = 22/7, (θ/360) × 44 = 11 yields θ = 90° (with r = 7 m and R = 14 m). The area of the annular sector is ¼ × (22/7) × (14² − 7²) = ½(11 + 22) × 7 = 115.5 m².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    }
+  ]
+}

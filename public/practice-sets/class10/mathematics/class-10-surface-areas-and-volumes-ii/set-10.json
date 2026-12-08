@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-surface-areas-and-volumes-ii",
+  "chapterTitle": "Surface Areas and Volumes II",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 10,
+  "difficulty": "Advanced",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q1",
+      "question": "An aerospace engineer rolls a circular sector of heat-resistant foil with radius 25 cm and central angle 216° into a conical nose-cone shell by joining its straight edges without overlap. What is the vertical height of the resulting cone?",
+      "options": [
+        "10 cm",
+        "15 cm",
+        "20 cm",
+        "25 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "The sector's radius becomes the cone's slant height l = 25 cm, and the base radius is r = (θ ÷ 360°) × l = (216° ÷ 360°) × 25 = 15 cm. Therefore, the vertical height is h = √(l² − r²) = √(25² − 15²) = √400 = 20 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: From Sector to Cone and Cone to Sector"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q2",
+      "question": "A laboratory technician cuts a 120° sector from a circular filter paper of diameter 30 cm and discards the smaller piece. The remaining 240° sector is folded into a conical funnel. What is the internal volume of this funnel?",
+      "options": [
+        "(500√5 ÷ 3)π cm³",
+        "(250√2 ÷ 3)π cm³",
+        "500√5 π cm³",
+        "(500 ÷ 3)π cm³"
+      ],
+      "correctIndex": 0,
+      "explanation": "The filter paper has radius l = 15 cm, and the remaining major sector has angle θ = 360° − 120° = 240°, giving base radius r = (240° ÷ 360°) × 15 = 10 cm. Its height is h = √(15² − 10²) = 5√5 cm, so volume V = (1/3)πr²h = (1/3)π(100)(5√5) = (500√5 ÷ 3)π cm³.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: From Sector to Cone and Cone to Sector"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q3",
+      "question": "A café installs a conical copper pendant lampshade with base diameter 32 cm and vertical height 12 cm. When a metalworker unrolls this lateral shell into a flat sector template, what are the sector's radius and central angle?",
+      "options": [
+        "Radius 20 cm, central angle 216°",
+        "Radius 20 cm, central angle 288°",
+        "Radius 12 cm, central angle 288°",
+        "Radius 16 cm, central angle 288°"
+      ],
+      "correctIndex": 1,
+      "explanation": "The cone has base radius r = 32 ÷ 2 = 16 cm and height h = 12 cm, so its slant height is l = √(16² + 12²) = 20 cm, which becomes the unrolled sector's radius. The sector's central angle is θ = (r ÷ l) × 360° = (16 ÷ 20) × 360° = 288°.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: From Sector to Cone and Cone to Sector"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q4",
+      "question": "A circular brass disc of radius R is cut along two radii into two sectors with central angles θ₁ and θ₂ (θ₁ < θ₂ and θ₁ + θ₂ = 360°), and each sector is rolled into a cone without overlap. If the base areas of the two cones are in the ratio 1 : 4, what is the angle θ₁?",
+      "options": [
+        "72°",
+        "90°",
+        "240°",
+        "120°"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since r = (θ ÷ 360°) × R, base area πr² is proportional to θ². Thus θ₁² : θ₂² = 1 : 4 gives θ₁ : θ₂ = 1 : 2, and with θ₁ + θ₂ = 360°, the smaller angle is θ₁ = (1 ÷ 3) × 360° = 120°.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: From Sector to Cone and Cone to Sector"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q5",
+      "question": "Assertion (A): When a semicircular metal sheet of radius 14 cm is folded into a cone and sealed with a flat circular base, the total surface area of the closed cone is 147π cm².\nReason (R): Folding a sector of radius l into a cone preserves the sector's area as the cone's curved surface area, and a 180° sector yields a cone with base radius r = l ÷ 2.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "A semicircular sheet (θ = 180°) of radius l = 14 cm folds into a cone of base radius r = (180° ÷ 360°) × 14 = 7 cm and slant height 14 cm. Its curved surface area is πrl = 98π cm² and adding a flat base πr² = 49π cm² gives total surface area 147π cm², so both statements are true and R explains A.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: From Sector to Cone and Cone to Sector"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q6",
+      "question": "A sounding rocket payload housing consists of a cylindrical body of radius 3 cm and height 10 cm, topped by a conical nose of radius 3 cm and height 4 cm, and sealed at the bottom by a hemispherical end-cap of radius 3 cm. What is the total outer surface area to be coated with thermal paint?",
+      "options": [
+        "90π cm²",
+        "102π cm²",
+        "93π cm²",
+        "111π cm²"
+      ],
+      "correctIndex": 2,
+      "explanation": "Only the three outer curved surfaces are exposed: cylinder CSA = 2π(3)(10) = 60π cm², cone CSA = π(3)√(3² + 4²) = 15π cm², and hemisphere CSA = 2π(3²) = 18π cm². Summing these gives 60π + 15π + 18π = 93π cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Joining Two Solids: Combination of Solids"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q7",
+      "question": "A brass laboratory counterweight is machined from a solid cylinder of radius 6 cm and height 8 cm by drilling out a conical cavity of the same radius 6 cm and full depth 8 cm from one circular face. What is the total surface area of the remaining solid?",
+      "options": [
+        "72π cm²",
+        "192π cm²",
+        "156π cm²",
+        "228π cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "The drilled conical cavity removes one flat circular face from the cylinder but exposes an inner conical surface of slant height l = √(6² + 8²) = 10 cm. Total surface area = cylinder CSA (96π) + intact circular base (36π) + inner cone CSA (60π) = 192π cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Joining Two Solids: Combination of Solids"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q8",
+      "question": "A precision wooden gyroscope is made by joining a solid cone of base radius 6 cm and slant height 10 cm onto the flat circular face of a solid hemisphere of radius 6 cm. What is the numerical ratio of its total surface area (in cm²) to its volume (in cm³)?",
+      "options": [
+        "7 : 10 cm⁻¹",
+        "11 : 32 cm⁻¹",
+        "11 : 4 cm⁻¹",
+        "11 : 20 cm⁻¹"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cone height is h = √(10² − 6²) = 8 cm. Exposed surface area = π(6)(10) + 2π(6²) = 60π + 72π = 132π cm², while volume = (1/3)π(36)(8) + (2/3)π(216) = 96π + 144π = 240π cm³, giving ratio 132π ÷ 240π = 11 : 20 cm⁻¹.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Joining Two Solids: Combination of Solids"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q9",
+      "question": "A portable field-hospital shelter is shaped like a cuboid of length 20 m, width 14 m, and wall height 5 m, surmounted along its entire length by a half-cylinder roof of diameter 14 m with closed semicircular ends. Taking π = 22/7, find its internal volume and the outer canvas area covering the walls and roof (excluding the ground floor).",
+      "options": [
+        "Volume = 2940 m³, Canvas area = 934 m²",
+        "Volume = 2940 m³, Canvas area = 780 m²",
+        "Volume = 4480 m³, Canvas area = 934 m²",
+        "Volume = 2940 m³, Canvas area = 1214 m²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Volume = cuboid (20 × 14 × 5 = 1400 m³) + half-cylinder ((1/2) × (22/7) × 7² × 20 = 1540 m³) = 2940 m³. Outer canvas area = 4 walls (2 × 34 × 5 = 340 m²) + curved roof ((22/7) × 7 × 20 = 440 m²) + two semicircular ends ((22/7) × 7² = 154 m²) = 934 m².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Joining Two Solids: Combination of Solids"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q10",
+      "question": "From a solid wooden cube of edge 14 cm, a hemispherical depression of diameter 14 cm is scooped out of the top face, and a solid hemisphere of diameter 14 cm is glued centrally onto the bottom face. Taking π = 22/7, what is the total surface area of the resulting solid?",
+      "options": [
+        "1176 cm²",
+        "1330 cm²",
+        "1484 cm²",
+        "1792 cm²"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each face of the 14 cm cube has area 196 cm², so 6 faces total 1176 cm². Both the top hemispherical scoop and the bottom hemispherical mound remove a circle of area πr² and expose a curved hemisphere of area 2πr², adding a net +πr² each: 1176 + 2 × (22/7 × 7²) = 1176 + 308 = 1484 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Joining Two Solids: Combination of Solids"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q11",
+      "question": "A hollow copper pipe of length 28 cm has outer diameter 10 cm and inner diameter 6 cm. It is melted without loss and drawn into a uniform cylindrical electrical wire of diameter 0.4 cm. What is the length of the wire?",
+      "options": [
+        "28 m",
+        "112 m",
+        "238 m",
+        "11200 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume of copper in the hollow pipe = π(R² − r²)L = π(5² − 3²)(28) = 448π cm³. Equating to the wire's volume π(0.2)² × L_wire gives L_wire = 448 ÷ 0.04 = 11200 cm = 112 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Melt and Cast: Conversion of Solids and Flow of Water"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q12",
+      "question": "Water flows at 3.6 km/h through a circular pipe of internal diameter 7 cm into an empty cylindrical overhead tank of base radius 1.4 m and height 2.5 m. Taking π = 22/7, how long will it take to fill 90% of the tank's capacity?",
+      "options": [
+        "15 minutes",
+        "45 minutes",
+        "66 minutes 40 seconds",
+        "60 minutes"
+      ],
+      "correctIndex": 3,
+      "explanation": "Speed 3.6 km/h = 1 m/s = 60 m/min, and pipe radius is 0.035 m = 7/200 m, so flow rate = (22/7)(7/200)² × 60 = 0.231 m³/min. Target volume is 0.9 × (22/7)(1.4)²(2.5) = 13.86 m³, taking 13.86 ÷ 0.231 = 60 minutes.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Melt and Cast: Conversion of Solids and Flow of Water"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q13",
+      "question": "A cylindrical glass tank of internal radius 10 cm and height 15 cm contains water to a depth of 12 cm. A solid metal cone (radius 6 cm, height 10 cm) and 6 identical solid metal spheres (each of radius 3 cm) are lowered gently until completely submerged. How much water overflows from the tank?",
+      "options": [
+        "36π cm³",
+        "216π cm³",
+        "300π cm³",
+        "336π cm³"
+      ],
+      "correctIndex": 0,
+      "explanation": "Empty space in the tank before overflow is π(10²)(15 − 12) = 300π cm³. Total submerged volume = cone (1/3)π(6²)(10) + 6 spheres × (4/3)π(3³) = 120π + 216π = 336π cm³, so 336π − 300π = 36π cm³ of water overflows.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Melt and Cast: Conversion of Solids and Flow of Water"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q14",
+      "question": "A bullion mint melts a solid cylindrical gold ingot of radius 6 cm and length 14 cm to stamp identical circular coins of diameter 3 cm and thickness 2 mm. If 10% of the molten gold is lost as trimming waste, how many complete coins can be minted?",
+      "options": [
+        "100",
+        "252",
+        "1008",
+        "1120"
+      ],
+      "correctIndex": 2,
+      "explanation": "Usable gold volume = 0.9 × π(6²)(14) = 453.6π cm³. Each coin has radius 1.5 cm and thickness 0.2 cm, so coin volume = π(1.5²)(0.2) = 0.45π cm³, yielding 453.6π ÷ 0.45π = 1008 complete coins.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Melt and Cast: Conversion of Solids and Flow of Water"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q15",
+      "question": "A laboratory reservoir drains simultaneously through two circular pipes whose specifications are listed below:\n• Pipe X: Internal radius = 2 cm, Water speed = 2.5 m/s\n• Pipe Y: Internal radius = 3 cm, Water speed = 1.0 m/s\nWhat is the ratio of the volume of water discharged by Pipe X to that discharged by Pipe Y in 1 minute?",
+      "options": [
+        "5 : 3",
+        "10 : 9",
+        "9 : 10",
+        "2 : 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Volume discharged per second is Q = πr²v. Using consistent units (cm and cm/s): Q_X = π(2²)(250) = 1000π cm³/s and Q_Y = π(3²)(100) = 900π cm³/s, so the ratio in 1 minute is 1000 : 900 = 10 : 9.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Melt and Cast: Conversion of Solids and Flow of Water"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q16",
+      "question": "An open-top stainless-steel dairy churn has the shape of a frustum of height 24 cm, top radius 21 cm, and closed bottom radius 14 cm. Taking π = 22/7, what area of metal sheet is required to fabricate this churn (ignoring seams)?",
+      "options": [
+        "2750 cm²",
+        "3256 cm²",
+        "4136 cm²",
+        "3366 cm²"
+      ],
+      "correctIndex": 3,
+      "explanation": "Slant height l = √(h² + (r₁ − r₂)²) = √(24² + (21 − 14)²) = √(576 + 49) = 25 cm. Open-top sheet area = frustum CSA + bottom base = (22/7)(21 + 14)(25) + (22/7)(14²) = 2750 + 616 = 3366 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: A Sliced Cone: Frustum"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q17",
+      "question": "A solid traffic cone of height H and base radius R is sliced horizontally by a plane parallel to its base at a distance H/3 above the base. What is the ratio of the volume of the lower frustum to the volume of the original uncut cone?",
+      "options": [
+        "19 : 27",
+        "8 : 27",
+        "26 : 27",
+        "19 : 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cutting at H/3 from the base leaves a top cone of height (2/3)H, whose linear dimensions are 2/3 of the original cone. Thus V_top ÷ V_original = (2/3)³ = 8/27, so V_frustum ÷ V_original = 1 − 8/27 = 19 : 27.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: A Sliced Cone: Frustum"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q18",
+      "question": "A frustum-shaped laboratory measuring cup of vertical height 12 cm and end radii 10 cm and 5 cm is filled to the brim with distilled water and poured completely into an empty upright cylindrical beaker of internal radius 10 cm. To what height does the water rise in the beaker?",
+      "options": [
+        "3 cm",
+        "5 cm",
+        "7 cm",
+        "21 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "The frustum's volume is V = (π × 12 ÷ 3)(10² + 10×5 + 5²) = 4π(175) = 700π cm³. Poured into a cylinder of radius 10 cm (base area 100π cm²), the liquid reaches a height of 700π ÷ 100π = 7 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: A Sliced Cone: Frustum"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q19",
+      "question": "Assertion (A): If the two circular ends of a frustum of height 8 cm have circumferences 18π cm and 6π cm, its curved surface area is 120π cm².\nReason (R): The slant height of a frustum with height h and end radii r₁ and r₂ is given by l = √(h² + (r₁ + r₂)²).",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true.",
+        "Both (A) and (R) are false."
+      ],
+      "correctIndex": 1,
+      "explanation": "From circumferences 18π and 6π cm, the end radii are 9 cm and 3 cm. True slant height is l = √(8² + (9 − 3)²) = 10 cm, giving CSA = π(9 + 3)(10) = 120π cm², so (A) is true; however, (R) is false because the formula uses (r₁ − r₂)², not (r₁ + r₂)².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: A Sliced Cone: Frustum"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q20",
+      "question": "A spacecraft thruster nozzle is an open-ended frustum of a cone with entrance radius 4 cm, exit radius 12 cm, and axial length 15 cm. If the nozzle walls were extended backward to meet at a theoretical apex, what would be the total height of the resulting full cone from apex to exit?",
+      "options": [
+        "7.5 cm",
+        "20.0 cm",
+        "45.0 cm",
+        "22.5 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "Let x be the height of the missing cone above the narrow 4 cm end. By similar triangles, x ÷ (x + 15) = 4 ÷ 12 = 1 ÷ 3, giving 3x = x + 15 → x = 7.5 cm, so the full cone height from apex to exit is 7.5 + 15 = 22.5 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: A Sliced Cone: Frustum"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q21",
+      "question": "A metalworker rolls a 216° sector of radius 10 cm into a conical mould, seals its base, and fills it completely with molten aluminium to cast identical solid spherical ball bearings of radius 1 cm. Assuming no metal loss, how many complete ball bearings can be cast?",
+      "options": [
+        "72",
+        "90",
+        "24",
+        "216"
+      ],
+      "correctIndex": 0,
+      "explanation": "The 216° sector of radius 10 cm forms a cone with base radius r = (216° ÷ 360°) × 10 = 6 cm and height h = √(10² − 6²) = 8 cm, so V_cone = (1/3)π(36)(8) = 96π cm³. Dividing by one ball bearing's volume (4/3)π(1³) = (4/3)π cm³ gives 96 × 3 ÷ 4 = 72 ball bearings.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q22",
+      "question": "A distillation condenser cap consists of a solid frustum of height 12 cm, bottom radius 11 cm, and top radius 6 cm, seamlessly topped by a solid hemisphere of radius 6 cm on its narrow face (and closed flat at the bottom). What is the total outer surface area of this composite cap?",
+      "options": [
+        "293π cm²",
+        "397π cm²",
+        "414π cm²",
+        "450π cm²"
+      ],
+      "correctIndex": 2,
+      "explanation": "Frustum slant height is l = √(12² + (11 − 6)²) = 13 cm, so frustum CSA = π(11 + 6)(13) = 221π cm². Adding the outer hemisphere CSA 2π(6²) = 72π cm² and the flat bottom base π(11²) = 121π cm² gives 221π + 72π + 121π = 414π cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q23",
+      "question": "A cooling tower sump shaped like an inverted frustum of a cone has top diameter 28 m, bottom diameter 14 m, and depth 9 m. Completely full of water, it is drained by a pump through a circular hose of internal radius 14 cm at a steady flow speed of 2.5 m/s. How many minutes does it take to empty the sump?",
+      "options": [
+        "250 minutes",
+        "350 minutes",
+        "87.5 minutes",
+        "1050 minutes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sump volume = (9 ÷ 3)π(14² + 14×7 + 7²) = 3π(343) = 1029π m³. Pump discharge rate = π(0.14²)(2.5)(60) = 2.94π m³/min, so time to empty = 1029π ÷ 2.94π = 350 minutes.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q24",
+      "question": "A toy designer builds a solid spinning top by mounting a cone—whose lateral shell matches a 288° sector of radius 15 cm—directly onto the flat face of a solid hemisphere of the same base radius. What is the total volume of the spinning top?",
+      "options": [
+        "720π cm³",
+        "1872π cm³",
+        "2736π cm³",
+        "1584π cm³"
+      ],
+      "correctIndex": 3,
+      "explanation": "The 288° sector of radius 15 cm gives a cone of base radius r = (288° ÷ 360°) × 15 = 12 cm and height h = √(15² − 12²) = 9 cm. Total volume = cone (1/3)π(12²)(9) + hemisphere (2/3)π(12³) = 432π + 1152π = 1584π cm³.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q25",
+      "question": "A tall cylindrical glass tank of internal radius 12 cm contains water to a depth of 15 cm. A solid composite sinker—made by joining a frustum (height 6 cm, radii 9 cm and 3 cm) and a cone (radius 3 cm, height 6 cm) at their 3 cm faces—is lowered gently until completely submerged without spilling water. By how many centimetres does the water level rise?",
+      "options": [
+        "1.375 cm",
+        "1.50 cm",
+        "1.75 cm",
+        "2.00 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sinker volume = frustum (6 ÷ 3)π(9² + 9×3 + 3²) + cone (1/3)π(3²)(6) = 234π + 18π = 252π cm³. Dividing by the tank's base area π(12²) = 144π cm² gives a water rise of 252 ÷ 144 = 1.75 cm (reaching 16.75 cm, fully submerging the 12 cm tall sinker).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q26",
+      "question": "A chemical laboratory funnel is formed by rolling a circular sector of stainless-steel sheet of radius 15 cm into a right circular cone of vertical height 12 cm (with no overlap). What are the central angle of the sector and the internal capacity of the funnel?",
+      "options": [
+        "144°, 216π cm³",
+        "216°, 324π cm³",
+        "216°, 432π cm³",
+        "288°, 324π cm³"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since the sector radius becomes the slant height (l = 15 cm), the cone's base radius is r = √(l² − h²) = √(15² − 12²) = 9 cm. Thus the sector angle is (r/l) × 360° = (9/15) × 360° = 216°, and the volume is (1/3)πr²h = (1/3)π(9²)(12) = 324π cm³.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: From Sector to Cone and Cone to Sector"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q27",
+      "question": "An architectural canopy is a right circular cone of base radius 7 m and vertical height 24 m, stitched from a single flat sector cut from a circular canvas disc (with zero seam overlap). Find the radius of the original circular disc and the area of the leftover canvas piece that is discarded.",
+      "options": [
+        "Radius 24 m; 408π m² discarded",
+        "Radius 25 m; 175π m² discarded",
+        "Radius 25 m; 450π m² discarded",
+        "Radius 31 m; 744π m² discarded"
+      ],
+      "correctIndex": 2,
+      "explanation": "The radius of the original canvas disc equals the cone's slant height l = √(r² + h²) = √(7² + 24²) = 25 m, giving full disc area 625π m². Subtracting the cone's curved surface area πrl = 175π m² leaves 625π − 175π = 450π m² discarded.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: From Sector to Cone and Cone to Sector"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q28",
+      "question": "A circular aluminium disc of radius 20 cm is cut along two radii into complementary sectors of central angles 216° and 144°, which are rolled into two open conical radar horns. What is the ratio of the volume of the wider cone (from the 216° sector) to that of the narrower cone (from the 144° sector)?",
+      "options": [
+        "3√21 : 7",
+        "27 : 8",
+        "9 : 4",
+        "3 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both cones share slant height l = 20 cm, with radii r₁ = (216/360) × 20 = 12 cm (h₁ = √(20² − 12²) = 16 cm) and r₂ = (144/360) × 20 = 8 cm (h₂ = √(20² − 8²) = 4√21 cm). Hence V₁ : V₂ = (12² × 16) : (8² × 4√21) = 2304 : 256√21 = 9 : √21 = 3√21 : 7.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: From Sector to Cone and Cone to Sector"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q29",
+      "question": "A surveyor's hollow conical plumb-bob shell has a curved surface area of 65π cm² and a base circumference of 10π cm. When cut along one straight slant edge and laid completely flat as a circular sector, what is the perimeter of the flat sector?",
+      "options": [
+        "(13 + 10π) cm",
+        "(26 + 5π) cm",
+        "10π cm",
+        "(26 + 10π) cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "From circumference 2πr = 10π cm we get r = 5 cm, and from curved surface area πrl = 65π cm² we get slant height l = 13 cm. Unrolling the cone produces a sector bounded by two straight radii of length l and an arc of length 2πr, giving perimeter 2(13) + 10π = (26 + 10π) cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: From Sector to Cone and Cone to Sector"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q30",
+      "question": "A packaging engineer tests four circular paper sectors—all of radius 10 cm—with central angles 180°, 216°, 288°, and 324° by rolling each into an open conical cup. Which sector angle yields the cup with the maximum capacity?",
+      "options": [
+        "180°",
+        "216°",
+        "288°",
+        "324°"
+      ],
+      "correctIndex": 2,
+      "explanation": "With slant height l = 10 cm, base radius is r = 10 × (θ/360°) and volume is (1/3)πr²√(100 − r²). Evaluating r²h gives: 180° → 125√3 ≈ 216.5, 216° → 288, 288° → 64 × 6 = 384, and 324° → 81√19 ≈ 353.1, so 288° maximizes the volume (at 128π cm³).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: From Sector to Cone and Cone to Sector"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q31",
+      "question": "A cylindrical cryogenic storage capsule of radius 3.5 m is closed at both ends by two identical hemispherical caps, giving a total outer length of 17 m. Find the cost of applying an anti-frost coating over its entire outer surface at ₹120 per m² (use π = 22/7).",
+      "options": [
+        "₹35,640",
+        "₹44,880",
+        "₹54,120",
+        "₹63,360"
+      ],
+      "correctIndex": 1,
+      "explanation": "With radius r = 3.5 m, the two hemispherical caps occupy 2r = 7 m of the total length, leaving cylinder height h = 17 − 7 = 10 m. Total outer surface area is 2πrh + 4πr² = 2 × (22/7) × 3.5 × (10 + 7) = 374 m², so coating cost is 374 × ₹120 = ₹44,880.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Joining Two Solids: Combination of Solids"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q32",
+      "question": "Two identical non-overlapping conical cavities, each of base radius 3 cm and vertical depth 4 cm, are drilled into the top 15 cm × 10 cm face of a solid aluminium cuboid measuring 15 cm × 10 cm × 6 cm. Find the total surface area of the remaining block (use π = 3.14).",
+      "options": [
+        "637.68 cm²",
+        "562.32 cm²",
+        "665.94 cm²",
+        "694.20 cm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "The cuboid's surface area is 2(15×10 + 10×6 + 6×15) = 600 cm², and each conical cavity (r = 3 cm, h = 4 cm) has slant height l = 5 cm. Drilling both non-overlapping cavities removes 2πr² = 18π cm² from the top face and exposes 2πrl = 30π cm² inside, giving 600 + 12(3.14) = 637.68 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Joining Two Solids: Combination of Solids"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q33",
+      "question": "A marine navigation buoy is constructed by joining a solid right circular cone to a solid hemisphere along their common circular base of radius 9 cm. If the total volume of the buoy equals that of a solid cylinder of radius 9 cm and height 10 cm, what is the total outer surface area of the buoy?",
+      "options": [
+        "270π cm²",
+        "315π cm²",
+        "378π cm²",
+        "297π cm²"
+      ],
+      "correctIndex": 3,
+      "explanation": "Equating buoy volume (2/3)π(9³) + (1/3)π(9²)(h) to the cylinder volume π(9²)(10) gives 18 + h = 30, so cone height h = 12 cm and slant height l = √(9² + 12²) = 15 cm. The exposed surface area of the buoy is 2πr² + πrl = 162π + 135π = 297π cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Joining Two Solids: Combination of Solids"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q34",
+      "question": "Assertion (A): When a solid hemisphere of radius r is joined coaxially to the circular top face of a solid cylinder of radius r and height h (r, h > 0), the total surface area of the composite solid is strictly less than the sum of the individual total surface areas of the cylinder and the hemisphere.\\nReason (R): On joining along their matching circular faces of radius r, two circular faces of combined area 2πr² become internal and are no longer exposed.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Joining the two solids conceals the cylinder's top face (πr²) and the hemisphere's base (πr²), reducing the sum of their individual total surface areas by 2πr² > 0 to 2πrh + 3πr². Thus both Assertion (A) and Reason (R) are true, and (R) correctly explains (A).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Joining Two Solids: Combination of Solids"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q35",
+      "question": "From a solid cylindrical glass rod of radius 5 cm and height 20 cm, a hemisphere of radius 5 cm is scooped out from the top end and a cone of base radius 5 cm and vertical depth 12 cm is scooped out coaxially from the bottom end. What is the total surface area of the remaining glass piece?",
+      "options": [
+        "85π cm²",
+        "310π cm²",
+        "315π cm²",
+        "365π cm²"
+      ],
+      "correctIndex": 2,
+      "explanation": "Because both cavities have radius 5 cm matching the cylinder's ends, neither flat circular face remains, and the cavities do not meet (5 + 12 < 20). The exposed area is the outer cylinder CSA plus both inner curved surfaces: 2π(5)(20) + 2π(5²) + π(5)(13) = 200π + 50π + 65π = 315π cm², where l = √(5² + 12²) = 13 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Joining Two Solids: Combination of Solids"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q36",
+      "question": "A metallurgical lab melts a solid copper sphere of diameter 18 cm and draws the entire metal into a uniform cylindrical wire of diameter 6 mm. What is the length of the wire in metres?",
+      "options": [
+        "27 m",
+        "108 m",
+        "864 m",
+        "1080 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equating the sphere's volume (4/3)π(9³) = 972π cm³ to the wire's volume π(0.3)²L (since radius r = 3 mm = 0.3 cm) gives 0.09L = 972, so L = 10,800 cm = 108 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Melt and Cast: Conversion of Solids and Flow of Water"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q37",
+      "question": "Water in a rectangular irrigation canal 4 m wide and 1.5 m deep flows at 9 km/h. How much agricultural area (in hectares, where 1 hectare = 10,000 m²) can it irrigate in 40 minutes if 6 cm of standing water is required across the field?",
+      "options": [
+        "6 hectares",
+        "40 hectares",
+        "90 hectares",
+        "60 hectares"
+      ],
+      "correctIndex": 3,
+      "explanation": "In 40 minutes (2/3 hour), the water column length is 9000 × (2/3) = 6000 m, giving volume 4 × 1.5 × 6000 = 36,000 m³. Dividing by the 0.06 m standing-water depth yields 600,000 m², which equals 60 hectares (1 hectare = 10,000 m²).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Melt and Cast: Conversion of Solids and Flow of Water"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q38",
+      "question": "A foundry melts 25 solid lead spheres, each of radius 3 cm, to cast hollow cylindrical counterweights of outer radius 5 cm, inner radius 4 cm, and height 10 cm. If 10% of the molten lead is lost as slag during casting, how many complete counterweights can be cast?",
+      "options": [
+        "9",
+        "10",
+        "3",
+        "81"
+      ],
+      "correctIndex": 0,
+      "explanation": "The 25 spheres have total volume 25 × (4/3)π(3³) = 900π cm³, of which 90% (810π cm³) is usable after slag loss. Each hollow counterweight has volume π(5² − 4²)(10) = 90π cm³, yielding 810π ÷ 90π = 9 complete counterweights.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Melt and Cast: Conversion of Solids and Flow of Water"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q39",
+      "question": "A cylindrical glass beaker of internal radius 6 cm and height 15 cm contains water up to a depth of 11 cm. Solid metal marbles, each of radius 3 cm, are gently lowered one by one into the beaker until the water just reaches the brim without overflowing. How many marbles are added?",
+      "options": [
+        "3 marbles",
+        "6 marbles",
+        "4 marbles",
+        "11 marbles"
+      ],
+      "correctIndex": 2,
+      "explanation": "The empty headspace above the water has volume π(6²)(15 − 11) = 144π cm³, and each marble of radius 3 cm displaces (4/3)π(3³) = 36π cm³. Therefore, 144π ÷ 36π = 4 marbles fit completely submerged and bring the water level flush with the brim.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Melt and Cast: Conversion of Solids and Flow of Water"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q40",
+      "question": "A hemispherical mixing vat of internal diameter 6 m is completely full of liquid reagent and drains through a circular pipe of internal diameter 10 cm at a steady speed of 1.5 m/s into an empty cylindrical storage tank of internal diameter 4 m. Find the time taken to empty the vat and the final liquid height in the cylindrical tank.",
+      "options": [
+        "20 minutes; 4.5 m",
+        "80 minutes; 4.5 m",
+        "80 minutes; 1.125 m",
+        "160 minutes; 9.0 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "The vat volume is (2/3)π(3³) = 18π m³; through a pipe of radius 0.05 m at 90 m/min (1.5 m/s), the flow rate is π(0.0025)(90) = 0.225π m³/min, so draining takes 18π ÷ 0.225π = 80 minutes. In the cylindrical tank of radius 2 m, this volume reaches height 18π ÷ (π × 2²) = 4.5 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Melt and Cast: Conversion of Solids and Flow of Water"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q41",
+      "question": "A solid architectural concrete pedestal shaped like a frustum of a cone has bottom radius 14 cm, top radius 7 cm, and vertical height 24 cm. Find the total surface area of the pedestal (use π = 22/7).",
+      "options": [
+        "1650 cm²",
+        "1804 cm²",
+        "2354 cm²",
+        "2420 cm²"
+      ],
+      "correctIndex": 3,
+      "explanation": "The slant height is l = √(24² + (14 − 7)²) = √(576 + 49) = 25 cm. Including both circular ends, total surface area is π[(R + r)l + R² + r²] = (22/7)[21 × 25 + 196 + 49] = (22/7)(770) = 2420 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: A Sliced Cone: Frustum"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q42",
+      "question": "A laboratory collection bucket shaped like a frustum of a cone has circular end radii 21 cm and 14 cm and an internal capacity of 23,408 cm³. Find the slant height of the bucket (use π = 22/7).",
+      "options": [
+        "25 cm",
+        "24 cm",
+        "8 cm",
+        "35 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using V = (1/3)πh(R² + Rr + r²), we have 23,408 = (1/3)(22/7)h(441 + 294 + 196) = (22/21)(931)h = (22 × 133 / 3)h, which gives vertical height h = 24 cm. Thus the slant height is l = √(h² + (R − r)²) = √(24² + 7²) = 25 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: A Sliced Cone: Frustum"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q43",
+      "question": "A conical crystal champagne flute of vertical depth 18 cm (with its vertex at the bottom) is filled with three layered beverages of equal vertical thickness 6 cm each. What is the ratio of the volume of the middle layer to the volume of the top layer?",
+      "options": [
+        "8 : 27",
+        "1 : 7",
+        "7 : 19",
+        "3 : 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Measured from the bottom vertex, the cones up to heights 6 cm, 12 cm, and 18 cm are similar with heights in the ratio 1 : 2 : 3, so their volumes are in the ratio 1³ : 2³ : 3³ = 1 : 8 : 27. Subtracting successive layers gives 1 unit (bottom), 8 − 1 = 7 units (middle), and 27 − 8 = 19 units (top), so middle : top = 7 : 19.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: A Sliced Cone: Frustum"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q44",
+      "question": "An engineer approximates the volume V_frustum of a frustum-shaped hopper (vertical height h, end radii r₁ and r₂ with r₁ ≠ r₂) using V_approx, the volume of a cylinder of height h and arithmetic-mean radius (r₁ + r₂)/2. Which statement is true?",
+      "options": [
+        "V_frustum is always equal to V_approx.",
+        "V_frustum is always greater than V_approx by (πh/12)(r₁ − r₂)².",
+        "V_frustum is always less than V_approx by (πh/12)(r₁ − r₂)².",
+        "V_frustum is greater than V_approx only when r₁ > 2r₂."
+      ],
+      "correctIndex": 1,
+      "explanation": "Computing V_frustum − V_approx = (πh/3)(r₁² + r₁r₂ + r₂²) − πh[(r₁ + r₂)/2]² gives (πh/12)(4r₁² + 4r₁r₂ + 4r₂² − 3r₁² − 6r₁r₂ − 3r₂²) = (πh/12)(r₁ − r₂)². Because (r₁ − r₂)² > 0 for r₁ ≠ r₂, V_frustum is always strictly greater than V_approx by (πh/12)(r₁ − r₂)².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: A Sliced Cone: Frustum"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q45",
+      "question": "An open-ended megaphone horn in the shape of a frustum of a cone has small-end diameter 10 cm, large-end diameter 30 cm, and slant length 26 cm. If its conical wall is extended back to the imaginary apex, how far is that apex from the small circular end along the slant edge, and what is the vertical length of the megaphone?",
+      "options": [
+        "13 cm from apex; 26 cm vertical length",
+        "26/3 cm from apex; 24 cm vertical length",
+        "39 cm from apex; 36 cm vertical length",
+        "13 cm from apex; 24 cm vertical length"
+      ],
+      "correctIndex": 3,
+      "explanation": "With r = 5 cm, R = 15 cm, and frustum slant length 26 cm, the vertical length of the megaphone is h = √(26² − (15 − 5)²) = √576 = 24 cm. By similar triangles, the slant distance l₀ from the apex to the small end satisfies l₀/(l₀ + 26) = 5/15 = 1/3, giving l₀ = 13 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: A Sliced Cone: Frustum"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q46",
+      "question": "A grain-storage hopper consists of a vertical cylinder of radius 6 m and height 5 m surmounted by a conical roof of the same radius and vertical height 8 m. If the conical roof (without a base) is slit along one slant edge and laid flat as a circular sector, find the sector's central angle and the total outer exposed surface area of the hopper (excluding the ground base).",
+      "options": [
+        "270°; 108π m²",
+        "216°; 156π m²",
+        "216°; 120π m²",
+        "108°; 120π m²"
+      ],
+      "correctIndex": 2,
+      "explanation": "The conical roof has slant height l = √(6² + 8²) = 10 m, so flattening its lateral surface yields a sector of central angle (r/l) × 360° = (6/10) × 360° = 216°. The hopper's total outer exposed surface area is cylinder CSA + cone CSA = 2π(6)(5) + π(6)(10) = 60π + 60π = 120π m².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q47",
+      "question": "A solid brass frustum of vertical height 8 cm and end radii 12 cm and 6 cm is melted and recast without loss into a solid cylinder of radius 4 cm. How does the total surface area (TSA) of the recast cylinder compare with that of the original frustum?",
+      "options": [
+        "The cylinder's TSA is 8π cm² greater.",
+        "The frustum's TSA is 8π cm² greater.",
+        "The cylinder's TSA is 16π cm² greater.",
+        "Both solids have the exact same TSA."
+      ],
+      "correctIndex": 0,
+      "explanation": "The frustum has volume (8/3)π(12² + 12×6 + 6²) = 672π cm³ and slant height l = √(8² + 6²) = 10 cm, giving TSA = π(12 + 6)(10) + 144π + 36π = 360π cm². Recasting into a cylinder of radius 4 cm gives height H = 672π ÷ 16π = 42 cm and TSA = 2π(4)(42) + 2π(16) = 368π cm², which is 8π cm² greater.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q48",
+      "question": "A composite chemical storage vessel (all interior sections open to one another) consists of a cylindrical barrel of internal diameter 6 m and height 6 m, fitted with a hemispherical bottom and a conical top of vertical height 4 m (both of internal diameter 6 m). If liquid is pumped in at 6600 litres per minute, how long will it take to completely fill the vessel (use π = 22/7; 1 m³ = 1000 litres)?",
+      "options": [
+        "31.4 minutes",
+        "40 minutes",
+        "48.6 minutes",
+        "160 minutes"
+      ],
+      "correctIndex": 1,
+      "explanation": "With internal radius r = 3 m, the combined internal volume is (2/3)π(27) + π(9)(6) + (1/3)π(9)(4) = 18π + 54π + 12π = 84π m³. Using π = 22/7, capacity is 84 × (22/7) = 264 m³ = 264,000 litres, so filling at 6600 litres/min takes 264,000 ÷ 6600 = 40 minutes.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q49",
+      "question": "A concentric circular hole of radius 10 cm is cut from a flat circular brass disc of radius 25 cm to form a ring, and a 216° sector of this ring is rolled by joining its straight radial edges into an open frustum-shaped lamp collar. What are the curved surface area and the vertical height of the resulting frustum?",
+      "options": [
+        "315π cm²; 15 cm height",
+        "525π cm²; 12 cm height",
+        "189π cm²; 9 cm height",
+        "315π cm²; 12 cm height"
+      ],
+      "correctIndex": 3,
+      "explanation": "The frustum's slant height is l = 25 − 10 = 15 cm, while its rim circumferences are (216/360) × 2π(25) = 30π cm (R = 15 cm) and (216/360) × 2π(10) = 12π cm (r = 6 cm). Hence vertical height h = √(15² − (15 − 6)²) = 12 cm, and curved surface area is π(15 + 6)(15) = 315π cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-surface-areas-and-volumes-ii-s10-q50",
+      "question": "A solid metal centrifuge rotor tip consists of a cylinder (radius 6 cm, height 5 cm), topped seamlessly by a frustum of a cone (bottom radius 6 cm, top radius 3 cm, vertical height 4 cm), which is capped seamlessly on its 3 cm face by a solid hemisphere of radius 3 cm. Find the total volume and total exposed surface area of the rotor tip.",
+      "options": [
+        "282π cm³; 249π cm²",
+        "300π cm³; 159π cm²",
+        "282π cm³; 159π cm²",
+        "282π cm³; 123π cm²"
+      ],
+      "correctIndex": 2,
+      "explanation": "Total volume is V_cyl + V_frustum + V_hemi = π(36)(5) + (4/3)π(36 + 18 + 9) + (2/3)π(27) = 180π + 84π + 18π = 282π cm³. With slant height l = √(4² + 3²) = 5 cm and circular joins hidden, total exposed surface area is (36π + 60π) + π(6 + 3)(5) + 2π(9) = 96π + 45π + 18π = 159π cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    }
+  ]
+}

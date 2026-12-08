@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-areas-related-to-circles",
+  "chapterTitle": "Areas Related to Circles",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 3,
+  "difficulty": "Basic",
+  "durationMinutes": 45,
+  "questions": [
+    {
+      "id": "class-10-areas-related-to-circles-s3-q1",
+      "question": "A baker cuts a sector-shaped pastry slice of radius 10 cm whose curved outer crust has an arc length of 12 cm. What is the area of the top face of this pastry slice?",
+      "options": [
+        "30 cm²",
+        "60 cm²",
+        "120 cm²",
+        "240 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using A = ½ × L × r, the area of the sector is ½ × 12 × 10 = 60 cm². Remember not to omit the factor of ½ when finding sector area directly from arc length and radius.",
+      "difficulty": "Basic",
+      "topicTag": "Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q2",
+      "question": "A railway station clock has a minute hand of length 14 cm. What angle does this minute hand sweep as it moves from 10:15 a.m. to 10:25 a.m.?",
+      "options": [
+        "10°",
+        "30°",
+        "60°",
+        "120°"
+      ],
+      "correctIndex": 2,
+      "explanation": "A clock's minute hand sweeps 360° in 60 minutes, which is 6° per minute. From 10:15 a.m. to 10:25 a.m. is 10 minutes, so the angle swept is 10 × 6° = 60°.",
+      "difficulty": "Basic",
+      "topicTag": "Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q3",
+      "question": "An architect designs a stained-glass fanlight shaped as a circular sector with area 38.5 cm² and radius 7 cm. Using π = 22/7, what is the central angle of this sector?",
+      "options": [
+        "45°",
+        "60°",
+        "120°",
+        "90°"
+      ],
+      "correctIndex": 3,
+      "explanation": "Set sector area equal to (θ ÷ 360°) × π × r²: 38.5 = (θ ÷ 360°) × (22/7) × 7 × 7 = (θ ÷ 360°) × 154. Since 38.5 ÷ 154 = ¼, the central angle is ¼ × 360° = 90°.",
+      "difficulty": "Basic",
+      "topicTag": "Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q4",
+      "question": "Four circular sector garden beds each have radius 6 m. Three of them represent the exact same sector size, while one is the odd one out. Which garden bed is the odd one out?",
+      "options": [
+        "Bed A: Central angle 90°",
+        "Bed B: Curved border (arc) length 3π m",
+        "Bed C: Surface area 9π m²",
+        "Bed D: Total perimeter (6π + 12) m"
+      ],
+      "correctIndex": 3,
+      "explanation": "For radius r = 6 m, a 90° sector has arc length L = (90° ÷ 360°) × 2π × 6 = 3π m and area (90° ÷ 360°) × π × 6² = 9π m², so Beds A, B, and C describe the same 90° sector. Since sector perimeter is L + 2r, Bed D's perimeter (6π + 12) m gives L = 6π m, which corresponds to a 180° semicircle.",
+      "difficulty": "Basic",
+      "topicTag": "Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q5",
+      "question": "At a bakery, a small circular tart has radius r and a large tart has radius 2r. A slice with the same central angle θ is cut from each. Match each ratio (Large slice : Small slice) to its correct value:\nP. Central angle ratio | 1. 2 : 1\nQ. Curved crust length ratio | 2. 4 : 1\nR. Top surface area ratio | 3. 1 : 1",
+      "options": [
+        "P-3, Q-1, R-2",
+        "P-3, Q-2, R-1",
+        "P-1, Q-3, R-2",
+        "P-2, Q-1, R-3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Both slices have the same central angle θ, so the central angle ratio is 1 : 1 (P-3). Arc length scales linearly with radius (2r : r = 2 : 1, Q-1), whereas sector area scales with radius squared ((2r)² : r² = 4 : 1, R-2).",
+      "difficulty": "Basic",
+      "topicTag": "Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q6",
+      "question": "A cylindrical drainage pipe has an internal circular cross-section of radius 10 cm, and water fills a minor segment whose surface chord subtends 90° at the centre. Using π = 3.14, what is the cross-sectional area of the water?",
+      "options": [
+        "28.5 cm²",
+        "50.0 cm²",
+        "78.5 cm²",
+        "128.5 cm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Minor segment area = Sector area − Triangle area = ¼ × 3.14 × 10² − ½ × 10 × 10 = 78.5 − 50 = 28.5 cm². Subtracting the central right-angled triangle from the 90° sector leaves the minor segment.",
+      "difficulty": "Basic",
+      "topicTag": "A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q7",
+      "question": "An engineer is calculating the cross-sectional area of fluid in a horizontal cylindrical tank when it is more than half full (forming a major segment). Which formula is ALWAYS correct?",
+      "options": [
+        "Area of major sector − Area of central triangle",
+        "Area of full circle − Area of minor segment",
+        "Area of minor sector + Area of central triangle",
+        "Area of semicircle + Area of central triangle"
+      ],
+      "correctIndex": 1,
+      "explanation": "A chord splits a circle into a minor segment and a major segment whose areas add up to the full circle, so Major segment area = Area of full circle − Area of minor segment. Subtracting the triangle from the major sector is a common error because the major segment includes the central triangle.",
+      "difficulty": "Basic",
+      "topicTag": "A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q8",
+      "question": "A circular plaza of radius 6 m has a straight decorative brass inlay chord that subtends an angle of 60° at the plaza's centre. What is the area of the triangle formed by this chord and the two radii to its ends?",
+      "options": [
+        "6√3 m²",
+        "9√3 m²",
+        "18 m²",
+        "36√3 m²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Two radii of 6 m with a 60° angle between them form an equilateral triangle of side 6 m. Its area is (√3 ÷ 4) × 6² = 9√3 m².",
+      "difficulty": "Basic",
+      "topicTag": "A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q9",
+      "question": "A pastry chef slices off a minor segment from a circular cake of radius 14 cm using a straight cut that subtends 90° at the centre. Using π = 22/7, what is the exact perimeter of this minor segment?",
+      "options": [
+        "(22 + 28) cm",
+        "(22 + 28√2) cm",
+        "(22 + 14√2) cm",
+        "(44 + 14√2) cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "The perimeter of a segment is (Arc length + Chord length), not (Arc length + 2r). For r = 14 cm and θ = 90°, the arc length is ¼ × 2 × (22/7) × 14 = 22 cm and the right-triangle chord length is √(14² + 14²) = 14√2 cm, giving (22 + 14√2) cm.",
+      "difficulty": "Basic",
+      "topicTag": "A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q10",
+      "question": "On a circular dartboard of radius 8 cm, three chords subtend central angles of 60°, 90°, and 120° respectively. Which statement about the central triangles formed by each chord and two radii is TRUE?",
+      "options": [
+        "The 120° triangle has twice the area of the 60° triangle.",
+        "The 90° triangle has a smaller area than the 60° triangle.",
+        "The 60° triangle and the 120° triangle have the exact same area.",
+        "All three triangles have the same area because they share the same radius."
+      ],
+      "correctIndex": 2,
+      "explanation": "For radius r, a 60° chord gives an equilateral triangle of area (√3 ÷ 4)r², and a 120° chord gives an isosceles triangle of area ½ × r² × sin 120° = (√3 ÷ 4)r² as well. Therefore, both triangles have the exact same area (16√3 cm² for r = 8 cm).",
+      "difficulty": "Basic",
+      "topicTag": "A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q11",
+      "question": "A circular pizza of maximum possible diameter is packed snugly inside a square cardboard box of side 20 cm. Using π = 3.14, what is the total area of the empty corner spaces around the pizza inside the box?",
+      "options": [
+        "86 cm²",
+        "21.5 cm²",
+        "114 cm²",
+        "314 cm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "The inscribed pizza has diameter 20 cm, so its radius is 10 cm. Empty corner space = Square area − Circle area = 20² − 3.14 × 10² = 400 − 314 = 86 cm².",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q12",
+      "question": "A carpenter cuts the largest possible square tabletop from a circular wooden disc of radius 10 cm. Using π = 3.14, how much wood surface area is trimmed off as waste?",
+      "options": [
+        "86 cm²",
+        "114 cm²",
+        "200 cm²",
+        "214 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "The diagonal of the inscribed square equals the circle's diameter (2 × 10 = 20 cm), so the square's area is ½ × 20² = 200 cm². Waste area = Circle area − Square area = 3.14 × 10² − 200 = 314 − 200 = 114 cm².",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q13",
+      "question": "A square ceramic floor tile of side 10 cm has two quarter-circle arcs drawn from opposite corners with radius 10 cm, overlapping to form a central leaf-shaped pattern. Using π = 3.14, what is the area of the leaf pattern?",
+      "options": [
+        "28.5 cm²",
+        "43.0 cm²",
+        "57.0 cm²",
+        "78.5 cm²"
+      ],
+      "correctIndex": 2,
+      "explanation": "The leaf is the overlap of two quarter-circles of radius 10 cm inside a 10 cm square: Leaf area = 2 × (¼ × 3.14 × 10²) − 10² = 157 − 100 = 57 cm².",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q14",
+      "question": "A metalworker stamps a maximum-size circular disc out of a square sheet, and then stamps a maximum-size square out of that circular disc. What is the ratio of the area of the original outer square to the area of the final inner square?",
+      "options": [
+        "4 : 1",
+        "2 : 1",
+        "√2 : 1",
+        "π : 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "If the inscribed circle has radius r, the outer square has side 2r and area (2r)² = 4r². The inner square has diagonal 2r and area ½ × (2r)² = 2r², so the ratio of outer square area to inner square area is 4r² : 2r² = 2 : 1.",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q15",
+      "question": "Two identical circular garden rings of radius r overlap so that each circle passes through the centre of the other, forming a symmetrical lens-shaped region. What central angle does their common chord subtend at the centre of each circle?",
+      "options": [
+        "60°",
+        "90°",
+        "180°",
+        "120°"
+      ],
+      "correctIndex": 3,
+      "explanation": "Joining the two centres and an intersection point forms an equilateral triangle of side r with a 60° angle at each centre. Since the lens extends symmetrically to both intersection points, the common chord subtends 60° + 60° = 120° at each circle's centre.",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q16",
+      "question": "Three identical circular coins of radius 2 cm are placed flat on a table so that each coin touches the other two. What is the area of the enclosed gap trapped between the three coins?",
+      "options": [
+        "(4√3 − 2π) cm²",
+        "(4√3 − 4π) cm²",
+        "(16√3 − 2π) cm²",
+        "(2√3 − π) cm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Joining the centres forms an equilateral triangle of side 2r = 4 cm with area (√3 ÷ 4) × 4² = 4√3 cm². Inside it lie three 60° sectors (together a semicircle of area ½ × π × 2² = 2π cm²), leaving a gap of (4√3 − 2π) cm².",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q17",
+      "question": "Three identical cylindrical steel pipes of radius 7 cm are bundled tightly together so each touches the other two, and a single loop of rope is tied snugly around the outside of the bundle. Using π = 22/7, what is the length of the rope?",
+      "options": [
+        "44 cm",
+        "65 cm",
+        "86 cm",
+        "132 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "The rope consists of 3 straight tangent segments of length 2r = 14 cm each (3 × 14 = 42 cm) plus 3 curved 120° arcs totalling one full circumference (2 × (22/7) × 7 = 44 cm). Total rope length = 42 + 44 = 86 cm.",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q18",
+      "question": "A flat conveyor belt wraps tightly around two identical cylindrical drums, each of radius 7 cm, whose centres are 25 cm apart. Using π = 22/7, what is the total length of the conveyor belt?",
+      "options": [
+        "69 cm",
+        "72 cm",
+        "138 cm",
+        "94 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "Around two equal drums of radius r with centres d apart, the belt has two straight lengths (2d = 2 × 25 = 50 cm) and two semicircular wraps totalling one circumference (2πr = 2 × (22/7) × 7 = 44 cm). Total belt length = 50 + 44 = 94 cm.",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q19",
+      "question": "An athletics running track has two parallel straight sections of 90 m each, joined at the ends by two identical semicircles, giving a total inner perimeter of 400 m. Taking π = 22/7, what is the radius of each semicircular end?",
+      "options": [
+        "17.5 m",
+        "35 m",
+        "55 m",
+        "70 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "The inner perimeter equals two 90 m straights plus one full circle from the two semicircular ends: 400 = 180 + 2πr, so 2 × (22/7) × r = 220 m. Solving gives r = 220 × 7 ÷ 44 = 35 m.",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q20",
+      "question": "A technician wraps a taut measuring tape once around a bundle of identical circular cables of radius r: in Case A, 2 cables sit side-by-side; in Case B, 3 cables form a triangle; and in Case C, 4 cables form a square. How does the total length of the CURVED portions of the tape compare across the three cases?",
+      "options": [
+        "Case A has the shortest curved portion, and Case C has the longest.",
+        "Case B has a curved portion of πr, while Case C has 2πr.",
+        "The curved portion doubles each time another pipe is added to the cluster.",
+        "All three cases have the exact same curved portion length of 2πr."
+      ],
+      "correctIndex": 3,
+      "explanation": "Regardless of whether the loop wraps around 2 pipes (two 180° arcs), 3 pipes in a triangle (three 120° arcs), or 4 pipes in a square (four 90° arcs), the exterior angles around any convex bundle always sum to 360°, so the curved parts always total exactly 2πr.",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q21",
+      "question": "A circular park fountain of radius 5 m is surrounded by a paved walking ring of uniform width 200 cm. Using π = 3.14, what is the area of the paved walking path?",
+      "options": [
+        "12.56 m²",
+        "37.68 m²",
+        "153.86 m²",
+        "75.36 m²"
+      ],
+      "correctIndex": 3,
+      "explanation": "Convert the path width first: 200 cm = 2 m, giving inner radius r = 5 m and outer radius R = 5 + 2 = 7 m. Ring area = π(R² − r²) = 3.14 × (49 − 25) = 3.14 × 24 = 75.36 m².",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q22",
+      "question": "A car's rear windshield wiper sweeps through an angle of 120°, with its rubber blade extending from 6 cm to 18 cm away from the pivot. In terms of π, what area of glass does the blade clean in one sweep?",
+      "options": [
+        "48π cm²",
+        "96π cm²",
+        "108π cm²",
+        "288π cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "The wiped region is a sector of a ring with R = 18 cm, r = 6 cm, and θ = 120°: Area = (120° ÷ 360°) × π × (18² − 6²) = ⅓ × π × (324 − 36) = 96π cm².",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q23",
+      "question": "A bicycle wheel has a radius of 35 cm. Using π = 22/7, how many complete revolutions does the wheel make when the cyclist rides a straight distance of 1.1 km?",
+      "options": [
+        "50",
+        "250",
+        "500",
+        "1000"
+      ],
+      "correctIndex": 2,
+      "explanation": "One revolution covers one circumference: C = 2 × (22/7) × 35 = 220 cm = 2.2 m. Dividing the total distance 1.1 km = 1100 m by 2.2 m gives 1100 ÷ 2.2 = 500 revolutions.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q24",
+      "question": "When solving a multi-step engineering problem that combines sectors, segments, and circular rings before multiplying by the number of identical parts, why is it best practice to keep π symbolic until the final step?",
+      "options": [
+        "Keeping π exact until the end avoids compounding rounding errors across intermediate steps.",
+        "The value of π changes depending on the central angle of a sector.",
+        "Multiplying by π at the start makes straight-sided triangle areas depend on π.",
+        "Using π = 3.14 and π = 22/7 always produces identical final answers when rounded early."
+      ],
+      "correctIndex": 0,
+      "explanation": "Keeping π exact as a symbol until the final calculation preserves accuracy and prevents small intermediate rounding errors from multiplying across steps.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q25",
+      "question": "An engineering apprentice prepares a quick-reference formula sheet for circular components of radius r, arc length L, ring radii R > r, and drum centre distance d. Match each quantity to its correct formula:\nP. Area of a sector (using L) | 1. π(R² − r²)\nQ. Perimeter of a sector | 2. L + 2r\nR. Area of a circular ring | 3. ½ × L × r\nS. Belt length around two equal drums | 4. 2d + 2πr",
+      "options": [
+        "P-3, Q-2, R-1, S-4",
+        "P-2, Q-3, R-1, S-4",
+        "P-3, Q-1, R-2, S-4",
+        "P-4, Q-2, R-1, S-3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sector area from arc length is ½ × L × r (P-3), sector perimeter adds two radii to the arc giving L + 2r (Q-2), a ring area is π(R² − r²) (R-1), and a belt around two equal drums combines two straight spans and one circumference giving 2d + 2πr (S-4).",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q26",
+      "question": "A solar reflector panel is shaped like a circular sector with a curved outer rim of length 12 m and an area of 42 m². What is the radius of the circle from which this sector is formed?",
+      "options": [
+        "3.5 m",
+        "7 m",
+        "14 m",
+        "6 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using the sector area formula A = ½ × L × r, we get 42 = ½ × 12 × r = 6r, so r = 42 ÷ 6 = 7 m.",
+      "difficulty": "Basic",
+      "topicTag": "Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q27",
+      "question": "A gardener fences a sector-shaped lawn of radius 10 m using 32 m of edging wire in total (covering both straight sides and the curved boundary). What is the length of the curved boundary alone?",
+      "options": [
+        "12 m",
+        "22 m",
+        "16 m",
+        "32 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "The total perimeter of a sector includes two radii plus the arc length: P = 2r + L. Substituting gives 32 = 2(10) + L, so L = 32 − 20 = 12 m.",
+      "difficulty": "Basic",
+      "topicTag": "Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q28",
+      "question": "An antique wall clock has an hour hand of length 6 cm. Through what central angle does the hour hand turn as the time moves from 2:00 PM to 5:00 PM?",
+      "options": [
+        "18°",
+        "45°",
+        "90°",
+        "108°"
+      ],
+      "correctIndex": 2,
+      "explanation": "An hour hand completes a full 360° rotation in 12 hours, so it moves at 360° ÷ 12 = 30° per hour. Over the 3 hours from 2:00 PM to 5:00 PM, it turns 3 × 30° = 90°.",
+      "difficulty": "Basic",
+      "topicTag": "Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q29",
+      "question": "For a circular pizza cutter's sector guard of radius 14 cm (using π = 22/7), match each central angle θ to its arc length L:\n(P) θ = 45°   |   (Q) θ = 90°   |   (R) θ = 180°\n(i) 44 cm   |   (ii) 11 cm   |   (iii) 22 cm",
+      "options": [
+        "P–(i), Q–(ii), R–(iii)",
+        "P–(iii), Q–(ii), R–(i)",
+        "P–(ii), Q–(i), R–(iii)",
+        "P–(ii), Q–(iii), R–(i)"
+      ],
+      "correctIndex": 3,
+      "explanation": "The full circumference is 2πr = 2 × (22/7) × 14 = 88 cm. Taking (θ/360°) × 88 gives 11 cm for 45° (1/8 of 88), 22 cm for 90° (1/4 of 88), and 44 cm for 180° (1/2 of 88).",
+      "difficulty": "Basic",
+      "topicTag": "Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q30",
+      "question": "A circular radar screen sweeps out a sector whose area is 3/8 of the full screen's area. What is the central angle of this radar sweep?",
+      "options": [
+        "67.5°",
+        "135°",
+        "120°",
+        "225°"
+      ],
+      "correctIndex": 1,
+      "explanation": "A sector's area fraction equals its central angle fraction: θ/360° = 3/8. Therefore, θ = (3/8) × 360° = 135°.",
+      "difficulty": "Basic",
+      "topicTag": "Working Backwards with Arcs and Sectors"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q31",
+      "question": "A circular skylight of area 154 cm² is divided by a straight metal bar (chord) into a minor segment and a major segment. If the minor segment has an area of 28 cm², what is the area of the major segment?",
+      "options": [
+        "49 cm²",
+        "77 cm²",
+        "126 cm²",
+        "182 cm²"
+      ],
+      "correctIndex": 2,
+      "explanation": "The minor and major segments together make up the entire circle. Subtracting the minor segment's area gives 154 − 28 = 126 cm².",
+      "difficulty": "Basic",
+      "topicTag": "A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q32",
+      "question": "To find the area of a minor segment formed by a 90° chord in a circular stained-glass window of radius 10 cm, a student first finds the area of the triangle formed by the chord and two radii. What is the area of this triangle?",
+      "options": [
+        "50 cm²",
+        "100 cm²",
+        "25 cm²",
+        "50√2 cm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "When the central angle is 90°, the two radii form the perpendicular legs of a right triangle. Its area is ½ × base × height = ½ × 10 × 10 = 50 cm².",
+      "difficulty": "Basic",
+      "topicTag": "A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q33",
+      "question": "Four architectural arches are cut as segments from circular glass discs. Three of the following statements are always true, while one is FALSE. Which statement is the odd one out?",
+      "options": [
+        "Area of major segment = Area of circle − Area of minor segment",
+        "Area of minor segment = Area of minor sector − Area of central triangle",
+        "Perimeter of minor segment = Length of minor arc + Length of chord",
+        "Perimeter of major segment = Circumference of circle − Length of minor arc"
+      ],
+      "correctIndex": 3,
+      "explanation": "A segment's boundary always includes both its curved arc and the straight chord closing it. The perimeter of the major segment is therefore (Circumference − Length of minor arc) + Length of chord, not just the arc difference alone.",
+      "difficulty": "Basic",
+      "topicTag": "A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q34",
+      "question": "For a circular wooden coaster of radius r, a straight chord subtends a central angle θ. Match each angle θ to the area of the triangle formed by the chord and two radii:\n(P) θ = 60°   |   (Q) θ = 90°   |   (R) θ = 180°\n(i) 0   |   (ii) (√3/4)r²   |   (iii) ½r²",
+      "options": [
+        "P–(ii), Q–(i), R–(iii)",
+        "P–(iii), Q–(ii), R–(i)",
+        "P–(ii), Q–(iii), R–(i)",
+        "P–(i), Q–(iii), R–(ii)"
+      ],
+      "correctIndex": 2,
+      "explanation": "At 60°, two equal radii r form an equilateral triangle of area (√3/4)r²; at 90°, they form a right triangle of area ½r²; at 180°, the chord is a diameter passing through the centre, so the triangle collapses to area 0.",
+      "difficulty": "Basic",
+      "topicTag": "A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q35",
+      "question": "A baker trims a minor segment from a circular flatbread of radius 21 cm along a chord that subtends 60° at the centre. Using π = 22/7, what is the perimeter of the trimmed piece?",
+      "options": [
+        "22 cm",
+        "43 cm",
+        "64 cm",
+        "42 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "The minor arc length is (60°/360°) × 2 × (22/7) × 21 = 22 cm, and because the central angle is 60°, the triangle is equilateral so the chord length equals the radius, 21 cm. The segment perimeter is 22 + 21 = 43 cm.",
+      "difficulty": "Basic",
+      "topicTag": "A Sliced Piece of a Circle: Area of a Segment"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q36",
+      "question": "A square logo of side 14 cm has four identical quarter-circles of radius 7 cm cut out from its four corners (meeting at the midpoints of the sides). Using π = 22/7, what is the area of the remaining central shaded region?",
+      "options": [
+        "42 cm²",
+        "154 cm²",
+        "84 cm²",
+        "28 cm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "The four quarter-circles of radius 7 cm combine into one full circle of area (22/7) × 7² = 154 cm². Subtracting this from the square's area (14² = 196 cm²) leaves 196 − 154 = 42 cm².",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q37",
+      "question": "A circular manhole cover fits snugly inside a square iron frame of side 60 cm, while a square grating fits snugly inside a circular frame of diameter 60 cm. Which statement accurately compares the two designs?",
+      "options": [
+        "The manhole cover has radius 60 cm, and the grating has side 60 cm.",
+        "The manhole cover has diameter 60 cm, and the grating has diagonal 60 cm.",
+        "The manhole cover has circumference 60 cm, and the grating has perimeter 60 cm.",
+        "Both the manhole cover's radius and the grating's side equal 30 cm."
+      ],
+      "correctIndex": 1,
+      "explanation": "A circle inscribed inside a square has its diameter equal to the square's side (60 cm), whereas a square inscribed inside a circle has its diagonal equal to the circle's diameter (60 cm).",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q38",
+      "question": "A stained-glass medallion has a central square of side 8 cm with a semicircle attached outwardly on each of its four sides as diameters. Leaving π as π, what is the total area of the entire medallion?",
+      "options": [
+        "(64 + 16π) cm²",
+        "(64 + 64π) cm²",
+        "(64 + 32π) cm²",
+        "(64 + 128π) cm²"
+      ],
+      "correctIndex": 2,
+      "explanation": "The central square has area 8² = 64 cm², and the four semicircles of diameter 8 cm (radius 4 cm) combine into two full circles of area 2 × π × 4² = 32π cm². Thus, the total area is (64 + 32π) cm².",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q39",
+      "question": "Consider a square sheet of side a, taking π ≈ 22/7. Three of the following area formulas for shapes drawn inside the square are TRUE, while one is FALSE. Which one is the odd one out?",
+      "options": [
+        "Area of the largest circle inscribed in the square ≈ (11/14)a²",
+        "Area of the four corner scraps outside the inscribed circle ≈ (3/14)a²",
+        "Area of the lens formed by two quarter-circles of radius a from opposite corners ≈ (4/7)a²",
+        "Area of the largest square inscribed inside that inscribed circle = (1/4)a²"
+      ],
+      "correctIndex": 3,
+      "explanation": "The circle inscribed in a square of side a has diameter a, so any square inscribed inside that circle has diagonal a and area ½a², not ¼a². The other three expressions accurately use π ≈ 22/7.",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q40",
+      "question": "For a square blueprint of side a, match each region to its exact area formula:\n(P) Largest circle inscribed in the square   |   (Q) Largest square inscribed in a circle of diameter a   |   (R) Four corner regions outside the inscribed circle\n(i) a²(1 − π/4)   |   (ii) πa²/4   |   (iii) a²/2",
+      "options": [
+        "P–(ii), Q–(iii), R–(i)",
+        "P–(i), Q–(iii), R–(ii)",
+        "P–(iii), Q–(ii), R–(i)",
+        "P–(ii), Q–(i), R–(iii)"
+      ],
+      "correctIndex": 0,
+      "explanation": "A circle inside a square of side a has radius a/2 and area πa²/4; a square inside a circle of diameter a has diagonal a and area a²/2; the four corners equal the square minus the inscribed circle, a²(1 − π/4).",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Inside Shapes: Shaded Regions (1)"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q41",
+      "question": "A warehouse worker wraps a tight strap around two identical cylindrical oil drums of radius r placed side by side so they touch. If the two curved parts of the strap are joined together, what single shape do they form?",
+      "options": [
+        "One semicircle of radius r",
+        "Two complete circles of radius r",
+        "One complete circle of radius r",
+        "One quarter-circle of radius 2r"
+      ],
+      "correctIndex": 2,
+      "explanation": "The strap wraps halfway (180°) around each of the two equal drums. Joining two 180° arcs of radius r produces one full circle of circumference 2πr.",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q42",
+      "question": "Three identical circular cooling pipes, each of diameter 12 cm, are packed tightly together so that every pipe touches the other two. What is the perimeter of the triangle formed by joining the centres of the three pipes?",
+      "options": [
+        "18 cm",
+        "36 cm",
+        "72 cm",
+        "24 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each pipe has radius r = 12 ÷ 2 = 6 cm, so the distance between the centres of any two touching pipes is 2r = 12 cm. The equilateral triangle joining all three centres has perimeter 3 × 12 = 36 cm.",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q43",
+      "question": "A flat drive belt wraps tightly around two identical pulleys, each of radius 5 cm, whose centres are 25 cm apart. What is the total length of the two straight sections of the belt (excluding the curved parts)?",
+      "options": [
+        "25 cm",
+        "40 cm",
+        "60 cm",
+        "50 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "For two equal pulleys, each straight tangent segment of the belt has length equal to the centre-to-centre distance d = 25 cm. Adding both straight sections gives 2 × 25 = 50 cm.",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q44",
+      "question": "An indoor sprint track consists of two parallel straight lanes of 60 m each and two identical semicircular ends. If the total inner perimeter of the track is 208 m (using π = 22/7), what is the radius of each semicircular end?",
+      "options": [
+        "14 m",
+        "7 m",
+        "28 m",
+        "21 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "The inner perimeter equals two straight lanes plus one full circle from the two semicircular ends: 2(60) + 2πr = 208. Thus 2 × (22/7) × r = 88, giving r = 88 × (7/44) = 14 m.",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q45",
+      "question": "To find the area of the small curved gap trapped between three identical touching circular coins of radius r, a teacher writes four statements. Three are TRUE, and one is FALSE. Which statement is FALSE?",
+      "options": [
+        "The centres of the three coins form an equilateral triangle of side 2r.",
+        "Each coin contributes a 60° sector inside the triangle.",
+        "The three sectors inside the triangle combine to form a semicircle of area ½πr².",
+        "The gap area equals (√3/4)r² − ½πr²."
+      ],
+      "correctIndex": 3,
+      "explanation": "The equilateral triangle connecting the three coin centres has side length 2r, so its area is (√3/4)(2r)² = √3r², not (√3/4)r². Therefore, the gap area is √3r² − ½πr².",
+      "difficulty": "Basic",
+      "topicTag": "Shapes Within Shapes (2): Circle Clusters and Belts"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q46",
+      "question": "A road roller's cylindrical drum has a radius of 0.7 m and rolls straight along a driveway without slipping. Using π = 22/7, what distance in centimetres does the roller travel in one full turn?",
+      "options": [
+        "4.4 cm",
+        "44 cm",
+        "440 cm",
+        "220 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "In one full turn, the drum travels its circumference: C = 2 × (22/7) × 0.7 = 4.4 m. Converting metres to centimetres gives 4.4 × 100 = 440 cm.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q47",
+      "question": "A dartboard's outer ring lies between an inner circle of radius 9 cm and an outer circle of radius 10 cm. Leaving your answer in terms of π, what is the area of this ring?",
+      "options": [
+        "π cm²",
+        "38π cm²",
+        "19π cm²",
+        "181π cm²"
+      ],
+      "correctIndex": 2,
+      "explanation": "The area of a circular ring (annulus) is π(R² − r²). Substituting R = 10 cm and r = 9 cm gives π(10² − 9²) = π(100 − 81) = 19π cm².",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q48",
+      "question": "While calculating the painted area of two identical basketball court keys (each combining a rectangle and a semicircle of radius 1.8 m), Student A rounds the semicircle's area midway before doubling it, whereas Student B keeps π symbolic until the final step and then uses π = 3.14. Why is Student B's result more accurate?",
+      "options": [
+        "Keeping π until the end avoids compounding intermediate rounding errors.",
+        "Substituting π = 3.14 at the start always makes the area larger by 10%.",
+        "Intermediate rounding is only allowed when using π = 22/7, not 3.14.",
+        "Keeping π until the end changes the radius from 1.8 m to 3.6 m."
+      ],
+      "correctIndex": 0,
+      "explanation": "Rounding an intermediate value and then multiplying or adding magnifies the rounding error. Keeping π symbolic until the final calculation preserves accuracy before substituting 3.14 once at the end.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q49",
+      "question": "Match each real-world measurement task to the geometric formula it requires (with inner radius r, outer radius R, and central angle θ):\n(P) Distance covered by a car tyre in 1 revolution   |   (Q) Area of metal needed for a flat circular washer   |   (R) Surface area of one circular pizza slice\n(i) π(R² − r²)   |   (ii) (θ/360°) × πr²   |   (iii) 2πr",
+      "options": [
+        "P–(i), Q–(iii), R–(ii)",
+        "P–(iii), Q–(ii), R–(i)",
+        "P–(ii), Q–(i), R–(iii)",
+        "P–(iii), Q–(i), R–(ii)"
+      ],
+      "correctIndex": 3,
+      "explanation": "One revolution of a tyre covers one circumference (2πr), a flat washer is a circular ring with area π(R² − r²), and a pizza slice is a sector with area (θ/360°) × πr².",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-areas-related-to-circles-s3-q50",
+      "question": "A hallway arched mirror consists of a rectangular base of width 14 cm and height 20 cm, topped by a semicircle whose diameter equals the mirror's width. Using π = 22/7, what is the total surface area of the mirror?",
+      "options": [
+        "302 cm²",
+        "357 cm²",
+        "434 cm²",
+        "588 cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "The rectangle has area 14 × 20 = 280 cm², and the top semicircle has radius 14 ÷ 2 = 7 cm and area ½ × (22/7) × 7² = 77 cm². Their total surface area is 280 + 77 = 357 cm².",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    }
+  ]
+}

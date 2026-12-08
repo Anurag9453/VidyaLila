@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-constructions-ii",
+  "chapterTitle": "Constructions II",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 8,
+  "difficulty": "Advanced",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": "class-10-constructions-ii-s8-q1",
+      "question": "A bridge designer maps a 6.3 m support cable AB onto a blueprint where AB = 18 cm. To locate a damper P such that AP : PB = 2 : 7, she draws ray AX at ∠BAX = 72°, steps off 9 equal compass arcs of 1.2 cm each (A₁ to A₉), joins A₉ to B, and draws A₂P ∥ A₉B. If her colleague instead uses ∠BAX = 28° and 1.8 cm equal arcs, how does the colleague's real-world distance AP compare?",
+      "options": [
+        "It remains 1.4 m because BPT preserves the ratio AA₂ : A₂A₉ = 2 : 7 regardless of the ray's angle or arc length",
+        "It increases to 2.1 m because the 1.8 cm arc length is 1.5 times the original 1.2 cm arc",
+        "It decreases because sin 28° is smaller than sin 72°, shortening the projection onto AB",
+        "It becomes 4.9 m because A₂P divides the cable in the ratio 7 : 2 from A"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the Basic Proportionality Theorem (BPT), A₂P ∥ A₉B guarantees AP : PB = AA₂ : A₂A₉ = 2 : 7 regardless of the ray's angle or compass step size. Thus AP = (2 ÷ 9) × 6.3 m = 1.4 m in both constructions.",
+      "difficulty": "Advanced",
+      "topicTag": "Dividing a Segment in a Given Ratio"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q2",
+      "question": "To divide a 21 cm solar-panel strut AB in the ratio 3 : 4 using the two-opposite-rays method, a technician draws ray AX and parallel ray BY on opposite sides of AB. He marks 3 equal arcs of 2 cm along AX (up to A₃) but accidentally marks 4 equal arcs of 3 cm along BY (up to B₄), then joins A₃B₄ to cut AB at P. What is the actual length AP?",
+      "options": [
+        "AP remains 9 cm because parallel rays AX and BY guarantee a 3 : 4 division regardless of arc radius",
+        "AP becomes 7 cm instead of 9 cm because △PAA₃ ~ △PBB₄ makes AP : PB = 6 : 12 = 1 : 2",
+        "AP becomes 10.5 cm because the larger arc radius on BY shifts P toward B by a factor of 3 ÷ 2",
+        "Line A₃B₄ misses segment AB completely because unequal compass radii violate BPT"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because AX ∥ BY, △PAA₃ ~ △PBB₄ by AA similarity, giving AP : PB = AA₃ : BB₄ = (3 × 2 cm) : (4 × 3 cm) = 6 : 12 = 1 : 2. Hence AP = (1 ÷ 3) × 21 cm = 7 cm instead of the intended (3 ÷ 7) × 21 cm = 9 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Dividing a Segment in a Given Ratio"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q3",
+      "question": "A landscape architect maps a triangular park △ABC and needs a footpath PQ ∥ BC (with P on AB and Q on AC) such that the area of trapezium PBCQ is 5/9 of the total area of △ABC. Using a helper ray AX from A to locate P on AB, which construction on AX must she perform?",
+      "options": [
+        "Mark 9 equal arcs on AX, join A₉ to B, and draw a parallel through A₅",
+        "Mark 9 equal arcs on AX, join A₉ to B, and draw a parallel through A₄",
+        "Mark 3 equal arcs on AX, join A₃ to B, and draw a parallel through A₂",
+        "Mark 5 equal arcs on AX, join A₅ to B, and draw a parallel through A₂"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since Area(PBCQ) = (5/9) Area(△ABC), the remaining triangle satisfies Area(△APQ) = (4/9) Area(△ABC). Because PQ ∥ BC implies △APQ ~ △ABC, AP ÷ AB = √(4/9) = 2/3, meaning P divides AB in the ratio 2 : 1 (3 marks on AX, join A₃ to B, and draw A₂P ∥ A₃B).",
+      "difficulty": "Advanced",
+      "topicTag": "Dividing a Segment in a Given Ratio"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q4",
+      "question": "On an optical bench, a 14 cm rail AB is to be divided at P in the ratio 4 : 3. A student draws ray AX at 60° to AB, marks 7 equal arcs A₁ to A₇, accidentally joins A₇ to the midpoint M of AB instead of B, and draws A₄Q ∥ A₇M meeting AB at Q. What is the length AQ?",
+      "options": [
+        "8 cm, because BPT always places the point at 4/7 of the segment AB",
+        "11 cm, because joining to M shifts Q past the midpoint by 4 cm",
+        "6 cm, because AQ equals 3/7 of the full 14 cm rail AB",
+        "4 cm, because A₄Q ∥ A₇M gives AQ = (4/7) × AM = (4/7) × 7 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "Because A₄Q ∥ A₇M in △AA₇M, BPT gives AQ ÷ AM = AA₄ ÷ AA₇ = 4/7. Since M is the midpoint of AB (AM = 7 cm), AQ = (4/7) × 7 cm = 4 cm, dividing AB in the ratio 2 : 5.",
+      "difficulty": "Advanced",
+      "topicTag": "Dividing a Segment in a Given Ratio"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q5",
+      "question": "While marking out a stadium sector AB in the ratio 5 : 3 using a helper ray AX with 8 equal arcs A₁ to A₈, a designer tests different angles for ∠BAX. Which statement accurately describes when the construction fails and what happens if ∠BAX = 120°?",
+      "options": [
+        "It fails only at 0° or 180° (collinear); at 120° the construction still yields AP : PB = 5 : 3",
+        "It fails at both 0° and 120° because BPT applies only to acute-angled triangles",
+        "It works at 0° by placing marks directly on AB, but fails at 120° because A₅P misses segment AB",
+        "At 120° it reverses the ratio to 3 : 5 because the obtuse angle reflects the parallel projection"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ray AX must form a non-degenerate triangle △AA₈B so that A₅P ∥ A₈B defines a unique intersection P; this fails only when AX is collinear with AB (0° or 180°). At 120°, △AA₈B is a valid obtuse triangle and BPT still yields AP : PB = 5 : 3.",
+      "difficulty": "Advanced",
+      "topicTag": "Dividing a Segment in a Given Ratio"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q6",
+      "question": "A model-maker wants to enlarge a right-triangular sail △ABC (sides 12 cm, 16 cm, 20 cm; perimeter 48 cm; area 96 cm²) to △A'BC' with scale factor 4/3 using ray BX from B (marks B₁ to B₄). By mistake, he joins B₄ to C and draws B₃C' ∥ B₄C, then C'A' ∥ CA. What are the perimeter and area of the triangle he actually constructs?",
+      "options": [
+        "Perimeter 64 cm and area 170.7 cm², because the construction still enlarges the triangle by 4/3",
+        "Perimeter 36 cm and area 54 cm², because reversing the arcs builds a 3/4 scale factor and area scales by (3/4)²",
+        "Perimeter 36 cm and area 72 cm², because both perimeter and area scale directly by 3/4",
+        "Perimeter 64 cm and area 128 cm², because 4 equal marks always yield a 4/3 enlargement"
+      ],
+      "correctIndex": 1,
+      "explanation": "Joining B₄ to C and drawing B₅C' ∥ B₄C is required for scale factor 4/3; reversing them (joining B₃? No, joining B₄ to C uses 4 as denominator—joining B₄ to C gives 3/4 when drawing through B₃!). Specifically, drawing B₃C' ∥ B₄C builds scale factor 3/4, so perimeter = (3/4) × 48 cm = 36 cm and area = (3/4)² × 96 cm² = 54 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Constructing a Smaller or Larger Similar Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q7",
+      "question": "A calibration template requires two constructions using a helper ray from vertex P: (i) locating point R on PQ such that PR : RQ = 3 : 4, and (ii) constructing △PQ'R' similar to △PQR with scale factor 3/4 (sharing vertex P). How many equal compass marks are needed on the ray in (i) versus (ii), and which mark joins to Q in each?",
+      "options": [
+        "(i) 7 marks, join mark 7 to Q; (ii) 7 marks, join mark 7 to Q",
+        "(i) 4 marks, join mark 4 to Q; (ii) 4 marks, join mark 4 to Q",
+        "(i) 7 marks, join mark 7 to Q; (ii) 4 marks, join mark 4 to Q",
+        "(i) 7 marks, join mark 4 to Q; (ii) 4 marks, join mark 3 to Q"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dividing PQ in the ratio 3 : 4 requires 3 + 4 = 7 equal parts along the ray with mark 7 joined to Q, whereas constructing a similar triangle of scale factor 3/4 requires max(3, 4) = 4 equal parts with denominator mark 4 joined to Q.",
+      "difficulty": "Advanced",
+      "topicTag": "Constructing a Smaller or Larger Similar Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q8",
+      "question": "A surveyor constructs △A'BC' similar to right-angled △ABC (AB = 9 cm, BC = 12 cm, ∠ABC = 90°) using the ray method with scale factor 5/3, placing A' on ray BA extended and C' on ray BC extended. What is the length of the extension AA', and what is the circumradius of △A'BC'?",
+      "options": [
+        "AA' = 15 cm and circumradius = 12.5 cm",
+        "AA' = 6 cm and circumradius = 25 cm",
+        "AA' = 15 cm and circumradius = 7.5 cm",
+        "AA' = 6 cm and circumradius = 12.5 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "With scale factor 5/3, BA' = (5/3) × 9 = 15 cm, so the extension beyond A is AA' = 15 − 9 = 6 cm. The enlarged hypotenuse is A'C' = (5/3) × 15 = 25 cm, making the circumradius of right △A'BC' equal to 25 ÷ 2 = 12.5 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Constructing a Smaller or Larger Similar Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q9",
+      "question": "To enlarge a triangular solar shade △ABC by 125% from vertex B, a drafter accidentally draws the helper ray BX on the same side of BC as vertex A (with ∠CBX = 25° inside ∠CBA = 60°), marks 5 equal arcs B₁ to B₅, joins B₄ to C, and draws B₅C' ∥ B₄C followed by C'A' ∥ CA. Does this still construct △A'BC' ~ △ABC with scale factor 1.25?",
+      "options": [
+        "Yes, △A'BC' is still similar with scale factor 5/4 because BPT holds on either side of BC when BX is not collinear with BC",
+        "No, because placing BX on the same side as A reverses the parallel projection and shrinks the triangle to 4/5",
+        "No, because △BB₄C and △ABC overlap, which invalidates BPT",
+        "Yes, but the scale factor changes to 5/9 because the helper angle lies inside △ABC"
+      ],
+      "correctIndex": 0,
+      "explanation": "Drawing BX on the opposite side of BC is only a convention to reduce clutter; as long as BX is not collinear with BC, B₅C' ∥ B₄C gives BC' ÷ BC = BB₅ ÷ BB₄ = 5/4 = 125%, and C'A' ∥ CA preserves similarity.",
+      "difficulty": "Advanced",
+      "topicTag": "Constructing a Smaller or Larger Similar Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q10",
+      "question": "A metalworker has a triangular brass plaque △ABC cut from uniform-thickness sheet weighing 360 g. She wants to construct a similar plaque △A'BC' from the same sheet weighing 810 g using the ray method from B. What is the minimum number of equal compass arcs she must mark on the helper ray, and which arc connects to C?",
+      "options": [
+        "9 arcs; connect B₄ to C",
+        "3 arcs; connect B₂ to C",
+        "3 arcs; connect B₃ to C",
+        "5 arcs; connect B₂ to C"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since mass at uniform thickness is proportional to area, Area(△A'BC') ÷ Area(△ABC) = 810 ÷ 360 = 9/4, so the linear scale factor is √(9/4) = 3/2. Therefore she needs max(3, 2) = 3 equal arcs and must connect the denominator mark B₂ to C.",
+      "difficulty": "Advanced",
+      "topicTag": "Constructing a Smaller or Larger Similar Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q11",
+      "question": "A circular reflector of radius 6 cm is centred at O, and a feed horn P sits at OP = 10 cm. An engineer bisects OP at M, draws a helper circle of radius MO intersecting the reflector at T₁ and T₂, and draws tangents PT₁ and PT₂. Where does chord T₁T₂ intersect OP, and what is the length T₁T₂?",
+      "options": [
+        "At midpoint M (5 cm from O); T₁T₂ = 10 cm",
+        "At 3.6 cm from O; T₁T₂ = 4.8 cm",
+        "At 3.6 cm from O (not at M); T₁T₂ = 9.6 cm",
+        "At midpoint M (5 cm from O); T₁T₂ = 8 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tangent length PT₁ = √(10² − 6²) = 8 cm. In right △OT₁P, altitude T₁N = (6 × 8) ÷ 10 = 4.8 cm (giving T₁T₂ = 9.6 cm), and ON = OT₁² ÷ OP = 36 ÷ 10 = 3.6 cm from O, not at midpoint M (5 cm).",
+      "difficulty": "Advanced",
+      "topicTag": "Drawing a Line That Touches a Circle: Tangents"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q12",
+      "question": "For a pulley of radius r = 4 cm centred at O, a technician wants two belt tangents from an external pin P inclined at ∠APB = 60°, constructed using a helper circle of diameter OP centred at midpoint M. Which counter-intuitive property holds for this helper circle?",
+      "options": [
+        "Its radius equals 2r (8 cm), because OP is twice the pulley radius",
+        "Its radius equals r√3 (4√3 cm), because the tangent length PA is r√3",
+        "Its radius equals r/2 (2 cm), because M is the midpoint of OP",
+        "Its radius equals r (4 cm), and △OAM is equilateral with ∠AOB = 120°"
+      ],
+      "correctIndex": 3,
+      "explanation": "If ∠APB = 60°, then ∠APO = 30°, so in right △OAP, OP = OA ÷ sin 30° = 2r = 8 cm. Hence the helper circle of diameter OP has radius OM = 4 cm = r, making △OAM equilateral with ∠AOB = 120°.",
+      "difficulty": "Advanced",
+      "topicTag": "Drawing a Line That Touches a Circle: Tangents"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q13",
+      "question": "During CAD checks on a circular gear of radius 5 cm (centre O), software constructs a helper circle with diameter OP (where OP = d) to locate tangent points from P. Which value of d produces internal tangency between the helper circle and the gear circle, and how many tangents to the gear pass through P in that case?",
+      "options": [
+        "d = 5 cm; the circles touch internally at P, yielding exactly 1 tangent",
+        "d = 10 cm; the helper circle has radius 5 cm and touches internally, yielding 1 tangent",
+        "d = 2.5 cm; the helper circle lies inside and touches at O, yielding 0 tangents",
+        "d = 5 cm; the helper circle intersects at P and one other point, yielding 2 tangents"
+      ],
+      "correctIndex": 0,
+      "explanation": "When OP = d = 5 cm (equal to the gear radius), the helper circle has radius 2.5 cm centred at OM = 2.5 cm = 5 − 2.5 cm, so it touches the gear circle internally at the single point P, giving exactly 1 tangent at P.",
+      "difficulty": "Advanced",
+      "topicTag": "Drawing a Line That Touches a Circle: Tangents"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q14",
+      "question": "A circular raceway has two concentric walls centred at O with inner radius 5 cm and outer radius 13 cm. From a point P on the outer wall, an engineer uses a helper circle of diameter OP to construct a tangent PT to the inner wall and extends it to meet the outer wall again at Q. What is the length PQ, and what is the area of the track between the two walls?",
+      "options": [
+        "PQ = 12 cm and track area = 144π cm²",
+        "PQ = 24 cm and track area = 144π cm²",
+        "PQ = 24 cm and track area = 64π cm²",
+        "PQ = 26 cm and track area = 169π cm²"
+      ],
+      "correctIndex": 1,
+      "explanation": "In right △OTP, PT = √(13² − 5²) = 12 cm. Since OT ⊥ PQ and O is the centre of the outer circle, OT bisects chord PQ, so PQ = 24 cm; the track area is π(13² − 5²) = 144π cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Drawing a Line That Touches a Circle: Tangents"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q15",
+      "question": "A lighthouse beam is tangent to a circular harbour wall of radius 6 km centred at O. A ship P sails along a straight sea-lane whose closest approach to O is 10 km. Using the helper-circle construction (diameter OP) to find tangents PT₁ and PT₂ at that closest point, what happens to PT₁ and ∠T₁PT₂?",
+      "options": [
+        "PT₁ is minimum (8 km) while ∠T₁PT₂ reaches its minimum",
+        "PT₁ is minimum (4 km) while ∠T₁PT₂ equals 90°",
+        "PT₁ is minimum (8 km) while ∠T₁PT₂ reaches its maximum",
+        "PT₁ is maximum (8 km) while ∠T₁PT₂ reaches its maximum"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tangent length PT₁ = √(OP² − 6²) is minimized at the closest approach OP = 10 km, giving PT₁ = 8 km. Simultaneously, sin(∠OPT₁) = 6 ÷ OP reaches its maximum when OP is minimum, so ∠T₁PT₂ = 2∠OPT₁ reaches its maximum.",
+      "difficulty": "Advanced",
+      "topicTag": "Drawing a Line That Touches a Circle: Tangents"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q16",
+      "question": "Three weather stations A, B, and C form a triangle with distances AB = 7 km, BC = 24 km, and AC = 26 km. A central relay tower must be built at the circumcentre of △ABC (equidistant from all three stations). Where does the relay tower lie?",
+      "options": [
+        "At the midpoint of AC, because 7, 24, and 26 form a right-angled triple",
+        "Inside △ABC, because perpendicular bisectors of any valid triangle always meet inside it",
+        "Outside △ABC, opposite vertex A, because BC is the second-longest side",
+        "Outside △ABC, opposite vertex B, because 7² + 24² < 26² makes ∠B obtuse"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since 7² + 24² = 625 < 676 = 26², ∠B is obtuse (> 90°). In any obtuse triangle, the perpendicular bisectors intersect outside the triangle on the side of the longest edge AC opposite vertex B.",
+      "difficulty": "Advanced",
+      "topicTag": "A Circle Through Three Points of a Triangle and a Circle Inside a Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q17",
+      "question": "A triangular courtyard △ABC has sides AB = AC = 10 m and base BC = 12 m. One plan places a fountain at the circumcentre O and another at the incentre I. How far apart are O and I, and which point lies closer to the 12 m base?",
+      "options": [
+        "1.25 m apart; the circumcentre O is closer to the 12 m base (1.75 m vs 3 m)",
+        "0 m apart; in any isosceles triangle, perpendicular bisectors and angle bisectors meet at the same point",
+        "1.25 m apart; the incentre I is closer to the 12 m base (1.75 m vs 3 m)",
+        "3.25 m apart; the circumcentre lies outside the triangle below the 12 m base"
+      ],
+      "correctIndex": 0,
+      "explanation": "Altitude AD = √(10² − 6²) = 8 m, Area = 48 m², and semiperimeter s = 16 m, so inradius ID = 48 ÷ 16 = 3 m. Right △OBD gives R² = 6² + (8 − R)² ⇒ R = 6.25 m, so OD = 8 − 6.25 = 1.75 m; thus OI = 3 − 1.75 = 1.25 m with O closer to the base.",
+      "difficulty": "Advanced",
+      "topicTag": "A Circle Through Three Points of a Triangle and a Circle Inside a Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q18",
+      "question": "To fit the largest circular mirror inside a triangular wooden frame △ABC (AB = 9 cm, BC = 12 cm, AC = 15 cm), a carpenter constructs the angle bisectors of ∠A and ∠B meeting at I, then draws a circle centred at I with radius IM, where M is the midpoint of BC. Will this mirror fit cleanly inside the frame?",
+      "options": [
+        "Yes; the incircle always touches each side at its midpoint, so IM equals the inradius 3 cm",
+        "No; IM = 3√2 cm exceeds the true inradius 3 cm, so the circle crosses outside the sides",
+        "No; IM = 3 cm is smaller than the true inradius 4.5 cm, leaving a gap along the hypotenuse",
+        "Yes; in a right triangle, angle bisectors and perpendicular bisectors meet at the same point"
+      ],
+      "correctIndex": 1,
+      "explanation": "For the 9-12-15 right triangle (∠B = 90°), Area = 54 cm² and s = 18 cm, so the true inradius is 54 ÷ 18 = 3 cm (found via a perpendicular from I to BC). Placing I at (3, 3) and midpoint M at (6, 0) gives IM = √(3² + 3²) = 3√2 cm > 3 cm, so the mirror crosses outside the frame.",
+      "difficulty": "Advanced",
+      "topicTag": "A Circle Through Three Points of a Triangle and a Circle Inside a Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q19",
+      "question": "A surveyor marks three pegs A, B, and C with AB = 18 m, BC = 24 m, and AC = 30 m, and constructs the circumcircle of △ABC centred at O. From a lamppost P situated 25 m from O, she constructs tangents PT₁ and PT₂ to the circumcircle. What is the length of each tangent PT₁?",
+      "options": [
+        "10 m",
+        "24 m",
+        "20 m",
+        "No tangent exists because OP = 25 m < AC = 30 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since 18² + 24² = 900 = 30², △ABC is right-angled at B, so its circumcentre O is the midpoint of hypotenuse AC with circumradius R = 30 ÷ 2 = 15 m. From external point P at OP = 25 m, tangent length PT₁ = √(25² − 15²) = 20 m.",
+      "difficulty": "Advanced",
+      "topicTag": "A Circle Through Three Points of a Triangle and a Circle Inside a Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q20",
+      "question": "Three coastal radio beacons are placed at coordinates P(2, 5), Q(6, 13), and R(10, 21) in km. An operator instructs CAD software to construct the circumcircle through P, Q, and R by intersecting the perpendicular bisectors of PQ and QR. What happens and why?",
+      "options": [
+        "A circle of radius 4√5 km is constructed centred at Q, because PQ = QR",
+        "Infinitely many circles pass through P, Q, and R because the perpendicular bisectors coincide",
+        "A circle of diameter PR is constructed because Q lies at the midpoint of PR",
+        "No circle can be constructed because P, Q, and R are collinear, making the perpendicular bisectors parallel"
+      ],
+      "correctIndex": 3,
+      "explanation": "Slopes PQ and QR both equal (13 − 5) ÷ (6 − 2) = 2, so P, Q, and R are collinear. Their perpendicular bisectors share slope −1/2 through distinct midpoints (4, 9) and (8, 17), making them parallel and distinct—so no circumcircle exists.",
+      "difficulty": "Advanced",
+      "topicTag": "A Circle Through Three Points of a Triangle and a Circle Inside a Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q21",
+      "question": "Before fabricating a triangular roof truss △ABC, a carpenter runs an existence check on four proposed specifications:\n(I) AB = 5 m, BC = 7 m, AC = 12 m\n(II) AB = 8 m, BC = 6 m, ∠A = 60°\n(III) ∠A = 85°, ∠B = 96°, AB = 10 m\n(IV) AB = 6 m, BC = 9 m, ∠B = 110°\nWhich specification(s) allow a valid, unique triangle to be constructed?",
+      "options": [
+        "Only (IV)",
+        "Only (II) and (IV)",
+        "Only (I) and (IV)",
+        "Only (III) and (IV)"
+      ],
+      "correctIndex": 0,
+      "explanation": "(I) fails the triangle inequality since 5 + 7 = 12; (II) fails because the opposite side 6 m is less than the altitude 8 sin 60° = 4√3 ≈ 6.93 m; (III) fails because 85° + 96° = 181° > 180°. Only the SAS case (IV) yields a valid unique triangle.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Constructions Chapter Summary"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q22",
+      "question": "An aerospace engineer must construct a triangular sensor frame △ABC (6 cm, 8 cm, 9 cm), build a circular protective dome passing through A, B, and C (centre O), and then draw two grazing laser tangents from an external emitter P at OP = 10 cm. Which construction sequence is correct?",
+      "options": [
+        "Compass arcs for △ABC → angle bisectors of two angles for O → perpendicular bisector of OP and helper circle for tangents",
+        "Compass arcs for △ABC → perpendicular bisectors of two sides for O → perpendicular bisector of OP and helper circle for tangents",
+        "Compass arcs for △ABC → perpendicular bisectors of two sides for O → helper ray from O with equal marks to locate T₁ and T₂",
+        "Compass arcs for △ABC → angle bisectors of two angles for O → perpendiculars at A and B to meet at P"
+      ],
+      "correctIndex": 1,
+      "explanation": "A circle passing through A, B, and C is the circumcircle (requiring perpendicular bisectors of two sides to locate O), and drawing two tangents from external point P requires bisecting OP and drawing a helper circle of diameter OP.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Constructions Chapter Summary"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q23",
+      "question": "A designer lays out a triangular garden △ABC (AB = 18 m, BC = 24 m, AC = 30 m), locates bench P dividing AB in the ratio AP : PB = 1 : 2 via the ray method, and constructs a flowerbed △APQ with PQ ∥ BC (Q on AC). Finally, she constructs the incircle of △APQ for a circular fountain. What is the fountain's radius?",
+      "options": [
+        "3 m",
+        "4 m",
+        "2 m",
+        "5 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Because P divides AB in the ratio AP : PB = 1 : 2, the scale factor of △APQ to △ABC is AP ÷ AB = 1/3 (not 1/2). Right △ABC (18-24-30) has inradius (18 + 24 − 30) ÷ 2 = 6 m, so the inradius of △APQ scales linearly to (1/3) × 6 m = 2 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Constructions Chapter Summary"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q24",
+      "question": "A designer attempts a four-step construction: (1) construct △ABC with AB = 7 cm, BC = 9 cm, AC = 15 cm; (2) draw its circumcircle centred at O; (3) place a pin P at OP = 6 cm; (4) draw two tangents from P to the circumcircle using a helper circle of diameter OP. At which step does the construction become impossible, and why?",
+      "options": [
+        "Step (1), because 7² + 9² < 15² violates the triangle inequality",
+        "Step (2), because an obtuse triangle has its circumcentre outside, so no single circle passes through A, B, and C",
+        "Step (3), because OP must exceed AC = 15 cm for P to be placed inside the drawing",
+        "Step (4), because chord AC = 15 cm forces circumradius R ≥ 7.5 cm > OP = 6 cm, putting P inside the circumcircle"
+      ],
+      "correctIndex": 3,
+      "explanation": "Steps (1)–(3) are valid (7 + 9 > 15 forms an obtuse triangle with a unique circumcircle). However, because chord AC = 15 cm, the circumcircle's diameter is at least 15 cm (R ≥ 7.5 cm), placing P (OP = 6 cm) strictly inside the circle, so no tangents exist in Step (4).",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Constructions Chapter Summary"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q25",
+      "question": "An archaeologist measures three points A, B, and C on a broken circular arch rim with AB = 13 m, BC = 13 m, and AC = 24 m. Which procedure accurately determines the arch's original radius R and constructs a tangent touching the rim at B?",
+      "options": [
+        "Intersect perpendicular bisectors of AB and BC to find O outside △ABC (R = 16.9 m), then draw a line through B perpendicular to OB (parallel to AC)",
+        "Intersect angle bisectors of ∠A and ∠C to find O inside △ABC (R = 12 m), then draw a line through B perpendicular to OB",
+        "Intersect perpendicular bisectors of AB and BC to find O at the midpoint of AC (R = 12 m), then draw a line through B perpendicular to AB",
+        "Intersect perpendicular bisectors of AB and BC to find O outside △ABC (R = 14.4 m), then draw a line through B perpendicular to BC"
+      ],
+      "correctIndex": 0,
+      "explanation": "Here 13² + 13² = 338 < 576 = 24², so ∠B is obtuse and O lies outside △ABC. With altitude BD = √(13² − 12²) = 5 m, right △OAD gives R² = 12² + (R − 5)² ⇒ R = 16.9 m; since OB is the perpendicular bisector of AC, the tangent at B (⊥ OB) is parallel to AC.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Constructions Chapter Summary"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q26",
+      "question": "On a precision lathe bed AB, a machinist first locates P dividing AB in the ratio 2 : 3 by marking 5 equal arcs A₁ to A₅ along helper ray AX, joining A₅ to B, and drawing A₂P ∥ A₅B. Next, a second tool stop Q must divide segment PB internally in the ratio 1 : 2. Without drawing another helper ray, from which existing mark on AX should a line be drawn parallel to A₅B to locate Q?",
+      "options": [
+        "A₁",
+        "A₃",
+        "A₄",
+        "None of A₁–A₅ (requires subdividing AX into 15 parts)"
+      ],
+      "correctIndex": 1,
+      "explanation": "P divides AB so AP = (2/5)AB and PB = (3/5)AB. Since Q divides PB in the ratio 1 : 2, PQ = (1/3)PB = (1/3)(3/5)AB = (1/5)AB, giving AQ = (2/5 + 1/5)AB = (3/5)AB, which corresponds directly to mark A₃.",
+      "difficulty": "Advanced",
+      "topicTag": "Dividing a Segment in a Given Ratio"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q27",
+      "question": "To divide a 12 cm segment AB in the ratio 3 : 5 on a cramped drafting board, a student draws helper ray AX at an obtuse angle ∠BAX = 115°, marks 8 equal arcs A₁ to A₈ along AX, joins A₈ to B, and draws A₃P ∥ A₈B to meet AB at P. Does P still divide AB in the ratio 3 : 5?",
+      "options": [
+        "Yes, because △AA₃P ~ △AA₈B holds for any angle ∠BAX strictly between 0° and 180°",
+        "No, because the Basic Proportionality Theorem applies only when ∠BAX is acute",
+        "No, because an obtuse ∠BAX forces P to fall outside segment AB",
+        "Yes, provided the compass arc radius is less than 1.5 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "As long as ∠BAX lies strictly between 0° and 180°, points A, B, and X are non-collinear and A₃P ∥ A₈B yields △AA₃P ~ △AA₈B by AA similarity, so AP/AB = AA₃/AA₈ = 3/8 (hence AP : PB = 3 : 5). Drawing AX at an acute angle is only for drafting convenience, not a theorem requirement.",
+      "difficulty": "Advanced",
+      "topicTag": "Dividing a Segment in a Given Ratio"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q28",
+      "question": "A carpenter attempts to divide a 35 cm window mullion AB in the ratio 3 : 2 using two opposite rays AX and BY at equal angles ∠BAX = ∠ABY = 55°. On AX she marks 3 arcs A₁, A₂, A₃ with a compass radius of 2.5 cm, but accidentally narrows the compass to 1.5 cm when marking 2 arcs B₁, B₂ on BY, then joins A₃ to B₂ cutting AB at P. What is the resulting length AP?",
+      "options": [
+        "10 cm",
+        "21 cm",
+        "25 cm",
+        "14 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Because ∠BAX = ∠ABY = 55° (alternate interior angles), AX ∥ BY and △AA₃P ~ △BB₂P. Thus AP/PB = AA₃/BB₂ = (3 × 2.5)/(2 × 1.5) = 7.5/3.0 = 5/2, so AP = (5/7) × 35 = 25 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Dividing a Segment in a Given Ratio"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q29",
+      "question": "A landscape designer marks segment AB = 15 m connecting two parallel garden paths p (through A) and q (through B). To divide AB in the ratio 2 : 3, she marks C on p with AC = 4 m and D on q with BD = 6 m, accidentally placing both C and D on the same side of line AB. What happens when she draws line CD?",
+      "options": [
+        "Line CD intersects AB internally at P with AP = 6 m",
+        "Line CD is parallel to AB and never intersects line AB",
+        "Line CD meets line AB extended 30 m beyond B, dividing AB externally in the ratio 3 : 2",
+        "Line CD meets line AB extended 30 m beyond A, dividing AB externally in the ratio 2 : 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since p ∥ q and both C and D lie on the same side of AB with AC < BD, segment CD does not cross AB; instead, △PAC ~ △PBD externally with PA/PB = AC/BD = 4/6 = 2/3. Because PB − PA = 15 m, solving PA/(PA + 15) = 2/3 gives PA = 30 m beyond A.",
+      "difficulty": "Advanced",
+      "topicTag": "Dividing a Segment in a Given Ratio"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q30",
+      "question": "A lighting designer wants to cut a 52 cm LED strip AB into three segments AP, PQ, and QB in the ratio 1/2 : 1/3 : 1/4 using a single helper ray AX with equal compass arcs (joining the last mark to B). What is the minimum total number of equal arcs required on AX, and from which two marks must lines be drawn parallel to the last line to locate P and Q?",
+      "options": [
+        "9 arcs; marks A₂ and A₅",
+        "13 arcs; marks A₆ and A₁₀",
+        "13 arcs; marks A₆ and A₄",
+        "12 arcs; marks A₆ and A₁₀"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiplying 1/2 : 1/3 : 1/4 by LCM(2, 3, 4) = 12 gives the integer ratio 6 : 4 : 3 (sum 6 + 4 + 3 = 13, with gcd = 1). Therefore at least 13 arcs are needed, and P and Q lie at cumulative fractions 6/13 and (6 + 4)/13 = 10/13 of AB, corresponding to marks A₆ and A₁₀.",
+      "difficulty": "Advanced",
+      "topicTag": "Dividing a Segment in a Given Ratio"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q31",
+      "question": "An architect has a triangular skylight blueprint △ABC (with BC = 16 cm) and wants to construct a similar triangle △A'BC' whose area is 9/16 of the area of △ABC using a helper ray BX from B. How many equal arcs must she mark on BX, and which mark is joined directly to C?",
+      "options": [
+        "16 equal arcs; join B₁₆ to C",
+        "4 equal arcs; join B₃ to C",
+        "4 equal arcs; join B₄ to C",
+        "7 equal arcs; join B₇ to C"
+      ],
+      "correctIndex": 2,
+      "explanation": "The ratio of areas equals the square of the linear scale factor, so scale factor = √(9/16) = 3/4. To construct △A'BC' at scale 3/4, she marks max(3, 4) = 4 equal arcs on BX, joins the denominator mark B₄ to C, and draws B₃C' ∥ B₄C.",
+      "difficulty": "Advanced",
+      "topicTag": "Constructing a Smaller or Larger Similar Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q32",
+      "question": "A drone-navigation grid defines triangular zone △PQR with PQ = 8 cm, QR = 10 cm, and PR = 12 cm. A planner constructs a larger similar zone △PQ'R' using helper ray PX from P with 5 equal arcs P₁ to P₅, joining P₃ to Q, drawing P₅Q' ∥ P₃Q (meeting PQ extended at Q'), and drawing Q'R' ∥ QR (meeting PR extended at R'). What is the perimeter of the added trapezoidal buffer strip QRR'Q'?",
+      "options": [
+        "20 cm",
+        "30 cm",
+        "50 cm",
+        "40 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "The scale factor is PP₅/PP₃ = 5/3, so the enlarged perimeter is (5/3)(8 + 10 + 12) = 50 cm and Q'R' = (5/3)(10) = 50/3 cm. For trapezoid QRR'Q', QQ' = 40/3 − 8 = 16/3 cm and RR' = 20 − 12 = 8 cm, so its perimeter is 16/3 + 50/3 + 8 + 10 = 22 + 18 = 40 cm (or 50 − 8 − 12 + 10 = 40 cm).",
+      "difficulty": "Advanced",
+      "topicTag": "Constructing a Smaller or Larger Similar Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q33",
+      "question": "To construct △A'BC' similar to △ABC with scale factor 7/4, a student marks 7 equal arcs B₁ to B₇ on ray BX, joins B₄ to C, and draws B₇C' ∥ B₄C to locate C' on BC extended. Next, instead of drawing C'A' ∥ CA, he draws a second ray BY at an acute angle to BA, marks 7 equal arcs D₁ to D₇ using a different compass radius, joins D₄ to A, and draws D₇A' ∥ D₄A to locate A' on BA extended. Does △A'BC' still satisfy △A'BC' ~ △ABC with scale factor 7/4?",
+      "options": [
+        "Yes, because BA'/BA = BC'/BC = 7/4 and ∠B is common, making △A'BC' ~ △ABC by SAS similarity",
+        "No, because using a different compass radius on BY changes the scale factor along BA",
+        "No, because A'C' will not be parallel to AC unless it is drawn directly from C'",
+        "Yes, but only if ∠ABY equals ∠CBX and both helper rays use the same compass radius"
+      ],
+      "correctIndex": 0,
+      "explanation": "Regardless of ray BY's angle or arc radius, equal spacing along BY guarantees BA'/BA = BD₇/BD₄ = 7/4, matching BC'/BC = 7/4. Since ∠A'BC' = ∠ABC is shared, △A'BC' ~ △ABC by SAS similarity, which also forces A'C' ∥ AC.",
+      "difficulty": "Advanced",
+      "topicTag": "Constructing a Smaller or Larger Similar Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q34",
+      "question": "A civil engineer must construct a triangular retaining-wall cross-section △A'BC' similar to △ABC such that its area is 56.25% greater than the area of △ABC, using a single helper ray BX from B. What is the minimum number of equal arcs required on BX, and which mark is joined to C?",
+      "options": [
+        "25 arcs; join B₁₆ to C",
+        "5 arcs; join B₄ to C",
+        "4 arcs; join B₄ to C",
+        "5 arcs; join B₅ to C"
+      ],
+      "correctIndex": 1,
+      "explanation": "Increasing the area by 56.25% gives an area ratio of 1 + 0.5625 = 1.5625 = 25/16, so the linear scale factor is √(25/16) = 5/4. Thus at least max(5, 4) = 5 equal arcs are required on BX, with denominator mark B₄ joined to C (and B₅C' ∥ B₄C).",
+      "difficulty": "Advanced",
+      "topicTag": "Constructing a Smaller or Larger Similar Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q35",
+      "question": "In a right-angled triangular roof truss △ABC with ∠B = 90°, AB = 15 cm, and BC = 20 cm, an architect constructs a smaller similar truss △A'BC' from vertex B with scale factor 3/5. If O and O' are the circumcentres of △ABC and △A'BC' respectively, what is the distance OO'?",
+      "options": [
+        "5 cm",
+        "7.5 cm",
+        "10 cm",
+        "12.5 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "In right-angled △ABC, hypotenuse AC = √(15² + 20²) = 25 cm, so circumcentre O is the midpoint of AC and BO = 25/2 = 12.5 cm. Scaling from B by 3/5 places O' on BO at BO' = (3/5)(12.5) = 7.5 cm, so OO' = 12.5 − 7.5 = 5 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Constructing a Smaller or Larger Similar Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q36",
+      "question": "A CAD script locates tangency points on a circular gear of radius 6 cm (centred at O) by intersecting it with a helper circle drawn on diameter OP. For which distance OP will the helper circle intersect the gear circle at EXACTLY ONE point?",
+      "options": [
+        "OP = 3 cm",
+        "OP = 6 cm",
+        "OP = 12 cm",
+        "OP = 24 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "The helper circle has centre M (with OM = OP/2) and radius r_h = OP/2. For it to intersect the circle of radius 6 cm at exactly one point, it must touch internally: OM = |6 − r_h| ⇒ OP/2 = 6 − OP/2 ⇒ OP = 6 cm (when OP = 12 cm, OM = r_h = 6 cm < 6 + 6, giving two intersections).",
+      "difficulty": "Advanced",
+      "topicTag": "Drawing a Line That Touches a Circle: Tangents"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q37",
+      "question": "A circular satellite dish rim of radius 15 cm is centred at O. From a feed horn P at OP = 25 cm, a technician constructs the helper circle on diameter OP (centred at midpoint M), cutting the dish rim at Q and R. If the chord of contact QR meets OP at K, what are the length QR and the distance OK?",
+      "options": [
+        "QR = 24 cm and OK = 9 cm",
+        "QR = 24 cm and OK = 12.5 cm",
+        "QR = 12 cm and OK = 9 cm",
+        "QR = 20 cm and OK = 12.5 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Right triangle OQP gives tangent length PQ = √(25² − 15²) = 20 cm. Since OP ⊥ QR at K, right-triangle area gives QK = (OQ × PQ)/OP = (15 × 20)/25 = 12 cm (so QR = 24 cm), and similarity △OKQ ~ △OQP gives OK = OQ²/OP = 225/25 = 9 cm (not the midpoint 12.5 cm).",
+      "difficulty": "Advanced",
+      "topicTag": "Drawing a Line That Touches a Circle: Tangents"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q38",
+      "question": "An archivist wants to construct a tangent at point P on the rim of an antique circular mirror whose centre is hidden. She marks two points A and B on the rim to form inscribed △PAB, measures ∠PBA = 58°, and constructs ray PT outside △PAB (on the opposite side of PA from B) such that ∠APT = 58°. Why is PT guaranteed to be tangent to the rim at P?",
+      "options": [
+        "Because PT is parallel to AB whenever ∠APT = ∠PBA",
+        "Only if AB is a diameter of the mirror, making ∠APB = 90°",
+        "Because △PAB must be isosceles with PA = PB when ∠APT = ∠PBA",
+        "By the converse of the Alternate Segment Theorem, since ∠APT equals ∠PBA in the alternate segment"
+      ],
+      "correctIndex": 3,
+      "explanation": "By the converse of the Alternate Segment Theorem, if a ray PT through an endpoint of chord PA makes ∠APT equal to the angle ∠PBA subtended by chord PA in the alternate segment, then PT must touch the circle at P without needing to locate the centre.",
+      "difficulty": "Advanced",
+      "topicTag": "Drawing a Line That Touches a Circle: Tangents"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q39",
+      "question": "A belt wraps around a circular drum of radius 7 cm (centred at O) via two tangents PQ and PR from pulley P at OP = 25 cm. A guide bar STU is placed tangent to minor arc QR at T, cutting PQ at S and PR at U. What is the perimeter of △PSU?",
+      "options": [
+        "24 cm",
+        "50 cm",
+        "48 cm",
+        "Cannot be determined without knowing the position of T on minor arc QR"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tangent length PQ = PR = √(25² − 7²) = 24 cm. Using equal tangents from S and U (ST = SQ and UT = UR), the perimeter of △PSU is PS + (ST + TU) + PU = (PS + SQ) + (UR + PU) = PQ + PR = 24 + 24 = 48 cm, regardless of where T lies on minor arc QR.",
+      "difficulty": "Advanced",
+      "topicTag": "Drawing a Line That Touches a Circle: Tangents"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q40",
+      "question": "Two tangents PQ and PR are drawn from an external sensor P to a circular pipe of radius 10 cm (centred at O), where OP = 12 cm. What is the tangent length PQ, and is the angle ∠QPR between the tangents acute, right, or obtuse?",
+      "options": [
+        "2√11 cm, and ∠QPR is obtuse",
+        "2√11 cm, and ∠QPR is acute",
+        "2√61 cm, and ∠QPR is acute",
+        "2√11 cm, and ∠QPR = 90°"
+      ],
+      "correctIndex": 0,
+      "explanation": "In right-angled △OQP, PQ = √(OP² − OQ²) = √(12² − 10²) = √44 = 2√11 cm. Since OQ = 10 > PQ = 2√11 (≈ 6.63 cm), tan(∠QPO) = OQ/PQ > 1, so ∠QPO > 45° and therefore ∠QPR = 2∠QPO > 90° (obtuse).",
+      "difficulty": "Advanced",
+      "topicTag": "Drawing a Line That Touches a Circle: Tangents"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q41",
+      "question": "A circular fountain (incircle) is built inside a triangular courtyard with sides 7 m, 15 m, and 20 m, while a floodlight mast is placed at the circumcentre of the courtyard. What is the radius of the fountain, and where does the floodlight mast lie?",
+      "options": [
+        "Radius 2 m; mast lies inside the courtyard",
+        "Radius 2 m; mast lies outside the courtyard, beyond the 20 m side",
+        "Radius 2 m; mast lies at the midpoint of the 20 m side",
+        "Radius 3 m; mast lies outside the courtyard, beyond the 20 m side"
+      ],
+      "correctIndex": 1,
+      "explanation": "For sides 7, 15, 20 m, semi-perimeter s = 21 m and Heron's formula gives Area = √(21 × 14 × 6 × 1) = 42 m², so inradius r = Area/s = 42/21 = 2 m. Since 7² + 15² = 274 < 20² = 400, the triangle is obtuse, placing the circumcentre outside the courtyard beyond the longest (20 m) side.",
+      "difficulty": "Advanced",
+      "topicTag": "A Circle Through Three Points of a Triangle and a Circle Inside a Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q42",
+      "question": "A park designer constructs both the circumcircle and the incircle of an equilateral triangular plaza of side 12√3 m. What is the area of the annular paved ring between the two circles?",
+      "options": [
+        "36π m²",
+        "72π m²",
+        "144π m²",
+        "108π m²"
+      ],
+      "correctIndex": 3,
+      "explanation": "The altitude of an equilateral triangle of side 12√3 m is h = (√3/2)(12√3) = 18 m. Its circumcentre and incentre coincide at the centroid, giving R = (2/3)h = 12 m and r = (1/3)h = 6 m, so the ring area is π(R² − r²) = π(144 − 36) = 108π m².",
+      "difficulty": "Advanced",
+      "topicTag": "A Circle Through Three Points of a Triangle and a Circle Inside a Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q43",
+      "question": "In an acute triangular field △ABC with ∠BAC = 72°, a surveyor locates point I by intersecting the angle bisectors of ∠B and ∠C, and point O by intersecting the perpendicular bisectors of AB and AC. Which angle at BC is larger, ∠BIC or ∠BOC, and by how much?",
+      "options": [
+        "∠BIC is larger by 18°",
+        "∠BIC is larger by 54°",
+        "∠BOC is larger by 18°",
+        "Both angles are equal at 144°"
+      ],
+      "correctIndex": 2,
+      "explanation": "For incentre I (angle bisectors), ∠BIC = 90° + (1/2)∠BAC = 90° + 36° = 126°. For circumcentre O (perpendicular bisectors) in an acute triangle, ∠BOC = 2∠BAC = 144°, so ∠BOC exceeds ∠BIC by 144° − 126° = 18°.",
+      "difficulty": "Advanced",
+      "topicTag": "A Circle Through Three Points of a Triangle and a Circle Inside a Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q44",
+      "question": "A machinist constructs the incircle of a triangular brass plate △ABC with AB = 13 cm, BC = 14 cm, and AC = 15 cm. If D is the exact point where the incircle touches side BC, what is the distance BD?",
+      "options": [
+        "5 cm",
+        "6 cm",
+        "6.5 cm",
+        "7 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since tangents from a vertex to the incircle are equal, BD = s − AC, where s = (13 + 14 + 15)/2 = 21 cm, giving BD = 21 − 15 = 6 cm (distinct from the altitude foot at 5 cm, angle-bisector foot at 6.5 cm, and midpoint at 7 cm).",
+      "difficulty": "Advanced",
+      "topicTag": "A Circle Through Three Points of a Triangle and a Circle Inside a Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q45",
+      "question": "A triangular garden △ABC has sides AB = 16 m, BC = 30 m, and AC = 34 m. What is the exact distance between its circumcentre O and its incentre I?",
+      "options": [
+        "0 m",
+        "5 m",
+        "√85 m",
+        "11 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since 16² + 30² = 1156 = 34², ∠B = 90°, so circumcentre O (midpoint of AC) lies at distances 30/2 = 15 m from BA and 16/2 = 8 m from BC. Inradius r = (16 + 30 − 34)/2 = 6 m, placing incentre I at distance 6 m from both legs, so OI = √((15 − 6)² + (8 − 6)²) = √(81 + 4) = √85 m.",
+      "difficulty": "Advanced",
+      "topicTag": "A Circle Through Three Points of a Triangle and a Circle Inside a Triangle"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q46",
+      "question": "Before cutting metal plates, an engineer runs an existence check on four design specifications. Which specification is IMPOSSIBLE to construct?",
+      "options": [
+        "△ABC with BC = 8 cm, ∠B = 60°, and AB + AC = 9 cm",
+        "△ABC with BC = 10 cm, ∠B = 45°, and AC − AB = 4 cm",
+        "Two tangents from P to a circle of radius 5 cm (centre O) with OP = 5.5 cm",
+        "△ABC with AB = 10 cm, AC = 6 cm, and altitude from A to BC equal to 7 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "The altitude from A to BC is the perpendicular (shortest) distance from A to line BC, so it cannot exceed the length of either side AB or AC. Because 7 cm > AC = 6 cm, no such triangle exists.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Constructions Chapter Summary"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q47",
+      "question": "An engineer constructs △ABC with AB = 6 cm, BC = 8 cm, and AC = 10 cm, draws its circumcircle, and then constructs the tangents to the circumcircle at A and C hoping to locate their intersection point T. What happens?",
+      "options": [
+        "The tangents are parallel and never intersect because AC is a diameter of the circumcircle",
+        "The tangents intersect at T with ∠ATC = 90° because ∠ABC = 90°",
+        "The tangents intersect at T on the perpendicular bisector of AC at distance 5 cm from O",
+        "The tangents intersect at vertex B because B lies on the circumcircle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because 6² + 8² = 10², ∠B = 90°, which means AC is a diameter of the circumcircle. Tangents drawn at the endpoints of a diameter are both perpendicular to AC and therefore parallel, so they never intersect.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Constructions Chapter Summary"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q48",
+      "question": "A bridge engineer must draw a circular arch passing through two anchor points A and B (AB = 12 m) and tangent to a horizontal roadbed line l parallel to AB at a perpendicular distance of 4 m below AB. Which construction locates the arch centre O, and what is its radius?",
+      "options": [
+        "Bisect the 4 m distance between AB and l to place O; radius = 2 m",
+        "Drop perpendiculars from A and B to l and take the midpoint of their feet; radius = 4 m",
+        "Intersect the perpendicular bisector of AB with l at T, then find the circumcentre of △ABT; radius = 6.5 m",
+        "Intersect the perpendicular bisector of AB with l at T, then find the incentre of △ABT; radius = 6.5 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since the circle touches l at T and l ∥ AB, the perpendicular bisector of AB passes through both O and T, making O the circumcentre of △ABT. With midpoint M of AB (AM = 6 m, MT = 4 m), R² = 6² + (R − 4)² gives 8R = 52, so R = 6.5 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Constructions Chapter Summary"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q49",
+      "question": "From an external point P at distance OP = 15 cm from the centre O of a 9 cm radius circle, two tangents PQ and PR are constructed. Point S is constructed to divide PQ in the ratio PS : SQ = 1 : 2, and a perpendicular ST ⊥ PQ is drawn (inside △OQP) to meet OP at T. What is the length of ST, and is the circle centred at T with radius ST tangent to both PQ and PR?",
+      "options": [
+        "ST = 6 cm; yes, because SQ = 8 cm is two-thirds of PQ",
+        "ST = 3 cm; no, because T is closer to PQ than to PR",
+        "ST = 4 cm; no, because PS = ST = 4 cm",
+        "ST = 3 cm; yes, because T lies on the angle bisector OP and ST ⊥ PQ"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tangent length PQ = √(15² − 9²) = 12 cm, and dividing PQ in 1 : 2 gives PS = 4 cm. Since ST ⊥ PQ and OQ ⊥ PQ, ST ∥ OQ and △PST ~ △PQO with ratio 4/12 = 1/3, so ST = (1/3)(9) = 3 cm; because T lies on angle bisector OP, it is equidistant (3 cm) from both PQ and PR.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Constructions Chapter Summary"
+    },
+    {
+      "id": "class-10-constructions-ii-s8-q50",
+      "question": "A sculptor builds a triangular bronze frame △ABC with sides 10 cm, 24 cm, and 26 cm, and then constructs a similar frame △A'BC' from vertex B with scale factor k such that the incircle of △A'BC' has the exact same radius as the circumcircle of △ABC. What must the scale factor k be, and what is the minimum number of equal arcs needed on a helper ray BX from B to construct △A'BC'?",
+      "options": [
+        "k = 13/4; 17 arcs",
+        "k = 13/4; 13 arcs",
+        "k = 4/13; 13 arcs",
+        "k = 13/8; 13 arcs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since 10² + 24² = 26², △ABC is right-angled with circumradius R₁ = 26/2 = 13 cm and inradius r₁ = (10 + 24 − 26)/2 = 4 cm. Scaling by k gives new inradius 4k = 13 ⇒ k = 13/4, requiring max(13, 4) = 13 equal arcs on BX (joining B₄ to C and drawing B₁₃C' ∥ B₄C).",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Constructions Chapter Summary"
+    }
+  ]
+}

@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-moments-and-circular-motion",
+  "chapterTitle": "Moments, Centre of Gravity and Circular Motion",
+  "classGrade": 10,
+  "subject": "Physics",
+  "setNumber": 7,
+  "difficulty": "Intermediate",
+  "durationMinutes": 50,
+  "questions": [
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q1",
+      "question": "Error Spotting: A mechanic turns a car steering wheel of diameter 40 cm by applying two equal, opposite tangential forces of 15 N each. A student calculates the moment of the couple as follows:\nStep 1: Radius r = 40 cm ÷ 2 = 20 cm = 0.20 m\nStep 2: Moment of couple = F × r = 15 N × 0.20 m = 3.0 N·m\nWhere is the mistake in the student's calculation?",
+      "options": [
+        "Step 1 is wrong because 20 cm equals 2.0 m, not 0.20 m.",
+        "Step 2 is wrong because the moment of a couple uses the full diameter (0.40 m), giving 6.0 N·m.",
+        "Step 2 is wrong because the two opposite forces cancel out, so the moment is 0 N·m.",
+        "There is no error; 3.0 N·m is the correct moment of the couple."
+      ],
+      "correctIndex": 1,
+      "explanation": "The moment of a couple equals either force multiplied by the perpendicular distance between the two forces (the full diameter d = 0.40 m). Thus, moment = 15 N × 0.40 m = 6.0 N·m, not 3.0 N·m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Couple: A Turning Pair of Forces"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q2",
+      "question": "Assertion (A): Turning a stiff water tap handle with two fingers pushing in opposite directions on opposite sides produces pure rotation without sliding the tap sideways.\nReason (R): Two equal, opposite, parallel forces acting along different lines have a zero resultant force but a non-zero turning moment.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Two equal, opposite parallel forces along different lines form a couple: their vector sum is zero (no linear shift), while their moments add up in the same rotational sense to produce pure rotation.",
+      "difficulty": "Intermediate",
+      "topicTag": "Couple: A Turning Pair of Forces"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q3",
+      "question": "Detective Puzzle: A stiff deadbolt requires a turning moment of 1.2 N·m to unlock. A locksmith tests four keys using a finger-and-thumb couple of force F and couple arm d:\n• Key P: F = 20 N, d = 5 cm\n• Key Q: F = 25 N, d = 4 cm\n• Key R: F = 30 N, d = 4 cm\n• Key S: F = 15 N, d = 6 cm\nWhich key just unlocks the deadbolt?",
+      "options": [
+        "Key P",
+        "Key Q",
+        "Key R",
+        "Key S"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using Moment of couple = F × d (with d in metres): P gives 20 × 0.05 = 1.0 N·m, Q gives 25 × 0.04 = 1.0 N·m, R gives 30 × 0.04 = 1.2 N·m, and S gives 15 × 0.06 = 0.9 N·m. Only Key R reaches 1.2 N·m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Couple: A Turning Pair of Forces"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q4",
+      "question": "Case Study: A cyclist grips handlebars of width 50 cm and applies a couple of 12 N with each hand to steer left. She then switches to a narrower racing handlebar of width 40 cm and wants to produce the exact same turning moment. What force must each hand now apply?",
+      "options": [
+        "9.6 N",
+        "12 N",
+        "15 N",
+        "24 N"
+      ],
+      "correctIndex": 2,
+      "explanation": "Initial moment of couple = 12 N × 0.50 m = 6.0 N·m. For the narrower 0.40 m handlebar to produce the same moment, F = 6.0 N·m ÷ 0.40 m = 15 N.",
+      "difficulty": "Intermediate",
+      "topicTag": "Couple: A Turning Pair of Forces"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q5",
+      "question": "Detective Puzzle: A uniform 100 cm metre rule weighing 1.0 N balances horizontally on a knife-edge at the 60 cm mark when an unknown metal coin is hung at the 80 cm mark. What is the weight of the coin?",
+      "options": [
+        "0.25 N",
+        "0.50 N",
+        "1.0 N",
+        "2.0 N"
+      ],
+      "correctIndex": 1,
+      "explanation": "The uniform rule's weight (1.0 N) acts at the 50 cm mark, which is 10 cm left of the 60 cm pivot, giving an anticlockwise moment of 1.0 N × 10 cm = 10 N·cm. Balancing with the coin at 20 cm right of the pivot gives W = 10 ÷ 20 = 0.50 N.",
+      "difficulty": "Intermediate",
+      "topicTag": "Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q6",
+      "question": "Error Spotting: A uniform 4.0 m bridge plank weighing 600 N rests on two piers A and B at its ends. A hiker weighing 800 N stands 1.0 m from pier A. A student finds the upward reaction R_B at pier B by taking moments about pier A:\nStep 1: Clockwise moment of hiker = 800 N × 1.0 m = 800 N·m\nStep 2: Clockwise moment of plank = 600 N × 4.0 m = 2400 N·m\nStep 3: Anticlockwise moment of R_B = R_B × 4.0 m\nStep 4: R_B = (800 + 2400) ÷ 4.0 = 800 N\nSpot the mistake in the student's work.",
+      "options": [
+        "Step 1 used the wrong distance for the hiker; it should be 3.0 m.",
+        "Step 3 should have used 2.0 m as the lever arm for R_B.",
+        "Step 4 should subtract the two clockwise moments instead of adding them.",
+        "Step 2 used the full length (4.0 m) instead of the midpoint (2.0 m) for the plank's weight, so R_B should be 500 N."
+      ],
+      "correctIndex": 3,
+      "explanation": "The weight of a uniform 4.0 m plank acts at its midpoint (2.0 m from pier A, not 4.0 m), giving a clockwise moment of 600 N × 2.0 m = 1200 N·m. Therefore, R_B = (800 + 1200) ÷ 4.0 = 500 N.",
+      "difficulty": "Intermediate",
+      "topicTag": "Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q7",
+      "question": "Assertion (A): A raindrop falling vertically at constant terminal velocity through still air is in dynamic equilibrium.\nReason (R): Its downward weight is exactly balanced by upward air drag and upthrust, making the net force and net moment both zero while it continues moving at constant velocity.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dynamic equilibrium occurs when a body moves with constant velocity while the resultant force and resultant moment on it are both zero—exactly the case for a raindrop at terminal velocity.",
+      "difficulty": "Intermediate",
+      "topicTag": "Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q8",
+      "question": "Case Study: On a uniform seesaw pivoted at its centre, Maya (300 N) sits 2.0 m to the left of the pivot and Arjun (400 N) sits 1.2 m to the right. Their little brother Leo (150 N) wants to sit on the right side to balance the seesaw horizontally. How far from the pivot should Leo sit?",
+      "options": [
+        "0.40 m",
+        "0.80 m",
+        "1.2 m",
+        "1.6 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Maya's anticlockwise moment is 300 N × 2.0 m = 600 N·m, while Arjun's clockwise moment is 400 N × 1.2 m = 480 N·m. Leo must supply the remaining 120 N·m clockwise, so his distance is 120 ÷ 150 = 0.80 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q9",
+      "question": "Detective Puzzle: A sign painter hangs a uniform 4.0 m signboard weighing 200 N horizontally from two vertical cables—Cable X at the left end and Cable Y at the right end. He places a 100 N paint bucket on the board, and tension gauges read 175 N in Cable X and 125 N in Cable Y. Where is the paint bucket placed?",
+      "options": [
+        "At the exact centre (2.0 m from Cable X)",
+        "1.0 m from Cable X",
+        "1.0 m from Cable Y",
+        "0.50 m from Cable X"
+      ],
+      "correctIndex": 1,
+      "explanation": "Taking moments about Cable X: clockwise moments (200 N × 2.0 m + 100 N × d) equal the anticlockwise moment of Cable Y (125 N × 4.0 m = 500 N·m). Solving 400 + 100d = 500 gives d = 1.0 m from Cable X.",
+      "difficulty": "Intermediate",
+      "topicTag": "Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q10",
+      "question": "Assertion (A): The centre of gravity of a uniform metal ring always lies on the metal rim itself, because gravity can only act where matter is present.\nReason (R): The centre of gravity is a geometric point where the entire weight effectively acts, and for hollow or ring-shaped bodies it can lie in empty space outside the material.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "For a uniform ring, the centre of gravity lies at its geometric centre in empty space, not on the metal rim. Thus A is false and R is true.",
+      "difficulty": "Intermediate",
+      "topicTag": "Centre of Gravity: A Single Point for Weight"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q11",
+      "question": "Detective Puzzle: In a lab experiment, a student suspends an irregular cardboard cutout of a map freely from corner A and draws plumb line 1, then from corner B and draws plumb line 2. Finally, she suspends it from a third corner C and draws plumb line 3. What will she observe?",
+      "options": [
+        "Line 3 passes through the exact intersection point of lines 1 and 2, confirming that point as the CG.",
+        "The three lines form a triangle whose perimeter equals the area of the cardboard.",
+        "Line 3 runs parallel to line 1 because gravity always acts in the same direction.",
+        "The intersection of lines 1 and 2 shifts away from the CG whenever a third hole is punched."
+      ],
+      "correctIndex": 0,
+      "explanation": "When a lamina hangs freely in equilibrium, its centre of gravity always lies vertically below the suspension point along the plumb line. Hence, every plumb line passes through the same intersection point—the CG.",
+      "difficulty": "Intermediate",
+      "topicTag": "Centre of Gravity: A Single Point for Weight"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q12",
+      "question": "Error Spotting: A student lists the centre of gravity positions of four uniform objects in her revision notes:\n(i) Uniform triangular lamina: intersection of its medians\n(ii) Uniform hollow cylinder: midpoint of its axis\n(iii) Uniform solid cone of height h: on its axis at height h/2 from the base\n(iv) Uniform circular disc: its geometric centre\nWhich statement is incorrect?",
+      "options": [
+        "Statement (i)",
+        "Statement (ii)",
+        "Statement (iii)",
+        "Statement (iv)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Because a solid cone has more mass concentrated near its wider base, its centre of gravity lies on the axis at height h/4 from the base (not h/2).",
+      "difficulty": "Intermediate",
+      "topicTag": "Centre of Gravity: A Single Point for Weight"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q13",
+      "question": "Case Study: A potter pours hot tea gradually into an empty uniform cylindrical clay mug until it is brim-full. How does the vertical position of the centre of gravity of the mug-plus-tea system change as the mug fills?",
+      "options": [
+        "It rises steadily from the bottom to the top.",
+        "It drops steadily until the mug is completely full.",
+        "It first moves downward and then rises back upward as the mug fills.",
+        "It stays fixed at the exact midpoint of the mug throughout."
+      ],
+      "correctIndex": 2,
+      "explanation": "Adding the first portion of tea puts extra mass near the bottom below the empty mug's CG, lowering the combined CG. As the mug continues filling toward the rim, the combined CG rises back up toward the midpoint.",
+      "difficulty": "Intermediate",
+      "topicTag": "Centre of Gravity: A Single Point for Weight"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q14",
+      "question": "Case Study: A double-decker bus is tested on a tilting platform. In Test 1, all 40 passengers sit on the lower deck; in Test 2, all 40 sit on the upper deck. Compared to Test 1, what happens in Test 2 as the platform is slowly tilted?",
+      "options": [
+        "The bus becomes more stable because the upper deck presses it down harder.",
+        "The bus topples at a smaller tilt angle because its higher CG makes the vertical line through the CG leave the base sooner.",
+        "The bus topples at the exact same tilt angle because the total mass and wheelbase are unchanged.",
+        "The bus cannot topple at any angle as long as its brakes are locked."
+      ],
+      "correctIndex": 1,
+      "explanation": "Placing passengers on the upper deck raises the bus's centre of gravity. With a higher CG, a smaller tilt angle causes the vertical line through the CG to fall outside the wheelbase, causing the bus to topple sooner.",
+      "difficulty": "Intermediate",
+      "topicTag": "Stability: When Does It Topple, When Does It Stand?"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q15",
+      "question": "Detective Puzzle: An engineer places a uniform solid cone on a flat table in three orientations:\n• Orientation X: resting flat on its circular base\n• Orientation Y: lying on its curved slanted side\n• Orientation Z: balanced delicately on its pointed apex\nWhich option correctly matches X, Y, and Z to their states of equilibrium?",
+      "options": [
+        "X = Stable, Y = Neutral, Z = Unstable",
+        "X = Neutral, Y = Stable, Z = Unstable",
+        "X = Stable, Y = Unstable, Z = Neutral",
+        "X = Unstable, Y = Neutral, Z = Stable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Resting on its base (X), tilting raises the CG → stable; lying on its side (Y), rolling keeps the CG at constant height → neutral; balanced on its apex (Z), any tilt lowers the CG → unstable.",
+      "difficulty": "Intermediate",
+      "topicTag": "Stability: When Does It Topple, When Does It Stand?"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q16",
+      "question": "Error Spotting: A student writes: \"A Formula 1 racing car is built low to the ground with a wide track so that its centre of gravity is as high as possible, preventing it from toppling on sharp turns.\" What is the conceptual error in this statement?",
+      "options": [
+        "A wide track actually reduces stability during high-speed turns.",
+        "The height of the CG has no effect on whether a car topples.",
+        "A racing car relies on unstable equilibrium to corner faster.",
+        "Being low to the ground makes the CG as low as possible, not as high as possible."
+      ],
+      "correctIndex": 3,
+      "explanation": "A low body positions the centre of gravity as low as possible (not as high as possible), which together with a wide wheelbase keeps the vertical through the CG inside the base during sharp turns.",
+      "difficulty": "Intermediate",
+      "topicTag": "Stability: When Does It Topple, When Does It Stand?"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q17",
+      "question": "Assertion (A): A weighted \"roly-poly\" toy with a heavy lead base inside a rounded bottom always swings back upright when pushed sideways.\nReason (R): Pushing the toy sideways lowers its centre of gravity, causing it to fall back into an unstable equilibrium position.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "A roly-poly toy does swing back upright (A is true), but pushing it sideways raises its low CG, creating a restoring moment back to stable equilibrium—not lowering it into unstable equilibrium (R is false).",
+      "difficulty": "Intermediate",
+      "topicTag": "Stability: When Does It Topple, When Does It Stand?"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q18",
+      "question": "Assertion (A): A satellite orbiting Earth in a circular orbit at a constant speed of 7.8 km/s is accelerating continuously.\nReason (R): Although its speed is constant, its direction of motion changes continuously, so its velocity changes and it experiences a centripetal acceleration directed toward the centre of Earth.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Velocity is a vector; because the satellite's direction changes continuously along the circular orbit, its velocity changes continuously, meaning it undergoes centripetal acceleration toward Earth's centre.",
+      "difficulty": "Intermediate",
+      "topicTag": "Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q19",
+      "question": "Error Spotting: A 2.0 kg hammer is whirled in a horizontal circle of radius 1.5 m at a constant speed of 6.0 m/s. A student calculates the centripetal force as:\nStep 1: F = m v / r\nStep 2: F = (2.0 × 6.0) ÷ 1.5 = 8.0 N\nIdentify the error and the correct centripetal force.",
+      "options": [
+        "The student should have divided by r², giving 5.3 N.",
+        "The student should have multiplied by g = 10 m/s², giving 80 N.",
+        "There is no error; 8.0 N is the correct centripetal force.",
+        "The student forgot to square the speed v; using F = m v² / r gives 48 N."
+      ],
+      "correctIndex": 3,
+      "explanation": "Centripetal force is F = m v² / r, not m v / r. Squaring the speed gives F = (2.0 × 6.0²) ÷ 1.5 = 72 ÷ 1.5 = 48 N.",
+      "difficulty": "Intermediate",
+      "topicTag": "Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q20",
+      "question": "Detective Puzzle: A child whirls a rubber stopper on a string in a horizontal anticlockwise circle (viewed from above). At the exact instant the stopper reaches the northernmost point of the circle (moving due west), the string snaps. Ignoring air resistance, in which horizontal direction does the stopper fly immediately after the snap?",
+      "options": [
+        "Due west (along the tangent to the circle at that point)",
+        "Due north (radially outward away from the centre)",
+        "Due south (radially inward toward the centre)",
+        "In a widening spiral curving anticlockwise"
+      ],
+      "correctIndex": 0,
+      "explanation": "Once the string snaps, the inward centripetal force disappears; by inertia, the stopper continues straight along the tangent in the direction of its instantaneous velocity—due west.",
+      "difficulty": "Intermediate",
+      "topicTag": "Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q21",
+      "question": "Case Study: During a spin cycle, a wet sock pressed against a washing machine drum of radius 0.25 m moves at 10 m/s. Switching to a \"gentle spin\" cuts the sock's speed in half to 5.0 m/s. How does the centripetal force on the sock change?",
+      "options": [
+        "It becomes half as large.",
+        "It becomes one-fourth as large.",
+        "It stays the same because the drum radius is unchanged.",
+        "It becomes twice as large."
+      ],
+      "correctIndex": 1,
+      "explanation": "Since centripetal force F = m v² / r is proportional to v², halving the speed reduces the centripetal force by a factor of (1/2)² = 1/4.",
+      "difficulty": "Intermediate",
+      "topicTag": "Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q22",
+      "question": "Case Study: A cyclist rides around a flat circular roundabout at a constant speed of 10 m/s. Which force provides the centripetal force to keep the bicycle on the circular path, and why does the cyclist lean inward toward the centre?",
+      "options": [
+        "Gravity provides the centripetal force; leaning inward lowers air drag.",
+        "Centrifugal force pulls the cyclist inward; leaning inward widens the tyres' contact patch.",
+        "The normal reaction of the road provides the centripetal force; leaning inward raises the CG.",
+        "Friction between the tyres and road provides the centripetal force; leaning inward prevents toppling by aligning the net ground reaction force through the cyclist's CG."
+      ],
+      "correctIndex": 3,
+      "explanation": "Static friction between the tyres and the road supplies the inward centripetal force, while leaning inward aligns the resultant ground reaction force through the cyclist's CG so there is no net overturning moment.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q23",
+      "question": "Detective Puzzle: Match each real-world scenario to its primary physics concept:\nI. Twisting a bottle cap off with thumb and index finger\nII. A uniform ladder resting motionless against a wall\nIII. A coin rotating on a record-player turntable at constant speed\nIV. A tall empty vase toppling when nudged slightly",
+      "options": [
+        "I: Static equilibrium, II: Couple, III: Stability, IV: Circular motion",
+        "I: Circular motion, II: Stability, III: Couple, IV: Static equilibrium",
+        "I: Couple, II: Circular motion, III: Static equilibrium, IV: Stability",
+        "I: Couple, II: Static equilibrium, III: Circular motion, IV: Stability"
+      ],
+      "correctIndex": 3,
+      "explanation": "Twisting a bottle cap uses a couple (I); a motionless ladder is in static equilibrium (II); a coin on a spinning turntable undergoes uniform circular motion (III); and a tall vase toppling when nudged illustrates stability (IV).",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q24",
+      "question": "Error Spotting: A student prepares four summary statements for her chapter review. Which statement is INCORRECT?",
+      "options": [
+        "The SI unit of moment of a force is N·m.",
+        "In uniform circular motion, the work done by the centripetal force is zero because the force is always perpendicular to the displacement.",
+        "A body in static equilibrium must have zero net force, but its net turning moment can be non-zero as long as it is pinned.",
+        "Lowering the centre of gravity and widening the base both increase the stability of a stationary object."
+      ],
+      "correctIndex": 2,
+      "explanation": "Static equilibrium requires BOTH the net external force AND the net turning moment about any point to be zero; a non-zero net moment about a pin would cause angular acceleration.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q25",
+      "question": "Case Study: A construction tower crane has a horizontal jib pivoted at the mast. On the right side, it lifts a 12 000 N steel beam at a distance of 15 m from the mast. On the left side, a 36 000 N concrete counterweight is mounted. How far from the mast must the counterweight be placed to keep the jib in rotational equilibrium?",
+      "options": [
+        "2.5 m",
+        "3.0 m",
+        "4.0 m",
+        "5.0 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "For rotational equilibrium about the mast, the anticlockwise moment of the counterweight must equal the clockwise moment of the beam: 36 000 N × d = 12 000 N × 15 m = 180 000 N·m, so d = 180 000 ÷ 36 000 = 5.0 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q26",
+      "question": "Detective Puzzle: A tyre technician uses a cross-shaped lug wrench of total arm span 50 cm to tighten a wheel nut, applying a couple of 80 N with each hand at opposite ends perpendicular to the shaft. If she switches to a shorter 40 cm wrench, what minimum force must each hand apply to produce the exact same turning effect?",
+      "options": [
+        "64 N",
+        "100 N",
+        "120 N",
+        "200 N"
+      ],
+      "correctIndex": 1,
+      "explanation": "Moment of a couple = F × d = 80 N × 0.50 m = 40 N·m. For a 40 cm (0.40 m) wrench to give the same moment, F = 40 N·m ÷ 0.40 m = 100 N.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Couple: A Turning Pair of Forces"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q27",
+      "question": "Error Spotting: A student turns a T-handled corkscrew of total arm width 12 cm by applying 15 N at each end in opposite directions. Examine his four notebook steps:\nStep 1: Convert arm span: d = 12 cm = 0.12 m.\nStep 2: Moment of couple = F × d = 15 × 0.12 = 1.8 N·m.\nStep 3: Because two hands push, total turning effect = 2 × 1.8 = 3.6 N·m.\nStep 4: Resultant translational force = 15 N − 15 N = 0 N.\nWhich step contains the physics error?",
+      "options": [
+        "Step 1",
+        "Step 2",
+        "Step 3",
+        "Step 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "The moment of a couple is already F × d (where d is the full perpendicular separation between the two opposite forces), so multiplying by 2 in Step 3 double-counts the forces; the true turning effect is 1.8 N·m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Couple: A Turning Pair of Forces"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q28",
+      "question": "Assertion (A): The turning moment of a pure couple acting on a rigid spinning valve wheel has the same magnitude and sense about any point in its plane, not just the wheel's centre.\nReason (R): The two forces of a couple are equal in magnitude, opposite in direction, and have a constant perpendicular separation d, so the sum of their moments about any point always reduces to F × d.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Taking moments about any point at perpendicular distance x from one force gives F(x + d) − Fx = F × d (or Fx + F(d − x) = F × d), so a pure couple has the exact same turning moment about every point in its plane.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Couple: A Turning Pair of Forces"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q29",
+      "question": "Case Study: While assembling a wooden bookshelf, Arjun turns a screw using a wide-handled screwdriver (handle diameter 4.0 cm) and applies a couple of 25 N with his thumb and fingers. His sister Priya turns an identical screw using a narrow-handled screwdriver (handle diameter 2.0 cm) with the same 25 N couple. Which statement accurately compares their turning effects?",
+      "options": [
+        "Both produce 1.0 N·m because the applied forces are identical.",
+        "Priya produces twice the turning moment because a smaller diameter concentrates the force.",
+        "Arjun produces 1.0 N·m while Priya produces 0.50 N·m, so Arjun's wider handle doubles the turning effect.",
+        "Arjun produces 2.0 N·m while Priya produces 1.0 N·m because two opposite forces act on each handle."
+      ],
+      "correctIndex": 2,
+      "explanation": "Moment of a couple = F × d. Arjun's handle gives 25 N × 0.040 m = 1.0 N·m, whereas Priya's narrower handle gives 25 N × 0.020 m = 0.50 N·m, so doubling the handle diameter doubles the turning moment.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Couple: A Turning Pair of Forces"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q30",
+      "question": "Detective Puzzle: A janitor balances a 1.50 m wooden broom horizontally on a single finger placed 0.40 m from the bristle end. He then hangs a 4.0 N dustpan at the far handle end (1.50 m from the bristle end) and shifts his finger 0.20 m toward the handle to restore horizontal balance. What is the weight of the broom?",
+      "options": [
+        "8.0 N",
+        "12 N",
+        "22 N",
+        "18 N"
+      ],
+      "correctIndex": 3,
+      "explanation": "Initially balancing at 0.40 m places the broom's centre of gravity at 0.40 m from the bristle end. With the new pivot at 0.60 m, the broom's lever arm is 0.20 m and the dustpan's lever arm is 1.50 − 0.60 = 0.90 m, so W × 0.20 = 4.0 × 0.90, giving W = 18 N.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q31",
+      "question": "Case Study: A commercial airliner of weight 6.0 × 10⁵ N cruises horizontally at a constant altitude and a steady speed of 250 m/s in a straight line while its engines deliver a forward thrust of 8.0 × 10⁴ N. Which option correctly states the airliner's equilibrium type, upward lift, and backward air drag?",
+      "options": [
+        "Static equilibrium | Lift = 6.0 × 10⁵ N | Drag = 8.0 × 10⁴ N",
+        "Dynamic equilibrium | Lift = 6.0 × 10⁵ N | Drag = 8.0 × 10⁴ N",
+        "Dynamic equilibrium | Lift = 6.0 × 10⁵ N | Drag = 0 N",
+        "Not in equilibrium | Lift > 6.0 × 10⁵ N | Drag < 8.0 × 10⁴ N"
+      ],
+      "correctIndex": 1,
+      "explanation": "Moving at constant velocity in a straight line means zero acceleration and zero net force, which is dynamic equilibrium. Therefore upward lift balances weight (6.0 × 10⁵ N) and backward air drag balances forward thrust (8.0 × 10⁴ N).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q32",
+      "question": "Error Spotting: A uniform 6.0 m painter's scaffold plank weighing 300 N rests horizontally on two trestles P (at 0 m) and Q (at 6.0 m). A 600 N painter stands 2.0 m from trestle P. To find the upward reaction R_Q at trestle Q, a student takes moments about P:\n(i) Anticlockwise moment = R_Q × 6.0 m\n(ii) Clockwise moment of plank = 300 N × 3.0 m = 900 N·m\n(iii) Clockwise moment of painter = 600 N × 4.0 m = 2400 N·m\n(iv) Solving gives R_Q = (900 + 2400) ÷ 6.0 = 550 N\nWhere did the student make the first mistake, and what is the true value of R_Q?",
+      "options": [
+        "Step (ii); the plank's weight acts at 6.0 m, giving R_Q = 700 N.",
+        "Step (iii); the painter is 2.0 m from P (not 4.0 m), giving R_Q = 350 N.",
+        "Step (iv); total weight is 900 N, so R_Q must be half of 900 N = 450 N.",
+        "There is no mistake; R_Q is indeed 550 N."
+      ],
+      "correctIndex": 1,
+      "explanation": "Taking moments about P, the painter stands 2.0 m from P (not 4.0 m), so the painter's clockwise moment is 600 N × 2.0 m = 1200 N·m. Thus R_Q × 6.0 = 900 + 1200 = 2100 N·m, giving R_Q = 350 N.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q33",
+      "question": "Assertion (A): A rigid body with zero net force acting on it is always in complete mechanical equilibrium.\nReason (R): Complete equilibrium requires both the vector sum of all forces to be zero (translational equilibrium) and the algebraic sum of all moments about any point to be zero (rotational equilibrium).",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "Assertion (A) is false because a pure couple produces zero net force yet causes rotational acceleration. Reason (R) is true: complete equilibrium requires both zero net force and zero net moment.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q34",
+      "question": "Detective Puzzle: Four forces act in the same vertical plane on a light bar pivoted at O, as recorded in the lab table below:\n• F₁ = 10 N at 0.40 m (clockwise)\n• F₂ = 15 N at 0.20 m (anticlockwise)\n• F₃ = 8.0 N at 0.50 m (anticlockwise)\n• F₄ = ? N at 0.25 m (clockwise)\nWhat magnitude of F₄ will put the bar in rotational equilibrium?",
+      "options": [
+        "12 N",
+        "16 N",
+        "28 N",
+        "44 N"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total anticlockwise moment = (15 × 0.20) + (8.0 × 0.50) = 3.0 + 4.0 = 7.0 N·m. For rotational equilibrium, total clockwise moment (10 × 0.40) + (F₄ × 0.25) = 7.0 N·m, so 0.25 F₄ = 3.0 and F₄ = 12 N.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q35",
+      "question": "Case Study: A chef holds a uniform square baking tray of side 40 cm and weight 8.0 N horizontally. She places an 8.0 N cast-iron bowl directly at the midpoint of the right edge (20 cm from the tray's centre). Where does the combined centre of gravity of the tray-and-bowl system lie?",
+      "options": [
+        "At the geometric centre of the tray, because the tray is uniform.",
+        "10 cm from the tray's centre toward the right edge.",
+        "15 cm from the tray's centre toward the right edge.",
+        "At the right edge of the tray, directly under the heavy bowl."
+      ],
+      "correctIndex": 1,
+      "explanation": "Because the tray (8.0 N at x = 0 cm) and bowl (8.0 N at x = 20 cm) have equal weights, the combined centre of gravity lies halfway between them: (8.0 × 0 + 8.0 × 20) ÷ 16.0 = 10 cm from the tray's centre toward the right edge.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Centre of Gravity: A Single Point for Weight"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q36",
+      "question": "Error Spotting: A physics teacher asks four students to state one true fact about the centre of gravity (CG). Which student's statement is INCORRECT?",
+      "options": [
+        "Maya: \"For a curved boomerang, the CG lies in the empty air space inside the curve, outside the wood.\"",
+        "Liam: \"When a high jumper arches her back over the bar, her CG can pass beneath the bar while her body clears it.\"",
+        "Zara: \"If a uniform rectangular glass pane is cut diagonally into two triangles, each triangle's CG lies at the intersection of its medians.\"",
+        "Noah: \"A uniform hollow sphere has no centre of gravity because there is no solid material at its geometric centre.\""
+      ],
+      "correctIndex": 3,
+      "explanation": "Noah's statement is incorrect: a uniform hollow sphere definitely has a centre of gravity, and it lies at its geometric centre even though that point is in empty space.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Centre of Gravity: A Single Point for Weight"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q37",
+      "question": "Assertion (A): The centre of gravity of a baseball bat lies closer to the thick barrel end than to the thin handle end.\nReason (R): The centre of gravity of an object always shifts toward the region where a greater fraction of its mass is distributed.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "A baseball bat is non-uniform, with more mass concentrated in the thick barrel than in the narrow handle, so its centre of gravity lies closer to the barrel end.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Centre of Gravity: A Single Point for Weight"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q38",
+      "question": "Detective Puzzle: A uniform triangular metal pennant of height 30 cm (measured from its horizontal base to its top apex) is suspended freely from a frictionless pin at one corner. In equilibrium, the vertical line from the pin passes through the pennant's centre of gravity. How far above the horizontal base does this centre of gravity lie?",
+      "options": [
+        "7.5 cm",
+        "10 cm",
+        "15 cm",
+        "20 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "The centre of gravity (centroid) of a uniform triangular lamina lies at one-third of its height measured from the base: (1/3) × 30 cm = 10 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Centre of Gravity: A Single Point for Weight"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q39",
+      "question": "Detective Puzzle: A uniform rectangular shipping crate of base width 1.2 m and height 2.4 m rests on a flat cargo ramp. The ramp is tilted slowly while friction prevents sliding. At the exact instant the crate is on the verge of toppling, what is the value of tan θ (where θ is the ramp's tilt angle from the horizontal)?",
+      "options": [
+        "0.25",
+        "0.50",
+        "1.0",
+        "2.0"
+      ],
+      "correctIndex": 1,
+      "explanation": "A uniform rectangular block topples when the vertical line through its CG passes through the lower edge, which occurs when tan θ = (b/2) ÷ (h/2) = b ÷ h = 1.2 ÷ 2.4 = 0.50.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Stability: When Does It Topple, When Does It Stand?"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q40",
+      "question": "Case Study: A tightrope walker carries a long, heavy, downward-curving balancing pole while crossing a canyon wire. When a gust of wind tilts him slightly to one side, how does the pole help him avoid falling?",
+      "options": [
+        "It eliminates his weight so that no toppling moment can act on him.",
+        "It widens the wire's base of support directly beneath his shoes.",
+        "Its downward curve lowers the combined centre of gravity toward the wire and lets small shifts create a restoring moment.",
+        "It keeps him in neutral equilibrium so his centre of gravity height never changes when he leans."
+      ],
+      "correctIndex": 2,
+      "explanation": "The heavy, downward-curving pole lowers the combined centre of gravity toward the wire (improving stability) and lets the walker produce a quick restoring moment by shifting the pole slightly.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Stability: When Does It Topple, When Does It Stand?"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q41",
+      "question": "Error Spotting: A transport inspector reviews four stability guidelines written by a trainee. Which guideline is physically WRONG?",
+      "options": [
+        "Pack heavy machinery at the bottom of a cargo ship's hold rather than on the upper deck.",
+        "A Bunsen burner has a heavy, wide metal base so its line of weight stays inside the base even if bumped.",
+        "A billiard ball on a level pool table is in neutral equilibrium because rolling it sideways neither raises nor lowers its CG.",
+        "When passengers stand up inside a small rowing boat, the boat becomes more stable because their feet press harder on the floor."
+      ],
+      "correctIndex": 3,
+      "explanation": "Standing up inside a small rowing boat raises the combined centre of gravity, which reduces stability and makes the boat much more likely to capsize if it tilts.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Stability: When Does It Topple, When Does It Stand?"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q42",
+      "question": "Assertion (A): A vertically balanced pencil standing on its sharpened tip is in unstable equilibrium.\nReason (R): When displaced slightly from the vertical, its centre of gravity moves downward and the vertical line through its CG falls outside its tiny base, creating a toppling moment.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "A pencil balanced on its sharpened tip has a tiny base and high CG; any slight tilt lowers its CG and moves the line of weight outside the base, producing a toppling moment characteristic of unstable equilibrium.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Stability: When Does It Topple, When Does It Stand?"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q43",
+      "question": "Detective Puzzle: A 1200 kg sedan safely rounds a flat circular highway exit ramp of radius 60 m at 10 m/s, relying on tyre-road friction for centripetal force. If the driver doubles her speed to 20 m/s on the same ramp, what frictional force is now required to prevent skidding?",
+      "options": [
+        "2000 N",
+        "4000 N",
+        "8000 N",
+        "16000 N"
+      ],
+      "correctIndex": 2,
+      "explanation": "Centripetal force F_c = m v² ÷ r. At 20 m/s, F_c = 1200 × 20² ÷ 60 = 480000 ÷ 60 = 8000 N (four times the 2000 N needed at 10 m/s, because F_c is proportional to v²).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q44",
+      "question": "Error Spotting: As a bus makes a sharp left turn at steady speed, a standing passenger feels pushed toward the right window. A student explains this in four sentences:\n(1) The bus changes direction continuously, so it accelerates toward the centre of the left-hand curve.\n(2) Friction between the bus tyres and the road supplies the inward centripetal force on the bus.\n(3) A real outward centrifugal force from the road pushes the passenger rightward against the window.\n(4) From the ground's viewpoint, the passenger's inertia tends to keep him moving straight along the tangent.\nWhich sentence contains a physics misconception?",
+      "options": [
+        "Sentence (1)",
+        "Sentence (2)",
+        "Sentence (3)",
+        "Sentence (4)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sentence (3) is wrong: no real outward force from the road pushes the passenger. The outward sensation is a fictitious centrifugal effect caused by the passenger's own inertia resisting the inward turn.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q45",
+      "question": "Case Study: A 0.50 kg model aeroplane flies in a horizontal circle of radius 8.0 m at the end of a control wire. The wire can withstand a maximum tension of 25 N before snapping. What is the maximum speed at which the aeroplane can fly without breaking the wire?",
+      "options": [
+        "10 m/s",
+        "20 m/s",
+        "40 m/s",
+        "400 m/s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tension provides the centripetal force: T_max = m v² ÷ r, so v² = (T_max × r) ÷ m = (25 × 8.0) ÷ 0.50 = 400, giving v = √400 = 20 m/s.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q46",
+      "question": "Assertion (A): In uniform circular motion, the centripetal force continuously accelerates the object yet does zero work on it.\nReason (R): At every instant, the centripetal force acts radially inward, perpendicular (90°) to the object's instantaneous tangential displacement, so the object's speed and kinetic energy remain unchanged.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Centripetal force is always perpendicular (90°) to the tangential velocity and displacement, so W = F × d × cos 90° = 0 J; it continuously changes velocity direction without changing speed or kinetic energy.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q47",
+      "question": "Detective Puzzle: In each circular motion below, a different physical force supplies the inward centripetal force:\n(P) Earth orbiting the Sun\n(Q) An electron orbiting an atomic nucleus\n(R) A coin resting on a spinning turntable\n(S) A stone whirled on a taut rope\nWhich option correctly identifies the source of centripetal force for P, Q, R, and S in order?",
+      "options": [
+        "P: Tension, Q: Gravity, R: Electrostatic attraction, S: Friction",
+        "P: Gravity, Q: Friction, R: Electrostatic attraction, S: Tension",
+        "P: Gravity, Q: Electrostatic attraction, R: Tension, S: Friction",
+        "P: Gravity, Q: Electrostatic attraction, R: Friction, S: Tension"
+      ],
+      "correctIndex": 3,
+      "explanation": "Gravity pulls Earth toward the Sun (P), electrostatic attraction pulls the electron toward the nucleus (Q), static friction holds the coin on the turntable (R), and rope tension pulls the whirling stone inward (S).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q48",
+      "question": "Case Study: A track cyclist rides at constant speed around a flat circular velodrome turn by leaning her bicycle inward toward the centre of the circle. Which statement correctly combines the chapter's concepts to explain why she leans inward?",
+      "options": [
+        "Leaning inward lets the moment of the ground's normal reaction balance the outward toppling moment of tyre friction, keeping her in rotational equilibrium while turning.",
+        "Leaning inward eliminates the centripetal force so she can travel in a circle without friction.",
+        "Leaning inward places her in static equilibrium with zero net force and zero acceleration.",
+        "Leaning inward creates a pure couple that increases her linear speed around the bend."
+      ],
+      "correctIndex": 0,
+      "explanation": "Inward tyre friction supplies the centripetal force but also creates an outward toppling moment about the cyclist's CG; leaning inward lets the ground's normal reaction create an opposing moment, maintaining rotational equilibrium while turning.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q49",
+      "question": "Error Spotting: Before his physics exam, Dev prepares a quick-reference revision table of quantities, formulas, and SI units from this chapter:\n• Row 1: Moment of a force | τ = F × d⊥ | N·m\n• Row 2: Moment of a couple | τ = F × d (distance between forces) | N·m\n• Row 3: Centripetal acceleration | a_c = v² ÷ r | m/s²\n• Row 4: Centripetal force | F_c = m v ÷ r² | N\nWhich row in Dev's revision table contains an error?",
+      "options": [
+        "Row 1",
+        "Row 2",
+        "Row 3",
+        "Row 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Row 4 is incorrect: centripetal force is F_c = m v² ÷ r (mass times speed squared divided by radius), not m v ÷ r².",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s7-q50",
+      "question": "Detective Puzzle: A uniform 4.0 m carnival carousel arm of mass 20 kg is pivoted at its centre O. A 30 kg child sits 2.0 m to the left of O, and a 40 kg child sits at distance x to the right of O so the arm stays horizontal (g = 10 m/s²). Once balanced, the carousel spins steadily so the 30 kg child moves at 4.0 m/s. What are the distance x and the centripetal force F_c acting on the 30 kg child?",
+      "options": [
+        "x = 1.5 m and F_c = 60 N",
+        "x = 2.0 m and F_c = 240 N",
+        "x = 1.5 m and F_c = 240 N",
+        "x = 2.5 m and F_c = 120 N"
+      ],
+      "correctIndex": 2,
+      "explanation": "By moments about O (uniform arm CG is at O): (30 × 10) × 2.0 = (40 × 10) × x, giving x = 600 ÷ 400 = 1.5 m. For the 30 kg child moving at 4.0 m/s in a circle of radius 2.0 m, F_c = m v² ÷ r = 30 × 16 ÷ 2.0 = 240 N.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

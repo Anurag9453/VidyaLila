@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-electromagnetism",
+  "chapterTitle": "Electromagnetism: Force, Induction and Transformers",
+  "classGrade": 10,
+  "subject": "Physics",
+  "setNumber": 10,
+  "difficulty": "Advanced",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": "class-10-electromagnetism-s10-q1",
+      "question": "Inside a studio loudspeaker, a circular voice coil has 40 turns of wire, each of circumference 5.0 cm, positioned in a radial magnetic field of 0.25 T that is everywhere perpendicular to the wire. When an audio amplifier sends a momentary current of 1.5 A through the coil, what is the magnitude of the magnetic force acting on the coil?",
+      "options": [
+        "0.019 N",
+        "0.75 N",
+        "1.50 N",
+        "75 N"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total wire length in the magnetic field is L = 40 × 0.050 m = 2.0 m. Since the radial field is perpendicular to the wire (θ = 90°), F = B × I × L = 0.25 T × 1.5 A × 2.0 m = 0.75 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Force on a Current: The Push on a Wire in a Magnetic Field"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q2",
+      "question": "In an electron microscope vacuum tube, a narrow beam of electrons travels horizontally from West to East through a uniform magnetic field directed vertically downward. In which direction is the electron beam initially deflected?",
+      "options": [
+        "Horizontally toward the North",
+        "Vertically upward",
+        "Horizontally toward the South",
+        "Straight ahead without deflection"
+      ],
+      "correctIndex": 2,
+      "explanation": "Because electrons are negatively charged, conventional current flows opposite to their motion—from East to West. Applying Fleming's left-hand rule (field downward, conventional current West), the deflecting force points horizontally toward the South.",
+      "difficulty": "Advanced",
+      "topicTag": "Force on a Current: The Push on a Wire in a Magnetic Field"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q3",
+      "question": "A straight 50 m span of an overhead DC transmission cable carries a steady current of 400 A horizontally from South to North at the magnetic equator, where Earth's 5.0 × 10⁻⁵ T magnetic field also points horizontally from South to North. What is the magnetic force exerted by Earth's field on this 50 m span?",
+      "options": [
+        "0 N",
+        "0.50 N",
+        "1.0 N",
+        "2.0 N"
+      ],
+      "correctIndex": 0,
+      "explanation": "Magnetic force on a straight wire is F = B × I × L × sin θ, where θ is the angle between the current and the magnetic field. Since the current and Earth's magnetic field are parallel (θ = 0° and sin 0° = 0), the magnetic force is 0 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Force on a Current: The Push on a Wire in a Magnetic Field"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q4",
+      "question": "In a lab experiment, a rigid horizontal wire of length 12 cm passes perpendicularly between the poles of a U-shaped magnet resting on an electronic balance. With no current, the balance reads 180.0 g; when a 5.0 A current flows, the wire experiences an upward magnetic force and the balance reading rises to 183.0 g. Taking g = 10 m/s², what is the magnetic field strength B between the poles?",
+      "options": [
+        "0.025 T",
+        "0.50 T",
+        "3.05 T",
+        "0.050 T"
+      ],
+      "correctIndex": 3,
+      "explanation": "By Newton's third law, an upward force on the wire produces an equal downward force on the magnet: F = Δm × g = 0.0030 kg × 10 m/s² = 0.030 N. Rearranging F = B × I × L gives B = 0.030 N ÷ (5.0 A × 0.12 m) = 0.050 T.",
+      "difficulty": "Advanced",
+      "topicTag": "Force on a Current: The Push on a Wire in a Magnetic Field"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q5",
+      "question": "A student builds a simple DC motor for a model boat powered by a 6 V battery, but accidentally fits two complete slip rings instead of a split-ring commutator. When switched on from a horizontal starting position in the magnetic field, what will the coil do?",
+      "options": [
+        "Spin continuously in one direction at half the normal speed",
+        "Oscillate back and forth about the vertical position and eventually stop vertically",
+        "Spin continuously in the reverse direction",
+        "Remain completely stationary in the horizontal position"
+      ],
+      "correctIndex": 1,
+      "explanation": "With slip rings and a DC battery, the current in each side of the coil never reverses direction. Once the coil swings past the vertical position, the unchanged magnetic forces pull it back, causing it to oscillate and eventually settle vertically.",
+      "difficulty": "Advanced",
+      "topicTag": "Inside a Motor: Coil, Commutator, and Spin"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q6",
+      "question": "Consider two statements about a simple single-coil DC motor: Assertion (A): The split-ring commutator reverses the current in the armature coil every half rotation as the coil passes through the vertical position. Reason (R): At the vertical position, the magnetic turning effect is maximum, so reversing the current gives the coil an extra push. Which option is correct?",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 2,
+      "explanation": "The split-ring commutator does reverse the coil current every half rotation at the vertical position, so A is true. However, at the vertical position the turning effect is zero (not maximum), and rotational inertia carries the coil past vertical, so R is false.",
+      "difficulty": "Advanced",
+      "topicTag": "Inside a Motor: Coil, Commutator, and Spin"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q7",
+      "question": "An engineer is redesigning a battery-powered cordless drill motor to deliver a significantly higher turning effect (torque) at the same battery voltage and overall size. Which combination of design changes is most effective?",
+      "options": [
+        "Wind the coil on a laminated soft iron core, use stronger curved magnetic poles, and increase the number of low-resistance copper turns",
+        "Wind the coil on a solid hard-steel core, widen the air gap between the poles, and replace the split ring with slip rings",
+        "Use a plastic core to cut weight, align the coil's rotation axis parallel to the magnetic field, and lower the supply current",
+        "Reverse both the magnetic poles and the battery terminals simultaneously while increasing brush friction"
+      ],
+      "correctIndex": 0,
+      "explanation": "Motor torque increases with a stronger radial magnetic field (curved poles and strong magnets), a laminated soft iron core to concentrate magnetic flux, and more current-carrying turns of low-resistance copper wire.",
+      "difficulty": "Advanced",
+      "topicTag": "Inside a Motor: Coil, Commutator, and Spin"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q8",
+      "question": "A horizontal rectangular DC motor coil sits between a North pole on the left and a South pole on the right, with current flowing into the page on the left side and out of the page on the right side. What is the initial direction of rotation, and what happens if a technician simultaneously swaps the battery terminals and swaps the North and South poles?",
+      "options": [
+        "Initially clockwise; reverses to anticlockwise after both swaps",
+        "Initially anticlockwise; reverses to clockwise after both swaps",
+        "Initially clockwise; remains clockwise after both swaps",
+        "Initially anticlockwise; remains anticlockwise after both swaps"
+      ],
+      "correctIndex": 3,
+      "explanation": "With the field pointing right (N → S), Fleming's left-hand rule gives a downward force on the left side (current into page) and an upward force on the right side (current out of page), producing anticlockwise rotation. Reversing both the magnetic field and the current direction reverses the force twice, leaving the rotation anticlockwise.",
+      "difficulty": "Advanced",
+      "topicTag": "Inside a Motor: Coil, Commutator, and Spin"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q9",
+      "question": "Two identical neodymium magnets are dropped from rest down equal-length vertical tubes: Tube X is thick-walled copper (a non-magnetic conductor) and Tube Y is PVC plastic (an insulator). The magnet takes 4.2 s to fall through Tube X compared to 0.45 s through Tube Y. What best explains the slow fall in Tube X?",
+      "options": [
+        "Copper is ferromagnetic and pulls the magnet sideways against the inner wall, causing sliding friction",
+        "The falling magnet induces eddy currents in the copper whose magnetic fields oppose the magnet's motion, converting gravitational potential energy into heat",
+        "The copper walls shield Earth's gravitational field inside the tube, reducing the magnet's weight",
+        "Air trapped inside the conducting copper tube becomes electrostatically charged and pushes upward on the magnet"
+      ],
+      "correctIndex": 1,
+      "explanation": "Copper is non-magnetic, but the falling magnet creates a changing magnetic flux that induces eddy currents in the copper walls. By Lenz's law, these currents generate opposing magnetic fields that brake the fall and dissipate gravitational potential energy as heat.",
+      "difficulty": "Advanced",
+      "topicTag": "Induction and Lenz's Law: How Current Is Produced and Why It Opposes Motion"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q10",
+      "question": "The South pole of a bar magnet is pushed rapidly toward the left end of a horizontal solenoid connected to a galvanometer. Looking directly at the left end of the solenoid (facing the approaching magnet), what magnetic polarity and induced current direction appear at that end?",
+      "options": [
+        "South pole; clockwise",
+        "South pole; anticlockwise",
+        "North pole; clockwise",
+        "North pole; anticlockwise"
+      ],
+      "correctIndex": 0,
+      "explanation": "By Lenz's law, the solenoid opposes the approaching South pole by inducing a South pole at its left end to repel it. Viewing a South pole face directly, the induced current flows clockwise.",
+      "difficulty": "Advanced",
+      "topicTag": "Induction and Lenz's Law: How Current Is Produced and Why It Opposes Motion"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q11",
+      "question": "A bar magnet is dropped vertically (North pole first) completely through a stationary horizontal wire coil connected to a data-logging voltmeter, producing a positive voltage peak on entry and a second peak on exit. How does the exit peak compare to the entry peak?",
+      "options": [
+        "Same height and same width, with the same polarity",
+        "Shorter and wider, with opposite polarity",
+        "Taller and narrower, with opposite polarity",
+        "Taller and wider, with the same polarity"
+      ],
+      "correctIndex": 2,
+      "explanation": "As the magnet accelerates under gravity, it leaves the coil faster than it entered, producing a greater rate of change of magnetic flux (taller peak) over a shorter time interval (narrower peak). Because flux is decreasing on exit rather than increasing on entry, the induced voltage has the opposite polarity.",
+      "difficulty": "Advanced",
+      "topicTag": "Induction and Lenz's Law: How Current Is Produced and Why It Opposes Motion"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q12",
+      "question": "A metallic-winged aircraft flies horizontally due North in a region where Earth's magnetic field has a strong vertically downward component. According to Fleming's right-hand rule, in which direction is induced conventional current pushed along the wingspan, making that wingtip electrically positive?",
+      "options": [
+        "Toward the East (right) wingtip, making the East wingtip positive",
+        "Toward the nose of the aircraft, making the nose positive",
+        "No voltage is induced because the wings move horizontally",
+        "Toward the West (left) wingtip, making the West wingtip positive"
+      ],
+      "correctIndex": 3,
+      "explanation": "Applying Fleming's right-hand rule with motion (thumb) due North and magnetic field (first finger) vertically downward, the induced conventional current (second finger) points due West. Positive charge therefore accumulates at the West (left) wingtip.",
+      "difficulty": "Advanced",
+      "topicTag": "Induction and Lenz's Law: How Current Is Produced and Why It Opposes Motion"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q13",
+      "question": "The coil of a simple two-pole AC generator inside a wind turbine rotates at 1,800 revolutions per minute (rpm). What are its frequency f, time period T, and number of current direction reversals per second?",
+      "options": [
+        "f = 30 Hz, T = 0.033 s, 30 reversals per second",
+        "f = 30 Hz, T = 0.033 s, 60 reversals per second",
+        "f = 60 Hz, T = 0.017 s, 120 reversals per second",
+        "f = 1,800 Hz, T = 0.00056 s, 3,600 reversals per second"
+      ],
+      "correctIndex": 1,
+      "explanation": "Converting 1,800 rpm to revolutions per second gives f = 1,800 ÷ 60 = 30 Hz and T = 1 ÷ 30 s ≈ 0.033 s. Because alternating current reverses direction twice in every complete cycle, it reverses 2 × 30 = 60 times per second.",
+      "difficulty": "Advanced",
+      "topicTag": "AC Generator and AC vs DC: The Journey of Electricity in One Rotation"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q14",
+      "question": "A bicycle AC dynamo produces a sinusoidal voltage with a peak value of 4.0 V and a frequency of 25 Hz while the cyclist rides at a steady speed. When the cyclist rides downhill and doubles the dynamo's rotation speed, what are the new peak voltage and frequency?",
+      "options": [
+        "Peak voltage = 8.0 V, frequency = 50 Hz",
+        "Peak voltage = 4.0 V, frequency = 50 Hz",
+        "Peak voltage = 8.0 V, frequency = 25 Hz",
+        "Peak voltage = 16.0 V, frequency = 50 Hz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Doubling the rotation speed doubles the number of cycles per second (f = 2 × 25 Hz = 50 Hz) and doubles the maximum rate at which the coil cuts magnetic field lines, so the peak induced voltage also doubles (2 × 4.0 V = 8.0 V).",
+      "difficulty": "Advanced",
+      "topicTag": "AC Generator and AC vs DC: The Journey of Electricity in One Rotation"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q15",
+      "question": "The rectangular coil of an AC generator rotates steadily in a uniform horizontal magnetic field. At which orientation of the coil's plane is the magnitude of the induced EMF maximum, and why?",
+      "options": [
+        "When the coil plane is perpendicular to the magnetic field, because maximum magnetic flux passes through the coil",
+        "When the coil plane is at 45° to the magnetic field, because magnetic flux and coil speed are equal",
+        "When the coil plane is parallel to the magnetic field, because the coil sides cut across the field lines at the maximum rate",
+        "Induced EMF stays constant at every angle because the magnetic field is uniform"
+      ],
+      "correctIndex": 2,
+      "explanation": "Induced EMF depends on the rate of cutting magnetic field lines, not the total flux enclosed. When the coil plane is parallel to the magnetic field, its long sides move at 90° to the field lines and cut them at the maximum rate, giving maximum EMF.",
+      "difficulty": "Advanced",
+      "topicTag": "AC Generator and AC vs DC: The Journey of Electricity in One Rotation"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q16",
+      "question": "An oscilloscope records the output of two identical hand-cranked generators turned at the same steady speed: Generator P uses two complete slip rings, while Generator Q uses a single split-ring commutator. How do their voltage-time waveforms compare?",
+      "options": [
+        "Both P and Q display flat, constant horizontal voltage lines of equal height",
+        "P displays a flat horizontal DC line, whereas Q displays a sine wave alternating between positive and negative values",
+        "P displays unidirectional positive pulses, whereas Q displays a sine wave alternating between positive and negative values",
+        "P displays a sine wave alternating between positive and negative values, whereas Q displays unidirectional pulses that stay positive"
+      ],
+      "correctIndex": 3,
+      "explanation": "Slip rings maintain continuous contact with each end of the coil, outputting an alternating sine wave (AC). A split-ring commutator reverses the external connections every half turn at zero EMF, flipping the negative half-cycles into unidirectional positive pulses (pulsating DC).",
+      "difficulty": "Advanced",
+      "topicTag": "AC Generator and AC vs DC: The Journey of Electricity in One Rotation"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q17",
+      "question": "An ideal doorbell transformer steps down a 240 V AC mains supply to 12 V AC. If the primary coil has 1,600 turns and the doorbell draws 0.80 A from the secondary coil, what are the number of turns on the secondary coil and the current drawn from the mains?",
+      "options": [
+        "80 turns; 0.80 A",
+        "80 turns; 0.040 A",
+        "80 turns; 16 A",
+        "32,000 turns; 0.040 A"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using Vs ÷ Vp = Ns ÷ Np gives Ns = 1,600 × (12 ÷ 240) = 80 turns. For an ideal transformer, Vp × Ip = Vs × Is, so Ip = (12 V × 0.80 A) ÷ 240 V = 0.040 A.",
+      "difficulty": "Advanced",
+      "topicTag": "Transformers: Changing Voltage"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q18",
+      "question": "A factory substation step-down transformer operates at 90% efficiency. Its primary coil is connected to an 11,000 V AC line and draws 20 A. If the secondary coil delivers power at 440 V AC, what is the secondary current?",
+      "options": [
+        "450 A",
+        "500 A",
+        "556 A",
+        "18 A"
+      ],
+      "correctIndex": 0,
+      "explanation": "Input power is P_in = 11,000 V × 20 A = 220,000 W, and at 90% efficiency the output power is P_out = 0.90 × 220,000 W = 198,000 W. Therefore, the secondary current is Is = 198,000 W ÷ 440 V = 450 A.",
+      "difficulty": "Advanced",
+      "topicTag": "Transformers: Changing Voltage"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q19",
+      "question": "A student connects the primary coil of a 1:10 step-up transformer (rated for 12 V AC) to a steady 12 V car battery. A few seconds after closing the switch, what will a voltmeter across the secondary coil read, and what hazard occurs?",
+      "options": [
+        "120 V steady DC; the secondary coil overheats",
+        "12 V steady DC; the iron core permanently demagnetizes",
+        "0 V; the primary coil draws a large steady current and can overheat",
+        "1.2 V steady DC; the transformer runs normally at reduced power"
+      ],
+      "correctIndex": 2,
+      "explanation": "A steady DC battery produces a constant magnetic flux in the core, so no voltage is induced in the secondary coil (0 V). Without opposing AC back-EMF, the low-resistance primary coil draws an excessively large steady current and can overheat.",
+      "difficulty": "Advanced",
+      "topicTag": "Transformers: Changing Voltage"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q20",
+      "question": "A hydroelectric station transmits 400 kW of power through cables of total resistance 5.0 Ω. Compared to transmitting at 20 kV, by what factor does the power wasted as heat in the cables decrease if engineers step the voltage up to 100 kV, and what is the actual heat loss at 100 kV?",
+      "options": [
+        "Decreases by a factor of 5; heat loss is 400 W",
+        "Decreases by a factor of 5; heat loss is 80 W",
+        "Decreases by a factor of 25; heat loss is 2,000 W",
+        "Decreases by a factor of 25; heat loss is 80 W"
+      ],
+      "correctIndex": 3,
+      "explanation": "Increasing transmission voltage by a factor of 5 (from 20 kV to 100 kV) reduces current by a factor of 5 (from 20 A to 4.0 A), which reduces I²R heat loss by a factor of 5² = 25. At 100 kV, P_loss = (4.0 A)² × 5.0 Ω = 80 W.",
+      "difficulty": "Advanced",
+      "topicTag": "Transformers: Changing Voltage"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q21",
+      "question": "When an electric car descends a steep hill and engages regenerative braking, the vehicle slows down while its battery recharges. Which statement accurately describes the electromagnetic principle behind this mode?",
+      "options": [
+        "The motor acts as a step-up transformer, storing the car's kinetic energy permanently in the iron core",
+        "The motor switches to acting as a generator: the spinning wheels induce a current that charges the battery, and by Lenz's law the opposing torque slows the vehicle",
+        "The battery reverses polarity to lock the commutator mechanically against the carbon brushes",
+        "Eddy currents induced in the rubber tires convert battery energy into heat to slow the car"
+      ],
+      "correctIndex": 1,
+      "explanation": "During regenerative braking, the wheel motor operates in reverse as a generator: the car's kinetic energy rotates the coil in the magnetic field to induce charging current, and by Lenz's law the induced current creates an opposing braking torque.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and the Map of Electromagnetism"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q22",
+      "question": "To build a high-efficiency substation transformer, engineers (1) assemble the core from thin insulated laminations, (2) choose soft iron instead of hard steel for the core, and (3) wind the low-voltage, high-current coil with thicker copper wire. What is the primary purpose of (1), (2), and (3), respectively?",
+      "options": [
+        "(1) Reduce eddy current loss; (2) Reduce magnetization (hysteresis) loss; (3) Reduce I²R heating loss in the windings",
+        "(1) Reduce I²R heating loss; (2) Increase eddy currents; (3) Increase magnetic flux leakage",
+        "(1) Increase core weight for stability; (2) Keep the core permanently magnetized; (3) Increase the turns ratio",
+        "(1) Block AC from entering the core; (2) Reduce copper resistance; (3) Reduce eddy current loss"
+      ],
+      "correctIndex": 0,
+      "explanation": "Laminating the core breaks up circulating eddy current paths; soft iron magnetizes and demagnetizes easily with minimal hysteresis loss; and thicker copper wire lowers resistance R to cut I²R heating on the high-current side.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and the Map of Electromagnetism"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q23",
+      "question": "At a live concert, a singer speaks into a moving-coil (dynamic) microphone connected through an amplifier to a moving-coil loudspeaker. Which pair of electromagnetic principles governs the microphone and the loudspeaker, respectively?",
+      "options": [
+        "Microphone: motor effect; Loudspeaker: electromagnetic induction",
+        "Microphone: transformer action; Loudspeaker: Lenz's law braking",
+        "Microphone: electromagnetic induction; Loudspeaker: motor effect",
+        "Both the microphone and the loudspeaker operate purely on electromagnetic induction"
+      ],
+      "correctIndex": 2,
+      "explanation": "In a dynamic microphone, sound vibrations move a coil in a magnetic field to induce an electrical signal (electromagnetic induction). In a moving-coil loudspeaker, varying current in the voice coil experiences a magnetic force that drives the cone (motor effect).",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and the Map of Electromagnetism"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q24",
+      "question": "A student solves three lab tasks: (I) finding the magnetic field direction around a straight current-carrying wire, (II) finding the direction a current-carrying rod rolls between magnetic poles, and (III) finding the induced current direction when a metal rod is pushed across magnetic field lines. Which sequence of rules matches tasks I, II, and III?",
+      "options": [
+        "I: Fleming's left-hand rule; II: Right-hand grip rule; III: Fleming's right-hand rule",
+        "I: Right-hand grip rule; II: Fleming's right-hand rule; III: Fleming's left-hand rule",
+        "I: Fleming's right-hand rule; II: Fleming's left-hand rule; III: Right-hand grip rule",
+        "I: Right-hand grip rule; II: Fleming's left-hand rule; III: Fleming's right-hand rule"
+      ],
+      "correctIndex": 3,
+      "explanation": "The right-hand grip rule gives the magnetic field around a current-carrying wire (I); Fleming's left-hand rule gives the force direction in the motor effect (II); and Fleming's right-hand rule gives the induced current direction in the generator effect (III).",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and the Map of Electromagnetism"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q25",
+      "question": "A geothermal power plant generates 500 kW of AC power at 2,000 V and feeds it through an ideal 1:25 step-up transformer into transmission cables of total resistance 10 Ω. What is the output voltage of the step-up transformer, and what percentage of the generated power is lost as heat in the cables?",
+      "options": [
+        "50,000 V; 1.0%",
+        "50,000 V; 0.20%",
+        "50,000 V; 2.0%",
+        "80 V; 25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 1:25 step-up transformer raises voltage to Vs = 25 × 2,000 V = 50,000 V, so cable current is I = 500,000 W ÷ 50,000 V = 10 A. Cable heat loss is P_loss = (10 A)² × 10 Ω = 1,000 W = 1.0 kW, which is (1.0 ÷ 500) × 100% = 0.20% of the generated power.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and the Map of Electromagnetism"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q26",
+      "question": "In a laboratory rail-launcher prototype, a copper rod of mass 40 g and length 25 cm rests perpendicularly across two frictionless horizontal rails oriented North–South in a uniform vertical magnetic field of 0.80 T directed straight downward. When a steady current of 15 A flows through the rod from West to East, what is the initial acceleration of the rod?",
+      "options": [
+        "75 m/s² due South",
+        "75 m/s² due North",
+        "0.075 m/s² due North",
+        "3.0 m/s² due North"
+      ],
+      "correctIndex": 1,
+      "explanation": "The magnetic force is F = B × I × L = 0.80 × 15 × 0.25 = 3.0 N, giving acceleration a = F ÷ m = 3.0 ÷ 0.040 = 75 m/s². By Fleming's left-hand rule (field downward, current due East), the force and acceleration act due North.",
+      "difficulty": "Advanced",
+      "topicTag": "Force on a Current: The Push on a Wire in a Magnetic Field"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q27",
+      "question": "In a proton-therapy cancer treatment gantry, a narrow beam of positively charged protons travels horizontally due South into a bending magnet whose uniform magnetic field points vertically upward. In which direction is the proton beam deflected as it enters the field?",
+      "options": [
+        "Due West",
+        "Due East",
+        "Vertically upward",
+        "Vertically downward"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because protons carry a positive charge, the conventional current points in their direction of travel (due South). Applying Fleming's left-hand rule with the magnetic field pointing vertically upward and current pointing South gives a deflecting force due West.",
+      "difficulty": "Advanced",
+      "topicTag": "Force on a Current: The Push on a Wire in a Magnetic Field"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q28",
+      "question": "A rigid copper busbar inside an electric substation carries a steady current of 200 A through a uniform magnetic field of 0.050 T. When oriented perpendicular (90°) to the field, it experiences a force of 10 N per metre. What are the forces per metre when the busbar is re-routed at 30° to the field and when aligned parallel (0°) to the field, respectively? (Use sin 30° = 0.50)",
+      "options": [
+        "3.3 N/m and 0 N/m",
+        "5.0 N/m and 10 N/m",
+        "5.0 N/m and 0 N/m",
+        "8.7 N/m and 0 N/m"
+      ],
+      "correctIndex": 2,
+      "explanation": "The magnetic force per unit length is F/L = B × I × sin θ. At 30°, F/L = 10 × sin 30° = 10 × 0.50 = 5.0 N/m, and when parallel (0°), sin 0° = 0 so the force drops to 0 N/m.",
+      "difficulty": "Advanced",
+      "topicTag": "Force on a Current: The Push on a Wire in a Magnetic Field"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q29",
+      "question": "In a current-balance experiment, a horizontal aluminum rod of mass 12 g and effective length 20 cm is suspended by two light vertical conducting threads inside a uniform horizontal magnetic field of 0.15 T perpendicular to the rod. What steady current must flow through the rod so that an upward magnetic force completely relieves the tension in the threads? (Take g = 10 m/s²)",
+      "options": [
+        "0.40 A",
+        "2.5 A",
+        "40 A",
+        "4.0 A"
+      ],
+      "correctIndex": 3,
+      "explanation": "To relieve the thread tension, the upward magnetic force must equal the rod's weight: B × I × L = m × g. Thus 0.15 × I × 0.20 = 0.012 × 10, giving 0.030 × I = 0.12 and I = 4.0 A.",
+      "difficulty": "Advanced",
+      "topicTag": "Force on a Current: The Push on a Wire in a Magnetic Field"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q30",
+      "question": "A technician servicing a permanent-magnet DC conveyor motor wants to reverse the belt's motion. She swaps the battery leads at the brushes, but also accidentally flips the stator magnet so its North and South poles are interchanged. What happens when the motor is switched on?",
+      "options": [
+        "It rotates in the opposite direction at the same speed.",
+        "It fails to rotate because the two reversals cancel the magnetic force to zero.",
+        "It rotates in the same direction as before at the same speed.",
+        "It rotates in the same direction at twice the original speed."
+      ],
+      "correctIndex": 2,
+      "explanation": "Reversing the current alone reverses the force on each side of the coil, and reversing the magnetic poles alone also reverses the force. Performing both reversals together cancels out the change, so the motor spins in the same direction at the same speed.",
+      "difficulty": "Advanced",
+      "topicTag": "Inside a Motor: Coil, Commutator, and Spin"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q31",
+      "question": "Why do high-performance industrial DC motors use curved (concave) magnetic poles surrounding a cylindrical soft-iron armature core?",
+      "options": [
+        "To create a strong radial magnetic field that remains perpendicular to the coil over most of its rotation, delivering a nearly steady maximum torque",
+        "To keep the magnetic field parallel to the coil at all times so that induced eddy currents are eliminated",
+        "To convert the DC supply into alternating current without needing a split-ring commutator",
+        "To ensure the iron core stays permanently magnetized even after the power supply is switched off"
+      ],
+      "correctIndex": 0,
+      "explanation": "Concave pole pieces paired with a cylindrical soft-iron core concentrate the flux and produce a radial magnetic field that stays perpendicular to the coil's active sides over most of each rotation, maintaining near-maximum turning effect.",
+      "difficulty": "Advanced",
+      "topicTag": "Inside a Motor: Coil, Commutator, and Spin"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q32",
+      "question": "A single-coil DC motor briefly experiences zero electromagnetic turning force twice in every revolution when the coil stands perpendicular to the magnetic field. How do engineers eliminate this jerky torque and ensure smooth starting in an electric wheelchair motor?",
+      "options": [
+        "By replacing the split-ring commutator with two continuous slip rings",
+        "By winding multiple coils at regular angles around the armature connected to a multi-segment commutator",
+        "By removing the carbon brushes so the armature spins without sliding contact",
+        "By powering the single coil with a high-voltage AC supply instead of a DC battery"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using multiple coils spaced evenly around the armature with a multi-segment commutator ensures that while one coil passes through the vertical zero-torque position, other coils are aligned for strong torque, giving smooth continuous rotation.",
+      "difficulty": "Advanced",
+      "topicTag": "Inside a Motor: Coil, Commutator, and Spin"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q33",
+      "question": "A compact DC fan motor has a rectangular coil of 50 turns, with each active side of length 4.0 cm lying perpendicular to a uniform 0.25 T magnetic field. When a current of 2.0 A flows through the coil, what is the total magnetic force acting on one active side of the coil?",
+      "options": [
+        "0.020 N",
+        "2.0 N",
+        "100 N",
+        "1.0 N"
+      ],
+      "correctIndex": 3,
+      "explanation": "For a coil with N turns, the total force on one active side perpendicular to the field is F = N × B × I × L = 50 × 0.25 × 2.0 × 0.040 = 1.0 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Inside a Motor: Coil, Commutator, and Spin"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q34",
+      "question": "Modern roller coasters often use copper fins under the train that glide between strong permanent magnets on the track, slowing the train smoothly without mechanical contact. Which statement best explains how this braking works and why it cannot hold a stationary train in place?",
+      "options": [
+        "Copper is strongly ferromagnetic, so the magnets attract and lock the fin only when the train moves rapidly.",
+        "The magnets induce a steady DC current in the fin that grows stronger as the train slows to a stop.",
+        "Moving the fin through the field induces eddy currents that oppose its motion (Lenz's law), dissipating kinetic energy as heat; at rest, the flux stops changing so no braking force exists.",
+        "The braking force arises from aerodynamic drag between the air and the magnetized copper fin."
+      ],
+      "correctIndex": 2,
+      "explanation": "As the conducting copper fin moves between the magnets, changing magnetic flux induces eddy currents whose magnetic field opposes the motion (Lenz's law), converting kinetic energy into heat; at rest, there is no flux change and therefore no braking force.",
+      "difficulty": "Advanced",
+      "topicTag": "Induction and Lenz's Law: How Current Is Produced and Why It Opposes Motion"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q35",
+      "question": "Consider the following statements about electromagnetic induction: Assertion (A): Pulling the North pole of a bar magnet rapidly away from a closed copper coil requires an external pulling force even when friction is negligible. Reason (R): By Lenz's law, the induced current creates a South pole on the coil face nearest the receding magnet to oppose its withdrawal, so mechanical work must be done to supply the electrical energy produced in the coil. Which option is correct?",
+      "options": [
+        "Assertion (A) is true, but Reason (R) is false.",
+        "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+        "Assertion (A) is false, but Reason (R) is true."
+      ],
+      "correctIndex": 1,
+      "explanation": "Withdrawing the North pole reduces flux through the coil, so by Lenz's law the induced current creates an attracting South pole on the near face; the external pulling force does mechanical work that is converted into electrical energy, upholding conservation of energy.",
+      "difficulty": "Advanced",
+      "topicTag": "Induction and Lenz's Law: How Current Is Produced and Why It Opposes Motion"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q36",
+      "question": "Two insulated coils, P and Q, are wound on opposite sides of a closed soft-iron ring. Coil P is connected in series with a 12 V DC battery and a switch, while Coil Q is connected to a centre-zero galvanometer. What does the galvanometer show when the switch is closed, kept closed for 5 seconds, and then opened?",
+      "options": [
+        "A brief deflection to one side when closed, zero deflection while kept steadily closed, and a brief deflection to the opposite side when opened",
+        "A steady constant deflection for the entire 5 seconds while closed, returning to zero when opened",
+        "Zero deflection when closed, a steady deflection during the 5 seconds, and a deflection in the same direction when opened",
+        "Continuous back-and-forth oscillation of the needle for the entire 5 seconds while the switch is closed"
+      ],
+      "correctIndex": 0,
+      "explanation": "An EMF is induced in Coil Q only while the magnetic flux in the iron ring is changing—briefly when the current in Coil P builds up (switch closed) and briefly in the opposite direction when the current collapses (switch opened); steady DC produces zero flux change.",
+      "difficulty": "Advanced",
+      "topicTag": "Induction and Lenz's Law: How Current Is Produced and Why It Opposes Motion"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q37",
+      "question": "An induction cooktop heats a cast-iron skillet rapidly while its glass-ceramic surface stays cool to the touch, yet it cannot heat a glass casserole dish placed on the same burner. Why?",
+      "options": [
+        "The stove emits infrared rays that only dark cast-iron pans can absorb.",
+        "The coil passes a direct electric current through the ceramic top into the iron skillet.",
+        "Glass reflects magnetic fields completely so no magnetic field enters the casserole dish.",
+        "The coil generates a rapidly alternating magnetic field that induces heating eddy currents in the conducting iron skillet, whereas glass is an electrical insulator in which no eddy currents form."
+      ],
+      "correctIndex": 3,
+      "explanation": "The rapidly alternating magnetic field from the cooktop's coil induces eddy currents directly inside the conducting ferromagnetic iron skillet, heating it via I²R losses, whereas glass is an electrical insulator in which no eddy currents can flow.",
+      "difficulty": "Advanced",
+      "topicTag": "Induction and Lenz's Law: How Current Is Produced and Why It Opposes Motion"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q38",
+      "question": "A portable emergency AC generator produces a sinusoidal output with a peak voltage of 120 V and a frequency of 50 Hz when its turbine spins at 3,000 revolutions per minute. If the turbine speed is raised to 6,000 revolutions per minute with the same coil and magnetic field, what are the new peak voltage and frequency?",
+      "options": [
+        "Peak voltage 120 V and frequency 100 Hz",
+        "Peak voltage 240 V and frequency 100 Hz",
+        "Peak voltage 240 V and frequency 50 Hz",
+        "Peak voltage 480 V and frequency 100 Hz"
+      ],
+      "correctIndex": 1,
+      "explanation": "Doubling the rotational speed doubles both the number of revolutions per second (frequency = 50 × 2 = 100 Hz) and the rate at which the coil cuts magnetic field lines (peak voltage = 120 × 2 = 240 V).",
+      "difficulty": "Advanced",
+      "topicTag": "AC Generator and AC vs DC: The Journey of Electricity in One Rotation"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q39",
+      "question": "An oscilloscope trace of an AC generator's output shows 4 complete sinusoidal cycles spanning a horizontal time interval of 0.080 s, with crests at +6.0 V and troughs at −6.0 V. What is the frequency of the output, and how many times does the current reverse direction in 1.0 second?",
+      "options": [
+        "50 Hz and 50 reversals per second",
+        "25 Hz and 50 reversals per second",
+        "200 Hz and 400 reversals per second",
+        "50 Hz and 100 reversals per second"
+      ],
+      "correctIndex": 3,
+      "explanation": "The period of one cycle is T = 0.080 s ÷ 4 = 0.020 s, so the frequency is f = 1 ÷ 0.020 = 50 Hz. Since AC reverses direction twice in every complete cycle, it reverses 2 × 50 = 100 times per second.",
+      "difficulty": "Advanced",
+      "topicTag": "AC Generator and AC vs DC: The Journey of Electricity in One Rotation"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q40",
+      "question": "A student modifies a simple hand-cranked AC generator by replacing its two slip rings with a single split-ring commutator while keeping the magnet, coil, brushes, and steady cranking speed unchanged. How does the voltage across the external load resistor change?",
+      "options": [
+        "The output becomes a completely flat, ripple-free constant DC voltage.",
+        "The output remains alternating current (AC) with double the original frequency.",
+        "The output becomes a pulsating unidirectional (DC) voltage with the same peak amplitude as the original AC waveform.",
+        "The output drops to zero because a split-ring commutator can only function in a motor."
+      ],
+      "correctIndex": 2,
+      "explanation": "A split-ring commutator reverses the external connections every half-turn at the instant the induced EMF in the coil reverses, converting the alternating sine wave into pulsating unidirectional (DC) half-cycles of the same peak voltage.",
+      "difficulty": "Advanced",
+      "topicTag": "AC Generator and AC vs DC: The Journey of Electricity in One Rotation"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q41",
+      "question": "Why do national power grids generate and transmit electricity as AC rather than DC, even though smartphones, laptops, and LED lights internally run on low-voltage DC?",
+      "options": [
+        "AC voltage can be efficiently stepped up and down using transformers to minimize I²R losses over long transmission lines, and easily converted to DC inside user devices.",
+        "AC flows through copper transmission cables with zero electrical resistance, whereas DC experiences resistance.",
+        "AC cannot cause electric shocks at household voltages, whereas DC is always hazardous.",
+        "AC power plants do not need magnetic fields to generate electricity, unlike DC power plants."
+      ],
+      "correctIndex": 0,
+      "explanation": "Transformers operate only on alternating current, allowing AC to be stepped up to very high voltages (lowering current and I²R transmission heat losses) and stepped down safely near homes, where compact adapters convert it to DC for electronics.",
+      "difficulty": "Advanced",
+      "topicTag": "AC Generator and AC vs DC: The Journey of Electricity in One Rotation"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q42",
+      "question": "An ideal arc-welding transformer steps down a 240 V AC mains supply to 30 V AC to melt steel welding rods. If the welding arc draws a secondary current of 160 A and the secondary coil has 45 turns, what are the number of primary turns and the primary current?",
+      "options": [
+        "360 turns and 20 A",
+        "360 turns and 1,280 A",
+        "6 turns and 20 A",
+        "360 turns and 160 A"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using Np ÷ Ns = Vp ÷ Vs, we get Np = 45 × (240 ÷ 30) = 360 turns. For an ideal transformer, Vp × Ip = Vs × Is, so Ip = (30 × 160) ÷ 240 = 20 A.",
+      "difficulty": "Advanced",
+      "topicTag": "Transformers: Changing Voltage"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q43",
+      "question": "A step-down transformer in a railway signalling cabinet operates at 80% efficiency. Its primary coil connects to a 240 V AC supply, and its secondary coil delivers 12 A at 24 V AC to a bank of signal lamps. What is the primary current drawn from the mains and the power wasted as heat inside the transformer?",
+      "options": [
+        "1.2 A and 0 W",
+        "0.96 A and 58 W",
+        "1.5 A and 72 W",
+        "1.5 A and 288 W"
+      ],
+      "correctIndex": 2,
+      "explanation": "Output power is P_out = 24 × 12 = 288 W. At 80% efficiency, P_in = 288 ÷ 0.80 = 360 W, so primary current is Ip = 360 ÷ 240 = 1.5 A and wasted heat power is 360 − 288 = 72 W.",
+      "difficulty": "Advanced",
+      "topicTag": "Transformers: Changing Voltage"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q44",
+      "question": "When manufacturing a high-power step-down transformer (11,000 V to 240 V), engineers wind the secondary coil using much thicker copper wire than the primary coil. What is the main physical reason for this design?",
+      "options": [
+        "The secondary coil carries a much higher voltage, so thicker copper is required to prevent electrical breakdown.",
+        "The secondary coil carries a much larger current, so a larger cross-sectional area is needed to lower its resistance and reduce I²R copper heating losses.",
+        "Thicker wire doubles the magnetic flux linkage without increasing the number of secondary turns.",
+        "The secondary coil needs higher electrical resistance to drop the output voltage down to 240 V."
+      ],
+      "correctIndex": 1,
+      "explanation": "In a step-down transformer, lowering the voltage increases the current proportionally (Is ≫ Ip); using thicker copper wire in the secondary coil reduces its resistance R and minimizes I²R heating losses.",
+      "difficulty": "Advanced",
+      "topicTag": "Transformers: Changing Voltage"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q45",
+      "question": "A hospital uses an ideal 1:1 isolation transformer connected to a 230 V, 50 Hz AC supply to protect surgical instruments, while a lab next door connects an ideal 1:2 step-up transformer to the same 230 V, 50 Hz supply. What are the output frequencies of the 1:1 and 1:2 transformers, respectively?",
+      "options": [
+        "50 Hz and 100 Hz",
+        "50 Hz and 25 Hz",
+        "0 Hz (DC) and 100 Hz",
+        "50 Hz and 50 Hz"
+      ],
+      "correctIndex": 3,
+      "explanation": "A transformer steps voltage and current up or down through mutual induction at the exact rate of the primary's alternating magnetic field; it never changes the AC frequency, so both outputs remain 50 Hz.",
+      "difficulty": "Advanced",
+      "topicTag": "Transformers: Changing Voltage"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q46",
+      "question": "A solar farm transmits 600 kW of electrical power along cables of total resistance 4.0 Ω. If engineers upgrade the substation transformer to raise the transmission voltage from 20 kV to 60 kV while transmitting the same 600 kW, by what factor does the power lost as heat in the cables decrease, and what is the new power loss?",
+      "options": [
+        "Decreases by a factor of 3, to 1,200 W",
+        "Decreases by a factor of 9, to 400 W",
+        "Decreases by a factor of 9, to 1,200 W",
+        "Decreases by a factor of 6, to 600 W"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tripling the transmission voltage cuts the line current by a factor of 3 (from 30 A to 10 A), so I²R power loss drops by a factor of 3² = 9; the new loss is 10² × 4.0 = 400 W.",
+      "difficulty": "Advanced",
+      "topicTag": "Transformers: Changing Voltage"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q47",
+      "question": "A micro-hydro turbine generates 120 kW at 1,000 V AC and feeds an ideal 1:12 step-up transformer connected to a transmission line of total resistance 6.0 Ω. What is the voltage drop across the transmission line, and how much power actually reaches the town's step-down substation?",
+      "options": [
+        "60 V drop and 119.4 kW delivered",
+        "60 V drop and 119.94 kW delivered",
+        "720 V drop and 112.8 kW delivered",
+        "600 V drop and 114.0 kW delivered"
+      ],
+      "correctIndex": 0,
+      "explanation": "After the 1:12 step-up transformer, V_line = 12,000 V and I = 120,000 ÷ 12,000 = 10 A. The line voltage drop is I × R = 10 × 6.0 = 60 V, and power lost is I²R = 100 × 6.0 = 600 W (0.60 kW), leaving 120 − 0.60 = 119.4 kW delivered.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and the Map of Electromagnetism"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q48",
+      "question": "Which summary correctly matches each electromagnetic device with its primary energy conversion and its AC/DC operating requirement?",
+      "options": [
+        "DC motor: mechanical → electrical (works on DC); AC generator: electrical → mechanical (produces AC); Transformer: electrical → electrical (works on steady DC)",
+        "DC motor: electrical → mechanical (requires AC); AC generator: mechanical → electrical (requires steady DC); Transformer: mechanical → electrical (requires AC)",
+        "DC motor: electrical → mechanical (works on DC); AC generator: mechanical → electrical (produces AC); Transformer: electrical → electrical (works equally well on steady DC and AC)",
+        "DC motor: electrical → mechanical (works on DC); AC generator: mechanical → electrical (produces AC); Transformer: electrical → electrical at a different voltage (requires AC)"
+      ],
+      "correctIndex": 3,
+      "explanation": "A DC motor converts electrical to mechanical energy using DC, an AC generator converts mechanical to electrical energy producing AC, and a transformer changes AC voltage via mutual induction (requiring a changing magnetic field).",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and the Map of Electromagnetism"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q49",
+      "question": "A wireless smartphone charging pad uses a flat primary coil driven by high-frequency AC to induce current in a secondary coil inside the phone. Why do wirelessly charged phones use glass or plastic backs instead of solid aluminum, and why does charging stop when the phone is lifted 10 cm above the pad?",
+      "options": [
+        "Aluminum is an electrical insulator that stops electric current from jumping the air gap, and gravity reduces the induced voltage at 10 cm.",
+        "Glass is strongly ferromagnetic and amplifies the magnetic field, whereas aluminum is non-magnetic.",
+        "A solid aluminum back would absorb the alternating magnetic field via induced eddy currents (shielding the coil and heating up), and lifting the phone 10 cm drastically weakens the magnetic flux linking the secondary coil.",
+        "The charging pad transfers static DC charge that can only travel through glass or plastic over short distances."
+      ],
+      "correctIndex": 2,
+      "explanation": "Wireless charging relies on mutual induction across an air gap: a solid aluminum back would act as a conductor in which strong eddy currents dissipate energy and shield the internal coil, and increasing the separation to 10 cm severely reduces the magnetic flux linking the secondary coil.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and the Map of Electromagnetism"
+    },
+    {
+      "id": "class-10-electromagnetism-s10-q50",
+      "question": "A student connects a hand-cranked DC generator directly to an identical DC motor with low-resistance leads. She cranks the generator at the same steady speed in three tests: (1) with the motor disconnected, (2) with the motor spinning a small fan, and (3) with the motor shaft held completely still (stalled). In which test is the generator crank hardest to turn, and why?",
+      "options": [
+        "When the motor is disconnected (open circuit), because the induced voltage has nowhere to go and pushes back on the crank.",
+        "When the motor spins the fan freely, because moving blades create the greatest magnetic resistance.",
+        "When the motor shaft is held completely still (stalled), because the circuit draws the largest current and Lenz's law produces the strongest opposing magnetic force on the generator coil.",
+        "Equally hard in all three cases, because the permanent magnets inside the generator have a fixed magnetic field strength."
+      ],
+      "correctIndex": 2,
+      "explanation": "When the motor shaft is held still, it generates no opposing voltage, so the largest current flows around the circuit; by Lenz's law, this maximum current produces the strongest opposing magnetic torque on the generator coil, making the crank hardest to turn.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and the Map of Electromagnetism"
+    }
+  ]
+}

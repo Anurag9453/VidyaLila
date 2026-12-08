@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-household-circuits",
+  "chapterTitle": "Household Circuits and Safety",
+  "classGrade": 10,
+  "subject": "Physics",
+  "setNumber": 6,
+  "difficulty": "Intermediate",
+  "durationMinutes": 50,
+  "questions": [
+    {
+      "id": "class-10-household-circuits-s6-q1",
+      "question": "An electric kettle rated at 1540 W, 220 V is plugged into a domestic wall socket. Which standard cartridge fuse rating is the safest and most appropriate choice for this kettle's plug?",
+      "options": [
+        "5 A",
+        "10 A",
+        "20 A",
+        "32 A"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using I = P ÷ V = 1540 W ÷ 220 V = 7 A, a 5 A fuse would blow during normal operation while 20 A or 32 A would allow dangerous overheating. A 10 A fuse is the nearest standard rating just above the 7 A operating current.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fuses and MCBs: How Electrical Watchdogs Work"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q2",
+      "question": "Two fuse wires, X and Y, are made of the same tin-lead alloy and have equal lengths, but wire X has twice the diameter of wire Y. When the same current passes through both wires, what is the ratio of the heat produced per second in wire X to that in wire Y?",
+      "options": [
+        "1 : 4",
+        "1 : 2",
+        "2 : 1",
+        "4 : 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since cross-sectional area A = πd² ÷ 4, doubling the diameter increases area by 4 times and reduces resistance R = ρL ÷ A to 1/4. For the same current, heating rate H ÷ t = I²R is directly proportional to R, giving a ratio of 1 : 4.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fuses and MCBs: How Electrical Watchdogs Work"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q3",
+      "question": "An engineer tests four metal alloys to choose the best material for a 5 A household fuse wire:\\n\\n| Alloy | Melting Point (°C) | Resistivity (× 10⁻⁸ Ω·m) |\\n| P | 1085 | 1.7 |\\n| Q | 210 | 1.6 |\\n| R | 1450 | 110.0 |\\n| S | 230 | 18.0 |\\n\\nWhich alloy is best suited for making the fuse wire?",
+      "options": [
+        "Alloy P",
+        "Alloy Q",
+        "Alloy R",
+        "Alloy S"
+      ],
+      "correctIndex": 3,
+      "explanation": "A fuse wire requires a low melting point so it melts before copper wiring overheats, combined with relatively high resistivity so a short length generates sufficient I²R heat at overcurrent. Alloy S (230 °C and 18.0 × 10⁻⁸ Ω·m) satisfies both criteria.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fuses and MCBs: How Electrical Watchdogs Work"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q4",
+      "question": "A 16 A Miniature Circuit Breaker (MCB) protecting a living-room circuit has the following trip data: at 24 A it trips in 45 s, whereas at 80 A it trips in 0.02 s. Why does the MCB trip more than 2000 times faster at 80 A than at 24 A?",
+      "options": [
+        "At 80 A, the bimetallic strip melts completely instead of bending.",
+        "At 24 A, the resistance of the MCB coil increases and weakens the magnetic force.",
+        "At 80 A, the current is large enough to trigger the electromagnetic trip instantaneously, bypassing the slower thermal heating delay.",
+        "At 80 A, the supply voltage doubles, which cuts the tripping time by more than half."
+      ],
+      "correctIndex": 2,
+      "explanation": "MCBs use dual protection: a slow thermal bimetallic strip for moderate overloads (24 A) and a fast electromagnetic solenoid that trips almost instantaneously when a large short-circuit current (80 A) flows.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fuses and MCBs: How Electrical Watchdogs Work"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q5",
+      "question": "A washing machine with a metal casing develops a live-wire fault. Its earth wire has a resistance of 0.5 Ω, while a person touching the casing with damp hands has a body resistance of 1000 Ω to earth. If the casing momentarily reaches 20 V before the fuse blows, what is the ratio of the current through the earth wire to the current through the person?",
+      "options": [
+        "200 : 1",
+        "500 : 1",
+        "1000 : 1",
+        "2000 : 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Because the earth wire and the person are in parallel between the casing and earth, I_earth = 20 V ÷ 0.5 Ω = 40 A and I_person = 20 V ÷ 1000 Ω = 0.02 A. The ratio I_earth : I_person = 40 ÷ 0.02 = 2000 : 1 (equivalently R_person ÷ R_earth).",
+      "difficulty": "Intermediate",
+      "topicTag": "Earthing and Electric Shock: Connecting the Body to the Earth"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q6",
+      "question": "Dry human skin has a resistance of about 50,000 Ω, whereas wet skin can drop to 1,000 Ω. If a person accidentally touches a faulty 220 V live terminal, what currents (in mA) flow through their body when wet versus when dry?",
+      "options": [
+        "22 mA when wet and 0.44 mA when dry",
+        "220 mA when wet and 4.4 mA when dry",
+        "220 mA when wet and 44 mA when dry",
+        "2200 mA when wet and 4.4 mA when dry"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Ohm's law (I = V ÷ R), wet-skin current is 220 V ÷ 1000 Ω = 0.22 A = 220 mA, while dry-skin current is 220 V ÷ 50,000 Ω = 0.0044 A = 4.4 mA. This 50-fold jump explains why touching appliances with wet hands is extremely dangerous.",
+      "difficulty": "Intermediate",
+      "topicTag": "Earthing and Electric Shock: Connecting the Body to the Earth"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q7",
+      "question": "A 30 mA Residual Current Circuit Breaker (RCCB) protects a bathroom water-heater circuit. During a moisture fault, 9.00 A enters through the live wire and 0.045 A leaks to earth. What current returns through the neutral wire, and how does the RCCB respond?",
+      "options": [
+        "8.955 A returns through neutral; the RCCB trips because the 45 mA imbalance exceeds its 30 mA threshold.",
+        "8.955 A returns through neutral; the RCCB stays closed because total current is below 16 A.",
+        "9.045 A returns through neutral; the RCCB trips because neutral current exceeds live current.",
+        "8.55 A returns through neutral; the RCCB stays closed until the earth wire heats up."
+      ],
+      "correctIndex": 0,
+      "explanation": "By current conservation, I_neutral = I_live − I_leak = 9.00 A − 0.045 A = 8.955 A. Because the 45 mA imbalance between live and neutral exceeds the RCCB's 30 mA sensitivity, the RCCB trips immediately.",
+      "difficulty": "Intermediate",
+      "topicTag": "Earthing and Electric Shock: Connecting the Body to the Earth"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q8",
+      "question": "In a standard 3-pin power plug, the earth pin is deliberately made both longer and thicker than the live and neutral pins. Which pair of reasons correctly explains BOTH design features?",
+      "options": [
+        "Longer to reduce resistance; thicker to connect to earth before the live pin makes contact.",
+        "Longer to increase voltage drop across the earth path; thicker to act as a built-in fuse during an overload.",
+        "Longer to fit deeper into the neutral busbar; thicker to carry normal operating current continuously.",
+        "Longer to earth the metal body before live contact is made; thicker to lower earth-path resistance and prevent insertion into live or neutral slots."
+      ],
+      "correctIndex": 3,
+      "explanation": "The longer pin grounds the metal casing before live contact is made (and opens socket shutters), while the thicker pin provides a larger cross-sectional area (lower resistance R = ρL ÷ A) and physically prevents insertion into live or neutral slots.",
+      "difficulty": "Intermediate",
+      "topicTag": "Earthing and Electric Shock: Connecting the Body to the Earth"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q9",
+      "question": "In a home study connected to a 220 V supply, three devices operate simultaneously in parallel: a 110 W LED TV, a 220 W sound system, and a 550 W desktop computer. What are the total current drawn from the supply and the equivalent resistance of the active load?",
+      "options": [
+        "4.0 A and 55 Ω",
+        "4.0 A and 220 Ω",
+        "2.0 A and 110 Ω",
+        "0.25 A and 880 Ω"
+      ],
+      "correctIndex": 0,
+      "explanation": "In parallel, total power P = 110 + 220 + 550 = 880 W, so total current I = P ÷ V = 880 W ÷ 220 V = 4.0 A. The equivalent resistance is R_eq = V ÷ I = 220 V ÷ 4.0 A = 55 Ω.",
+      "difficulty": "Intermediate",
+      "topicTag": "How Home Circuits Are Built: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q10",
+      "question": "In a ring main circuit, a socket sits halfway around the ring from the distribution board. When an electric iron drawing 10 A is plugged into this socket, how does the current split along the two paths of the ring, and why can thinner cables be used in a ring circuit than in a 30 A radial circuit?",
+      "options": [
+        "10 A flows along one path and 0 A along the other; thinner cables work because voltage is halved.",
+        "20 A flows along each path; thinner cables are used to increase circuit resistance and limit current.",
+        "5 A flows along each path; thinner cables can be used because current divides between two parallel paths to every socket.",
+        "5 A flows along each path; thinner cables work because the ring connects all sockets in series."
+      ],
+      "correctIndex": 2,
+      "explanation": "At the midpoint of a ring main, both paths have equal resistance so the 10 A load divides equally (5 A per path). Because every socket is fed via two parallel paths, thinner cables can safely handle a 30 A ring load.",
+      "difficulty": "Intermediate",
+      "topicTag": "How Home Circuits Are Built: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q11",
+      "question": "A staircase lamp is controlled by two two-way switches, Switch A (downstairs) and Switch B (upstairs), each with positions UP (U) and DOWN (D):\\n\\n| Switch A | Switch B | Lamp State |\\n| U | U | ON |\\n| U | D | OFF |\\n| D | U | OFF |\\n| D | D | ? |\\n\\nA person downstairs finds the lamp OFF with A at D and B at U. They flip A to U, climb the stairs, and flip B to D. What is the missing table entry (D, D), and what is the lamp's final state?",
+      "options": [
+        "Missing entry: OFF; final state: ON",
+        "Missing entry: ON; final state: OFF",
+        "Missing entry: ON; final state: ON",
+        "Missing entry: OFF; final state: OFF"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a two-way staircase circuit, flipping either switch always toggles the lamp: from (D, U) = OFF, flipping B to D gives (D, D) = ON. Walking up from (D, U) [OFF], flipping A to U gives (U, U) [ON], and flipping B to D at the top gives (U, D) [OFF].",
+      "difficulty": "Intermediate",
+      "topicTag": "How Home Circuits Are Built: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q12",
+      "question": "A home's 5 A lighting circuit uses copper wire of cross-sectional area 1.5 mm², while its 15 A power circuit uses copper wire of cross-sectional area 4.5 mm² of the same length. When the lighting wire carries 5 A and the power wire carries 15 A, what is the ratio of the heat dissipated per second in the power wire to that in the lighting wire?",
+      "options": [
+        "1 : 1",
+        "1 : 3",
+        "3 : 1",
+        "9 : 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tripling the area reduces resistance to 1/3 (R_power ÷ R_light = 1/3), while tripling the current multiplies I² by 9. Thus the heating-rate ratio P_power ÷ P_light = (I_power ÷ I_light)² × (R_power ÷ R_light) = 3² × (1/3) = 3 : 1.",
+      "difficulty": "Intermediate",
+      "topicTag": "How Home Circuits Are Built: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q13",
+      "question": "An electrician mistakenly installs a room's wall switch in the neutral wire instead of the live wire of a 220 V ceiling lamp. When the switch is turned OFF, what is the lamp's state and the electrical potential of the lamp holder relative to earth?",
+      "options": [
+        "The lamp stays ON, and the lamp holder is at 0 V relative to earth.",
+        "The lamp is OFF, and the lamp holder is safely at 0 V relative to earth.",
+        "The lamp glows dimly at 110 V because the neutral return path is open.",
+        "The lamp is OFF, but the lamp holder remains live at 220 V relative to earth, creating a shock hazard."
+      ],
+      "correctIndex": 3,
+      "explanation": "Opening a switch in the neutral wire breaks the circuit so the lamp goes OFF, but the live wire remains directly connected to the lamp holder at 220 V relative to earth, posing a serious shock hazard during bulb replacement.",
+      "difficulty": "Intermediate",
+      "topicTag": "How Home Circuits Are Built: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q14",
+      "question": "A 220 V multi-plug extension strip is protected by a 10 A fuse. A 660 W microwave oven and an 880 W coffee maker are already running on it. What is the maximum power rating of a third appliance that can be switched ON simultaneously without blowing the fuse?",
+      "options": [
+        "440 W",
+        "660 W",
+        "880 W",
+        "1540 W"
+      ],
+      "correctIndex": 1,
+      "explanation": "The maximum safe power on a 220 V, 10 A strip is P_max = 220 V × 10 A = 2200 W. Subtracting the existing load (660 W + 880 W = 1540 W) leaves 2200 − 1540 = 660 W.",
+      "difficulty": "Intermediate",
+      "topicTag": "When Things Go Wrong: Short Circuits, Overloads, and Loose Contacts"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q15",
+      "question": "A 55 W, 220 V desk lamp normally draws 0.25 A. When its cord is pinched under a heavy chair, the live and neutral conductors touch directly, creating a short-circuit path of resistance 0.44 Ω. By what factor does the current in the cord increase during the short circuit?",
+      "options": [
+        "200 times",
+        "500 times",
+        "2000 times",
+        "4400 times"
+      ],
+      "correctIndex": 2,
+      "explanation": "During the short circuit, I_short = V ÷ R_fault = 220 V ÷ 0.44 Ω = 500 A. Comparing this to the normal current (55 W ÷ 220 V = 0.25 A), the current increases by a factor of 500 ÷ 0.25 = 2000.",
+      "difficulty": "Intermediate",
+      "topicTag": "When Things Go Wrong: Short Circuits, Overloads, and Loose Contacts"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q16",
+      "question": "A room heater draws a steady current of 10 A from a 220 V circuit protected by a 15 A MCB. A loose screw inside the wall socket introduces a local contact resistance of 1.5 Ω. How much heat energy is produced at this loose contact every minute, and why does the MCB fail to trip?",
+      "options": [
+        "9000 J; the MCB does not trip because the circuit current (10 A) remains below its 15 A rating.",
+        "150 J; the MCB does not trip because 150 J is below its thermal limit.",
+        "9000 J; the MCB does not trip because loose contacts only occur in the earth wire.",
+        "1500 J; the MCB does not trip because contact resistance pushes current above 15 A."
+      ],
+      "correctIndex": 0,
+      "explanation": "Heat generated at the loose contact in 60 s is H = I²Rt = (10 A)² × 1.5 Ω × 60 s = 9000 J. The 15 A MCB does not trip because the circuit current (10 A) remains below its 15 A trip rating.",
+      "difficulty": "Intermediate",
+      "topicTag": "When Things Go Wrong: Short Circuits, Overloads, and Loose Contacts"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q17",
+      "question": "A technician records three electrical faults reported in an apartment building:\\n\\n| Case | Current Before Trip | Observation |\\n| X | 18 A on a 15 A circuit | Heater, toaster, and iron plugged into one socket |\\n| Y | 400 A on a 15 A circuit | Bare live and neutral wires touching inside a crushed cord |\\n| Z | 9 A on a 15 A circuit | Charred, melted socket terminal; MCB did not trip |\\n\\nWhich classification correctly identifies Cases X, Y, and Z?",
+      "options": [
+        "X = Short circuit, Y = Overload, Z = Earth leakage",
+        "X = Overload, Y = Loose contact, Z = Short circuit",
+        "X = Earth leakage, Y = Short circuit, Z = Overload",
+        "X = Overload, Y = Short circuit, Z = Loose contact"
+      ],
+      "correctIndex": 3,
+      "explanation": "Case X draws moderately excess current from too many appliances (overload), Case Y draws a huge surge from direct live-neutral contact (short circuit), and Case Z causes local charring below the MCB rating (loose contact).",
+      "difficulty": "Intermediate",
+      "topicTag": "When Things Go Wrong: Short Circuits, Overloads, and Loose Contacts"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q18",
+      "question": "A power station transmits a constant power P to a distant city through cables of total resistance R. If a step-up transformer raises the transmission voltage from 11 kV to 110 kV (a 10-fold increase), what happens to the power lost as heat in the cables?",
+      "options": [
+        "It decreases to 1/10 of its original value.",
+        "It increases to 10 times its original value.",
+        "It decreases to 1/100 of its original value.",
+        "It remains unchanged because the cable resistance R is constant."
+      ],
+      "correctIndex": 2,
+      "explanation": "For constant transmitted power P = VI, increasing V by a factor of 10 reduces current I to 1/10. Since line heating loss is P_loss = I²R, the power lost drops to (1/10)² = 1/100 of its original value.",
+      "difficulty": "Intermediate",
+      "topicTag": "The World Behind the Socket: From Power Plant to Home"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q19",
+      "question": "A household uses the following appliances every day for a 30-day month: two 100 W ceiling fans for 10 hours each, one 1.5 kW air conditioner for 4 hours, and five 20 W LED bulbs for 5 hours each. If electricity costs €0.20 per kWh, what is the monthly electricity bill?",
+      "options": [
+        "€42.50",
+        "€51.00",
+        "€54.00",
+        "€60.00"
+      ],
+      "correctIndex": 1,
+      "explanation": "Daily energy = (2 × 0.1 kW × 10 h) + (1.5 kW × 4 h) + (5 × 0.02 kW × 5 h) = 2.0 + 6.0 + 0.5 = 8.5 kWh. Over 30 days this totals 255 kWh, costing 255 × €0.20 = €51.00.",
+      "difficulty": "Intermediate",
+      "topicTag": "The World Behind the Socket: From Power Plant to Home"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q20",
+      "question": "In a standard 220 V, 50 Hz alternating current (AC) household supply, how many times does the current reverse its direction in 1 second, and what is the duration of one complete AC cycle?",
+      "options": [
+        "50 reversals per second; 0.02 s per cycle",
+        "100 reversals per second; 0.01 s per cycle",
+        "50 reversals per second; 0.04 s per cycle",
+        "100 reversals per second; 0.02 s per cycle"
+      ],
+      "correctIndex": 3,
+      "explanation": "At f = 50 Hz, one complete cycle takes T = 1 ÷ f = 1 ÷ 50 = 0.02 s. Because alternating current reverses direction twice per complete cycle, it reverses 2 × 50 = 100 times every second.",
+      "difficulty": "Intermediate",
+      "topicTag": "The World Behind the Socket: From Power Plant to Home"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q21",
+      "question": "A neighbourhood substation uses an ideal step-down transformer to lower 11,000 V to 220 V while delivering 44 kW of power to a street of homes. What are the currents in the primary (11,000 V) and secondary (220 V) coils?",
+      "options": [
+        "Primary: 4 A, Secondary: 200 A",
+        "Primary: 200 A, Secondary: 4 A",
+        "Primary: 40 A, Secondary: 200 A",
+        "Primary: 4 A, Secondary: 20 A"
+      ],
+      "correctIndex": 0,
+      "explanation": "For an ideal transformer, power is conserved (P = V_p I_p = V_s I_s = 44,000 W). Therefore I_primary = 44,000 ÷ 11,000 = 4 A and I_secondary = 44,000 ÷ 220 = 200 A.",
+      "difficulty": "Intermediate",
+      "topicTag": "The World Behind the Socket: From Power Plant to Home"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q22",
+      "question": "An electric water heater labelled \"2200 W, 220 V\" runs for 30 minutes each morning. Which set of values correctly gives its operating current, heating-element resistance, energy consumed per session, and most suitable MCB rating?",
+      "options": [
+        "10 A, 22 Ω, 2.2 kWh, 10 A MCB",
+        "10 A, 48.4 Ω, 1.1 kWh, 16 A MCB",
+        "10 A, 22 Ω, 1.1 kWh, 16 A MCB",
+        "5 A, 44 Ω, 1.1 kWh, 6 A MCB"
+      ],
+      "correctIndex": 2,
+      "explanation": "Current I = 2200 W ÷ 220 V = 10 A, resistance R = 220 V ÷ 10 A = 22 Ω, and energy in 0.5 h is 2.2 kW × 0.5 h = 1.1 kWh. A 16 A MCB is the appropriate standard rating above the 10 A running current.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice, Safety, and Chapter Summary"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q23",
+      "question": "A travel iron rated at 1000 W, 220 V is plugged into a 110 V hotel socket abroad. Assuming its heating-element resistance remains constant, what power does the iron actually consume at 110 V?",
+      "options": [
+        "125 W",
+        "250 W",
+        "500 W",
+        "1000 W"
+      ],
+      "correctIndex": 1,
+      "explanation": "The element's resistance is R = V² ÷ P = 220² ÷ 1000 = 48.4 Ω. At half the voltage (110 V), power P' = V'² ÷ R = 110² ÷ 48.4 = 250 W (one-fourth of the rated power).",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice, Safety, and Chapter Summary"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q24",
+      "question": "A home distribution board has three safety layers: a 16 A MCB, a 30 mA RCCB, and an earth wire connected to metal-bodied appliances. If a person standing barefoot on a damp tiled floor directly touches a bare live wire and 40 mA flows through their body to earth, which protection layer acts to save them?",
+      "options": [
+        "The 16 A MCB alone, because any earth fault instantly causes a massive surge.",
+        "Both the 16 A MCB and the earth wire, while the RCCB remains inactive.",
+        "None of them, because 40 mA is below the operating threshold of all household safety devices.",
+        "Only the 30 mA RCCB, because 40 mA exceeds its 30 mA trip threshold while being far too small to trip the 16 A MCB."
+      ],
+      "correctIndex": 3,
+      "explanation": "A 40 mA shock current is far too small to trip a 16 A MCB, and touching the live wire directly bypasses the appliance's earth wire. Only the 30 mA RCCB detects the 40 mA live-neutral imbalance and disconnects the supply within milliseconds.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice, Safety, and Chapter Summary"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q25",
+      "question": "Consider the following two statements about household electrical safety:\\n\\nStatement I: Water should never be poured onto an electrical fire caused by a short circuit in a live distribution box.\\nStatement II: Ordinary tap water contains dissolved ions that conduct electricity, creating a conductive path for current to reach the person pouring it.\\n\\nWhich option is correct?",
+      "options": [
+        "Both Statement I and Statement II are true, and Statement II correctly explains Statement I.",
+        "Both Statement I and Statement II are true, but Statement II does not explain Statement I.",
+        "Statement I is true, but Statement II is false.",
+        "Statement I is false, but Statement II is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Tap water contains dissolved mineral ions that make it electrically conductive; pouring it onto a live electrical fire risks severe electrocution through the water stream and can worsen short circuits (a CO₂ or dry-powder extinguisher should be used instead).",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice, Safety, and Chapter Summary"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q26",
+      "question": "A 5 A household fuse wire has a resistance of 0.4 Ω and melts when heat is generated in it at a rate of 10 W. If a sudden current surge of 7 A passes through this fuse, what is the instantaneous rate of heat generation in the fuse wire, and does it blow?",
+      "options": [
+        "2.8 W; no, the fuse remains intact",
+        "14.0 W; yes, the fuse blows",
+        "19.6 W; yes, the fuse blows",
+        "28.0 W; yes, the fuse blows"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using P = I²R, the heat generation rate at 7 A is 7² × 0.4 Ω = 49 × 0.4 = 19.6 W. Because 19.6 W exceeds the fuse's 10 W melting threshold, the fuse wire melts and breaks the circuit.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fuses and MCBs: How Electrical Watchdogs Work"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q27",
+      "question": "A copper connecting wire (resistivity 1.7 × 10⁻⁸ Ω·m) and a tin-lead fuse wire (resistivity 1.7 × 10⁻⁷ Ω·m) of identical length and cross-sectional area are connected in series in a circuit carrying 4 A. What is the ratio of heat generated per second in the fuse wire to that in the copper wire?",
+      "options": [
+        "10 : 1",
+        "1 : 10",
+        "100 : 1",
+        "1 : 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "In series, both wires carry the same current I, so heat generated per second is P = I²R = I²(ρL ÷ A) ∝ ρ. Therefore, the ratio is ρ_fuse ÷ ρ_copper = (1.7 × 10⁻⁷) ÷ (1.7 × 10⁻⁸) = 10 : 1.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fuses and MCBs: How Electrical Watchdogs Work"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q28",
+      "question": "A kitchen circuit supplied at 220 V is protected by a 16 A MCB. A homeowner switches on a 2200 W induction cooktop, a 1100 W toaster, and a 660 W blender simultaneously on this circuit. What is the total current drawn, and what happens to the MCB?",
+      "options": [
+        "15 A; the MCB stays closed",
+        "18 A; the MCB trips due to overload",
+        "18 A; only the blender stops working while the other two stay on",
+        "20 A; the MCB trips instantaneously via its magnetic coil"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total power is 2200 W + 1100 W + 660 W = 3960 W, so total current is I = P ÷ V = 3960 ÷ 220 = 18 A. Since 18 A exceeds the 16 A rating, the MCB trips to protect the circuit from overload.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fuses and MCBs: How Electrical Watchdogs Work"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q29",
+      "question": "A physics class tests four samples of the same fuse alloy to see how dimensions affect the melting current:\n\n| Sample | Length (cm) | Cross-sectional Area (mm²) | Melting Current (A) |\n| --- | --- | --- | --- |\n| 1 | 5 | 0.20 | 6.0 |\n| 2 | 10 | 0.20 | 6.0 |\n| 3 | 5 | 0.40 | 10.1 |\n| 4 | 15 | 0.40 | ? |\n\nWhat melting current should the students expect for Sample 4, and why?",
+      "options": [
+        "3.4 A, because tripling the length triples the resistance and melts the wire at one-third the current",
+        "18.0 A, because a longer wire absorbs more heat before reaching its melting point",
+        "30.3 A, because tripling the length triples the maximum current the wire can carry",
+        "10.1 A, because both heat generated and cooling surface area scale with length, making fusing current independent of length"
+      ],
+      "correctIndex": 3,
+      "explanation": "Both the heat generated (I²ρL ÷ A) and the surface area available for cooling (proportional to L) scale linearly with wire length L, so length cancels out. Thus, melting current depends on cross-sectional area and remains 10.1 A for Sample 4.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fuses and MCBs: How Electrical Watchdogs Work"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q30",
+      "question": "An electric water heater has an earth wire of resistance 1.1 Ω connected to its metal casing. If a live wire accidentally contacts the casing at the exact moment a person with body resistance 2200 Ω touches it (before the fuse blows), what is the ratio of current through the earth wire to current through the person?",
+      "options": [
+        "2000 : 1",
+        "1 : 2000",
+        "200 : 1",
+        "1100 : 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "The earth wire and the person form two parallel paths to ground at the same potential difference, so current divides inversely with resistance: I_earth ÷ I_person = R_person ÷ R_earth = 2200 ÷ 1.1 = 2000 : 1.",
+      "difficulty": "Intermediate",
+      "topicTag": "Earthing and Electric Shock: Connecting the Body to the Earth"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q31",
+      "question": "An electrical safety chart summarizes the effects of 50 Hz AC through the human body:\n\n| Current Range (mA) | Physiological Effect |\n| --- | --- |\n| 1 – 5 | Mild tingling sensation |\n| 10 – 20 | Muscular contraction (\"cannot let go\") |\n| 50 – 100 | Severe shock; risk of heart fibrillation |\n| > 200 | Severe burns and fatal cardiac arrest |\n\nIf a person standing barefoot on a damp garage floor (hand-to-ground resistance = 2750 Ω) touches an exposed 220 V live terminal, which effect is most likely?",
+      "options": [
+        "Mild tingling sensation (4 mA)",
+        "Muscular contraction (16 mA)",
+        "Severe shock with risk of heart fibrillation (80 mA)",
+        "Severe burns and fatal cardiac arrest (250 mA)"
+      ],
+      "correctIndex": 2,
+      "explanation": "By Ohm's law, I = V ÷ R = 220 V ÷ 2750 Ω = 0.08 A = 80 mA. According to the table, 80 mA lies in the 50–100 mA range, causing severe shock and risk of heart fibrillation.",
+      "difficulty": "Intermediate",
+      "topicTag": "Earthing and Electric Shock: Connecting the Body to the Earth"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q32",
+      "question": "A double-insulated hairdryer rated at 1100 W, 220 V is fitted with a 2-pin plug (no earth pin). During normal operation, what currents flow in its live and neutral wires, and why is an earth wire omitted?",
+      "options": [
+        "5 A in live, 0 A in neutral; no earth wire is needed because the hairdryer uses low voltage",
+        "5 A in live, 5 A in neutral; no earth wire is needed because the non-conducting casing prevents exposed parts from becoming live",
+        "2.5 A in live, 2.5 A in neutral; the earth wire is omitted only to reduce cost",
+        "5 A in live, 5 A in neutral; no earth wire is needed because 5 A is too small to cause electric shock"
+      ],
+      "correctIndex": 1,
+      "explanation": "In normal operation, I = P ÷ V = 1100 ÷ 220 = 5 A flows in through the live wire and returns through the neutral wire. Double-insulated appliances use non-conducting plastic casings so no accessible outer part can become live, eliminating the need for an earth wire.",
+      "difficulty": "Intermediate",
+      "topicTag": "Earthing and Electric Shock: Connecting the Body to the Earth"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q33",
+      "question": "A 30 mA Residual Current Circuit Breaker (RCCB) protects a garden workshop circuit. A lawn-trimmer normally draws 4.50 A, but moisture causes a leakage path to damp soil so the live wire carries 4.54 A while the neutral wire carries 4.50 A. What residual current does the RCCB sense, and how does it respond?",
+      "options": [
+        "4 mA; the RCCB stays closed because 4 mA is below 30 mA",
+        "4.54 A; the RCCB stays closed because total current is below 16 A",
+        "9.04 A; the RCCB trips because the sum of live and neutral currents exceeds 5 A",
+        "40 mA; the RCCB trips within milliseconds because the imbalance exceeds 30 mA"
+      ],
+      "correctIndex": 3,
+      "explanation": "The RCCB detects the imbalance between live and neutral currents: 4.54 A − 4.50 A = 0.04 A = 40 mA. Because 40 mA exceeds the 30 mA trip threshold, the RCCB opens the circuit within milliseconds.",
+      "difficulty": "Intermediate",
+      "topicTag": "Earthing and Electric Shock: Connecting the Body to the Earth"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q34",
+      "question": "A bedroom has four identical 22 W LED tube lights connected in parallel across a 220 V supply. If one tube light burns out (forming an open circuit), what happens to the total current drawn from the supply and the brightness of the remaining three lights?",
+      "options": [
+        "Total current stays 0.4 A; the remaining three lights glow brighter",
+        "Total current drops to 0 A; all remaining lights turn off",
+        "Total current drops from 0.4 A to 0.3 A; the remaining three lights keep the same brightness",
+        "Total current increases from 0.4 A to 0.53 A; the remaining three lights glow dimmer"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each light draws I = P ÷ V = 22 ÷ 220 = 0.1 A, so total current drops from 0.4 A (4 lights) to 0.3 A (3 lights). Because they are in parallel across 220 V, each working light still receives 220 V and keeps the same brightness.",
+      "difficulty": "Intermediate",
+      "topicTag": "How Home Circuits Are Built: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q35",
+      "question": "A ring main circuit forms a 40 m loop using copper cable of resistance 0.01 Ω per metre. A wall socket sits 10 m from the distribution board along one side of the ring (and 30 m along the other side). If a heater plugged into this socket draws 16 A, how does the current divide between the two paths?",
+      "options": [
+        "12 A through the 10 m path and 4 A through the 30 m path",
+        "8 A through the 10 m path and 8 A through the 30 m path",
+        "4 A through the 10 m path and 12 A through the 30 m path",
+        "16 A through the 10 m path and 0 A through the 30 m path"
+      ],
+      "correctIndex": 0,
+      "explanation": "The resistances of the two parallel paths are R₁ = 10 × 0.01 = 0.10 Ω and R₂ = 30 × 0.01 = 0.30 Ω. Current splits inversely as resistance (3 : 1), giving (3 ÷ 4) × 16 A = 12 A along the 10 m path and 4 A along the 30 m path.",
+      "difficulty": "Intermediate",
+      "topicTag": "How Home Circuits Are Built: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q36",
+      "question": "An electrician compares two wiring layouts supplying a 10 A load:\n- Layout A (Radial): A single conductor of resistance 0.14 Ω carrying 10 A.\n- Layout B (Ring): Two identical parallel paths, each of resistance 0.14 Ω, sharing the 10 A equally (5 A each).\n\nWhat is the ratio of total power wasted as heat in Layout B to that in Layout A?",
+      "options": [
+        "1 : 4",
+        "1 : 1",
+        "2 : 1",
+        "1 : 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "In Layout A, heat loss is P_A = 10² × 0.14 = 14 W. In Layout B, two parallel paths each carry 5 A through 0.14 Ω, so total heat loss is P_B = 2 × (5² × 0.14) = 7 W, giving P_B : P_A = 7 : 14 = 1 : 2.",
+      "difficulty": "Intermediate",
+      "topicTag": "How Home Circuits Are Built: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q37",
+      "question": "A hallway lamp is wired with two two-way switches, S₁ (ground floor) and S₂ (first floor), as shown in the state table below:\n\n| Row | S₁ (Ground) | S₂ (First Floor) | Lamp |\n| --- | --- | --- | --- |\n| 1 | UP | DOWN | OFF |\n| 2 | DOWN | DOWN | ON |\n| 3 | DOWN | UP | ? |\n| 4 | UP | UP | ? |\n\nWhat are the lamp states in Row 3 and Row 4?",
+      "options": [
+        "Row 3: ON; Row 4: OFF",
+        "Row 3: OFF; Row 4: ON",
+        "Row 3: OFF; Row 4: OFF",
+        "Row 3: ON; Row 4: ON"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a two-way staircase switching circuit, toggling either switch reverses the lamp's state. From Row 2 (DOWN, DOWN → ON), flipping S₂ to UP turns the lamp OFF (Row 3), and then flipping S₁ to UP turns it ON again (Row 4).",
+      "difficulty": "Intermediate",
+      "topicTag": "How Home Circuits Are Built: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q38",
+      "question": "The live and neutral copper wires supplying a 220 V wall socket have a combined resistance of 0.44 Ω. If damaged insulation causes a direct short circuit between the live and neutral wires at the socket, what is the theoretical short-circuit current before the MCB trips?",
+      "options": [
+        "96.8 A",
+        "500 A",
+        "50 A",
+        "220 A"
+      ],
+      "correctIndex": 1,
+      "explanation": "During a direct short circuit at the socket, the only limiting resistance is the wiring resistance (0.44 Ω), so I = V ÷ R = 220 V ÷ 0.44 Ω = 500 A.",
+      "difficulty": "Intermediate",
+      "topicTag": "When Things Go Wrong: Short Circuits, Overloads, and Loose Contacts"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q39",
+      "question": "A loose terminal inside a wall socket has a contact resistance of 1.5 Ω. When an electric iron rated at 1760 W, 220 V draws its rated current through this socket for 5 minutes, how much heat energy is generated at the loose contact?",
+      "options": [
+        "480 J",
+        "3.6 kJ",
+        "528 kJ",
+        "28.8 kJ"
+      ],
+      "correctIndex": 3,
+      "explanation": "The iron draws I = P ÷ V = 1760 ÷ 220 = 8 A, so power dissipated at the loose contact is I²R = 8² × 1.5 = 96 W. Over 5 minutes (300 s), the heat generated is H = 96 W × 300 s = 28,800 J = 28.8 kJ.",
+      "difficulty": "Intermediate",
+      "topicTag": "When Things Go Wrong: Short Circuits, Overloads, and Loose Contacts"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q40",
+      "question": "A student records the total power and current in a 220 V extension cord rated for 10 A as appliances are switched on one by one:\n\n| Step | Appliances Switched ON | Total Power (W) | Current (A) |\n| --- | --- | --- | --- |\n| 1 | Laptop charger | 110 | 0.5 |\n| 2 | + Table fan | 220 | 1.0 |\n| 3 | + Coffee maker | 1320 | 6.0 |\n| 4 | + Space heater | 2860 | ? |\n\nWhat is the current in Step 4, and what electrical hazard occurs?",
+      "options": [
+        "13.0 A; overload",
+        "13.0 A; short circuit",
+        "11.0 A; short circuit",
+        "7.5 A; normal operation"
+      ],
+      "correctIndex": 0,
+      "explanation": "At 220 V, a total power of 2860 W draws I = 2860 ÷ 220 = 13.0 A. Because 13.0 A exceeds the extension cord's 10 A rating due to too many parallel appliances, it causes an overload.",
+      "difficulty": "Intermediate",
+      "topicTag": "When Things Go Wrong: Short Circuits, Overloads, and Loose Contacts"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q41",
+      "question": "Why does a loose plug in a 15 A water-heater socket create a serious fire hazard even when the circuit's 16 A MCB does not trip?",
+      "options": [
+        "The loose contact lowers circuit resistance and allows more than 100 A to flow undetected by the MCB",
+        "The MCB only detects voltage drops and ignores current flow",
+        "The extra series resistance keeps current below 16 A so the MCB stays closed, while localized I²R heating at the joint can ignite surrounding material",
+        "The loose contact diverts all current into the earth wire, bypassing the MCB"
+      ],
+      "correctIndex": 2,
+      "explanation": "A loose contact introduces extra resistance in series, which keeps the total current at or slightly below the 16 A MCB limit so it does not trip. Meanwhile, concentrated I²R heating at the tiny high-resistance joint can char insulation and ignite a fire.",
+      "difficulty": "Intermediate",
+      "topicTag": "When Things Go Wrong: Short Circuits, Overloads, and Loose Contacts"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q42",
+      "question": "A power plant transmits 440 kW of electrical power to a town through cables of total resistance 5 Ω. By how much does the power wasted as heat in the cables change when the transmission voltage is doubled from 11,000 V to 22,000 V?",
+      "options": [
+        "It decreases by 6 kW (from 8 kW to 2 kW)",
+        "It decreases by 4 kW (from 8 kW to 4 kW)",
+        "It decreases by 2 kW (from 4 kW to 2 kW)",
+        "It increases by 6 kW (from 2 kW to 8 kW)"
+      ],
+      "correctIndex": 0,
+      "explanation": "At 11,000 V, I = 440,000 ÷ 11,000 = 40 A and P_loss = 40² × 5 = 8000 W (8 kW). Doubling voltage to 22,000 V halves current to 20 A, reducing P_loss to 20² × 5 = 2000 W (2 kW)—a decrease of 6 kW.",
+      "difficulty": "Intermediate",
+      "topicTag": "The World Behind the Socket: From Power Plant to Home"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q43",
+      "question": "A city's electrical grid steps voltage up and down through four stages:\n\n| Stage | Location | Voltage |\n| --- | --- | --- |\n| 1 | Power station generator | 11 kV |\n| 2 | Grid step-up substation | 220 kV |\n| 3 | Local substation | 11 kV |\n| 4 | Neighbourhood transformer | 220 V |\n\nAssuming an ideal grid transmitting constant power P, what is the ratio of the current in the long-distance transmission lines (Stage 2) to the current in the neighbourhood low-voltage lines (Stage 4)?",
+      "options": [
+        "1000 : 1",
+        "1 : 20",
+        "1 : 1000",
+        "1 : 100"
+      ],
+      "correctIndex": 2,
+      "explanation": "For constant power P = VI, current is inversely proportional to voltage (I ∝ 1 ÷ V). Thus, I₂ ÷ I₄ = V₄ ÷ V₂ = 220 V ÷ 220,000 V = 1 : 1000.",
+      "difficulty": "Intermediate",
+      "topicTag": "The World Behind the Socket: From Power Plant to Home"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q44",
+      "question": "A household electricity meter reads 4125 kWh on 1 March and 4285 kWh on 31 March. If the utility charges €0.25 per kWh plus a fixed monthly standing charge of €12.00, what is the total electricity bill for March?",
+      "options": [
+        "€40.00",
+        "€52.00",
+        "€43.00",
+        "€64.00"
+      ],
+      "correctIndex": 1,
+      "explanation": "Energy used is 4285 − 4125 = 160 kWh, costing 160 × €0.25 = €40.00. Adding the €12.00 fixed standing charge gives a total bill of €52.00.",
+      "difficulty": "Intermediate",
+      "topicTag": "The World Behind the Socket: From Power Plant to Home"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q45",
+      "question": "In a standard 50 Hz alternating current (AC) domestic supply, how much time elapses between one positive peak of the voltage and the very next negative peak?",
+      "options": [
+        "20 ms",
+        "5 ms",
+        "50 ms",
+        "10 ms"
+      ],
+      "correctIndex": 3,
+      "explanation": "At frequency f = 50 Hz, one complete cycle takes T = 1 ÷ 50 = 0.02 s = 20 ms. The time from a positive peak to the very next negative peak is half a cycle, which is T ÷ 2 = 10 ms.",
+      "difficulty": "Intermediate",
+      "topicTag": "The World Behind the Socket: From Power Plant to Home"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q46",
+      "question": "An air conditioner rated at 1.5 kW runs for 4 hours a day, and a refrigerator with an average power draw of 200 W runs continuously for 24 hours a day. How much total electrical energy do these two appliances consume together in 7 days?",
+      "options": [
+        "42.0 kWh",
+        "33.6 kWh",
+        "75.6 kWh",
+        "10.8 kWh"
+      ],
+      "correctIndex": 2,
+      "explanation": "Daily energy is (1.5 kW × 4 h) + (0.2 kW × 24 h) = 6.0 + 4.8 = 10.8 kWh. Over 7 days, total energy consumed is 10.8 × 7 = 75.6 kWh.",
+      "difficulty": "Intermediate",
+      "topicTag": "The World Behind the Socket: From Power Plant to Home"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q47",
+      "question": "Two household lamps are rated \"100 W, 220 V\" and \"50 W, 220 V\". When both operate normally in parallel across a 220 V supply, what is the ratio of the resistance of the 100 W lamp to the resistance of the 50 W lamp?",
+      "options": [
+        "1 : 2",
+        "2 : 1",
+        "1 : 4",
+        "4 : 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "From R = V² ÷ P, resistance is inversely proportional to rated power at the same voltage (220 V). Therefore, R₁₀₀ ÷ R₅₀ = 50 ÷ 100 = 1 : 2.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice, Safety, and Chapter Summary"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q48",
+      "question": "An electric oven consumes 2.5 kWh of electrical energy while baking. What is the exact equivalent of this energy in megajoules (MJ)?",
+      "options": [
+        "0.90 MJ",
+        "3.60 MJ",
+        "90.0 MJ",
+        "9.00 MJ"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since 1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J = 3.6 MJ, an energy consumption of 2.5 kWh equals 2.5 × 3.6 MJ = 9.00 MJ.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice, Safety, and Chapter Summary"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q49",
+      "question": "Three kitchen appliances operate on a 220 V supply as recorded below:\n\n| Appliance | Rated Power (W) | Operating Time (min) |\n| --- | --- | --- |\n| Microwave | 1100 | 12 |\n| Electric kettle | 1540 | 6 |\n| Exhaust fan | 110 | 60 |\n\nWhich appliance consumes the greatest amount of electrical energy during the time listed?",
+      "options": [
+        "Electric kettle, because it has the highest power rating (1540 W)",
+        "Microwave, because it consumes 0.22 kWh compared to 0.154 kWh for the kettle and 0.11 kWh for the fan",
+        "Exhaust fan, because it runs for the longest duration (60 min)",
+        "Microwave and electric kettle consume equal energy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using E = P × t (in kWh): microwave = 1.1 kW × 0.2 h = 0.22 kWh, kettle = 1.54 kW × 0.1 h = 0.154 kWh, and fan = 0.11 kW × 1 h = 0.11 kWh. The microwave consumes the most energy.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice, Safety, and Chapter Summary"
+    },
+    {
+      "id": "class-10-household-circuits-s6-q50",
+      "question": "A homeowner observes two electrical faults in a 220 V apartment:\n- Symptom X: Touching the microwave's metal casing gives a brief shock, and the 30 mA RCCB trips immediately.\n- Symptom Y: Running a 2000 W room heater and an 1800 W iron together on a 15 A socket causes the 16 A MCB to trip after about 30 seconds.\n\nWhich pair correctly identifies the primary fault behind Symptom X and Symptom Y?",
+      "options": [
+        "Symptom X: Earth leakage fault; Symptom Y: Circuit overload",
+        "Symptom X: Circuit overload; Symptom Y: Short circuit",
+        "Symptom X: Short circuit; Symptom Y: Loose neutral contact",
+        "Symptom X: Loose contact; Symptom Y: Earth leakage fault"
+      ],
+      "correctIndex": 0,
+      "explanation": "A shock from a metal casing that trips a 30 mA RCCB indicates an earth leakage fault (live-to-casing insulation failure). Running 2000 W + 1800 W = 3800 W at 220 V draws 17.3 A (> 16 A), causing a thermal overload trip after a short delay.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice, Safety, and Chapter Summary"
+    }
+  ]
+}

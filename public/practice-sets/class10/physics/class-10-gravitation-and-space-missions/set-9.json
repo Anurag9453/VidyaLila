@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-gravitation-and-space-missions",
+  "chapterTitle": "Gravitation II and Space Missions",
+  "classGrade": 10,
+  "subject": "Physics",
+  "setNumber": 9,
+  "difficulty": "Advanced",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q1",
+      "question": "A comet orbiting the Sun reaches its closest approach (perihelion) at 0.5 AU with a speed of 48 km/s, and its farthest point (aphelion) at 3.0 AU. What is the comet's speed at aphelion, and what is the ratio of its kinetic energy at perihelion to that at aphelion?",
+      "options": [
+        "8 km/s and 6 : 1",
+        "8 km/s and 36 : 1",
+        "12 km/s and 16 : 1",
+        "24 km/s and 4 : 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Kepler's second law (conservation of angular momentum), r₁v₁ = r₂v₂, so v₂ = 48 × (0.5 / 3.0) = 8 km/s. Since kinetic energy K = ½mv², the ratio K₁ : K₂ = (v₁ / v₂)² = (48 / 8)² = 36 : 1.",
+      "difficulty": "Advanced",
+      "topicTag": "Kepler's Three Laws: Planetary Motion"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q2",
+      "question": "A deep-space probe leaves Earth's circular orbit (radius 1 AU, period 1 year) along an elliptical transfer orbit whose perihelion is at 1 AU and aphelion is at an outer planet's orbit of radius 7 AU. How long does the one-way journey from Earth's orbit to the outer planet's orbit take?",
+      "options": [
+        "4 years",
+        "8 years",
+        "2√2 years",
+        "7√7 years"
+      ],
+      "correctIndex": 0,
+      "explanation": "The semi-major axis of the elliptical transfer orbit is a = (1 + 7) / 2 = 4 AU. By Kepler's third law, the full orbital period is T = √(a³) = √64 = 8 years, so the one-way trip from perihelion to aphelion takes T / 2 = 4 years.",
+      "difficulty": "Advanced",
+      "topicTag": "Kepler's Three Laws: Planetary Motion"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q3",
+      "question": "Astronomers observe an exoplanet sweeping out an area of 2.4 × 10¹⁵ km² in 15 days while passing near its host star. If the total area enclosed by its elliptical orbit is 1.92 × 10¹⁷ km², what is the orbital period of the exoplanet?",
+      "options": [
+        "600 days",
+        "960 days",
+        "1200 days",
+        "1440 days"
+      ],
+      "correctIndex": 2,
+      "explanation": "By Kepler's second law, the areal velocity is constant: dA/dt = (2.4 × 10¹⁵ km²) / 15 days = 1.6 × 10¹⁴ km²/day. The full orbital period is T = Total Area ÷ (dA/dt) = (1.92 × 10¹⁷) ÷ (1.6 × 10¹⁴) = 1200 days.",
+      "difficulty": "Advanced",
+      "topicTag": "Kepler's Three Laws: Planetary Motion"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q4",
+      "question": "Planet X orbits Star A (mass M) in a circular orbit of radius R with an orbital period of 2 years. Planet Y orbits Star B (mass 4M) in a circular orbit of radius 4R. What is the orbital period of Planet Y?",
+      "options": [
+        "4 years",
+        "16 years",
+        "32 years",
+        "8 years"
+      ],
+      "correctIndex": 3,
+      "explanation": "From Newton's form of Kepler's third law, T² = 4π²R³ / (GM), so T ∝ √(R³ / M). Therefore, T_Y / T_X = √(4³ / 4) = √16 = 4, giving T_Y = 4 × 2 = 8 years.",
+      "difficulty": "Advanced",
+      "topicTag": "Kepler's Three Laws: Planetary Motion"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q5",
+      "question": "Assuming Earth is a uniform solid sphere of radius R, at what exact height h above Earth's surface is the acceleration due to gravity equal to its value at a depth d = 3R/4 below the surface?",
+      "options": [
+        "h = 3R/8",
+        "h = R",
+        "h = R/2",
+        "h = 2R"
+      ],
+      "correctIndex": 1,
+      "explanation": "At depth d = 3R/4, g_d = g(1 − d/R) = g/4. Using the exact altitude formula g_h = gR² / (R + h)² = g/4 gives R / (R + h) = 1/2, so h = R (the linear approximation d = 2h fails when h is not much smaller than R).",
+      "difficulty": "Advanced",
+      "topicTag": "How Much Is g Where? Height, Depth, and Other Planets"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q6",
+      "question": "A high-altitude research rocket ascends until the gravitational acceleration drops by 36% relative to its value on Earth's surface (radius R = 6400 km). What is the rocket's altitude above Earth's surface?",
+      "options": [
+        "1152 km",
+        "2304 km",
+        "1600 km",
+        "4267 km"
+      ],
+      "correctIndex": 2,
+      "explanation": "A 36% drop leaves g_h = 0.64g = (64/100)g. Since g_h / g = R² / (R + h)², taking the square root gives R / (R + h) = 8/10 = 4/5, so h = R/4 = 6400 / 4 = 1600 km.",
+      "difficulty": "Advanced",
+      "topicTag": "How Much Is g Where? Height, Depth, and Other Planets"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q7",
+      "question": "An exoplanet has twice the mean density of Earth and a radius equal to half of Earth's radius. An astronaut whose weight on Earth is 720 N steps onto a calibrated spring scale on this exoplanet. What does the scale read?",
+      "options": [
+        "720 N",
+        "360 N",
+        "180 N",
+        "1440 N"
+      ],
+      "correctIndex": 0,
+      "explanation": "Surface gravity in terms of mean density ρ and radius R is g = (4/3)πGρR. Doubling ρ while halving R gives g' = (2)(1/2)g = g, so the astronaut's weight remains unchanged at 720 N.",
+      "difficulty": "Advanced",
+      "topicTag": "How Much Is g Where? Height, Depth, and Other Planets"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q8",
+      "question": "A precision pendulum clock (time period T = 2π√(L/g)) keeps accurate time at sea level on Earth (radius R = 6400 km). If it is first taken down a mine shaft of depth d = 6.4 km and later to a mountain peak of height h = 3.2 km, how does its rate compare at the two locations?",
+      "options": [
+        "It runs faster in the mine and slower on the mountain.",
+        "It runs slower in the mine than on the mountain because d > h.",
+        "It runs equally fast at both locations compared to sea level.",
+        "It runs equally slow at both locations compared to sea level."
+      ],
+      "correctIndex": 3,
+      "explanation": "For small distances (d, h ≪ R), g_d = g(1 − d/R) and g_h ≈ g(1 − 2h/R). Since d = 6.4 km = 2h, g decreases by the same 0.1% at both places, increasing T = 2π√(L/g) identically and making the clock run equally slow at both locations.",
+      "difficulty": "Advanced",
+      "topicTag": "How Much Is g Where? Height, Depth, and Other Planets"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q9",
+      "question": "Assuming Earth is a uniform solid sphere of radius R with surface gravity g₀, at how many distinct radial distances r from Earth's centre (0 < r < ∞) is the gravitational acceleration equal to g₀/3, and what is the ratio of the larger distance to the smaller distance?",
+      "options": [
+        "2 distances; ratio = 3√3",
+        "2 distances; ratio = 9",
+        "2 distances; ratio = 3",
+        "1 distance; ratio is undefined"
+      ],
+      "correctIndex": 0,
+      "explanation": "Inside a uniform sphere, g(r) = g₀(r/R) = g₀/3 gives r₁ = R/3; outside, g(r) = g₀(R/r)² = g₀/3 gives r₂ = √3 R. Thus there are 2 distinct radial distances, with ratio r₂ / r₁ = (√3 R) / (R/3) = 3√3.",
+      "difficulty": "Advanced",
+      "topicTag": "How Much Is g Where? Height, Depth, and Other Planets"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q10",
+      "question": "An interplanetary probe is launched vertically from Earth's surface with an initial speed of √3 vₑ, where vₑ is Earth's escape velocity. Neglecting air resistance and the gravity of other bodies, what will be the probe's speed when it is infinitely far from Earth?",
+      "options": [
+        "(√3 − 1) vₑ",
+        "√2 vₑ",
+        "2 vₑ",
+        "√3 vₑ"
+      ],
+      "correctIndex": 1,
+      "explanation": "By conservation of energy, ½mv² − ½mvₑ² = ½mv_∞², so v_∞ = √(v² − vₑ²). Substituting v = √3 vₑ gives v_∞ = √(3vₑ² − vₑ²) = √2 vₑ.",
+      "difficulty": "Advanced",
+      "topicTag": "Escape Velocity: Throw It So Fast It Never Comes Back"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q11",
+      "question": "A scientific payload is fired vertically upward from Earth's surface (radius R) with a speed equal to half of Earth's escape velocity (vₑ/2). Neglecting air resistance, what is the maximum height above Earth's surface that the payload reaches?",
+      "options": [
+        "R/4",
+        "R/2",
+        "R/3",
+        "3R/4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using energy conservation ½m(vₑ/2)² − GMm/R = −GMm/(R + h) with vₑ² = 2GM/R gives 1/4 − 1 = −R/(R + h), so R/(R + h) = 3/4 and h = R/3. Using constant-g kinematics (h = R/4) underestimates the height because g weakens with altitude.",
+      "difficulty": "Advanced",
+      "topicTag": "Escape Velocity: Throw It So Fast It Never Comes Back"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q12",
+      "question": "The escape velocity from Earth's surface (radius R) is 11.2 km/s. What is the minimum escape velocity required for a spacecraft already positioned at an altitude of 3R above Earth's surface?",
+      "options": [
+        "2.8 km/s",
+        "6.47 km/s",
+        "7.92 km/s",
+        "5.6 km/s"
+      ],
+      "correctIndex": 3,
+      "explanation": "Escape velocity at distance r from Earth's centre is vₑ(r) = √(2GM/r). At altitude h = 3R, the radial distance is r = R + 3R = 4R, so vₑ(4R) = vₑ / √4 = 11.2 / 2 = 5.6 km/s.",
+      "difficulty": "Advanced",
+      "topicTag": "Escape Velocity: Throw It So Fast It Never Comes Back"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q13",
+      "question": "A rocky exoplanet has the same mean density as Earth, but its radius is 3 times Earth's radius. Taking Earth's escape velocity as 11.2 km/s, what is the escape velocity from the surface of this exoplanet?",
+      "options": [
+        "33.6 km/s",
+        "19.4 km/s",
+        "100.8 km/s",
+        "11.2 km/s"
+      ],
+      "correctIndex": 0,
+      "explanation": "Expressing mass as M = (4/3)πR³ρ gives vₑ = √(2GM/R) = R√((8/3)πGρ), so for equal mean density, vₑ is directly proportional to R. Tripling the radius triples the escape velocity to 3 × 11.2 = 33.6 km/s.",
+      "difficulty": "Advanced",
+      "topicTag": "Escape Velocity: Throw It So Fast It Never Comes Back"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q14",
+      "question": "Satellite A orbits Earth in a circular orbit at an altitude equal to Earth's radius R, while Satellite B orbits at an altitude of 3R. What are the ratios of their orbital speeds (v_A : v_B) and orbital periods (T_A : T_B)?",
+      "options": [
+        "√3 : 1 and 1 : 3√3",
+        "√2 : 1 and 1 : 2√2",
+        "2 : 1 and 1 : 8",
+        "1 : √2 and 2√2 : 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "The orbital radii from Earth's centre are r_A = R + R = 2R and r_B = R + 3R = 4R. Since v = √(GM/r) and T ∝ r^(3/2), we get v_A : v_B = √(4R/2R) = √2 : 1 and T_A : T_B = (2R/4R)^(3/2) = 1 : 2√2.",
+      "difficulty": "Advanced",
+      "topicTag": "A Satellite's Orbit: How Fast, How Long"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q15",
+      "question": "A weather satellite moves in a stable circular orbit around Earth at orbital speed v₀. By what approximate percentage must its speed be instantaneously increased in its direction of motion so that it escapes Earth's gravity permanently?",
+      "options": [
+        "100%",
+        "50%",
+        "41.4%",
+        "29.3%"
+      ],
+      "correctIndex": 2,
+      "explanation": "At any orbital radius r, escape velocity is vₑ = √2 v₀ ≈ 1.414 v₀. Therefore, the fractional speed increase required is (vₑ − v₀) / v₀ = √2 − 1 ≈ 0.414, or 41.4%.",
+      "difficulty": "Advanced",
+      "topicTag": "A Satellite's Orbit: How Fast, How Long"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q16",
+      "question": "A geostationary communications satellite orbits Earth at a distance of 6.6 R from Earth's centre with an orbital period of 24 hours. What is the approximate orbital period of another satellite in a circular orbit at a distance of 3.3 R from Earth's centre?",
+      "options": [
+        "12.0 hours",
+        "6.0 hours",
+        "17.0 hours",
+        "8.5 hours"
+      ],
+      "correctIndex": 3,
+      "explanation": "By Kepler's third law, T₂ / T₁ = (r₂ / r₁)^(3/2) = (3.3R / 6.6R)^(3/2) = (1/2)^(3/2) = 1 / (2√2). Hence T₂ = 24 / (2√2) = 6√2 ≈ 8.5 hours.",
+      "difficulty": "Advanced",
+      "topicTag": "A Satellite's Orbit: How Fast, How Long"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q17",
+      "question": "A low-Earth-orbit satellite experiences slight drag from the upper atmosphere and gradually spirals down to a smaller circular orbit. As its orbital radius decreases, what happens to its kinetic energy (K), gravitational potential energy (U), and total mechanical energy (E)?",
+      "options": [
+        "K increases, U decreases, and E decreases.",
+        "K decreases, U decreases, and E decreases.",
+        "K increases, U increases, and E remains constant.",
+        "K decreases, U increases, and E decreases."
+      ],
+      "correctIndex": 0,
+      "explanation": "In a circular orbit of radius r, K = +GMm/(2r), U = −GMm/r, and E = −GMm/(2r). As atmospheric drag removes total energy (E becomes more negative) and shrinks r, potential energy U drops twice as fast as E, causing kinetic energy K to increase.",
+      "difficulty": "Advanced",
+      "topicTag": "A Satellite's Orbit: How Fast, How Long"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q18",
+      "question": "A 500 kg satellite is in a circular orbit of radius 2R around Earth (radius R = 6.4 × 10⁶ m, surface gravity g = 10 m/s²). What is the minimum additional energy its thrusters must supply to move it into a circular orbit of radius 4R?",
+      "options": [
+        "2.0 × 10⁹ J",
+        "4.0 × 10⁹ J",
+        "8.0 × 10⁹ J",
+        "1.6 × 10¹⁰ J"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total orbital energy is E(r) = −mgR²/(2r), so ΔE = E(4R) − E(2R) = (−mgR/8) − (−mgR/4) = mgR/8. Substituting m = 500 kg, g = 10 m/s², and R = 6.4 × 10⁶ m gives ΔE = (3.2 × 10¹⁰) / 8 = 4.0 × 10⁹ J.",
+      "difficulty": "Advanced",
+      "topicTag": "A Satellite's Orbit: How Fast, How Long"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q19",
+      "question": "A launch vehicle of initial total mass 4.0 × 10⁵ kg lifts off vertically by ejecting exhaust gases at a relative speed of 2500 m/s at a steady rate of 2000 kg/s. Taking g = 10 m/s², what is the rocket's initial upward acceleration at liftoff?",
+      "options": [
+        "12.5 m/s²",
+        "5.0 m/s²",
+        "2.5 m/s²",
+        "10.0 m/s²"
+      ],
+      "correctIndex": 2,
+      "explanation": "Upward thrust is F_thrust = v_rel × (dm/dt) = 2500 × 2000 = 5.0 × 10⁶ N, while initial weight is W = mg = 4.0 × 10⁵ × 10 = 4.0 × 10⁶ N. Thus initial acceleration is a = (F_thrust − W) / m = (1.0 × 10⁶) / (4.0 × 10⁵) = 2.5 m/s².",
+      "difficulty": "Advanced",
+      "topicTag": "Rockets and India's Space Missions"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q20",
+      "question": "Assertion (A): Space launch vehicles such as PSLV and LVM3 use multiple stages that detach once their fuel is spent, rather than using a single large fuel tank.\nReason (R): Shedding empty tanks and spent engines reduces the dead mass that upper stages must accelerate, enabling the payload to reach orbital velocity with far less total fuel.",
+      "options": [
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true.",
+        "Both A and R are true, and R is the correct explanation of A."
+      ],
+      "correctIndex": 3,
+      "explanation": "Multi-stage rockets drop empty tanks and spent engines during ascent so the remaining stages do not waste propellant accelerating unnecessary dead mass. Thus both A and R are true, and R directly explains A.",
+      "difficulty": "Advanced",
+      "topicTag": "Rockets and India's Space Missions"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q21",
+      "question": "Match each Indian space mission to its primary mission profile:\n(i) Chandrayaan-3  |  (ii) Mangalyaan  |  (iii) Aditya-L1  |  (iv) NavIC (IRNSS)\n\nProfiles:\n(P) Halo orbit around the Sun–Earth L1 point for continuous solar observation\n(Q) Soft landing near the Moon's south polar region with a lander–rover pair\n(R) Regional navigation constellation in geostationary and inclined geosynchronous orbits\n(S) Heliocentric transfer followed by capture into an elliptical Martian orbit",
+      "options": [
+        "(i)-Q, (ii)-S, (iii)-P, (iv)-R",
+        "(i)-Q, (ii)-P, (iii)-S, (iv)-R",
+        "(i)-S, (ii)-Q, (iii)-P, (iv)-R",
+        "(i)-Q, (ii)-S, (iii)-R, (iv)-P"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chandrayaan-3 soft-landed near the lunar south pole (Q), Mangalyaan entered Martian orbit via heliocentric transfer (S), Aditya-L1 observes the Sun from the Sun–Earth L1 halo orbit (P), and NavIC operates a regional GEO/GSO navigation constellation (R).",
+      "difficulty": "Advanced",
+      "topicTag": "Rockets and India's Space Missions"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q22",
+      "question": "An uncrewed mission surveys a spherical moon whose radius is 1/4 of Earth's radius and whose mass is 1/64 of Earth's mass. Taking Earth's surface gravity as 9.8 m/s² and escape velocity as 11.2 km/s, what are the surface gravity (g_m) and escape velocity (vₑ,m) on this moon?",
+      "options": [
+        "g_m = 2.45 m/s² and vₑ,m = 5.6 km/s",
+        "g_m = 2.45 m/s² and vₑ,m = 2.8 km/s",
+        "g_m = 4.90 m/s² and vₑ,m = 2.8 km/s",
+        "g_m = 0.61 m/s² and vₑ,m = 1.4 km/s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using g_m / g_E = (M_m/M_E)(R_E/R_m)² = (1/64)(16) = 1/4 gives g_m = 9.8 / 4 = 2.45 m/s². Similarly, vₑ,m / vₑ,E = √((M_m/M_E)(R_E/R_m)) = √(4/64) = 1/4 gives vₑ,m = 11.2 / 4 = 2.8 km/s.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q23",
+      "question": "A satellite skims just above the surface of a spherical planet (altitude h ≈ 0) in a circular orbit with period T. If a second spherical planet has 4 times the mean density and twice the radius of the first planet, what is the orbital period of a satellite skimming just above the second planet's surface?",
+      "options": [
+        "T",
+        "2T",
+        "T/2",
+        "T/(2√2)"
+      ],
+      "correctIndex": 2,
+      "explanation": "For a surface-skimming orbit (r ≈ R), substituting M = (4/3)πR³ρ into T² = 4π²R³/(GM) yields T = √(3π / (Gρ)), which depends only on mean density ρ and is independent of R. Quadrupling ρ reduces the period to T / √4 = T/2.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q24",
+      "question": "Inside a space station orbiting Earth in a circular orbit at an altitude equal to Earth's radius R (where surface gravity g = 9.8 m/s²), an astronaut gently releases a 2 kg metal sphere. What is the actual gravitational force acting on the sphere, and what is its apparent weight inside the station?",
+      "options": [
+        "Gravitational force = 0 N; apparent weight = 0 N",
+        "Gravitational force = 19.6 N; apparent weight = 0 N",
+        "Gravitational force = 4.9 N; apparent weight = 4.9 N",
+        "Gravitational force = 4.9 N; apparent weight = 0 N"
+      ],
+      "correctIndex": 3,
+      "explanation": "At altitude h = R (radial distance r = 2R), local gravity is g' = g/4 = 2.45 m/s², so the actual gravitational force is F = mg' = 2 × 2.45 = 4.9 N. Because both the station and sphere are in continuous free fall with the same centripetal acceleration, the apparent weight is 0 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q25",
+      "question": "Why are major orbital launchpads such as Sriharikota (13.7° N) and Kourou (5.2° N) built close to the Equator, and why are most orbital rockets launched eastward rather than westward?",
+      "options": [
+        "Earth's eastward rotation gives the rocket an initial speed boost that is largest near the Equator, saving propellant.",
+        "Earth's universal gravitational constant G is smaller near the Equator than at the poles, reducing escape velocity.",
+        "Satellites launched eastward do not require centripetal force once they pass above the stratosphere.",
+        "Atmospheric density is zero above equatorial regions, eliminating aerodynamic drag during ascent."
+      ],
+      "correctIndex": 0,
+      "explanation": "Earth rotates from west to east with a surface linear speed that peaks at the Equator (≈ 465 m/s). Launching eastward near the Equator adds this rotational speed to the rocket's velocity, reducing the propellant needed to attain orbital speed.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q26",
+      "question": "An asteroid orbits the Sun in an elliptical path with semi-major axis a = 4 AU and eccentricity e = 0.5. What is the ratio of its kinetic energy at perihelion (closest approach) to its kinetic energy at aphelion (farthest point)?",
+      "options": [
+        "3 : 1",
+        "9 : 1",
+        "1 : 9",
+        "4 : 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Perihelion distance is rₚ = a(1 − e) = 2 AU and aphelion distance is rₐ = a(1 + e) = 6 AU. By Kepler's Second Law (vₚrₚ = vₐrₐ), vₚ / vₐ = rₐ / rₚ = 3, so the kinetic energy ratio Kₚ : Kₐ = (vₚ / vₐ)² = 9 : 1.",
+      "difficulty": "Advanced",
+      "topicTag": "Kepler's Three Laws: Planetary Motion"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q27",
+      "question": "Two satellites orbit a planet in the same plane and direction along circular orbits of radii R and 4R. At t = 0, both satellites are aligned on the same radial line on the same side of the planet. If the inner satellite has an orbital period of 7 hours, after how many hours will they next align on the same side of the planet?",
+      "options": [
+        "8 hours",
+        "14 hours",
+        "28 hours",
+        "56 hours"
+      ],
+      "correctIndex": 0,
+      "explanation": "By Kepler's Third Law, T₂ = T₁ × (4R / R)^(3/2) = 7 × 8 = 56 hours. The next alignment occurs after T_syn = (T₁T₂) / (T₂ − T₁) = (7 × 56) / (56 − 7) = 8 hours.",
+      "difficulty": "Advanced",
+      "topicTag": "Kepler's Three Laws: Planetary Motion"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q28",
+      "question": "Astronomers plot a graph of log₁₀(T) on the y-axis against log₁₀(r) on the x-axis for all planets orbiting a distant star, where T is the orbital period and r is the semi-major axis. What is the slope of the resulting straight line?",
+      "options": [
+        "0.67 (2/3)",
+        "1.50 (3/2)",
+        "2.00",
+        "3.00"
+      ],
+      "correctIndex": 1,
+      "explanation": "From Kepler's Third Law, T² = k r³, taking base-10 logarithms gives 2 log₁₀(T) = 3 log₁₀(r) + log₁₀(k), or log₁₀(T) = 1.5 log₁₀(r) + constant. Therefore, the slope of the straight line is 3/2 = 1.50.",
+      "difficulty": "Advanced",
+      "topicTag": "Kepler's Three Laws: Planetary Motion"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q29",
+      "question": "An exoplanet travels around its host star in a highly elliptical orbit. Which pair of quantities both remain strictly constant throughout the entire orbit?",
+      "options": [
+        "Orbital speed and kinetic energy",
+        "Linear momentum and gravitational force magnitude",
+        "Angular momentum about the star and total mechanical energy",
+        "Areal velocity and gravitational potential energy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Gravity is a central, conservative force, so no net torque acts about the star and no mechanical energy is lost. Thus, both angular momentum about the star (which keeps areal velocity constant) and total mechanical energy remain strictly constant throughout the orbit.",
+      "difficulty": "Advanced",
+      "topicTag": "Kepler's Three Laws: Planetary Motion"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q30",
+      "question": "A scientific instrument weighs 900 N on Earth's surface (assumed a uniform solid sphere of radius R). It weighs W₁ inside a deep mine at depth d = R/3 below the surface, and W₂ aboard a spacecraft at altitude h = R/2 above the surface. What is the ratio W₁ : W₂?",
+      "options": [
+        "1 : 1",
+        "2 : 3",
+        "3 : 2",
+        "9 : 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "At depth d = R/3, g_d = g₀(1 − d/R) = (2/3)g₀, so W₁ = 600 N. At altitude h = R/2, g_h = g₀[R / (R + h)]² = (4/9)g₀, so W₂ = 400 N; thus W₁ : W₂ = 600 : 400 = 3 : 2.",
+      "difficulty": "Advanced",
+      "topicTag": "How Much Is g Where? Height, Depth, and Other Planets"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q31",
+      "question": "Assuming Earth is a uniform solid sphere of radius R and surface gravity g₀, how does the gravitational acceleration g vary with distance r measured from Earth's centre?",
+      "options": [
+        "g increases linearly with r for 0 ≤ r ≤ R, peaks at g₀ when r = R, and decreases as 1/r² for r > R",
+        "g decreases linearly with r for 0 ≤ r ≤ R, reaches zero at r = R, and decreases as 1/r² for r > R",
+        "g stays constant at g₀ for 0 ≤ r ≤ R, and decreases as 1/r for r > R",
+        "g increases as r² for 0 ≤ r ≤ R, peaks at g₀ when r = R, and decreases as 1/r² for r > R"
+      ],
+      "correctIndex": 0,
+      "explanation": "Inside a uniform sphere (r ≤ R), only the enclosed mass contributes, giving g(r) = g₀(r/R), which increases linearly to g₀ at r = R. Outside the sphere (r > R), the entire mass acts from the centre, so g(r) = g₀(R/r)² decreases as 1/r².",
+      "difficulty": "Advanced",
+      "topicTag": "How Much Is g Where? Height, Depth, and Other Planets"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q32",
+      "question": "An athlete can jump to a maximum vertical height of 1.50 m on Earth. With the same take-off speed, what maximum vertical height could the athlete reach on an exoplanet that has twice Earth's mass and twice Earth's radius?",
+      "options": [
+        "0.75 m",
+        "1.50 m",
+        "3.00 m",
+        "6.00 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Surface gravity on the exoplanet is g_p = G(2M) / (2R)² = (1/2)g_E. Since maximum jump height H = v² / (2g) is inversely proportional to g for the same take-off speed, H_p = 1.50 m × 2 = 3.00 m.",
+      "difficulty": "Advanced",
+      "topicTag": "How Much Is g Where? Height, Depth, and Other Planets"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q33",
+      "question": "A precision spring balance calibrated at the North Pole reads 100.0 N when a metal block is suspended from it, but reads 99.5 N at sea level on the Equator. Which explanation correctly accounts for this decrease?",
+      "options": [
+        "Earth's equatorial radius is smaller than its polar radius, and Earth's rotation reduces effective gravity at the Equator",
+        "Earth's equatorial radius is larger than its polar radius, and Earth's rotation reduces effective gravity at the Equator",
+        "Air buoyancy is significantly stronger at the poles, pulling the block upward at the Equator",
+        "The mass of the metal block decreases near the Equator due to higher ambient temperatures"
+      ],
+      "correctIndex": 1,
+      "explanation": "Earth bulges at the Equator (R_eq > R_pole), reducing GM/R², and Earth's rotation requires centripetal acceleration ω²R_eq, further reducing apparent gravity to g_eff = g − ω²R_eq. Both effects make the spring-balance reading lower at the Equator than at the North Pole.",
+      "difficulty": "Advanced",
+      "topicTag": "How Much Is g Where? Height, Depth, and Other Planets"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q34",
+      "question": "Two spherical rocky moons, Alpha and Beta, have masses in the ratio 9 : 4 and radii in the ratio 1 : 4. What is the ratio of the surface escape velocity on Alpha to that on Beta?",
+      "options": [
+        "3 : 4",
+        "3 : 2",
+        "3 : 1",
+        "9 : 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Escape velocity is v_e = √(2GM/R), so v_e ∝ √(M/R). Therefore, v_Alpha / v_Beta = √[(M_Alpha / M_Beta) × (R_Beta / R_Alpha)] = √[(9/4) × (4/1)] = √9 = 3, giving 3 : 1.",
+      "difficulty": "Advanced",
+      "topicTag": "Escape Velocity: Throw It So Fast It Never Comes Back"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q35",
+      "question": "Two identical probes are launched from the flat surface of an airless moon with the exact same initial speed equal to the escape velocity v_e. Probe 1 is launched vertically upward (90°), while Probe 2 is launched at 30° above the horizontal. Which statement is correct?",
+      "options": [
+        "Only Probe 1 escapes; Probe 2 needs a speed of v_e / sin 30° = 2v_e to escape",
+        "Both probes escape permanently because escape velocity is independent of the launch angle",
+        "Probe 2 escapes with greater final energy because its horizontal velocity adds to its vertical velocity",
+        "Neither probe escapes because escape velocity applies only to continuously powered rockets"
+      ],
+      "correctIndex": 1,
+      "explanation": "Escape requires total mechanical energy E = (1/2)mv² − GMm/R ≥ 0, which depends only on the scalar launch speed v and not on the direction of projection (provided the trajectory does not intersect the surface). Thus both probes escape permanently.",
+      "difficulty": "Advanced",
+      "topicTag": "Escape Velocity: Throw It So Fast It Never Comes Back"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q36",
+      "question": "A deep-space probe is launched from the surface of a planet whose escape velocity is 10 km/s. Very far from the planet (effectively at infinity), its residual speed is measured to be 24 km/s. Neglecting atmospheric drag, what was its launch speed at the planet's surface?",
+      "options": [
+        "14 km/s",
+        "22 km/s",
+        "34 km/s",
+        "26 km/s"
+      ],
+      "correctIndex": 3,
+      "explanation": "By conservation of mechanical energy, (1/2)mv_launch² − (1/2)mv_e² = (1/2)mv_∞², giving v_launch = √(v_e² + v_∞²) = √(10² + 24²) = √676 = 26 km/s.",
+      "difficulty": "Advanced",
+      "topicTag": "Escape Velocity: Throw It So Fast It Never Comes Back"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q37",
+      "question": "Why does Earth retain a dense nitrogen–oxygen atmosphere, whereas the Moon has virtually no atmosphere?",
+      "options": [
+        "The Moon's escape velocity (~2.4 km/s) is much lower than Earth's (~11.2 km/s), allowing thermally excited gas molecules to exceed the escape speed and drift into space",
+        "The Moon lacks a strong magnetic field, so the Sun's gravity pulls all lunar air directly into the Sun",
+        "Nitrogen and oxygen molecules freeze permanently at the Moon's surface temperature and cannot form gases",
+        "The Moon's orbital speed around Earth exceeds the speed of sound, sweeping away any surface gases"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because the Moon's escape velocity (~2.4 km/s) is much lower than Earth's (~11.2 km/s), gas molecules heated by sunlight easily reach speeds high enough to escape lunar gravity into space over time.",
+      "difficulty": "Advanced",
+      "topicTag": "Escape Velocity: Throw It So Fast It Never Comes Back"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q38",
+      "question": "A communications satellite of mass m moves in a stable circular orbit of radius r around Earth (mass M). Taking gravitational potential energy U = 0 at infinity, how are its kinetic energy K, potential energy U, and total mechanical energy E related?",
+      "options": [
+        "E = −K and U = −2K",
+        "E = +K and U = +2K",
+        "E = −K/2 and U = −K",
+        "E = −2K and U = −K"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a circular orbit of radius r, kinetic energy is K = +GMm/(2r) and gravitational potential energy is U = −GMm/r = −2K. Hence total mechanical energy is E = K + U = −GMm/(2r) = −K.",
+      "difficulty": "Advanced",
+      "topicTag": "A Satellite's Orbit: How Fast, How Long"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q39",
+      "question": "A satellite of mass m orbits a planet of mass M and radius R in a circular orbit of radius 2R. What is the minimum work its thrusters must do to transfer the satellite into a higher circular orbit of radius 4R?",
+      "options": [
+        "GMm / (16R)",
+        "GMm / (8R)",
+        "GMm / (4R)",
+        "GMm / (2R)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total energy in a circular orbit of radius r is E = −GMm/(2r). Raising the orbit from 2R to 4R requires work W = E₂ − E₁ = (−GMm / 8R) − (−GMm / 4R) = +GMm / (8R).",
+      "difficulty": "Advanced",
+      "topicTag": "A Satellite's Orbit: How Fast, How Long"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q40",
+      "question": "An Earth-observation satellite tasked with high-resolution daily mapping of every continent—including the Arctic and Antarctic regions—should be placed in which type of orbit?",
+      "options": [
+        "A geostationary orbit at 35,786 km directly above the Equator",
+        "An equatorial low-Earth orbit at 500 km altitude",
+        "A circular orbit at the Moon's orbital distance",
+        "A low-altitude polar orbit passing over both poles as Earth rotates beneath it"
+      ],
+      "correctIndex": 3,
+      "explanation": "A low-altitude polar orbit passes over both poles while Earth rotates underneath, allowing high-resolution imaging of every latitude—including polar ice caps and global forests—whereas geostationary and equatorial orbits cannot observe the poles.",
+      "difficulty": "Advanced",
+      "topicTag": "A Satellite's Orbit: How Fast, How Long"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q41",
+      "question": "A satellite moves in a stable circular orbit around Earth at an orbital speed of 5.0 km/s. What minimum additional speed Δv must its thruster instantaneously add in the forward direction for the satellite to escape Earth's gravity permanently? (Use √2 ≈ 1.414.)",
+      "options": [
+        "5.00 km/s",
+        "6.20 km/s",
+        "7.07 km/s",
+        "2.07 km/s"
+      ],
+      "correctIndex": 3,
+      "explanation": "At any orbital radius r, the local escape speed is v_e = √2 × v_o = 1.414 × 5.0 = 7.07 km/s. The minimum additional speed required is Δv = v_e − v_o = 7.07 − 5.0 = 2.07 km/s.",
+      "difficulty": "Advanced",
+      "topicTag": "A Satellite's Orbit: How Fast, How Long"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q42",
+      "question": "Two satellites, X and Y, move in circular orbits around the same planet. If the kinetic energy per unit mass (K/m) of Satellite X is 4 times that of Satellite Y, what is the ratio of their orbital periods T_X : T_Y?",
+      "options": [
+        "8 : 1",
+        "1 : 2",
+        "1 : 4",
+        "1 : 8"
+      ],
+      "correctIndex": 3,
+      "explanation": "For a circular orbit, kinetic energy per unit mass is K/m = GM/(2r), so (K/m)_X / (K/m)_Y = 4 implies r_X / r_Y = 1/4. By Kepler's Third Law, T_X / T_Y = (r_X / r_Y)^(3/2) = (1/4)^(3/2) = 1/8, or 1 : 8.",
+      "difficulty": "Advanced",
+      "topicTag": "A Satellite's Orbit: How Fast, How Long"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q43",
+      "question": "A deep-space rocket (far from any planet, where gravity is negligible) has an instantaneous mass of 2.0 × 10⁴ kg. Its engine ejects exhaust gases backward at 3,000 m/s relative to the rocket while burning fuel at 40 kg/s. What is the rocket's instantaneous acceleration?",
+      "options": [
+        "1.5 m/s²",
+        "3.0 m/s²",
+        "6.0 m/s²",
+        "12.0 m/s²"
+      ],
+      "correctIndex": 2,
+      "explanation": "Thrust is F = v_rel × (dm/dt) = 3,000 m/s × 40 kg/s = 1.2 × 10⁵ N. With negligible gravity in deep space, instantaneous acceleration is a = F / m = (1.2 × 10⁵ N) / (2.0 × 10⁴ kg) = 6.0 m/s².",
+      "difficulty": "Advanced",
+      "topicTag": "Rockets and India's Space Missions"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q44",
+      "question": "A single-stage rocket ascends vertically while burning fuel at a constant mass-flow rate and ejecting exhaust at a constant speed relative to the rocket. Neglecting air drag and small changes in g, how does its upward acceleration behave during the burn?",
+      "options": [
+        "It remains constant because the engine thrust is constant",
+        "It steadily increases because the thrust stays constant while the rocket's remaining mass decreases",
+        "It steadily decreases because the remaining fuel supply shrinks",
+        "It drops to zero once the rocket enters vacuum because there is no air to push against"
+      ],
+      "correctIndex": 1,
+      "explanation": "Thrust F = v_rel(dm/dt) remains constant, so upward acceleration a = (F / m) − g steadily increases as fuel is consumed and the remaining mass m decreases.",
+      "difficulty": "Advanced",
+      "topicTag": "Rockets and India's Space Missions"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q45",
+      "question": "India's solar observatory Aditya-L1 operates around the Sun–Earth Lagrange point L1, roughly 1.5 million km from Earth toward the Sun. Why does Aditya-L1 orbit the Sun with the exact same 1-year period as Earth despite being closer to the Sun?",
+      "options": [
+        "Earth's gravitational pull acts opposite to the Sun's pull, reducing the net inward centripetal force so the spacecraft's orbital period matches Earth's 1-year period",
+        "Solar radiation pressure at L1 completely cancels the Sun's gravitational attraction",
+        "Earth's gravity pulls the spacecraft inward alongside the Sun's gravity, increasing its orbital speed",
+        "The net gravitational force at L1 is strictly zero, allowing the spacecraft to remain motionless in space"
+      ],
+      "correctIndex": 0,
+      "explanation": "At L1 (between Earth and the Sun), Earth's gravitational pull opposes the Sun's pull, reducing the net inward centripetal force (F_Sun − F_Earth) just enough so that the spacecraft orbits the Sun with the same 1-year period as Earth.",
+      "difficulty": "Advanced",
+      "topicTag": "Rockets and India's Space Missions"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q46",
+      "question": "Why did India's Chandrayaan-3 and Mangalyaan missions perform a sequence of short engine burns at perigee (closest point to Earth) to raise their orbits step by step before heading toward the Moon or Mars?",
+      "options": [
+        "Firing rocket engines at apogee is physically impossible in a vacuum",
+        "Earth's gravity is weakest at perigee, making it easier to push the spacecraft outward",
+        "Firing engines where the spacecraft moves fastest (perigee) yields the greatest gain in mechanical energy per unit of fuel (the Oberth effect), enabling smaller rockets to reach lunar or interplanetary orbits",
+        "Short burns at perigee slow the spacecraft down so it avoids burning up in the upper atmosphere"
+      ],
+      "correctIndex": 2,
+      "explanation": "Work done by a thruster burn is ΔW = F v Δt, which is largest where speed v is highest—at perigee (the Oberth effect). Firing short burns at perigee maximizes the orbital energy gained per kilogram of fuel, enabling cost-effective launch vehicles to reach the Moon and Mars.",
+      "difficulty": "Advanced",
+      "topicTag": "Rockets and India's Space Missions"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q47",
+      "question": "On a newly discovered spherical planet, a simple pendulum of length 1.0 m has the exact same time period as it does on Earth, yet the planet's radius is 4 times Earth's radius. Taking Earth's escape velocity as 11.2 km/s, what is the escape velocity from the surface of this planet?",
+      "options": [
+        "5.6 km/s",
+        "11.2 km/s",
+        "44.8 km/s",
+        "22.4 km/s"
+      ],
+      "correctIndex": 3,
+      "explanation": "An identical pendulum period T = 2π√(L/g) for the same length L means the planet has the same surface gravity as Earth (g_p = g_E). Since v_e = √(2gR), having R_p = 4R_E gives v_e,p = √4 × 11.2 = 22.4 km/s.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q48",
+      "question": "Astronomers catalog three spherical planets with the following masses and radii: Planet P (mass M, radius R), Planet Q (mass 2M, radius R), and Planet R (mass 6M, radius 2R). Which planet has the highest surface gravitational acceleration g, and which has the highest surface escape velocity v_e?",
+      "options": [
+        "Highest g: Planet Q; Highest v_e: Planet Q",
+        "Highest g: Planet R; Highest v_e: Planet R",
+        "Highest g: Planet R; Highest v_e: Planet Q",
+        "Highest g: Planet Q; Highest v_e: Planet R"
+      ],
+      "correctIndex": 3,
+      "explanation": "Surface gravity g ∝ M/R² gives relative values P: 1, Q: 2, R: 6/4 = 1.5, so Planet Q has the highest g. Escape velocity v_e ∝ √(M/R) gives relative values P: 1, Q: √2 ≈ 1.41, R: √(6/2) = √3 ≈ 1.73, so Planet R has the highest v_e.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q49",
+      "question": "Assertion (A): A geostationary satellite can only be placed in an orbit whose plane coincides with Earth's equatorial plane.\nReason (R): The centre of any stable circular orbit around Earth must coincide with Earth's centre of mass because gravity is always directed toward Earth's centre.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gravitational force always points toward Earth's centre, so every stable orbital plane must pass through Earth's centre. Consequently, the only orbital plane that keeps a satellite continuously fixed over a single ground point as Earth rotates is the equatorial plane.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-gravitation-and-space-missions-s9-q50",
+      "question": "A 300 kg lunar probe orbits the Moon in a circular orbit at an altitude equal to twice the Moon's radius (h = 2R). Taking the Moon's radius R = 1.7 × 10⁶ m and surface gravity g = 1.6 m/s², what is the minimum additional kinetic energy that must be supplied to the probe for it to escape the Moon's gravity permanently?",
+      "options": [
+        "8.16 × 10⁸ J",
+        "2.72 × 10⁸ J",
+        "2.04 × 10⁸ J",
+        "1.36 × 10⁸ J"
+      ],
+      "correctIndex": 3,
+      "explanation": "At altitude h = 2R, the orbital radius is r = R + 2R = 3R, so total orbital energy is E = −GMm/(2r) = −mgR²/(6R) = −mgR/6. The minimum additional energy needed to escape (E_final = 0) is |E| = (300 × 1.6 × 1.7 × 10⁶) / 6 = 1.36 × 10⁸ J.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

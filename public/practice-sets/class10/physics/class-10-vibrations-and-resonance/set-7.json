@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-vibrations-and-resonance",
+  "chapterTitle": "Vibrations and Resonance",
+  "classGrade": 10,
+  "subject": "Physics",
+  "setNumber": 7,
+  "difficulty": "Intermediate",
+  "durationMinutes": 50,
+  "questions": [
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q1",
+      "question": "Error Spotting: A grandfather clock has a 1.0 m brass pendulum (mass 200 g) with a time period of 2.0 s. A student replaces the bob with a 400 g lead bob and shortens the rod to 0.25 m, claiming: \"Doubling the mass doubles T to 4.0 s, and quartering the length halves T back to 2.0 s.\" What is the student's error, and what is the true new period?",
+      "options": [
+        "Period does not depend on mass; quartering the length halves the period to 1.0 s.",
+        "Period is inversely proportional to mass, so doubling the mass halves T to 1.0 s and quartering the length reduces it to 0.25 s.",
+        "Period is proportional to √m, so the combined changes give a new period of √2 s ≈ 1.4 s.",
+        "Period is directly proportional to length, so quartering the length reduces the period to 0.5 s."
+      ],
+      "correctIndex": 0,
+      "explanation": "The time period of a simple pendulum is T = 2π√(L ÷ g), which is independent of the bob's mass. Quartering the length multiplies T by √(1/4) = 1/2, reducing the period from 2.0 s to 1.0 s.",
+      "difficulty": "Intermediate",
+      "topicTag": "Oscillations: Natural Vibrations and the Pendulum"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q2",
+      "question": "Detective Puzzle: A robotic lander deploys a 0.90 m simple pendulum on an unexplored moon to measure local surface gravity. The pendulum completes exactly 30 full oscillations in 90 s. Taking π² ≈ 10, what is the acceleration due to gravity on this moon?",
+      "options": [
+        "1.6 m/s²",
+        "4.0 m/s²",
+        "9.8 m/s²",
+        "12.0 m/s²"
+      ],
+      "correctIndex": 1,
+      "explanation": "First find the time period: T = 90 s ÷ 30 = 3.0 s. Rearranging T = 2π√(L ÷ g) gives g = 4π²L ÷ T² = (4 × 10 × 0.90) ÷ 3.0² = 36 ÷ 9 = 4.0 m/s².",
+      "difficulty": "Intermediate",
+      "topicTag": "Oscillations: Natural Vibrations and the Pendulum"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q3",
+      "question": "Assertion (A): Pulling a playground swing back by 10° instead of 5° (both small angles) doubles its natural frequency of oscillation.\nReason (R): For small-amplitude oscillations, the natural frequency of a simple pendulum depends only on its length and local gravitational acceleration, not on its amplitude.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "For small angles, a simple pendulum's natural frequency f = (1 ÷ 2π)√(g ÷ L) depends only on length and gravity, not on amplitude. Therefore, Assertion (A) is false while Reason (R) is true.",
+      "difficulty": "Intermediate",
+      "topicTag": "Oscillations: Natural Vibrations and the Pendulum"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q4",
+      "question": "Case Study: In a robotics workshop, a flexible steel ruler clamped to a workbench completes 120 full vibrations in 0.50 minutes. A technician shortens the overhanging length so its time period becomes half the original value. What is the ruler's new natural frequency?",
+      "options": [
+        "2.0 Hz",
+        "4.0 Hz",
+        "8.0 Hz",
+        "240 Hz"
+      ],
+      "correctIndex": 2,
+      "explanation": "First convert time to seconds: 0.50 min = 30 s, so the original frequency is f₁ = 120 ÷ 30 = 4.0 Hz. Since f = 1 ÷ T, halving the time period doubles the natural frequency to 8.0 Hz.",
+      "difficulty": "Intermediate",
+      "topicTag": "Oscillations: Natural Vibrations and the Pendulum"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q5",
+      "question": "Case Study: Two identical cars drive over the same speed bump. Car X bounces up and down five times before settling, whereas Car Y rises once and returns smoothly to its resting height without bouncing again. How do their suspension systems compare?",
+      "options": [
+        "Car X is critically damped; Car Y is undamped.",
+        "Car X is underdamped; Car Y is critically damped.",
+        "Car X is overdamped; Car Y is underdamped.",
+        "Both cars have zero damping, but Car Y has a stiffer spring."
+      ],
+      "correctIndex": 1,
+      "explanation": "Underdamped systems oscillate several times with shrinking amplitude before stopping (Car X), whereas critically damped systems return to equilibrium as quickly as possible without overshooting or bouncing (Car Y).",
+      "difficulty": "Intermediate",
+      "topicTag": "Damping: Why Do Vibrations Gradually Stop?"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q6",
+      "question": "Detective Puzzle: A sensor tracks the peak displacement of a freely vibrating guitar string in air: t = 0 s → 8.0 mm; t = 1 s → 4.0 mm; t = 2 s → 2.0 mm; t = 3 s → 1.0 mm. What happens to the string's frequency and mechanical energy over these 3 seconds?",
+      "options": [
+        "Frequency halves every second, while mechanical energy remains constant.",
+        "Both frequency and mechanical energy drop by exactly half every second.",
+        "Frequency remains nearly constant, while mechanical energy decreases steadily as it converts into thermal and sound energy.",
+        "Frequency increases as the amplitude shrinks, keeping mechanical energy constant."
+      ],
+      "correctIndex": 2,
+      "explanation": "In light damping, the frequency remains nearly constant (fixed by the string's physical properties), while resistive forces steadily dissipate mechanical energy into heat and sound, causing the amplitude to decay.",
+      "difficulty": "Intermediate",
+      "topicTag": "Damping: Why Do Vibrations Gradually Stop?"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q7",
+      "question": "Assertion (A): A simple pendulum swinging inside an evacuated glass chamber continues oscillating for much longer than an identical pendulum swinging in open air.\nReason (R): Removing the air eliminates air resistance (a resistive damping force), greatly reducing the rate at which mechanical energy is lost per cycle.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Air resistance is a major damping force that drains mechanical energy from a swinging pendulum. Removing the air sharply reduces energy loss per cycle, allowing the pendulum to oscillate for much longer.",
+      "difficulty": "Intermediate",
+      "topicTag": "Damping: Why Do Vibrations Gradually Stop?"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q8",
+      "question": "Error Spotting: Examining a displacement–time graph of a lightly damped oscillation, a student remarks: \"Because the peaks get lower from left to right, the horizontal spacing between successive peaks must also shrink rapidly, meaning the time period is dropping to zero.\" Identify the error in this reasoning.",
+      "options": [
+        "Peak height represents frequency, not amplitude, so the frequency is shrinking to zero.",
+        "Horizontal spacing between peaks represents amplitude, while vertical height represents time period.",
+        "Decreasing peak height shows falling amplitude, whereas horizontal peak-to-peak spacing (time period) stays nearly constant in light damping.",
+        "Damping causes peaks to grow taller over time rather than shorter."
+      ],
+      "correctIndex": 2,
+      "explanation": "On a displacement–time graph, vertical peak height shows amplitude (which decays under damping), while horizontal distance between consecutive peaks shows the time period T (which stays nearly constant in light damping).",
+      "difficulty": "Intermediate",
+      "topicTag": "Damping: Why Do Vibrations Gradually Stop?"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q9",
+      "question": "Detective Puzzle: A washing machine drum spins at 900 revolutions per minute (RPM) during its spin cycle, causing a nearby wooden cabinet (whose natural frequency is 22 Hz) to vibrate steadily. At what frequency does the cabinet vibrate while the machine is spinning?",
+      "options": [
+        "15 Hz",
+        "22 Hz",
+        "37 Hz",
+        "900 Hz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Convert the driver's spin speed to hertz: 900 RPM ÷ 60 s/min = 15 Hz. During forced vibration, the driven object always vibrates at the driver's frequency (15 Hz), not its own natural frequency (22 Hz).",
+      "difficulty": "Intermediate",
+      "topicTag": "Forced Vibrations: When Something Else Pushes"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q10",
+      "question": "Case Study: A teacher strikes a 256 Hz tuning fork and holds it in the air; the sound is faint. She then presses its stem firmly onto a wooden tabletop, and the sound becomes much louder—yet dies out faster than in air. Why does this happen?",
+      "options": [
+        "The tabletop doubles the tuning fork's frequency to 512 Hz, generating extra energy.",
+        "The tabletop undergoes forced vibrations at 256 Hz, radiating sound energy from a larger surface area and draining the fork's energy faster.",
+        "The tabletop eliminates all damping on the tuning fork, allowing it to vibrate indefinitely.",
+        "The tabletop vibrates only at its own natural frequency while the tuning fork stops immediately."
+      ],
+      "correctIndex": 1,
+      "explanation": "Pressing the stem forces the large tabletop to vibrate at 256 Hz, moving much more air and radiating louder sound. Because acoustic energy is radiated faster, the fork's limited stored energy is used up sooner.",
+      "difficulty": "Intermediate",
+      "topicTag": "Forced Vibrations: When Something Else Pushes"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q11",
+      "question": "Assertion (A): In a steady forced vibration, the amplitude of the vibrating body remains constant over time even when damping is present.\nReason (R): The periodic external driving force continuously supplies energy to compensate for the energy lost due to damping in each cycle.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "In a steady forced vibration, the periodic external driver feeds energy into the system at the same rate that damping dissipates it, keeping the oscillation amplitude constant over time.",
+      "difficulty": "Intermediate",
+      "topicTag": "Forced Vibrations: When Something Else Pushes"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q12",
+      "question": "Error Spotting: A student lists four examples of \"forced vibrations\": (i) a tabletop vibrating under a ringing phone, (ii) a car dashboard humming while the engine idles, (iii) a plucked harp string vibrating after the finger leaves it, and (iv) a loudspeaker cone driven by an AC audio signal. Which item is misclassified?",
+      "options": [
+        "(i) Tabletop vibrating under a ringing phone",
+        "(ii) Car dashboard humming with an idling engine",
+        "(iii) Plucked harp string vibrating after the finger leaves it",
+        "(iv) Loudspeaker cone driven by an AC audio signal"
+      ],
+      "correctIndex": 2,
+      "explanation": "Once the finger leaves the plucked harp string, no periodic external driving force acts on it; the string undergoes free (damped) natural vibration rather than forced vibration.",
+      "difficulty": "Intermediate",
+      "topicTag": "Forced Vibrations: When Something Else Pushes"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q13",
+      "question": "Detective Puzzle: Five pendulums hang from one taut horizontal string: a heavy driver pendulum D (length 64 cm) and four light paper-cone pendulums P (36 cm), Q (49 cm), R (64 cm), and S (81 cm). When D is set swinging, which light pendulum reaches the largest amplitude, and at what frequency do all four light pendulums oscillate?",
+      "options": [
+        "Pendulum P has the largest amplitude; each pendulum swings at its own natural frequency.",
+        "Pendulum R has the largest amplitude; each pendulum swings at its own natural frequency.",
+        "Pendulum S has the largest amplitude; all four swing at the driver's frequency.",
+        "Pendulum R has the largest amplitude; all four swing at the driver's frequency."
+      ],
+      "correctIndex": 3,
+      "explanation": "Because all four light pendulums are driven through the taut string by D, all four oscillate at D's frequency. Pendulum R has the exact same length (64 cm) as D, so its natural frequency matches D's, producing resonance and the largest amplitude.",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance: When Frequencies Match"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q14",
+      "question": "Case Study: An engineer tests a metal bracket on a shaker table and records its amplitude at different driving frequencies: 10 Hz → 0.5 mm; 20 Hz → 1.4 mm; 30 Hz → 9.8 mm; 40 Hz → 1.6 mm; 50 Hz → 0.6 mm. She then coats the bracket with a thick rubber damping layer and repeats the test. How will the new resonance curve differ?",
+      "options": [
+        "The resonance peak at 30 Hz will become much taller and narrower.",
+        "The resonance peak will become lower and broader because damping dissipates more energy.",
+        "The amplitude will become infinite at 30 Hz because rubber stores elastic energy.",
+        "The peak will shift to 60 Hz with double the original amplitude."
+      ],
+      "correctIndex": 1,
+      "explanation": "The peak at 30 Hz indicates resonance. Adding a rubber damping layer dissipates more vibrational energy per cycle, which reduces the peak amplitude and makes the resonance curve flatter and broader.",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance: When Frequencies Match"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q15",
+      "question": "Detective Puzzle: A child sits on a 2.5 m playground swing (take g = 10 m/s² and π ≈ 3.14). To achieve resonance and build maximum height with gentle pushes, approximately how many seconds should a parent wait between consecutive pushes?",
+      "options": [
+        "0.5 s",
+        "1.6 s",
+        "3.1 s",
+        "6.3 s"
+      ],
+      "correctIndex": 2,
+      "explanation": "The swing's natural time period is T = 2π√(L ÷ g) = 2 × 3.14 × √(2.5 ÷ 10) = 6.28 × 0.5 = 3.14 s ≈ 3.1 s. Pushing once every 3.1 s matches the swing's natural frequency, creating resonance.",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance: When Frequencies Match"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q16",
+      "question": "Assertion (A): Resonance is a special case of forced vibration in which the driving frequency equals the natural frequency of the driven body.\nReason (R): At resonance, each periodic push arrives in phase with the object's motion, maximizing energy transfer and producing maximum amplitude.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Resonance occurs when a forced vibration has its driving frequency equal to the body's natural frequency, so each push arrives in phase with the motion and transfers maximum energy.",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance: When Frequencies Match"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q17",
+      "question": "Error Spotting: In a lab, two identical 512 Hz tuning forks (A and B) stand on open wooden boxes facing each other. A student strikes fork A, silences it with her hand, hears fork B ringing, and writes: \"Fork B vibrates because air molecules travelled all the way from A to B and gave it one strong push.\" What is wrong with her explanation?",
+      "options": [
+        "Sound waves travel only through the wooden table, not through air.",
+        "Fork B was already vibrating spontaneously before fork A was struck.",
+        "Fork A must have a frequency of 256 Hz to make a 512 Hz fork resonate.",
+        "Fork B vibrates due to periodic air-pressure waves at 512 Hz transferring energy in rhythm with its natural frequency, not a single push from travelling air molecules."
+      ],
+      "correctIndex": 3,
+      "explanation": "Sound waves do not transport air molecules all the way from A to B in one push; instead, periodic pressure pulses oscillating at 512 Hz transfer energy in rhythm with fork B's natural frequency, causing resonance.",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance: When Frequencies Match"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q18",
+      "question": "Case Study: When a regiment of soldiers approaches a long suspension footbridge, the commander orders them to \"break step\" and walk out of rhythm instead of marching in unison. What is the physics reason for this safety rule?",
+      "options": [
+        "Breaking step reduces the total weight of the soldiers on the bridge.",
+        "Marching in unison could supply a periodic force matching the bridge's natural frequency, causing destructive resonance.",
+        "Breaking step increases the bridge's natural frequency to infinity.",
+        "Marching in unison removes air resistance from the suspension cables."
+      ],
+      "correctIndex": 1,
+      "explanation": "Marching in unison applies a rhythmic periodic force; if its frequency matches the bridge's natural frequency, resonance can build up dangerously large oscillations. Breaking step randomizes the footsteps so resonance cannot develop.",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance in the Real World: Bridges, Buildings, Instruments and the Ear"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q19",
+      "question": "Detective Puzzle: A driver notices that her car's side mirror vibrates violently ONLY when the engine tachometer reads 2400 RPM, yet remains completely steady at 1800 RPM and 3200 RPM. What is the most likely natural frequency of the loose mirror?",
+      "options": [
+        "30 Hz",
+        "53 Hz",
+        "2400 Hz",
+        "40 Hz"
+      ],
+      "correctIndex": 3,
+      "explanation": "Violent vibration at one specific engine speed indicates resonance (driving frequency = natural frequency). Converting 2400 RPM to hertz gives 2400 ÷ 60 = 40 Hz.",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance in the Real World: Bridges, Buildings, Instruments and the Ear"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q20",
+      "question": "Case Study: During an earthquake with 0.5 Hz ground tremors, a 10-storey building (natural frequency 1.0 Hz) suffers minor cracks, while a 20-storey building (natural frequency 0.5 Hz) sways violently. Engineers later install a massive suspended pendulum (tuned mass damper) near the top of a similar tower. Why did the 20-storey building sway most violently, and what does the damper do?",
+      "options": [
+        "Taller buildings always have zero damping; the damper makes the building lighter.",
+        "The 10-storey building experienced resonance because 1.0 Hz is larger; the damper doubles the building's sway frequency.",
+        "The 20-storey building experienced resonance with the 0.5 Hz tremors; the damper absorbs and dissipates oscillation energy to reduce sway.",
+        "The 20-storey building suffered off-resonance forced vibration; the damper blocks earthquake waves from reaching the ground."
+      ],
+      "correctIndex": 2,
+      "explanation": "The 20-storey building's natural frequency (0.5 Hz) matched the 0.5 Hz seismic tremors, causing resonance. A tuned mass damper swings out of phase with the tower to absorb and dissipate vibrational energy, reducing sway.",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance in the Real World: Bridges, Buildings, Instruments and the Ear"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q21",
+      "question": "Assertion (A): Different regions along the cochlea's basilar membrane inside the human inner ear respond most strongly to different pitches of sound.\nReason (R): The stiffness and width of the basilar membrane vary along its length, giving each region a different natural frequency so it resonates selectively with matching sound frequencies.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "The basilar membrane is narrow and stiff near the base (resonating with high-frequency sounds) and wider and more flexible near the apex (resonating with low-frequency sounds), allowing the ear to distinguish pitches by resonance.",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance in the Real World: Bridges, Buildings, Instruments and the Ear"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q22",
+      "question": "Detective Puzzle: Four sensors monitor four systems, each with a natural frequency of 10 Hz:\n• System W: Vibrates at 10 Hz; amplitude drops from 6 mm to 1 mm over 5 s with no external push.\n• System X: Driven at 6 Hz; vibrates steadily at 6 Hz with a 0.8 mm amplitude.\n• System Y: Driven at 10 Hz; vibrates steadily at 10 Hz with a 14 mm amplitude.\n• System Z: Ideal frictionless model vibrating at 10 Hz with a constant 5 mm amplitude and no external push.\nWhich classification matches W, X, Y, and Z?",
+      "options": [
+        "W: Forced, X: Damped, Y: Free, Z: Resonance",
+        "W: Damped, X: Resonance, Y: Forced, Z: Free",
+        "W: Free, X: Forced, Y: Damped, Z: Resonance",
+        "W: Damped, X: Forced, Y: Resonance, Z: Free"
+      ],
+      "correctIndex": 3,
+      "explanation": "W decays with no driver (damped); X vibrates steadily at a non-matching driver frequency (forced); Y vibrates with huge amplitude when driver frequency matches natural frequency (resonance); Z oscillates at constant amplitude with no driver or damping (free).",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q23",
+      "question": "Error Spotting: A student explains FM radio tuning as follows: \"Turning the tuning dial changes the broadcast frequency of the radio station's transmitter tower until it matches the fixed natural frequency of your radio.\" What is the conceptual error in this statement?",
+      "options": [
+        "Radio waves do not have a frequency, so resonance cannot occur in a radio.",
+        "Turning the dial changes the receiver circuit's natural frequency to match the station's fixed broadcast frequency, not the other way around.",
+        "Turning the dial increases damping so that all stations play at equal loudness.",
+        "Radio tuning relies solely on free vibrations and involves no external driving signal."
+      ],
+      "correctIndex": 1,
+      "explanation": "Each radio station broadcasts at a fixed frequency; turning the tuning dial adjusts the natural electrical frequency of the receiver circuit until it matches the station's frequency, producing electrical resonance.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q24",
+      "question": "Case Study: A thin crystal wine glass has a natural frequency of 680 Hz. When an opera singer sustains a loud, steady note at 680 Hz, the glass shatters. Which combination of conditions was essential for the glass to shatter?",
+      "options": [
+        "The singer's note was far above 680 Hz, and the glass had very high damping.",
+        "The note was a single brief pulse at 340 Hz, causing free vibration.",
+        "The steady note matched 680 Hz (resonance), and the glass's low damping allowed vibration amplitude to build beyond its breaking limit.",
+        "The glass was cooled to 0 °C so its natural frequency became 0 Hz."
+      ],
+      "correctIndex": 2,
+      "explanation": "Matching the glass's 680 Hz natural frequency triggers resonance, and the glass's low damping lets energy accumulate cycle after cycle until the vibration amplitude exceeds the glass's breaking limit.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q25",
+      "question": "Assertion (A): In both damped vibration and off-resonance forced vibration, the object always vibrates at its own natural frequency.\nReason (R): An object vibrating freely (even with light damping) oscillates at its natural frequency, whereas under a periodic driving force it oscillates at the driver's frequency.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "A freely vibrating body (even with light damping) oscillates at its natural frequency, but under a periodic driving force (forced vibration) it vibrates at the driver's frequency. Thus, Assertion (A) is false and Reason (R) is true.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q26",
+      "question": "Detective Puzzle: A museum technician restores two antique wall clocks, Clock P and Clock Q, that use simple pendulums in the same room. Clock P's pendulum is 0.25 m long and has a time period of 1.0 s. Clock Q's pendulum has a time period of 2.0 s. How long is Clock Q's pendulum?",
+      "options": [
+        "0.50 m",
+        "1.00 m",
+        "1.50 m",
+        "2.00 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since T = 2π√(L ÷ g), the time period is proportional to √L, so doubling T from 1.0 s to 2.0 s requires quadrupling the length: L = 4 × 0.25 m = 1.00 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Oscillations: Natural Vibrations and the Pendulum"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q27",
+      "question": "Case Study: An acoustics student plucks a stretched violin string of length 36 cm and measures its natural fundamental frequency as 440 Hz. Without changing the string's tension or thickness, she presses a finger down to shorten the vibrating length to 18 cm and plucks it gently. What is the new natural frequency of the shortened string?",
+      "options": [
+        "220 Hz",
+        "440 Hz",
+        "880 Hz",
+        "1760 Hz"
+      ],
+      "correctIndex": 2,
+      "explanation": "For a stretched string under constant tension and thickness, natural frequency is inversely proportional to vibrating length (f_n ∝ 1 ÷ L), so halving the length from 36 cm to 18 cm doubles the frequency to 880 Hz.",
+      "difficulty": "Intermediate",
+      "topicTag": "Oscillations: Natural Vibrations and the Pendulum"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q28",
+      "question": "Assertion (A): A simple pendulum clock taken from sea level (g ≈ 9.8 m/s²) to the top of a very high mountain where g is slightly smaller will run slightly slower.\nReason (R): The time period of a simple pendulum is T = 2π√(L ÷ g), so a decrease in g increases T.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Because T = 2π√(L ÷ g), a smaller gravitational acceleration g increases the time period T, meaning each oscillation takes longer and the pendulum clock runs slightly slower.",
+      "difficulty": "Intermediate",
+      "topicTag": "Oscillations: Natural Vibrations and the Pendulum"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q29",
+      "question": "Error Spotting: A student writes four notes on the natural vibrations of a simple pendulum:\n(I) Natural frequency depends on the pendulum's length and local gravity g.\n(II) Natural frequency does not depend on the mass of the bob.\n(III) If a pendulum completes 15 full swings in 30 s, its natural frequency is 2.0 Hz.\n(IV) A shorter pendulum has a higher natural frequency than a longer one at the same location.\nWhich statement contains an error?",
+      "options": [
+        "Statement I",
+        "Statement II",
+        "Statement IV",
+        "Statement III"
+      ],
+      "correctIndex": 3,
+      "explanation": "Frequency is oscillations per second (f = 15 ÷ 30 s = 0.5 Hz), whereas 2.0 s is the time period T; Statement III swaps frequency and time period.",
+      "difficulty": "Intermediate",
+      "topicTag": "Oscillations: Natural Vibrations and the Pendulum"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q30",
+      "question": "Case Study: A diver jumps off a springboard, setting it oscillating in air until the motion fades over 4 seconds. Later, a similar flexible paddle is released underwater in a swimming pool, and its oscillations die out in less than 0.5 seconds. Why does the underwater paddle stop vibrating so much faster?",
+      "options": [
+        "Water lowers the paddle's mass so it cannot store vibrational energy.",
+        "Water exerts a much stronger resistive drag force, rapidly dissipating the paddle's vibrational energy as heat.",
+        "Gravity disappears underwater, removing the restoring force.",
+        "Water converts the paddle's motion into a forced vibration of zero frequency."
+      ],
+      "correctIndex": 1,
+      "explanation": "Damping occurs as resistive forces oppose motion and convert vibrational mechanical energy into thermal energy; water's much greater drag than air produces heavier damping and faster decay.",
+      "difficulty": "Intermediate",
+      "topicTag": "Damping: Why Do Vibrations Gradually Stop?"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q31",
+      "question": "Detective Puzzle: A lab technician releases three identical mass-spring oscillators (X, Y, and Z) from the same 8 cm displacement inside three different fluids:\n• X returns to equilibrium smoothly without overshooting, taking 3.5 s.\n• Y oscillates back and forth 12 times with slowly shrinking amplitude before stopping.\n• Z returns to equilibrium smoothly without overshooting, taking 0.9 s (the fastest possible non-oscillating return).\nHow should X, Y, and Z be classified?",
+      "options": [
+        "X: overdamped, Y: underdamped, Z: critically damped",
+        "X: critically damped, Y: underdamped, Z: overdamped",
+        "X: underdamped, Y: overdamped, Z: critically damped",
+        "X: overdamped, Y: critically damped, Z: underdamped"
+      ],
+      "correctIndex": 0,
+      "explanation": "An underdamped oscillator (Y) vibrates with decaying amplitude, a critically damped oscillator (Z) returns to rest fastest without oscillating, and an overdamped oscillator (X) creeps back sluggishly without oscillating.",
+      "difficulty": "Intermediate",
+      "topicTag": "Damping: Why Do Vibrations Gradually Stop?"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q32",
+      "question": "Assertion (A): Hydraulic door closers on heavy office doors are engineered to be close to critically damped rather than lightly damped.\nReason (R): Light damping prevents a door from moving at all, whereas critical damping makes the door bounce back and forth several times before latching.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "Assertion A is true because critical damping closes the door rapidly without slamming or bouncing, whereas Reason R reverses the two behaviors—light damping causes repeated oscillations, not critical damping.",
+      "difficulty": "Intermediate",
+      "topicTag": "Damping: Why Do Vibrations Gradually Stop?"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q33",
+      "question": "Error Spotting: While revising damped vibrations, a student writes four bullet points:\n(1) Damping always requires a dissipative force such as friction or fluid drag.\n(2) In a damped vibration, mechanical energy is gradually converted into thermal energy.\n(3) During damped oscillations, the amplitude decreases over time.\n(4) Damping destroys the oscillator's energy completely, violating the law of conservation of energy.\nWhich bullet point is scientifically incorrect?",
+      "options": [
+        "Bullet point (1)",
+        "Bullet point (2)",
+        "Bullet point (3)",
+        "Bullet point (4)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Damping does not violate conservation of energy; the oscillator's mechanical energy is conserved by being converted into thermal energy in the resistive medium and supports.",
+      "difficulty": "Intermediate",
+      "topicTag": "Damping: Why Do Vibrations Gradually Stop?"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q34",
+      "question": "Detective Puzzle: A ceiling fan motor has a slight imbalance that exerts a periodic push 15 times every 3 seconds on the metal downrod, which has a natural frequency of 12 Hz. Once the system reaches steady vibration, at what frequency does the downrod vibrate?",
+      "options": [
+        "12 Hz",
+        "17 Hz",
+        "5 Hz",
+        "7 Hz"
+      ],
+      "correctIndex": 2,
+      "explanation": "The motor's driving frequency is f_d = 15 ÷ 3 s = 5 Hz; in steady forced vibration, the driven object always vibrates at the driving frequency (5 Hz) rather than its own natural frequency (12 Hz).",
+      "difficulty": "Intermediate",
+      "topicTag": "Forced Vibrations: When Something Else Pushes"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q35",
+      "question": "Case Study: An acoustic guitar has a hollow wooden soundboard with a large surface area. When a steel string is plucked, it vibrates at 330 Hz and drives the wooden soundboard through the bridge. Why does the guitar sound much louder than the same string stretched on a bare metal frame?",
+      "options": [
+        "The soundboard undergoes forced vibrations at 330 Hz, and its large surface area sets a much larger volume of air into motion.",
+        "The wooden soundboard raises the string's frequency above 330 Hz so human ears detect it more easily.",
+        "The soundboard eliminates damping completely, creating extra energy from nothing.",
+        "The soundboard vibrates only at its own single natural frequency, ignoring the string's 330 Hz vibration."
+      ],
+      "correctIndex": 0,
+      "explanation": "The plucked string forces the soundboard to vibrate at 330 Hz, and the soundboard's broad surface sets a much larger mass of air into motion, radiating a much louder sound.",
+      "difficulty": "Intermediate",
+      "topicTag": "Forced Vibrations: When Something Else Pushes"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q36",
+      "question": "Assertion (A): A diesel generator resting on a concrete workshop floor can make a tool cabinet across the room buzz at the generator's operating frequency.\nReason (R): The amplitude of a forced vibration is small when the driving frequency is far from the driven object's natural frequency.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 1,
+      "explanation": "Both statements are true, but Reason R describes off-resonance amplitude rather than explaining how periodic floor vibrations from the generator force the cabinet to oscillate at the generator's frequency.",
+      "difficulty": "Intermediate",
+      "topicTag": "Forced Vibrations: When Something Else Pushes"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q37",
+      "question": "Error Spotting: A student compares free vibrations and forced vibrations in a revision table:\nRow A: Free vibration occurs after an initial disturbance with no continuing external periodic force.\nRow B: Forced vibration requires a continuous periodic external driving force.\nRow C: In steady forced vibration, the driver supplies energy to compensate for damping losses.\nRow D: Once the external periodic driver is switched off, a forced vibration continues forever at the driver's frequency.\nWhich row contains a mistake?",
+      "options": [
+        "Row A",
+        "Row B",
+        "Row C",
+        "Row D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Once the external periodic driver is switched off, the system stops undergoing forced vibration and reverts to damped free vibration at its own natural frequency until it comes to rest.",
+      "difficulty": "Intermediate",
+      "topicTag": "Forced Vibrations: When Something Else Pushes"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q38",
+      "question": "Case Study: An acoustics lab tests two identical metal strips mounted on a variable-frequency vibrator. Strip 1 vibrates in air (low damping), while Strip 2 is coated with a thick rubber damper (high damping). Both have a natural frequency of 40 Hz. How does the amplitude-versus-driving-frequency curve of Strip 2 compare to Strip 1 near 40 Hz?",
+      "options": [
+        "Strip 2 has a taller and sharper resonance peak at 40 Hz.",
+        "Strip 2 has a lower and broader resonance peak near 40 Hz.",
+        "Strip 2 has the exact same peak height as Strip 1, only shifted to 80 Hz.",
+        "Strip 2 vibrates with infinite amplitude at 40 Hz."
+      ],
+      "correctIndex": 1,
+      "explanation": "Higher damping dissipates more energy per cycle, which lowers the maximum amplitude at resonance and makes the resonance peak broader compared to a lightly damped oscillator.",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance: When Frequencies Match"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q39",
+      "question": "Detective Puzzle: A student pushes a hanging tyre swing that has a natural time period of 2.0 s. She tests four steady pushing intervals:\n• Trial 1: one push every 2.0 s\n• Trial 2: one push every 1.5 s\n• Trial 3: one push every 0.8 s\n• Trial 4: one push every 3.0 s\nIn which trial does resonance occur, and what is the driving frequency in that trial?",
+      "options": [
+        "Trial 1, with a driving frequency of 0.5 Hz",
+        "Trial 1, with a driving frequency of 2.0 Hz",
+        "Trial 2, with a driving frequency of 1.5 Hz",
+        "Trial 4, with a driving frequency of 3.0 Hz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Resonance occurs when the pushing period matches the swing's natural period (2.0 s in Trial 1), which corresponds to a driving frequency of f_d = 1 ÷ 2.0 s = 0.5 Hz.",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance: When Frequencies Match"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q40",
+      "question": "Assertion (A): To build up maximum resonant amplitude on a playground swing, you must push the swing while it is moving directly toward you.\nReason (R): Resonance achieves maximum energy transfer when each periodic push is applied in phase with the oscillator's motion.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "Pushing a swing while it moves toward you opposes its velocity and removes energy (Assertion A is false), because maximum resonant energy transfer requires pushes in phase with the motion (Reason R is true).",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance: When Frequencies Match"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q41",
+      "question": "Error Spotting: During a demonstration of a resonance tube (a vertical air column above water whose length can be varied), a student writes: \"When a 512 Hz tuning fork is held above the open end, the loudest sound is heard when the air column's natural frequency equals 512 Hz. This happens because the tuning fork's frequency shifts to match the water column's frequency.\" What is the error in the student's explanation?",
+      "options": [
+        "Resonance cannot occur in an air column.",
+        "The loudest sound actually occurs when the air column's natural frequency is zero.",
+        "The tuning fork's frequency stays fixed at 512 Hz; adjusting the water level changes the air column's natural frequency to match it.",
+        "The sound is produced by the water vibrating, not the air column."
+      ],
+      "correctIndex": 2,
+      "explanation": "A tuning fork has a fixed natural frequency (512 Hz); moving the water level changes the length—and therefore the natural frequency—of the air column until it matches 512 Hz.",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance: When Frequencies Match"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q42",
+      "question": "Case Study: Engineers designing a 60-storey skyscraper in a windy coastal city install a 500-tonne steel pendulum (a tuned mass damper) near the top floor. The damper's natural frequency is tuned to match the skyscraper's own sway frequency. During a gale, how does this tuned mass damper protect the building?",
+      "options": [
+        "It absorbs vibrational energy from the building by resonating at the building's sway frequency and dissipates it through hydraulic dampers.",
+        "It increases the wind's speed so air passes past the building faster.",
+        "It completely prevents the skyscraper from having any natural frequency.",
+        "It converts the skyscraper's sway into high-frequency sound waves."
+      ],
+      "correctIndex": 0,
+      "explanation": "A tuned mass damper is tuned to the building's natural sway frequency so it absorbs large amounts of vibrational energy during gales or tremors and dissipates it through hydraulic dampers, reducing the building's sway.",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance in the Real World: Bridges, Buildings, Instruments and the Ear"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q43",
+      "question": "Detective Puzzle: A music student blows steadily across the mouths of four identical glass bottles filled with different depths of water:\n• Bottle W: empty (air column length 24 cm)\n• Bottle X: quarter full (air column length 18 cm)\n• Bottle Y: half full (air column length 12 cm)\n• Bottle Z: three-quarters full (air column length 6 cm)\nWhich bottle produces the highest-pitched (highest natural frequency) resonant note?",
+      "options": [
+        "Bottle W (24 cm air column)",
+        "Bottle X (18 cm air column)",
+        "Bottle Z (6 cm air column)",
+        "All four bottles produce the exact same pitch because the bottles are identical."
+      ],
+      "correctIndex": 2,
+      "explanation": "The natural frequency of a closed-end air column is inversely proportional to its length, so Bottle Z, which has the shortest air column (6 cm), resonates at the highest frequency and produces the highest pitch.",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance in the Real World: Bridges, Buildings, Instruments and the Ear"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q44",
+      "question": "Assertion (A): Modern long-span suspension bridges are tested in wind tunnels to ensure that wind-induced vortices do not push the deck at the bridge's natural frequency.\nReason (R): If periodic wind forces match a bridge's natural frequency, resonant oscillations can grow large enough to cause severe structural damage.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Periodic wind gusts or vortices matching a bridge's natural frequency can trigger destructive resonant oscillations (Reason R), which is why engineers test bridge aerodynamics to prevent such frequency matches (Assertion A).",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance in the Real World: Bridges, Buildings, Instruments and the Ear"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q45",
+      "question": "Error Spotting: A student explains how a microwave oven heats food: \"Microwaves heat food by shaking the glass turntable at its natural frequency, which then conducts heat into the soup.\" What is wrong with this explanation?",
+      "options": [
+        "Microwaves cannot pass through glass at all.",
+        "Microwaves directly transfer energy to water molecules inside the food rather than relying on resonant shaking of the glass turntable.",
+        "Soup cannot be heated in a microwave because it contains liquid water.",
+        "The glass turntable spins too slowly to conduct heat."
+      ],
+      "correctIndex": 1,
+      "explanation": "Microwave ovens use electromagnetic waves that directly cause polar water molecules inside the food to oscillate rapidly and generate thermal energy, rather than relying on resonant shaking of the glass tray.",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance in the Real World: Bridges, Buildings, Instruments and the Ear"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q46",
+      "question": "Detective Puzzle: A factory floor has a heavy pump vibrating at 25 Hz. Four mounting pads are available to support a delicate optical microscope on the same floor. Each pad gives the microscope-pad system a different natural frequency:\n• Pad P: 25 Hz\n• Pad Q: 24 Hz\n• Pad R: 26 Hz\n• Pad S: 6 Hz\nWhich mounting pad should the engineer choose to best isolate the microscope from the 25 Hz floor vibration?",
+      "options": [
+        "Pad P (25 Hz)",
+        "Pad Q (24 Hz)",
+        "Pad R (26 Hz)",
+        "Pad S (6 Hz)"
+      ],
+      "correctIndex": 3,
+      "explanation": "To minimize forced-vibration amplitude and avoid resonance with the 25 Hz pump, the microscope-pad system's natural frequency should be as far from 25 Hz as possible, making Pad S (6 Hz) the best choice.",
+      "difficulty": "Intermediate",
+      "topicTag": "Resonance in the Real World: Bridges, Buildings, Instruments and the Ear"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q47",
+      "question": "Case Study: Consider four motions demonstrated at a science fair:\n(i) A plucked harp string ringing out and gradually fading in the hall.\n(ii) A car's dashboard humming steadily at 30 Hz while the engine idles at 30 Hz (the dashboard's natural frequency is 110 Hz).\n(iii) A crystal goblet shattering when a loudspeaker plays a pure tone at the goblet's exact natural frequency.\n(iv) An idealized frictionless pendulum swinging indefinitely in a vacuum at its natural frequency.\nWhich sequence correctly classifies (i), (ii), (iii), and (iv)?",
+      "options": [
+        "(i) free, (ii) resonance, (iii) forced, (iv) damped",
+        "(i) damped, (ii) forced, (iii) resonance, (iv) free",
+        "(i) damped, (ii) resonance, (iii) forced, (iv) free",
+        "(i) forced, (ii) damped, (iii) free, (iv) resonance"
+      ],
+      "correctIndex": 1,
+      "explanation": "A fading harp string is damped (i), a dashboard driven off-resonance by an engine is forced (ii), a goblet driven at its exact natural frequency undergoes resonance (iii), and an idealized frictionless pendulum exhibits free vibration (iv).",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q48",
+      "question": "Detective Puzzle: A vibrating motor drives a flexible cantilever beam whose natural frequency is 18 Hz. A student records the beam's steady-state amplitude at four driving frequencies:\n• 10 Hz → 1.2 mm\n• 15 Hz → 3.4 mm\n• 18 Hz → 14.8 mm\n• 24 Hz → 1.5 mm\nNext, the student clamps a small extra mass onto the beam's tip, lowering its natural frequency to 14 Hz, and runs the motor again at 18 Hz. What happens to the beam's steady-state amplitude at 18 Hz?",
+      "options": [
+        "It decreases sharply because 18 Hz no longer matches the beam's new natural frequency of 14 Hz.",
+        "It increases above 14.8 mm because heavier objects always resonate more strongly.",
+        "It stays exactly 14.8 mm because the motor's driving frequency is still 18 Hz.",
+        "It drops to exactly 0 mm because a beam with extra mass cannot undergo forced vibration."
+      ],
+      "correctIndex": 0,
+      "explanation": "Adding mass lowers the beam's natural frequency from 18 Hz to 14 Hz, shifting the 18 Hz driver off resonance and causing the steady-state amplitude to decrease sharply.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q49",
+      "question": "Assertion (A): In both free (undamped) vibration and resonance, the object vibrates at its own natural frequency f_n.\nReason (R): Neither free vibration nor resonance requires an external periodic driving force to sustain the motion.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "Both free vibration and resonance occur at the object's natural frequency f_n (Assertion A is true), but resonance specifically requires a continuous external periodic driving force at f_d = f_n (Reason R is false).",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-vibrations-and-resonance-s7-q50",
+      "question": "Error Spotting: A student summarizes the chapter in four statements before an exam:\n(A) Every elastic object has a natural frequency determined by its physical properties such as length, mass, and stiffness.\n(B) Increasing damping reduces the peak amplitude at resonance.\n(C) In forced vibration, the system's steady frequency equals the driver's frequency.\n(D) Resonance is always harmful in engineering and has no useful applications in technology or music.\nWhich summary statement is incorrect?",
+      "options": [
+        "Statement (A)",
+        "Statement (B)",
+        "Statement (C)",
+        "Statement (D)"
+      ],
+      "correctIndex": 3,
+      "explanation": "While unwanted resonance can damage bridges or machinery, controlled resonance has many vital applications—including musical instruments, radio tuning circuits, tuned mass dampers, and acoustic chambers—making Statement (D) incorrect.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

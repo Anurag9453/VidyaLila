@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-household-circuits",
+  "chapterTitle": "Household Circuits and Safety",
+  "classGrade": 10,
+  "subject": "Physics",
+  "setNumber": 4,
+  "difficulty": "Intermediate",
+  "durationMinutes": 50,
+  "questions": [
+    {
+      "id": "class-10-household-circuits-s4-q1",
+      "question": "A commercial kitchen installs a 2.64 kW electric kettle operating on a 240 V mains supply. Which standard cartridge fuse rating is most appropriate for the kettle's plug?",
+      "options": [
+        "5 A",
+        "10 A",
+        "13 A",
+        "30 A"
+      ],
+      "correctIndex": 2,
+      "explanation": "Normal operating current is I = P ÷ V = 2640 W ÷ 240 V = 11 A. A 13 A fuse is the next standard rating above 11 A, preventing nuisance blowing while still protecting the cable from dangerous overcurrent.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fuses and MCBs: How Electrical Watchdogs Work"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q2",
+      "question": "In an automotive workshop, a heavy-duty drill press is protected by a Miniature Circuit Breaker (MCB). During a sustained 20% overload lasting several minutes, which internal mechanism trips the circuit, and why is a second mechanism still required?",
+      "options": [
+        "The bimetallic strip bends to trip on sustained overload, while an electromagnet is needed for instantaneous tripping during a short circuit.",
+        "The electromagnet trips on sustained overload, while the bimetallic strip handles instantaneous short-circuit surges.",
+        "The bimetallic strip melts on sustained overload, while the electromagnet resets the switch automatically.",
+        "Both sustained overloads and short circuits are tripped solely by the electromagnet to avoid thermal delay."
+      ],
+      "correctIndex": 0,
+      "explanation": "In an MCB, a bimetallic strip bends via I²Rt heating to trip sustained moderate overloads, whereas an electromagnet (solenoid) trips instantaneously during massive short-circuit surges.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fuses and MCBs: How Electrical Watchdogs Work"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q3",
+      "question": "An untrained technician accidentally wires a room heater's 15 A fuse into the neutral wire instead of the live wire. If a fault causes this fuse to blow, what hazard remains?",
+      "options": [
+        "The heater continues to run at half power because the live wire is still intact.",
+        "The heater turns off, but its internal wiring remains at high live potential, creating a severe electric shock hazard.",
+        "The earth wire immediately carries the full 15 A current back to the distribution board.",
+        "The neutral wire melts back toward the transformer because it has higher resistance than the live wire."
+      ],
+      "correctIndex": 1,
+      "explanation": "A fuse in the neutral wire stops current flow when blown, but leaves the appliance's internal wiring connected to the 220 V live supply. Anyone touching an exposed conductor can complete a circuit to earth and suffer a severe electric shock.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fuses and MCBs: How Electrical Watchdogs Work"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q4",
+      "question": "A medical laboratory needs to replace a blown glass-tube fuse in a centrifuge power supply. A technician considers using a thick copper wire of the same length as a temporary substitute. Why is copper unsuitable as a fuse wire here?",
+      "options": [
+        "Copper has very high resistance and a low melting point, so it will blow even during normal centrifuge operation.",
+        "Copper is non-magnetic and therefore cannot interrupt alternating current.",
+        "Copper oxidizes instantly at 220 V and blocks current from reaching the centrifuge.",
+        "Copper has low resistance and a high melting point, so it will allow dangerously large currents to flow without melting."
+      ],
+      "correctIndex": 3,
+      "explanation": "An effective fuse wire requires a low melting point and sufficient resistance to heat rapidly (H = I²Rt). Copper has very low resistance and a high melting point (about 1085 °C), so it will not melt before the equipment wiring overheats and ignites.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fuses and MCBs: How Electrical Watchdogs Work"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q5",
+      "question": "In a hospital dialysis unit, wet-area sockets are protected by both a 16 A MCB and a 30 mA Residual Current Circuit Breaker (RCCB). A nurse with wet hands (body resistance = 1100 Ω) accidentally touches a faulty live terminal at 220 V. What is the shock current through the body, and which device protects the nurse?",
+      "options": [
+        "0.2 A (200 mA); the 30 mA RCCB trips, while the 16 A MCB does not.",
+        "0.2 A (200 mA); both the 16 A MCB and the 30 mA RCCB trip immediately.",
+        "5 A (5000 mA); the 16 A MCB trips, while the RCCB remains closed.",
+        "0.02 A (20 mA); neither device trips because the current is harmless."
+      ],
+      "correctIndex": 0,
+      "explanation": "By Ohm's law, shock current is I = V ÷ R = 220 V ÷ 1100 Ω = 0.2 A (200 mA). This is far below the 16 A MCB threshold so the MCB will not trip, but it exceeds 30 mA so the RCCB detects the live–neutral current imbalance and trips within milliseconds.",
+      "difficulty": "Intermediate",
+      "topicTag": "Earthing and Electric Shock: Connecting the Body to the Earth"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q6",
+      "question": "Inside an earthed washing machine with a metal body, the live wire insulation wears through and touches the metal casing. How does earthing prevent a user touching the machine from receiving a fatal shock?",
+      "options": [
+        "The earth wire increases the resistance of the metal casing so no current can enter it.",
+        "The earth wire absorbs the excess voltage and stores it harmlessly inside the plug.",
+        "The earth wire offers a very low-resistance path to ground, causing a large fault current that rapidly blows the fuse or trips the MCB.",
+        "The earth wire disconnects the neutral wire so the washing machine operates on battery backup."
+      ],
+      "correctIndex": 2,
+      "explanation": "The earth wire connects the metal casing directly to ground via a very low-resistance path. When the live wire touches the casing, a large fault current surges to earth and rapidly blows the fuse or trips the MCB, cutting off the supply.",
+      "difficulty": "Intermediate",
+      "topicTag": "Earthing and Electric Shock: Connecting the Body to the Earth"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q7",
+      "question": "When plugging an industrial autoclave into a 3-pin wall socket, the top earth pin is both longer and thicker than the live and neutral pins. What is the safety purpose of each design feature?",
+      "options": [
+        "Longer to carry higher voltage; thicker to fit snugly into the live slot if needed.",
+        "Longer so the appliance is earthed before live contact is made; thicker to reduce resistance and prevent insertion into live or neutral holes.",
+        "Longer to reduce heat loss during normal operation; thicker to act as an internal fuse.",
+        "Longer to connect the neutral wire first; thicker to increase resistance and limit fault current."
+      ],
+      "correctIndex": 1,
+      "explanation": "Being longer ensures the earth pin connects first during insertion (earthing the casing before live power arrives) and disconnects last on removal. Being thicker lowers its electrical resistance (R = ρL ÷ A) for high fault currents and mechanically prevents it from entering the live or neutral slots.",
+      "difficulty": "Intermediate",
+      "topicTag": "Earthing and Electric Shock: Connecting the Body to the Earth"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q8",
+      "question": "A crow perches safely on an uninsulated 11,000 V overhead distribution line, whereas a worker standing on damp ground who touches the same wire with a metal pole suffers a fatal shock. Which principle explains this difference?",
+      "options": [
+        "Birds' feathers act as a superconductor that diverts current around their hearts.",
+        "Overhead lines carry alternating current that only flows downward toward metal poles.",
+        "The worker's body has higher resistance than the crow's feet, generating more voltage.",
+        "Both of the crow's feet are at virtually the same potential (zero potential difference across its body), whereas the grounded worker bridges 11,000 V to 0 V earth potential."
+      ],
+      "correctIndex": 3,
+      "explanation": "Electric current only flows when there is a potential difference across a conducting path. Both of the crow's feet rest on the same wire at nearly identical potential (ΔV ≈ 0), whereas the grounded worker bridges 11,000 V to 0 V earth, driving a lethal current through the body.",
+      "difficulty": "Intermediate",
+      "topicTag": "Earthing and Electric Shock: Connecting the Body to the Earth"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q9",
+      "question": "A newly renovated apartment wires its living-room wall sockets using a ring main circuit rather than a single radial circuit. If an electric heater drawing 12 A is plugged into a socket located midway along the ring, how does the ring topology benefit the wiring?",
+      "options": [
+        "Each side of the ring carries only half the current (about 6 A), allowing thinner cable to handle the load with lower heating losses.",
+        "The ring doubles the voltage from 220 V to 440 V at the midpoint socket.",
+        "If one appliance is switched off, the ring automatically disconnects all other sockets to save energy.",
+        "The ring eliminates the need for an earth wire because the loop itself acts as ground."
+      ],
+      "correctIndex": 0,
+      "explanation": "In a ring main, current reaches a midway socket via two parallel paths from the distribution board, so each leg carries roughly half the total current (about 6 A). Lower current per path reduces I²R heating and allows thinner, more economical cable to be used safely.",
+      "difficulty": "Intermediate",
+      "topicTag": "How Home Circuits Are Built: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q10",
+      "question": "A hospital corridor light is controlled by two-way (staircase) switches at opposite ends, A and B. Currently the light is ON. A nurse flips switch A, and a minute later another staff member flips switch B. What is the sequence of states of the corridor light?",
+      "options": [
+        "Remains ON after switch A, then turns OFF after switch B.",
+        "Turns OFF after switch A, then stays OFF after switch B.",
+        "Turns OFF after switch A, then turns back ON after switch B.",
+        "Flickers briefly and trips the circuit breaker because both switches are on the live wire."
+      ],
+      "correctIndex": 2,
+      "explanation": "In a two-way (staircase) switching circuit, toggling either switch reverses the state of the lamp. Starting ON, flipping switch A turns the light OFF, and flipping switch B then turns it back ON.",
+      "difficulty": "Intermediate",
+      "topicTag": "How Home Circuits Are Built: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q11",
+      "question": "In a home study, a 60 W LED desk lamp, a 150 W desktop computer, and a 1000 W space heater are plugged into different outlets on the same 220 V room circuit. Why are these outlets wired in parallel rather than in series?",
+      "options": [
+        "Parallel wiring ensures that all three appliances carry the exact same current regardless of their power rating.",
+        "Parallel wiring gives every appliance the full 220 V supply and lets each operate independently even if another is switched off or fails.",
+        "Parallel wiring increases the total circuit resistance so less total current is drawn from the mains.",
+        "Parallel wiring removes the need for a neutral return wire back to the meter."
+      ],
+      "correctIndex": 1,
+      "explanation": "In a parallel circuit, each branch receives the full mains potential difference (220 V) and has its own independent path to the supply. Thus each appliance operates at its rated power and remains unaffected if another appliance is switched off or fails.",
+      "difficulty": "Intermediate",
+      "topicTag": "How Home Circuits Are Built: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q12",
+      "question": "While inspecting a modern residential distribution panel wired to international standards, an electrician separates a 6 A lighting circuit from a 16 A power-socket circuit and checks the cable insulation colours. Which colour mapping and conductor choice is correct?",
+      "options": [
+        "Live = Blue, Neutral = Brown, Earth = Green/Yellow; thinner wire for the 16 A circuit.",
+        "Live = Green/Yellow, Neutral = Blue, Earth = Brown; same wire gauge for both circuits.",
+        "Live = Brown, Neutral = Green/Yellow, Earth = Blue; thinner wire for the 16 A circuit.",
+        "Live = Brown, Neutral = Blue, Earth = Green/Yellow; thicker wire for the 16 A circuit than for the 6 A circuit."
+      ],
+      "correctIndex": 3,
+      "explanation": "Under international IEC standards, live is brown, neutral is blue, and earth is green/yellow striped. Because a 16 A power circuit carries more current than a 6 A lighting circuit, it requires thicker copper wire (larger cross-sectional area) to keep resistance and I²R heating low.",
+      "difficulty": "Intermediate",
+      "topicTag": "How Home Circuits Are Built: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q13",
+      "question": "A student plugs a 1500 W microwave oven, a 1200 W toaster, and an 800 W coffee maker simultaneously into a single multi-plug extension strip connected to a 220 V, 15 A wall circuit. Will the 15 A circuit breaker trip?",
+      "options": [
+        "Yes; total current is about 15.9 A, which exceeds the 15 A rating and causes an overload trip.",
+        "No; total current is about 11.4 A, which is safely within the 15 A limit.",
+        "No; the extension strip divides the 220 V equally among the three appliances so current stays below 6 A.",
+        "Yes; plugging three appliances together creates a zero-resistance short circuit of over 100 A."
+      ],
+      "correctIndex": 0,
+      "explanation": "Total power is P = 1500 + 1200 + 800 = 3500 W, so total current is I = P ÷ V = 3500 W ÷ 220 V ≈ 15.9 A. Because 15.9 A exceeds the 15 A circuit rating, the breaker trips due to overloading.",
+      "difficulty": "Intermediate",
+      "topicTag": "When Things Go Wrong: Short Circuits, Overloads, and Loose Contacts"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q14",
+      "question": "A 10 A electric water heater is plugged into an old wall socket whose corroded brass terminals have developed a loose-contact resistance of 1.5 Ω. How much heat energy is wasted at this loose joint in 10 minutes, and why does the 16 A MCB fail to trip?",
+      "options": [
+        "9 kJ; the MCB fails to trip because heat energy is not electrical current.",
+        "90 kJ; the MCB fails to trip because the total circuit current remains at or below 10 A, well under its 16 A threshold.",
+        "15 kJ; the MCB fails to trip because loose contacts only occur on the neutral wire.",
+        "150 kJ; the MCB fails to trip because a loose contact drops the voltage to zero."
+      ],
+      "correctIndex": 1,
+      "explanation": "Heat generated at the loose contact is H = I²Rt = (10 A)² × 1.5 Ω × (10 × 60 s) = 150 W × 600 s = 90,000 J = 90 kJ. Because the circuit current stays at or below 10 A (well under 16 A), the MCB does not see an overload even as the socket overheats.",
+      "difficulty": "Intermediate",
+      "topicTag": "When Things Go Wrong: Short Circuits, Overloads, and Loose Contacts"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q15",
+      "question": "While drilling into a wall at a construction site, a metal drill bit accidentally slices through cable insulation and directly bridges the live and neutral conductors (combined wire resistance = 0.4 Ω) on a 220 V supply. What is the initial surge current before the breaker trips, and what is this fault called?",
+      "options": [
+        "88 A; overloading.",
+        "55 A; earth leakage.",
+        "550 A; short circuit.",
+        "0.55 A; open circuit."
+      ],
+      "correctIndex": 2,
+      "explanation": "Direct contact between live and neutral wires creates a short circuit with very low resistance. The surge current is I = V ÷ R = 220 V ÷ 0.4 Ω = 550 A, which triggers an instantaneous magnetic trip in the breaker.",
+      "difficulty": "Intermediate",
+      "topicTag": "When Things Go Wrong: Short Circuits, Overloads, and Loose Contacts"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q16",
+      "question": "Consider the following two statements about household electrical faults:\nAssertion (A): Connecting too many high-power appliances to a single wall outlet can cause the wall wiring to overheat even when every appliance is functioning normally.\nReason (R): Adding appliances in parallel decreases the total effective resistance of the circuit, increasing the total current drawn from the mains supply.\nWhich option is correct?",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Connecting appliances in parallel lowers the net resistance (1/R_total = 1/R₁ + 1/R₂ + …), which increases total current I = V ÷ R_total. Even when every appliance works normally, this excess current causes I²Rt overheating of the supply wiring.",
+      "difficulty": "Intermediate",
+      "topicTag": "When Things Go Wrong: Short Circuits, Overloads, and Loose Contacts"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q17",
+      "question": "A solar power farm transmits 220 kW of electrical power to a nearby town through transmission cables having a total resistance of 5 Ω. How does the power lost as heat in the cables change if the transmission voltage is raised from 1,100 V to 11,000 V?",
+      "options": [
+        "Heat loss drops from 200 kW to 20 kW (10 times smaller).",
+        "Heat loss stays at 20 kW because the cable resistance is unchanged.",
+        "Heat loss increases from 2 kW to 200 kW because higher voltage drives more current.",
+        "Heat loss drops from 200 kW to 2 kW (100 times smaller)."
+      ],
+      "correctIndex": 3,
+      "explanation": "At 1,100 V, I₁ = 220,000 ÷ 1,100 = 200 A, giving P_loss = I₁²R = (200)² × 5 = 200 kW. Stepping up the voltage 10 times to 11,000 V cuts current 10 times to 20 A and cuts I²R heat loss by 10² = 100 times to (20)² × 5 = 2 kW.",
+      "difficulty": "Intermediate",
+      "topicTag": "The World Behind the Socket: From Power Plant to Home"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q18",
+      "question": "National power grids distribute electricity as Alternating Current (AC) rather than Direct Current (DC) from power plants to neighbourhoods. What is the primary engineering advantage of AC for this grid?",
+      "options": [
+        "AC electrons travel faster through copper wires than DC electrons.",
+        "AC voltage can be stepped up and stepped down efficiently using transformers to minimize transmission losses and supply safe household voltages.",
+        "AC does not cause electric shock because its direction reverses 50 times every second.",
+        "AC experiences zero resistance in aluminium overhead transmission lines."
+      ],
+      "correctIndex": 1,
+      "explanation": "Transformers operate on electromagnetic induction, which requires a changing (alternating) current. This allows AC voltage to be stepped up to reduce I²R losses over long distances and stepped down to safe 220–240 V levels for homes.",
+      "difficulty": "Intermediate",
+      "topicTag": "The World Behind the Socket: From Power Plant to Home"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q19",
+      "question": "A household wall outlet is rated at 230 V, 50 Hz AC. How many times does the alternating current reverse its direction in 1 second, and what is the time taken for one complete cycle?",
+      "options": [
+        "50 reversals per second; time period = 0.02 s.",
+        "100 reversals per second; time period = 0.01 s.",
+        "100 reversals per second; time period = 0.02 s.",
+        "50 reversals per second; time period = 0.05 s."
+      ],
+      "correctIndex": 2,
+      "explanation": "A frequency of 50 Hz means 50 complete cycles per second, so the time period is T = 1 ÷ f = 1 ÷ 50 = 0.02 s. Since AC reverses direction twice in every complete cycle, it changes direction 2 × 50 = 100 times per second.",
+      "difficulty": "Intermediate",
+      "topicTag": "The World Behind the Socket: From Power Plant to Home"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q20",
+      "question": "When electricity enters a residential house from the local street pole, in what order does the live supply pass through the main service components before reaching the room sockets?",
+      "options": [
+        "Room sockets → Distribution board → Energy meter → Main company fuse.",
+        "Energy meter → Room sockets → Main company fuse → Distribution board.",
+        "Distribution board → Main company fuse → Energy meter → Room sockets.",
+        "Main company fuse → Energy meter (kWh meter) → Main switch and distribution board → Room circuits."
+      ],
+      "correctIndex": 3,
+      "explanation": "Incoming power from the street pole first passes through the utility's sealed main fuse (cut-out), then the energy meter (kWh meter) that records consumption, and then the homeowner's main switch and distribution board (MCBs/RCCB) before feeding individual room circuits.",
+      "difficulty": "Intermediate",
+      "topicTag": "The World Behind the Socket: From Power Plant to Home"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q21",
+      "question": "A family uses a 1.5 kW air conditioner for 6 hours a day and five 20 W LED bulbs for 5 hours a day during a 30-day month. If the utility charges €0.20 per kWh, what is the monthly electricity cost for these appliances?",
+      "options": [
+        "€54.00",
+        "€57.00",
+        "€63.00",
+        "€28.50"
+      ],
+      "correctIndex": 1,
+      "explanation": "Daily energy is (1.5 kW × 6 h) + (5 × 0.02 kW × 5 h) = 9.0 + 0.5 = 9.5 kWh. Over 30 days this is 9.5 × 30 = 285 kWh, costing 285 × €0.20 = €57.00.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice, Safety, and Chapter Summary"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q22",
+      "question": "A short circuit ignites a fire inside a school computer server rack that is still connected to the 230 V mains. Which sequence of actions is safest?",
+      "options": [
+        "Throw buckets of tap water immediately to cool the wires before the fire spreads.",
+        "Pull the burning cables out with bare hands so the fire stays away from the wall socket.",
+        "Switch off the main power supply if safely accessible, and extinguish the fire using a CO₂ or dry-powder extinguisher.",
+        "Spray a foam-based water extinguisher while keeping the server powered on to save data."
+      ],
+      "correctIndex": 2,
+      "explanation": "Tap water and water-based foam conduct electricity and can cause lethal electrocution on live equipment. Safely isolating the main power supply and using a non-conducting CO₂ or dry-powder extinguisher is the proper procedure.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice, Safety, and Chapter Summary"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q23",
+      "question": "A modern 1200 W plastic-bodied hairdryer is sold with only a 2-pin plug (live and neutral, no earth pin) and carries a double-square symbol. Why is it still safe without an earth wire?",
+      "options": [
+        "It uses double insulation (a non-conducting casing plus internal insulation), so no accessible metal part can become live during an internal fault.",
+        "It operates on DC batteries internally, so it never draws current from the mains.",
+        "Its power rating of 1200 W is too low to cause an electric shock.",
+        "The neutral wire is permanently connected to the plastic handle to act as an earth."
+      ],
+      "correctIndex": 0,
+      "explanation": "Double-insulated appliances (marked with concentric squares) surround live parts with two independent layers of electrical insulation, including a non-conducting outer casing. Because no exposed metal part can become live, an earth connection is not required.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice, Safety, and Chapter Summary"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q24",
+      "question": "In an industrial bakery, a 240 V circuit is protected by a 20 A MCB, an earth wire, and a 30 mA RCCB. Which of the following faults will trip ONLY the RCCB and NOT the 20 A MCB?",
+      "options": [
+        "A direct live-to-neutral short circuit inside a power cable.",
+        "Running three ovens totaling 6000 W simultaneously on the 240 V circuit.",
+        "A loose neutral terminal overheating while carrying 12 A.",
+        "Moisture inside a mixer motor leaking 50 mA from the live winding to the earthed frame."
+      ],
+      "correctIndex": 3,
+      "explanation": "An RCCB trips when live and neutral currents differ by more than 30 mA due to earth leakage. A 50 mA leakage to the earthed frame exceeds 30 mA (tripping the RCCB) while total current stays below 20 A (leaving the MCB untripped).",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice, Safety, and Chapter Summary"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q25",
+      "question": "A homeowner installs a 3.3 kW electric scooter charger on a dedicated 220 V circuit. The charger runs for 4 hours to fully charge the battery. What current does it draw, how much electrical energy does it consume, and which MCB rating best suits this circuit?",
+      "options": [
+        "15 A; 13.2 kWh; 10 A MCB.",
+        "15 A; 13.2 kWh; 20 A MCB.",
+        "1.5 A; 13.2 kWh; 20 A MCB.",
+        "15 A; 0.825 kWh; 20 A MCB."
+      ],
+      "correctIndex": 1,
+      "explanation": "Current is I = P ÷ V = 3300 W ÷ 220 V = 15 A, and energy consumed is E = P × t = 3.3 kW × 4 h = 13.2 kWh. A 20 A MCB is the standard rating just above 15 A to prevent nuisance tripping while protecting the dedicated circuit.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice, Safety, and Chapter Summary"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q26",
+      "question": "An electrical engineer is selecting an alloy for cartridge fuse elements protecting a 230 V conveyor-belt control box in a bottling plant. Which combination of physical properties is essential for the fuse wire?",
+      "options": [
+        "Low electrical resistivity and high melting point",
+        "High electrical resistivity and high melting point",
+        "High electrical resistivity and low melting point",
+        "Low electrical resistivity and low melting point"
+      ],
+      "correctIndex": 2,
+      "explanation": "A fuse wire needs high resistivity to generate heat rapidly via H = I²Rt and a low melting point so it melts promptly to break the circuit during an overcurrent.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fuses and MCBs"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q27",
+      "question": "A timber mill's circular saw circuit is protected by a Miniature Circuit Breaker (MCB) containing both a bimetallic strip and an electromagnet. How do these two mechanisms respond differently to electrical faults?",
+      "options": [
+        "The bimetallic strip trips the breaker on sustained overloads, while the electromagnet trips it almost instantaneously during a short circuit.",
+        "The electromagnet handles slow, sustained overloads, while the bimetallic strip handles instantaneous short circuits.",
+        "Both the bimetallic strip and the electromagnet operate only when current leaks to the earth wire.",
+        "The bimetallic strip resets the breaker automatically after cooling, while the electromagnet melts to isolate the circuit."
+      ],
+      "correctIndex": 0,
+      "explanation": "Sustained overloads heat and bend the bimetallic strip to trip the MCB after a brief delay, whereas the massive surge of a short circuit energises the electromagnet to trip it almost instantaneously.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fuses and MCBs"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q28",
+      "question": "In a school science laboratory, two fuse wires of the same tin-lead alloy and equal length are tested: Wire X has a diameter of 0.4 mm (rated at 5 A) and Wire Y has a diameter of 0.8 mm. If Wire Y is installed in a 220 V circuit powering an incubator, how does its fusing current compare to Wire X?",
+      "options": [
+        "Wire Y has a lower fusing current because its cross-sectional area is larger.",
+        "Wire Y has the exact same fusing current because both wires are made of the same alloy and have the same length.",
+        "Wire Y will never melt because thicker wires have zero electrical resistance.",
+        "Wire Y has a higher fusing current because its larger cross-sectional area lowers its resistance and increases its heat-dissipation capacity."
+      ],
+      "correctIndex": 3,
+      "explanation": "Increasing the diameter of a fuse wire increases its cross-sectional area, which lowers its resistance (R = ρL/A) and increases heat dissipation, so a larger current is required to melt it.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fuses and MCBs"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q29",
+      "question": "A 3 A cartridge fuse protecting an aquarium water pump has a resistance of 0.2 Ω. During a brief fault, a steady current of 5 A flows through the fuse for 0.4 s before it melts and opens the circuit. How much thermal energy is generated inside the fuse element during this interval?",
+      "options": [
+        "0.4 J",
+        "2.0 J",
+        "0.72 J",
+        "5.0 J"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using Joule's law of heating, H = I²Rt = (5 A)² × 0.2 Ω × 0.4 s = 25 × 0.08 = 2.0 J.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fuses and MCBs"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q30",
+      "question": "A homeowner touches a faulty 240 V metal garden lamp while standing barefoot on damp soil. Dry human body resistance is about 100,000 Ω, but with wet skin it drops to 1,200 Ω. What current passes through the homeowner's body in the wet condition, and why is it dangerous?",
+      "options": [
+        "2.4 mA, which is harmless and barely perceptible",
+        "20 mA, which only causes a mild tingling sensation",
+        "200 mA, which far exceeds the 50–100 mA threshold capable of causing fatal heart fibrillation",
+        "5 A, which immediately melts the skin before reaching the heart"
+      ],
+      "correctIndex": 2,
+      "explanation": "By Ohm's law, I = V ÷ R = 240 V ÷ 1,200 Ω = 0.2 A = 200 mA, which is well above the 50–100 mA threshold capable of causing fatal ventricular fibrillation.",
+      "difficulty": "Intermediate",
+      "topicTag": "Earthing and Electric Shock"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q31",
+      "question": "In an outdoor swimming-pool filtration pump circuit protected by a 30 mA Residual Current Circuit Breaker (RCCB), the live wire carries 6.00 A into the pump motor while the neutral wire returns 5.95 A. What happens next?",
+      "options": [
+        "The RCCB detects a 50 mA imbalance between live and neutral currents and trips within milliseconds.",
+        "Nothing happens because 6.00 A is well below the circuit's 16 A MCB limit.",
+        "The RCCB waits until the neutral current drops to 0 A before opening the circuit.",
+        "The missing 50 mA is stored inside the pump motor, so the RCCB remains closed."
+      ],
+      "correctIndex": 0,
+      "explanation": "The RCCB continuously compares live and neutral currents; the imbalance of 6.00 A − 5.95 A = 0.05 A (50 mA) exceeds its 30 mA limit, causing it to trip almost immediately.",
+      "difficulty": "Intermediate",
+      "topicTag": "Earthing and Electric Shock"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q32",
+      "question": "While installing an earthing pit for a rural health clinic, an electrician packs alternating layers of charcoal and common salt around a buried copper plate and pours water into the pit. What is the primary electrical purpose of the charcoal, salt, and moisture?",
+      "options": [
+        "To insulate the copper plate so that fault currents cannot enter the surrounding soil",
+        "To lower the electrical resistance between the copper plate and the surrounding earth so fault currents dissipate easily",
+        "To increase the voltage of the earth wire so it matches the 230 V live supply",
+        "To prevent the neutral wire from carrying current during normal clinic operation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Moist soil enriched with ionic salt and conductive charcoal greatly reduces earth-pit resistance, ensuring fault currents dissipate safely into the ground with minimal voltage rise.",
+      "difficulty": "Intermediate",
+      "topicTag": "Earthing and Electric Shock"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q33",
+      "question": "A technician wearing rubber-soled boots stands on a dry wooden floor and accidentally touches the bare live wire with one hand and the bare neutral wire with the other on a circuit protected by a 30 mA RCCB and a 16 A MCB. Why might neither device trip even if a lethal 80 mA flows through the technician's chest?",
+      "options": [
+        "Rubber boots prevent any current from flowing between the live and neutral wires.",
+        "An RCCB only operates on Direct Current (DC) circuits, not Alternating Current (AC) circuits.",
+        "The 80 mA current is too large for the RCCB to detect accurately.",
+        "The current enters via the live wire and returns equally via the neutral wire, so the RCCB sees zero imbalance and 80 mA is far below the 16 A MCB rating."
+      ],
+      "correctIndex": 3,
+      "explanation": "Because the 80 mA flows from live to neutral without leaking to earth, live and neutral currents stay equal (so the RCCB does not trip), and 80 mA is far below the 16 A MCB rating.",
+      "difficulty": "Intermediate",
+      "topicTag": "Earthing and Electric Shock"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q34",
+      "question": "In a modern house, a 4.4 kW electric kitchen oven and a 3.6 kW instant shower heater are each wired on their own separate radial circuit directly from the distribution board rather than being tapped off the bedroom socket ring. What is the main reason for this design?",
+      "options": [
+        "Radial circuits double the supply voltage from 230 V to 460 V for heavy appliances.",
+        "Each high-power appliance draws a large current that requires a dedicated heavier-gauge cable and its own high-rated MCB to prevent overloading shared wiring.",
+        "Ring circuits cannot carry Alternating Current to resistive heating elements.",
+        "Dedicated radial circuits eliminate the need for an earth wire on metal-bodied ovens."
+      ],
+      "correctIndex": 1,
+      "explanation": "High-power appliances draw large currents (e.g., 4,400 W ÷ 220 V = 20 A), so each requires a dedicated thick-cable radial circuit and appropriately rated MCB to avoid overloading shared wiring.",
+      "difficulty": "Intermediate",
+      "topicTag": "Home Circuits: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q35",
+      "question": "A workshop's ring main circuit uses copper cable rated to carry a maximum of 20 A in a single conductor, yet the ring is protected by a 32 A MCB at the distribution board. If a single 24 A welding machine is plugged in at the exact midpoint of the ring, how much current flows through each half of the ring cable?",
+      "options": [
+        "24 A in one half and 0 A in the other half",
+        "32 A in each half of the ring",
+        "12 A in each half of the ring",
+        "48 A in one half and 24 A in the other half"
+      ],
+      "correctIndex": 2,
+      "explanation": "In a ring main, current reaches the socket via two parallel paths; at the midpoint both paths have equal resistance, so the 24 A splits evenly into 12 A per branch—safely below the 20 A cable limit.",
+      "difficulty": "Intermediate",
+      "topicTag": "Home Circuits: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q36",
+      "question": "During a classroom demonstration of a 230 V ceiling fan circuit, a student asks why the wall switch is always placed in the live wire rather than the neutral wire. What is the critical safety consequence if the switch is placed in the neutral wire instead?",
+      "options": [
+        "Even when the switch is turned OFF, the fan's internal wiring remains connected to the 230 V live supply, creating a severe shock hazard during maintenance.",
+        "The fan will spin in the reverse direction whenever it is switched on.",
+        "The fan will consume twice as much electrical energy per hour.",
+        "The circuit fuse will blow immediately as soon as the switch is turned OFF."
+      ],
+      "correctIndex": 0,
+      "explanation": "A switch in the neutral wire stops current when OFF, but leaves the appliance directly connected to the high-potential 230 V live line, risking electric shock to anyone touching it.",
+      "difficulty": "Intermediate",
+      "topicTag": "Home Circuits: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q37",
+      "question": "An architect reviews the wiring schedule for a new apartment block: the lighting circuit (5 A MCB) uses 1.0 mm² copper wire, whereas the power-socket circuit (16 A MCB) uses 2.5 mm² copper wire. Why is thicker copper wire required for the 16 A power circuit?",
+      "options": [
+        "Thicker wire increases electrical resistance so that less current reaches the appliances.",
+        "Thicker wire lowers the AC frequency from 50 Hz to 25 Hz for safer operation.",
+        "Thicker wire prevents the neutral wire from needing insulation.",
+        "Thicker wire has lower resistance per metre (R = ρL/A), preventing excessive I²R heating and voltage drop at higher currents."
+      ],
+      "correctIndex": 3,
+      "explanation": "Since R = ρL/A, a larger cross-sectional area lowers resistance per metre, limiting both resistive heating (P = I²R) and voltage drop (V = IR) when carrying up to 16 A.",
+      "difficulty": "Intermediate",
+      "topicTag": "Home Circuits: Radial, Ring, and Staircase Switches"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q38",
+      "question": "An electrician records fault data from two separate incidents on a 230 V domestic circuit protected by a 16 A MCB:\n• Incident 1: Total circuit resistance = 11.5 Ω; current = 20 A; MCB trips after several minutes.\n• Incident 2: Total circuit resistance = 0.23 Ω; current = 1,000 A; MCB trips in 0.01 s.\nWhich classification accurately identifies Incident 1 and Incident 2?",
+      "options": [
+        "Incident 1 is a short circuit; Incident 2 is an overload.",
+        "Incident 1 is an overload; Incident 2 is a short circuit.",
+        "Both incidents are loose-contact faults.",
+        "Incident 1 is normal operation; Incident 2 is an earth-leakage fault."
+      ],
+      "correctIndex": 1,
+      "explanation": "Incident 1 draws a modest excess current (20 A > 16 A) typical of an overload, whereas Incident 2's near-zero resistance (0.23 Ω) produces a huge 1,000 A surge characteristic of a short circuit.",
+      "difficulty": "Intermediate",
+      "topicTag": "Short Circuits, Overloads, and Loose Contacts"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q39",
+      "question": "In a hotel laundry room, a commercial tumble dryer draws a steady current of 12 A from a 240 V supply. A loose screw at the plug terminal introduces a contact resistance of 1.5 Ω inside the plastic plug housing. How much heat power is generated at this loose contact, and why does the 16 A MCB fail to trip?",
+      "options": [
+        "18 W; the MCB fails to trip because contact heat is too small to matter.",
+        "216 W; the MCB fails to trip because loose contacts only occur in the earth wire.",
+        "2,880 W; the MCB fails to trip because 240 V is below its operating voltage.",
+        "216 W; the MCB fails to trip because the circuit current (12 A) remains below its 16 A trip rating."
+      ],
+      "correctIndex": 3,
+      "explanation": "Using P = I²R = (12 A)² × 1.5 Ω = 216 W—enough to melt and ignite the plastic plug—yet the 16 A MCB does not trip because the 12 A current remains below 16 A.",
+      "difficulty": "Intermediate",
+      "topicTag": "Short Circuits, Overloads, and Loose Contacts"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q40",
+      "question": "A gardener runs a 2,200 W electric wood chipper on a 220 V supply for 45 minutes using a 25 m extension cord left tightly wound on its plastic reel. The cord melts and catches fire even though the 13 A plug fuse never blows. What explains this hazard?",
+      "options": [
+        "Heat generated by I²R losses in the 10 A cable is trapped inside the tightly wound layers and cannot dissipate to the air, melting the insulation while current stays below 13 A.",
+        "Winding the cord in a coil converts the 220 V AC supply into 440 V DC.",
+        "The 13 A fuse only protects against currents below 10 A.",
+        "Coiling the cord disconnects the earth wire inside the reel."
+      ],
+      "correctIndex": 0,
+      "explanation": "At 10 A (below the 13 A fuse limit), the long cable still produces I²R heat; when tightly coiled on a reel, that heat cannot escape into the air and melts the insulation.",
+      "difficulty": "Intermediate",
+      "topicTag": "Short Circuits, Overloads, and Loose Contacts"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q41",
+      "question": "Consider the following two statements about office electrical safety:\nAssertion (A): Plugging a 2,000 W kettle and a 1,800 W space heater into a single 15 A, 230 V wall socket via a multi-way adapter creates an overload hazard.\nReason (R): Appliances connected to a multi-way adapter are wired in parallel, so their individual currents add up and exceed the socket's 15 A rating.\nWhich option is correct?",
+      "options": [
+        "Assertion (A) is true, but Reason (R) is false.",
+        "Assertion (A) is false, but Reason (R) is true.",
+        "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true, but Reason (R) is NOT the correct explanation of Assertion (A)."
+      ],
+      "correctIndex": 2,
+      "explanation": "Because appliances on a multi-way adapter are in parallel at 230 V, their currents add up to I = (2,000 + 1,800) W ÷ 230 V ≈ 16.5 A, exceeding the 15 A socket rating and causing an overload.",
+      "difficulty": "Intermediate",
+      "topicTag": "Short Circuits, Overloads, and Loose Contacts"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q42",
+      "question": "A hydroelectric power station delivers a fixed power P to a distant city through overhead transmission cables of total resistance R. If engineers upgrade the step-up transformer to increase the transmission voltage by a factor of 4 (from 33 kV to 132 kV), how does the power lost as heat in the cables change?",
+      "options": [
+        "It decreases to 1/4 of its original value.",
+        "It increases by a factor of 4.",
+        "It increases by a factor of 16.",
+        "It decreases to 1/16 of its original value."
+      ],
+      "correctIndex": 3,
+      "explanation": "For a fixed transmitted power P = VI, quadrupling V reduces current I to 1/4; since cable heat loss is P_loss = I²R, the power loss drops by (1/4)² = 1/16.",
+      "difficulty": "Intermediate",
+      "topicTag": "Power Transmission and Distribution"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q43",
+      "question": "Electricity leaves a coastal wind farm at 11 kV, travels 150 km across country at 400 kV, enters a city substation at 33 kV, and finally reaches residential homes at 230 V. Which sequence of transformers is used along this path from the wind farm to the home?",
+      "options": [
+        "Step-up transformer at the wind farm, followed by step-down transformers at the city substation and local neighbourhood pole.",
+        "Step-down transformer at the wind farm, followed by step-up transformers near the city and neighbourhood.",
+        "Only step-up transformers at every stage to maintain constant current.",
+        "Only step-down transformers at every stage to reduce cable resistance."
+      ],
+      "correctIndex": 0,
+      "explanation": "A step-up transformer raises voltage to 400 kV for low-loss long-distance transmission, and step-down transformers then lower it progressively to 33 kV and finally to a safe 230 V for homes.",
+      "difficulty": "Intermediate",
+      "topicTag": "Power Transmission and Distribution"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q44",
+      "question": "In a standard 230 V AC domestic supply, the live wire alternates between positive and negative potentials relative to the earth, while the neutral wire remains close to 0 V. How is the neutral wire kept at approximately 0 V?",
+      "options": [
+        "It is made of a special insulating material that blocks electric potential.",
+        "It is physically connected to the earth (earthed) at the local distribution substation transformer.",
+        "It carries zero electric current even when all household appliances are turned on.",
+        "It is disconnected from the power grid whenever the live wire reaches peak voltage."
+      ],
+      "correctIndex": 1,
+      "explanation": "The neutral wire completes the return path for normal load current and is held near 0 V by being solidly earthed at the local distribution substation transformer.",
+      "difficulty": "Intermediate",
+      "topicTag": "Power Transmission and Distribution"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q45",
+      "question": "A technician in a European laboratory inspects the 230 V, 50 Hz mains waveform on an oscilloscope. What is the time period of one complete cycle of this alternating current supply?",
+      "options": [
+        "0.01 s (10 ms)",
+        "0.05 s (50 ms)",
+        "0.02 s (20 ms)",
+        "50 s"
+      ],
+      "correctIndex": 2,
+      "explanation": "The time period of an AC supply is the reciprocal of its frequency: T = 1 ÷ f = 1 ÷ 50 Hz = 0.02 s (20 ms).",
+      "difficulty": "Intermediate",
+      "topicTag": "Power Transmission and Distribution"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q46",
+      "question": "A community hall's lighting circuit operates at 220 V and is protected by a 5 A MCB. The hall manager wants to install identical 100 W halogen spotlights in parallel on this circuit. What is the maximum number of spotlights that can be switched on simultaneously without tripping the 5 A MCB?",
+      "options": [
+        "11 spotlights",
+        "10 spotlights",
+        "22 spotlights",
+        "5 spotlights"
+      ],
+      "correctIndex": 0,
+      "explanation": "Maximum safe power on the circuit is P_max = V × I = 220 V × 5 A = 1,100 W, which supports at most 1,100 W ÷ 100 W = 11 spotlights of 100 W each.",
+      "difficulty": "Intermediate",
+      "topicTag": "Electrical Safety and Circuit Calculations"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q47",
+      "question": "A hospital water-steriliser heating element is rated at 2,000 W, 200 V. During a regional grid brownout, the mains voltage drops to 100 V (half its rated value). Assuming the heating element's resistance remains constant, what actual power does the steriliser consume during the brownout?",
+      "options": [
+        "1,000 W",
+        "2,000 W",
+        "250 W",
+        "500 W"
+      ],
+      "correctIndex": 3,
+      "explanation": "The element's resistance is R = V² ÷ P = 200² ÷ 2,000 = 20 Ω; at 100 V, the power becomes P' = V'² ÷ R = 100² ÷ 20 = 500 W (halving voltage quarters the power).",
+      "difficulty": "Intermediate",
+      "topicTag": "Electrical Safety and Circuit Calculations"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q48",
+      "question": "A small medical clinic runs a 400 W vaccine refrigerator continuously for 24 hours a day and a 1,200 W autoclave for 2 hours a day. If electricity costs USD 0.25 per kWh, what is the combined daily electricity cost of these two appliances?",
+      "options": [
+        "USD 0.60",
+        "USD 3.00",
+        "USD 2.40",
+        "USD 6.00"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total daily energy is (0.4 kW × 24 h) + (1.2 kW × 2 h) = 9.6 + 2.4 = 12.0 kWh, so the daily cost is 12.0 kWh × USD 0.25/kWh = USD 3.00.",
+      "difficulty": "Intermediate",
+      "topicTag": "Electrical Safety and Circuit Calculations"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q49",
+      "question": "In a factory workshop, a worker collapses while still gripping the metal handle of a faulty 230 V portable grinder and cannot let go. What is the FIRST safe action a nearby colleague should take?",
+      "options": [
+        "Grab the worker's bare arm immediately and pull them away from the grinder.",
+        "Pour a bucket of water over the grinder to cool the short circuit.",
+        "Switch off the mains power supply at the wall socket or distribution board (or, if unreachable, separate the victim using a dry non-conducting object such as a wooden broom handle).",
+        "Touch the worker's shoulder to check their pulse while the grinder is still plugged in."
+      ],
+      "correctIndex": 2,
+      "explanation": "Touching the victim directly or using water would electrocute the rescuer; you must first isolate the power supply (or use a dry insulator to break contact) before giving medical aid.",
+      "difficulty": "Intermediate",
+      "topicTag": "Electrical Safety and Circuit Calculations"
+    },
+    {
+      "id": "class-10-household-circuits-s4-q50",
+      "question": "A modern home's electrical system includes four safety features: a 16 A MCB, a 30 mA RCCB, an earth wire connected to metal casings, and double insulation on plastic-bodied chargers. Which pairing of safety feature and primary hazard is INCORRECT?",
+      "options": [
+        "16 A MCB → protects against a 25 mA electric shock through a person's body to earth",
+        "30 mA RCCB → protects against earth-leakage electric shock by detecting live-neutral current imbalance",
+        "Earth wire → provides a low-resistance path to ground if a live wire touches a metal casing",
+        "Double insulation → prevents live internal parts from contacting the user even without an earth wire"
+      ],
+      "correctIndex": 0,
+      "explanation": "A 16 A MCB protects cables from overloads and short circuits, not small leakage currents—a 25 mA earth-leakage shock is far below 16 A and requires an RCCB, not an MCB.",
+      "difficulty": "Intermediate",
+      "topicTag": "Electrical Safety and Circuit Calculations"
+    }
+  ]
+}

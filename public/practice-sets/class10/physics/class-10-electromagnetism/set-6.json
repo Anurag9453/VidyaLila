@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-electromagnetism",
+  "chapterTitle": "Electromagnetism: Force, Induction and Transformers",
+  "classGrade": 10,
+  "subject": "Physics",
+  "setNumber": 6,
+  "difficulty": "Intermediate",
+  "durationMinutes": 50,
+  "questions": [
+    {
+      "id": "class-10-electromagnetism-s6-q1",
+      "question": "A straight copper wire of length 25 cm carries a steady current of 4.0 A perpendicular to a uniform horizontal magnetic field of strength 0.60 T inside a loudspeaker test rig. What is the magnitude of the magnetic force acting on the wire?",
+      "options": [
+        "0.15 N",
+        "0.60 N",
+        "9.6 N",
+        "60 N"
+      ],
+      "correctIndex": 1,
+      "explanation": "Convert length to meters (L = 25 cm = 0.25 m) and apply F = B × I × L × sin 90° = 0.60 × 4.0 × 0.25 = 0.60 N.",
+      "difficulty": "Intermediate",
+      "topicTag": "Force on a Current"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q2",
+      "question": "Two straight aluminum busbars, X and Y, in a power substation lie perpendicular to the same uniform magnetic field. Busbar Y is twice as long as busbar X, but carries only one-third of the current carried by busbar X. What is the ratio of the magnetic force on Y to the magnetic force on X (F_Y : F_X)?",
+      "options": [
+        "2 : 3",
+        "3 : 2",
+        "1 : 6",
+        "6 : 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since F = B × I × L in the same uniform field, F_Y / F_X = (I_Y / I_X) × (L_Y / L_X) = (1/3) × 2 = 2/3, giving a ratio of 2 : 3.",
+      "difficulty": "Intermediate",
+      "topicTag": "Force on a Current"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q3",
+      "question": "In a lab experiment, a 0.50 m wire carrying 2.0 A is placed in a 0.40 T magnetic field at different angles θ to the field lines, giving the following data: θ = 0° → 0.00 N; θ = 30° → 0.20 N; θ = 90° → 0.40 N. If the current is doubled to 4.0 A and the wire is set at θ = 30°, what force will the spring balance read?",
+      "options": [
+        "0.20 N",
+        "0.60 N",
+        "0.40 N",
+        "0.80 N"
+      ],
+      "correctIndex": 2,
+      "explanation": "From F = B × I × L × sin θ, force is directly proportional to current I at a fixed angle; doubling the current from 2.0 A to 4.0 A doubles the 30° reading from 0.20 N to 0.40 N.",
+      "difficulty": "Intermediate",
+      "topicTag": "Force on a Current"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q4",
+      "question": "In a medical accelerator tube, a beam of positively charged protons travels horizontally from west to east through a uniform magnetic field directed vertically downward. In which direction is the proton beam deflected?",
+      "options": [
+        "Vertically upward",
+        "Toward the south",
+        "Toward the west",
+        "Toward the north"
+      ],
+      "correctIndex": 3,
+      "explanation": "Positively charged protons moving east represent conventional current toward the east; with the forefinger pointing downward (field) and middle finger pointing east (current), Fleming's left-hand rule gives the thumb (force) pointing north.",
+      "difficulty": "Intermediate",
+      "topicTag": "Force on a Current"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q5",
+      "question": "A small DC fan motor has a rectangular coil of 50 turns. Each side of the coil parallel to the axle is 4.0 cm long and lies perpendicular to a uniform magnetic field of 0.25 T when a current of 1.2 A flows through the coil. What is the total magnetic force acting on one of these 4.0 cm sides?",
+      "options": [
+        "0.012 N",
+        "1.2 N",
+        "60 N",
+        "0.60 N"
+      ],
+      "correctIndex": 3,
+      "explanation": "For an N-turn coil, the total force on one side is F = N × B × I × L = 50 × 0.25 × 1.2 × 0.040 = 0.60 N.",
+      "difficulty": "Intermediate",
+      "topicTag": "Inside a Motor"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q6",
+      "question": "During a bench test, an electric scooter's DC motor draws 10 A from a 48 V battery and delivers 384 W of useful mechanical power. What are the electrical power input and the efficiency of the motor?",
+      "options": [
+        "480 W and 80%",
+        "480 W and 20%",
+        "384 W and 80%",
+        "480 W and 125%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Electrical input power is P_in = V × I = 48 × 10 = 480 W, so efficiency = (P_out ÷ P_in) × 100% = (384 ÷ 480) × 100% = 80%.",
+      "difficulty": "Intermediate",
+      "topicTag": "Inside a Motor"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q7",
+      "question": "A simple DC motor coil rotates at 1,500 revolutions per minute (rpm). How many times per second does the split-ring commutator reverse the direction of current in the coil?",
+      "options": [
+        "25 times per second",
+        "1,500 times per second",
+        "50 times per second",
+        "3,000 times per second"
+      ],
+      "correctIndex": 2,
+      "explanation": "At 1,500 rpm, the coil completes 1,500 ÷ 60 = 25 revolutions per second; since the split-ring commutator reverses the coil current twice per revolution (every 180°), it reverses 2 × 25 = 50 times per second.",
+      "difficulty": "Intermediate",
+      "topicTag": "Inside a Motor"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q8",
+      "question": "Engineers upgrade a drone's DC motor by doubling the number of turns in the coil and replacing the magnets with ones 1.5 times stronger, while keeping the coil area and current unchanged. By what factor does the maximum turning effect on the coil change?",
+      "options": [
+        "Increases by a factor of 1.5",
+        "Increases by a factor of 3.0",
+        "Increases by a factor of 3.5",
+        "Increases by a factor of 6.0"
+      ],
+      "correctIndex": 1,
+      "explanation": "The maximum turning effect (torque) on a motor coil is proportional to N × B × I × A; multiplying N by 2 and B by 1.5 multiplies the turning effect by 2 × 1.5 = 3.0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Inside a Motor"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q9",
+      "question": "A student pushes a bar magnet into a 200-turn solenoid and records the peak induced voltage: 0.20 m/s → 0.45 V; 0.40 m/s → 0.90 V; 0.60 m/s → 1.35 V. If the student repeats the test with a 400-turn solenoid of the same dimensions at 0.50 m/s, what peak voltage is expected?",
+      "options": [
+        "1.125 V",
+        "2.25 V",
+        "1.80 V",
+        "4.50 V"
+      ],
+      "correctIndex": 1,
+      "explanation": "For 200 turns, peak voltage increases linearly at 2.25 V per m/s, giving 0.50 × 2.25 = 1.125 V at 0.50 m/s; doubling the turns to 400 doubles the induced voltage to 2.25 V.",
+      "difficulty": "Intermediate",
+      "topicTag": "Induction and Lenz's Law"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q10",
+      "question": "An aircraft with a metallic wingspan of 40 m flies horizontally at 200 m/s through a region where the vertical component of Earth's magnetic field is 5.0 × 10⁻⁵ T. What is the induced potential difference between the two wingtips?",
+      "options": [
+        "4.0 V",
+        "0.040 V",
+        "0.40 V",
+        "2.5 × 10⁻⁴ V"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using the motional emf formula E = B × L × v = (5.0 × 10⁻⁵) × 40 × 200 = 0.40 V.",
+      "difficulty": "Intermediate",
+      "topicTag": "Induction and Lenz's Law"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q11",
+      "question": "A strong neodymium magnet dropped down a vertical non-magnetic copper pipe takes 3.2 s to reach the bottom, whereas an identical unmagnetized cylinder takes only 0.45 s. Which statement best explains why the magnet falls much more slowly?",
+      "options": [
+        "Induced currents in the copper create a magnetic field that opposes the magnet's fall, converting gravitational potential energy into heat.",
+        "Copper is weakly ferromagnetic and attracts the magnet to the inner wall of the pipe.",
+        "Air resistance inside a copper pipe is much greater for magnetized objects.",
+        "The magnet's weight decreases inside a conducting tube because the pipe shields Earth's gravity."
+      ],
+      "correctIndex": 0,
+      "explanation": "The falling magnet changes the magnetic flux through the copper wall, inducing eddy currents whose magnetic field opposes the fall (Lenz's law) and dissipates gravitational potential energy as heat.",
+      "difficulty": "Intermediate",
+      "topicTag": "Induction and Lenz's Law"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q12",
+      "question": "When the north pole of a bar magnet is pushed toward one end of a coil connected to a center-zero galvanometer, the needle deflects to the right. Which action will cause the needle to deflect to the left with a larger magnitude?",
+      "options": [
+        "Holding the north pole stationary inside the coil",
+        "Pushing the north pole toward the coil at twice the speed",
+        "Pulling the south pole away from the coil at twice the speed",
+        "Pushing the south pole toward the coil at twice the speed"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pushing the south pole toward the coil reverses the flux change compared to pushing the north pole toward it (deflecting left), and moving at twice the speed doubles the rate of flux change (larger magnitude).",
+      "difficulty": "Intermediate",
+      "topicTag": "Induction and Lenz's Law"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q13",
+      "question": "A portable petrol generator supplies alternating current at a frequency of 50 Hz. How long does one complete cycle take, and how many times does the current reverse direction in 1 second?",
+      "options": [
+        "0.02 s and 50 times",
+        "0.02 s and 100 times",
+        "0.05 s and 100 times",
+        "50 s and 100 times"
+      ],
+      "correctIndex": 1,
+      "explanation": "The period is T = 1 ÷ f = 1 ÷ 50 = 0.02 s, and since AC reverses direction twice per complete cycle, it reverses 2 × 50 = 100 times in 1 second.",
+      "difficulty": "Intermediate",
+      "topicTag": "AC Generator and AC vs DC"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q14",
+      "question": "An oscilloscope trace of a bicycle dynamo shows a sine wave with peak voltage +6.0 V at t = 0.005 s, crossing 0 V at t = 0.010 s, reaching −6.0 V at t = 0.015 s, and completing one cycle at t = 0.020 s. If the cyclist pedals twice as fast, what are the new peak voltage and time period?",
+      "options": [
+        "12.0 V and 0.010 s",
+        "6.0 V and 0.010 s",
+        "12.0 V and 0.040 s",
+        "3.0 V and 0.010 s"
+      ],
+      "correctIndex": 0,
+      "explanation": "Doubling the rotation speed doubles the rate of cutting magnetic flux (doubling peak voltage from 6.0 V to 12.0 V) and doubles the frequency, which halves the time period from 0.020 s to 0.010 s.",
+      "difficulty": "Intermediate",
+      "topicTag": "AC Generator and AC vs DC"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q15",
+      "question": "During one full 360° rotation of a flat rectangular coil in a uniform horizontal magnetic field inside an AC generator, at which orientation of the coil is the magnitude of the induced emf maximum?",
+      "options": [
+        "When the plane of the coil is parallel to the magnetic field lines",
+        "When the plane of the coil is perpendicular to the magnetic field lines",
+        "When the plane of the coil is at 45° to the magnetic field lines",
+        "The induced emf has the same constant value at every angle"
+      ],
+      "correctIndex": 0,
+      "explanation": "When the coil plane is parallel to the magnetic field lines, its active sides move perpendicular to the field and cut magnetic flux at the maximum rate, producing maximum induced emf.",
+      "difficulty": "Intermediate",
+      "topicTag": "AC Generator and AC vs DC"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q16",
+      "question": "A wind farm transmits 100 kW of electrical power through a transmission cable of total resistance 2.0 Ω. How much power is lost as heat in the cable when transmitted at 2,000 V compared with 20,000 V?",
+      "options": [
+        "500 W at 2,000 V and 50 W at 20,000 V",
+        "5,000 W at 2,000 V and 500 W at 20,000 V",
+        "100 W at 2,000 V and 10 W at 20,000 V",
+        "5,000 W at 2,000 V and 50 W at 20,000 V"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using I = P ÷ V and P_loss = I² × R: at 2,000 V, I = 50 A so P_loss = 50² × 2.0 = 5,000 W; at 20,000 V, I = 5.0 A so P_loss = 5.0² × 2.0 = 50 W (a 100-fold reduction).",
+      "difficulty": "Intermediate",
+      "topicTag": "AC Generator and AC vs DC"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q17",
+      "question": "A technician replaces the two full slip rings of a simple AC generator with a single split-ring commutator while keeping the magnets and rotating coil unchanged. How does the output voltage across an external resistor change?",
+      "options": [
+        "It becomes a steady, constant DC voltage that never drops to zero.",
+        "It becomes a pulsating DC voltage that always stays in one direction.",
+        "It drops to zero permanently because the commutator short-circuits the coil.",
+        "It remains AC, but its frequency doubles."
+      ],
+      "correctIndex": 1,
+      "explanation": "A split-ring commutator swaps the brush connections every half-turn at the moment the coil current reverses, converting the AC waveform into unidirectional pulsating DC.",
+      "difficulty": "Intermediate",
+      "topicTag": "AC Generator and AC vs DC"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q18",
+      "question": "An ideal step-down transformer in a laptop power adapter converts 240 V AC mains to 20 V AC. If the primary coil has 1,200 turns, how many turns are on the secondary coil?",
+      "options": [
+        "60 turns",
+        "240 turns",
+        "100 turns",
+        "14,400 turns"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using the transformer turns ratio V_s ÷ V_p = N_s ÷ N_p, we get N_s = 1,200 × (20 ÷ 240) = 100 turns.",
+      "difficulty": "Intermediate",
+      "topicTag": "Transformers"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q19",
+      "question": "A hospital imaging facility uses an ideal step-up transformer to raise 400 V AC to 2,000 V AC. If the secondary coil delivers 3.0 A to the equipment, what current flows in the primary coil?",
+      "options": [
+        "0.60 A",
+        "3.0 A",
+        "15 A",
+        "60 A"
+      ],
+      "correctIndex": 2,
+      "explanation": "For an ideal transformer, V_p × I_p = V_s × I_s, so I_p = (2,000 × 3.0) ÷ 400 = 15 A.",
+      "difficulty": "Intermediate",
+      "topicTag": "Transformers"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q20",
+      "question": "A lab transformer tested on an AC supply gives the following readings: primary voltage = 12 V, primary current = 2.5 A; secondary voltage = 36 V, secondary current = 0.75 A. What is the efficiency of this transformer?",
+      "options": [
+        "30%",
+        "75%",
+        "111%",
+        "90%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Input power is P_in = 12 × 2.5 = 30 W and output power is P_out = 36 × 0.75 = 27 W, so efficiency = (27 ÷ 30) × 100% = 90%.",
+      "difficulty": "Intermediate",
+      "topicTag": "Transformers"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q21",
+      "question": "A student connects the primary coil of a 1 : 10 step-up transformer (100 primary turns, 1,000 secondary turns) to a 12 V DC car battery instead of a 12 V AC supply. What steady voltage is measured across the secondary coil a few seconds after closing the switch?",
+      "options": [
+        "120 V DC",
+        "1.2 V DC",
+        "12 V DC",
+        "0 V"
+      ],
+      "correctIndex": 3,
+      "explanation": "A steady DC battery produces a constant magnetic field with zero rate of change of magnetic flux, so no emf is induced in the secondary coil once the current is steady.",
+      "difficulty": "Intermediate",
+      "topicTag": "Transformers"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q22",
+      "question": "Why is the core of a power substation transformer built from thin, insulated sheets (laminations) of soft iron rather than a single solid block of steel?",
+      "options": [
+        "Laminations reduce eddy-current heating, and soft iron magnetizes and demagnetizes easily in each AC cycle.",
+        "Laminations increase eddy currents to boost the secondary voltage, and soft iron stays permanently magnetized.",
+        "Laminations allow DC to pass through the transformer, and soft iron has zero electrical resistance.",
+        "Laminations prevent the primary and secondary coils from touching, and soft iron lowers the AC frequency."
+      ],
+      "correctIndex": 0,
+      "explanation": "Insulated laminations break up eddy-current loops to cut I²R heating, and soft iron magnetizes and demagnetizes easily with minimal energy loss during each AC cycle.",
+      "difficulty": "Intermediate",
+      "topicTag": "Transformers"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q23",
+      "question": "A neighborhood substation uses an ideal transformer to step down 11,000 V AC to 220 V AC for a street of homes drawing a total power of 44 kW. What are the turns ratio (N_p : N_s) and the current in the 11,000 V transmission line?",
+      "options": [
+        "50 : 1 and 200 A",
+        "1 : 50 and 4.0 A",
+        "50 : 1 and 4.0 A",
+        "500 : 1 and 0.40 A"
+      ],
+      "correctIndex": 2,
+      "explanation": "The turns ratio is N_p : N_s = V_p : V_s = 11,000 : 220 = 50 : 1, and the primary line current is I_p = P ÷ V_p = 44,000 ÷ 11,000 = 4.0 A.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q24",
+      "question": "Which option correctly matches each electromagnetic device with its primary energy conversion and the rule used to find the direction of force or induced current?",
+      "options": [
+        "Electric motor: Mechanical → Electrical (Left-hand rule); AC generator: Electrical → Mechanical (Right-hand rule)",
+        "Electric motor: Electrical → Mechanical (Left-hand rule); AC generator: Mechanical → Electrical (Right-hand rule)",
+        "Electric motor: Electrical → Mechanical (Right-hand rule); AC generator: Mechanical → Electrical (Left-hand rule)",
+        "Electric motor: Electrical → Mechanical (Left-hand rule); Transformer: Mechanical → Electrical (Right-hand rule)"
+      ],
+      "correctIndex": 1,
+      "explanation": "A motor converts electrical energy to mechanical motion (direction given by Fleming's left-hand rule), whereas an AC generator converts mechanical motion to electrical energy (direction of induced current given by Fleming's right-hand rule).",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q25",
+      "question": "A small hydroelectric generator produces 60 kW at 600 V. An ideal step-up transformer with turns ratio N_s : N_p = 20 : 1 feeds this power into a transmission line of resistance 5.0 Ω. How much power is lost as heat in the transmission line?",
+      "options": [
+        "25 W",
+        "125 W",
+        "2,500 W",
+        "50,000 W"
+      ],
+      "correctIndex": 1,
+      "explanation": "The step-up transformer raises the voltage to V_s = 600 × 20 = 12,000 V, reducing line current to I = 60,000 ÷ 12,000 = 5.0 A; thus heat loss is P_loss = I² × R = 5.0² × 5.0 = 125 W.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q26",
+      "question": "A linear maglev test track uses a straight horizontal brass rod of length 40 cm and mass 60 g resting on frictionless rails perpendicular to a uniform horizontal magnetic field of 0.75 T. Taking g = 10 m/s², what minimum steady current must pass through the rod for the upward magnetic force to just lift it off the rails?",
+      "options": [
+        "0.20 A",
+        "2.0 A",
+        "4.5 A",
+        "20 A"
+      ],
+      "correctIndex": 1,
+      "explanation": "To lift the rod, the upward magnetic force must equal its weight: F = mg = 0.060 kg × 10 m/s² = 0.60 N. Using F = BIL gives I = F ÷ (BL) = 0.60 ÷ (0.75 × 0.40) = 2.0 A.",
+      "difficulty": "Intermediate",
+      "topicTag": "Force on a Current: The Push on a Wire in a Magnetic Field"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q27",
+      "question": "In a physics lab, students measure the magnetic force F on a 20 cm wire placed perpendicular to a uniform magnetic field for different currents I, recording: I = 1.5 A → F = 90 mN; I = 3.0 A → F = 180 mN; I = 4.5 A → F = 270 mN. What is the magnetic field strength B, and what force would a 30 cm wire carrying 2.0 A experience perpendicular to the same field?",
+      "options": [
+        "B = 0.03 T and F = 18 mN",
+        "B = 0.30 T and F = 120 mN",
+        "B = 0.30 T and F = 180 mN",
+        "B = 3.0 T and F = 180 mN"
+      ],
+      "correctIndex": 2,
+      "explanation": "From F = BIL, B = F ÷ (IL) = 0.090 N ÷ (1.5 A × 0.20 m) = 0.30 T (consistent across all three readings). For a 0.30 m wire carrying 2.0 A, F = 0.30 × 2.0 × 0.30 = 0.18 N = 180 mN.",
+      "difficulty": "Intermediate",
+      "topicTag": "Force on a Current: The Push on a Wire in a Magnetic Field"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q28",
+      "question": "Inside an oscilloscope tube, a horizontal beam of negatively charged electrons travels from north to south through a uniform magnetic field directed vertically downward. Using Fleming's left-hand rule, in which direction is the electron beam initially deflected?",
+      "options": [
+        "Toward the west",
+        "Toward the east",
+        "Vertically upward",
+        "It continues straight without deflection"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because electrons are negatively charged and move from north to south, the conventional current flows from south to north. Pointing the first finger of the left hand downward (field) and the second finger north (conventional current) makes the thumb point west.",
+      "difficulty": "Intermediate",
+      "topicTag": "Force on a Current: The Push on a Wire in a Magnetic Field"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q29",
+      "question": "Two identical straight copper wires, P and Q, are placed in the same uniform magnetic field. Wire P carries current I at 90° to the field, while wire Q carries current 2I at 30° to the field (sin 30° = 0.5). What is the ratio of the magnetic force on wire P to that on wire Q (F_P : F_Q)?",
+      "options": [
+        "1 : 2",
+        "2 : 1",
+        "1 : 4",
+        "1 : 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using F = BIL sin θ, F_P = B × I × L × sin 90° = BIL, while F_Q = B × (2I) × L × sin 30° = B × 2I × L × 0.5 = BIL. Thus F_P : F_Q = 1 : 1.",
+      "difficulty": "Intermediate",
+      "topicTag": "Force on a Current: The Push on a Wire in a Magnetic Field"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q30",
+      "question": "A 24 V cordless drill's DC motor draws 15 A while drilling into hardwood and operates at 75% mechanical efficiency. How much mechanical work does the motor deliver in 20 seconds, and at what rate is energy lost mainly as heat?",
+      "options": [
+        "7,200 J of work; 90 W lost as heat",
+        "5,400 J of work; 270 W lost as heat",
+        "5,400 J of work; 90 W lost as heat",
+        "1,800 J of work; 90 W lost as heat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Electrical input power is P_in = VI = 24 V × 15 A = 360 W, so at 75% efficiency the mechanical output power is 0.75 × 360 W = 270 W and the heat loss rate is 360 W − 270 W = 90 W. In 20 s, mechanical work delivered is 270 W × 20 s = 5,400 J.",
+      "difficulty": "Intermediate",
+      "topicTag": "Inside a Motor: Coil, Commutator, and Spin"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q31",
+      "question": "In a simple DC motor with a uniform horizontal magnetic field, a rectangular coil rotates clockwise. At the exact instant when the plane of the coil is vertical (perpendicular to the magnetic field) and the split-ring commutator gaps align with the carbon brushes, why does the coil keep rotating instead of stopping?",
+      "options": [
+        "Its rotational inertia carries it past the vertical position, and the commutator then reverses the coil current to maintain clockwise rotation",
+        "The magnetic field reverses direction at the vertical position to push the coil forward",
+        "The carbon brushes temporarily switch polarity at the battery terminals to keep the turning effect at maximum",
+        "The turning effect is actually greatest when the coil plane is vertical, accelerating it through the gap"
+      ],
+      "correctIndex": 0,
+      "explanation": "At the vertical position the split-ring gap momentarily breaks the circuit, so the coil's rotational inertia carries it past vertical. Once past, the split-ring halves swap brushes, reversing the coil current so the turning effect continues in the same clockwise direction.",
+      "difficulty": "Intermediate",
+      "topicTag": "Inside a Motor: Coil, Commutator, and Spin"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q32",
+      "question": "A robotics team modifies a small DC motor coil by increasing the number of turns from 40 to 60 and reducing the current from 3.0 A to 2.0 A to save battery life, while keeping the coil dimensions and magnetic field unchanged. By what factor does the maximum magnetic force on each active side of the coil change?",
+      "options": [
+        "It increases by a factor of 1.5",
+        "It remains unchanged (factor of 1.0)",
+        "It decreases by a factor of 0.75",
+        "It increases by a factor of 2.25"
+      ],
+      "correctIndex": 1,
+      "explanation": "The maximum magnetic force on each active side is F = NBIL, which is proportional to N × I. Changing N × I from 40 × 3.0 = 120 to 60 × 2.0 = 120 leaves the force unchanged (factor of 1.0).",
+      "difficulty": "Intermediate",
+      "topicTag": "Inside a Motor: Coil, Commutator, and Spin"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q33",
+      "question": "A student tests four rectangular DC motor coils in the same uniform 0.25 T magnetic field, each carrying 2.0 A: Coil W (N = 40, L = 6.0 cm), Coil X (N = 60, L = 5.0 cm), Coil Y (N = 50, L = 4.0 cm), and Coil Z (N = 30, L = 12.0 cm), where N is the number of turns and L is the active side length perpendicular to the field. Which coil experiences the greatest total magnetic force on one active side, and what is its value?",
+      "options": [
+        "Coil X, with 1.50 N",
+        "Coil W, with 1.20 N",
+        "Coil Z, with 18.0 N",
+        "Coil Z, with 1.80 N"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using F = NBIL with BI = 0.25 T × 2.0 A = 0.50 N/m, the forces are: W = 40 × 0.50 × 0.06 = 1.20 N, X = 60 × 0.50 × 0.05 = 1.50 N, Y = 50 × 0.50 × 0.04 = 1.00 N, and Z = 30 × 0.50 × 0.12 = 1.80 N. Coil Z experiences the greatest force at 1.80 N.",
+      "difficulty": "Intermediate",
+      "topicTag": "Inside a Motor: Coil, Commutator, and Spin"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q34",
+      "question": "In an induction experiment, a student pushes a bar magnet at steady speed v into a coil of N turns (keeping total circuit resistance constant) and records the peak galvanometer deflection θ: Trial 1 (N = 100, v = 0.20 m/s → θ = 6 divisions); Trial 2 (N = 100, v = 0.60 m/s → θ = 18 divisions); Trial 3 (N = 250, v = 0.40 m/s → θ = ?). What peak deflection is expected in Trial 3?",
+      "options": [
+        "30 divisions",
+        "15 divisions",
+        "24 divisions",
+        "45 divisions"
+      ],
+      "correctIndex": 0,
+      "explanation": "With constant resistance and the same magnet, the peak deflection is proportional to N × v. Since N × v increases from 100 × 0.20 = 20 (giving 6 divisions) to 250 × 0.40 = 100 (5 times larger), the deflection is 5 × 6 = 30 divisions.",
+      "difficulty": "Intermediate",
+      "topicTag": "Induction and Lenz's Law: How Current Is Produced and Why It Opposes Motion"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q35",
+      "question": "A technician pulls the south pole of a strong bar magnet rapidly away from the right end of a stationary solenoid connected in a closed circuit. According to Lenz's law, what magnetic pole is induced at the right end of the solenoid, and in which direction does the induced current flow when viewed looking straight at that right end?",
+      "options": [
+        "South pole; clockwise",
+        "South pole; counterclockwise",
+        "North pole; counterclockwise",
+        "North pole; clockwise"
+      ],
+      "correctIndex": 2,
+      "explanation": "By Lenz's law, the solenoid opposes the south pole moving away by attracting it, so the right end becomes a north pole. Viewed face-on, a north pole corresponds to a counterclockwise induced current.",
+      "difficulty": "Intermediate",
+      "topicTag": "Induction and Lenz's Law: How Current Is Produced and Why It Opposes Motion"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q36",
+      "question": "A metal rod of length 0.80 m slides at a constant speed of 5.0 m/s across two parallel frictionless conducting rails connected through a 4.0 Ω resistor, with a uniform 0.50 T magnetic field perpendicular to the plane of the rails. Neglecting the resistance of the rod and rails, what induced current flows through the resistor?",
+      "options": [
+        "0.25 A",
+        "0.50 A",
+        "2.0 A",
+        "8.0 A"
+      ],
+      "correctIndex": 1,
+      "explanation": "The induced voltage across the moving rod is ε = BLv = 0.50 T × 0.80 m × 5.0 m/s = 2.0 V. By Ohm's law, the induced current is I = ε ÷ R = 2.0 V ÷ 4.0 Ω = 0.50 A.",
+      "difficulty": "Intermediate",
+      "topicTag": "Induction and Lenz's Law: How Current Is Produced and Why It Opposes Motion"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q37",
+      "question": "Two coils, Primary P (connected to a DC battery and a switch) and Secondary S (connected to a sensitive center-zero galvanometer), are wound on the same soft-iron ring. Which statement accurately describes the galvanometer reading from the moment the switch is closed, held closed for 5 seconds, and then opened?",
+      "options": [
+        "A steady deflection in one direction throughout the 5 seconds, dropping to zero when opened",
+        "Zero deflection when closed, a steady deflection during the 5 seconds, and a brief kick when opened",
+        "Brief deflections in the same direction both when closed and when opened, with zero in between",
+        "A brief deflection in one direction when closed, zero while held closed, and a brief deflection in the opposite direction when opened"
+      ],
+      "correctIndex": 3,
+      "explanation": "Current is induced in the secondary coil only when the magnetic field through it changes. Closing the switch builds the field (one-way pulse), steady DC keeps the field constant (zero deflection), and opening the switch collapses the field (opposite pulse).",
+      "difficulty": "Intermediate",
+      "topicTag": "Induction and Lenz's Law: How Current Is Produced and Why It Opposes Motion"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q38",
+      "question": "A small backup AC generator with a single pair of magnetic poles supplies electricity at a frequency of 60 Hz. How many full revolutions does its coil make in 1 minute, and how many times does the alternating current reverse direction in 1 second?",
+      "options": [
+        "3,600 revolutions per minute; 120 reversals per second",
+        "3,600 revolutions per minute; 60 reversals per second",
+        "1,800 revolutions per minute; 120 reversals per second",
+        "60 revolutions per minute; 120 reversals per second"
+      ],
+      "correctIndex": 0,
+      "explanation": "At 60 Hz, the coil completes 60 revolutions per second, which equals 60 × 60 = 3,600 revolutions per minute. Because alternating current reverses direction twice in every full cycle, it reverses 2 × 60 = 120 times per second.",
+      "difficulty": "Intermediate",
+      "topicTag": "AC Generator and AC vs DC: The Journey of Electricity in One Rotation"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q39",
+      "question": "A hand-cranked AC generator produces a sinusoidal voltage with peak amplitude 4.0 V and time period 0.040 s. If the operator cranks the coil twice as fast, what are the new peak voltage and new time period?",
+      "options": [
+        "Peak voltage = 4.0 V, time period = 0.020 s",
+        "Peak voltage = 8.0 V, time period = 0.080 s",
+        "Peak voltage = 8.0 V, time period = 0.020 s",
+        "Peak voltage = 16.0 V, time period = 0.020 s"
+      ],
+      "correctIndex": 2,
+      "explanation": "Doubling the rotation speed doubles the rate at which the coil cuts magnetic field lines, so the peak voltage doubles from 4.0 V to 8.0 V. At the same time, each full rotation takes half as long, reducing the time period from 0.040 s to 0.020 s.",
+      "difficulty": "Intermediate",
+      "topicTag": "AC Generator and AC vs DC: The Journey of Electricity in One Rotation"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q40",
+      "question": "A solar farm transmits a fixed power P along an overhead cable of constant resistance R. By what factor does the power wasted as heat in the cable decrease when the transmission voltage is increased from 2,000 V to 10,000 V?",
+      "options": [
+        "It decreases by a factor of 5",
+        "It decreases by a factor of 25",
+        "It decreases by a factor of 10",
+        "It remains unchanged because the cable resistance R is constant"
+      ],
+      "correctIndex": 1,
+      "explanation": "For a fixed power P = VI, raising the voltage by a factor of 5 (from 2,000 V to 10,000 V) reduces the current I by a factor of 5. Because cable heat loss is P_loss = I²R, the power wasted decreases by a factor of 5² = 25.",
+      "difficulty": "Intermediate",
+      "topicTag": "AC Generator and AC vs DC: The Journey of Electricity in One Rotation"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q41",
+      "question": "A rectangular AC generator coil rotates steadily at 25 Hz in a uniform horizontal magnetic field. At t = 0 s, the plane of the coil is horizontal (parallel to the field) and the induced EMF is at its positive peak of +12 V. What is the induced EMF at t = 0.010 s and at t = 0.020 s?",
+      "options": [
+        "+12 V at 0.010 s and 0 V at 0.020 s",
+        "0 V at 0.010 s and +12 V at 0.020 s",
+        "−12 V at 0.010 s and 0 V at 0.020 s",
+        "0 V at 0.010 s and −12 V at 0.020 s"
+      ],
+      "correctIndex": 3,
+      "explanation": "The time period is T = 1 ÷ 25 Hz = 0.040 s. At t = 0.010 s (T ÷ 4, or 90°), the coil is vertical so its sides move parallel to the field and induced EMF is 0 V; at t = 0.020 s (T ÷ 2, or 180°), it is horizontal again with sides reversed, giving −12 V.",
+      "difficulty": "Intermediate",
+      "topicTag": "AC Generator and AC vs DC: The Journey of Electricity in One Rotation"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q42",
+      "question": "An ideal step-down transformer steps 240 V AC mains down to 12 V AC to power a 6.0 Ω low-voltage garden lamp. What current is drawn from the 240 V mains supply?",
+      "options": [
+        "0.05 A",
+        "0.10 A",
+        "2.0 A",
+        "40 A"
+      ],
+      "correctIndex": 1,
+      "explanation": "The secondary current is I_s = V_s ÷ R = 12 V ÷ 6.0 Ω = 2.0 A, giving output power P = 12 V × 2.0 A = 24 W. For an ideal transformer, V_p I_p = 24 W, so I_p = 24 W ÷ 240 V = 0.10 A.",
+      "difficulty": "Intermediate",
+      "topicTag": "Transformers: Changing Voltage"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q43",
+      "question": "A workshop transformer with 80% efficiency steps 220 V AC down to 22 V AC to supply 40 A to a spot welder. What current must the primary coil draw from the 220 V supply?",
+      "options": [
+        "3.2 A",
+        "4.0 A",
+        "5.0 A",
+        "8.0 A"
+      ],
+      "correctIndex": 2,
+      "explanation": "Output power is P_out = 22 V × 40 A = 880 W, so at 80% efficiency the required input power is P_in = 880 W ÷ 0.80 = 1,100 W. Therefore the primary current is I_p = 1,100 W ÷ 220 V = 5.0 A.",
+      "difficulty": "Intermediate",
+      "topicTag": "Transformers: Changing Voltage"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q44",
+      "question": "A multi-tap ideal transformer has a primary coil of 600 turns connected to a 120 V AC supply, and its secondary winding provides three output taps: Tap A (150 turns), Tap B (900 turns), and Tap C (1,500 turns). Which option correctly gives the output voltages at Taps A, B, and C?",
+      "options": [
+        "Tap A = 30 V, Tap B = 180 V, Tap C = 300 V",
+        "Tap A = 480 V, Tap B = 80 V, Tap C = 48 V",
+        "Tap A = 30 V, Tap B = 150 V, Tap C = 250 V",
+        "Tap A = 60 V, Tap B = 180 V, Tap C = 360 V"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using V_s ÷ V_p = N_s ÷ N_p, the transformer provides 120 V ÷ 600 turns = 0.20 V per turn. Multiplying 0.20 V/turn by 150, 900, and 1,500 turns yields 30 V, 180 V, and 300 V respectively.",
+      "difficulty": "Intermediate",
+      "topicTag": "Transformers: Changing Voltage"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q45",
+      "question": "An ideal step-down transformer converts 230 V, 50 Hz AC to 11.5 V AC. Which statement is true about the frequency of the secondary output and the relative thickness of the copper wire used in the two coils?",
+      "options": [
+        "Secondary frequency is 2.5 Hz; the primary coil uses thicker wire",
+        "Secondary frequency is 50 Hz; the primary coil uses thicker wire",
+        "Secondary frequency is 1,000 Hz; the secondary coil uses thicker wire",
+        "Secondary frequency is 50 Hz; the secondary coil uses thicker wire"
+      ],
+      "correctIndex": 3,
+      "explanation": "A transformer changes voltage and current without altering the AC frequency, so the output stays at 50 Hz. Because the step-down secondary carries 20 times more current than the primary, it uses thicker copper wire to reduce I²R heating losses.",
+      "difficulty": "Intermediate",
+      "topicTag": "Transformers: Changing Voltage"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q46",
+      "question": "Power from a 10 kV AC generator passes through an ideal step-up transformer with turns ratio N_p : N_s = 1 : 25 for transmission, and then through a regional ideal step-down transformer with turns ratio N_p : N_s = 50 : 1. Neglecting line voltage drop, what is the output voltage leaving the regional step-down transformer?",
+      "options": [
+        "2,000 V",
+        "5,000 V",
+        "12,500 V",
+        "20,000 V"
+      ],
+      "correctIndex": 1,
+      "explanation": "The step-up transformer raises 10 kV by a factor of 25 to 250 kV (250,000 V). The regional step-down transformer then divides 250,000 V by 50, giving 5,000 V.",
+      "difficulty": "Intermediate",
+      "topicTag": "Transformers: Changing Voltage"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q47",
+      "question": "A geothermal plant transmits 400 kW of electrical power at 20 kV AC through cables of total resistance 10 Ω. What percentage of the transmitted power is lost as heat in the cables?",
+      "options": [
+        "0.20%",
+        "0.50%",
+        "1.0%",
+        "4.0%"
+      ],
+      "correctIndex": 2,
+      "explanation": "The line current is I = P ÷ V = 400,000 W ÷ 20,000 V = 20 A, so the cable heat loss is P_loss = I²R = 20² × 10 = 4,000 W (4 kW). As a percentage of 400 kW, this is (4 ÷ 400) × 100% = 1.0%.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and the Map of Electromagnetism"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q48",
+      "question": "When an electric train accelerates uphill, its traction machine acts as a DC motor; when it descends downhill using regenerative braking, the same machine acts as a generator charging the battery. Which pair of rules correctly determines the direction of force during acceleration and the direction of induced current during regenerative braking?",
+      "options": [
+        "Left-hand rule for acceleration (motor force); right-hand rule for regenerative braking (induced current)",
+        "Right-hand rule for acceleration (motor force); left-hand rule for regenerative braking (induced current)",
+        "Left-hand rule for both acceleration and regenerative braking",
+        "Right-hand grip rule for acceleration; Lenz's law only for regenerative braking"
+      ],
+      "correctIndex": 0,
+      "explanation": "When the machine acts as a motor (current in a magnetic field producing force), Fleming's left-hand rule gives the direction of force. When it acts as a generator during regenerative braking (motion in a magnetic field inducing current), Fleming's right-hand rule gives the direction of induced current.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and the Map of Electromagnetism"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q49",
+      "question": "A student wants to run a 6 V permanent-magnet DC toy train motor from a 240 V, 50 Hz AC wall socket. They connect the socket to an ideal 40 : 1 step-down transformer and attach the secondary leads directly to the motor's battery terminals. What happens to the motor and why?",
+      "options": [
+        "The transformer outputs 0 V because a DC motor cannot draw current from a transformer",
+        "The motor runs smoothly at normal speed because the voltage is correctly stepped down to 6 V",
+        "The motor spins in reverse because transformers invert the polarity of voltage",
+        "The motor vibrates without steady rotation because the transformer outputs 6 V AC, which reverses direction 100 times per second"
+      ],
+      "correctIndex": 3,
+      "explanation": "A step-down transformer lowers the voltage to 240 V ÷ 40 = 6 V, but its output is still 50 Hz AC. Because 50 Hz AC reverses direction 100 times per second, the magnetic force on a permanent-magnet DC motor's coil reverses rapidly back and forth, causing vibration instead of steady rotation.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and the Map of Electromagnetism"
+    },
+    {
+      "id": "class-10-electromagnetism-s6-q50",
+      "question": "A small wind turbine's AC generator outputs 120 V AC and supplies 18 kW of power. To transmit this power through a cable at a maximum current of 7.5 A, an ideal step-up transformer is connected to the generator output. What secondary-to-primary turns ratio (N_s : N_p) is required?",
+      "options": [
+        "1 : 20",
+        "15 : 1",
+        "20 : 1",
+        "25 : 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "To transmit 18,000 W at 7.5 A, the required secondary voltage is V_s = P ÷ I_s = 18,000 W ÷ 7.5 A = 2,400 V. For an ideal transformer, N_s : N_p = V_s : V_p = 2,400 : 120 = 20 : 1.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and the Map of Electromagnetism"
+    }
+  ]
+}

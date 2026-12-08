@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-moments-and-circular-motion",
+  "chapterTitle": "Moments, Centre of Gravity and Circular Motion",
+  "classGrade": 10,
+  "subject": "Physics",
+  "setNumber": 10,
+  "difficulty": "Advanced",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q1",
+      "question": "A marine engineer turns a circular ballast-valve handwheel of diameter 40 cm by applying two equal and opposite tangential forces of 25 N each at diametrically opposite ends of the rim. What is the magnitude of the moment of the couple produced, and what is the net translational force on the valve shaft?",
+      "options": [
+        "5 N·m; 0 N",
+        "10 N·m; 0 N",
+        "10 N·m; 50 N",
+        "20 N·m; 0 N"
+      ],
+      "correctIndex": 1,
+      "explanation": "The moment of a couple is F × d = 25 N × 0.40 m = 10 N·m, where d is the perpendicular distance (diameter) between the two forces. Because the forces are equal and opposite, the net translational force on the shaft is 25 N − 25 N = 0 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Couple: A Turning Pair of Forces"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q2",
+      "question": "While tightening a lug nut on a truck wheel with a cross wrench, a mechanic applies a couple of 12 N·m at the ends of the crossbar. If the total moment of this couple is calculated about an arbitrary point P located 0.50 m away from the nut, what is the net moment about point P?",
+      "options": [
+        "12 N·m, because the moment of a couple is independent of the chosen reference point",
+        "6 N·m, because the distance from one force increases while the other decreases",
+        "0 N·m, because point P lies outside the line joining the two forces",
+        "Greater than 12 N·m, because the moment arm from point P is increased by 0.50 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "The moment of a couple depends only on the magnitude of either force and the perpendicular distance between their lines of action (τ = F × d). Shifting the reference point increases one moment arm by the exact same amount it changes the other, leaving the net moment fixed at 12 N·m.",
+      "difficulty": "Advanced",
+      "topicTag": "Couple: A Turning Pair of Forces"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q3",
+      "question": "Two equal and opposite forces of 40 N each act at the two ends of a rigid 0.60 m lever bar, each inclined at 30° to the length of the bar so that both tend to turn it anticlockwise. Taking sin 30° = 0.50 and cos 30° = 0.866, what is the moment of this couple?",
+      "options": [
+        "6.0 N·m",
+        "20.8 N·m",
+        "12.0 N·m",
+        "24.0 N·m"
+      ],
+      "correctIndex": 2,
+      "explanation": "The perpendicular distance between the lines of action of the two forces is d = L sin θ = 0.60 m × sin 30° = 0.30 m. Therefore, the moment of the couple is F × d = 40 N × 0.30 m = 12.0 N·m.",
+      "difficulty": "Advanced",
+      "topicTag": "Couple: A Turning Pair of Forces"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q4",
+      "question": "Read the Assertion (A) and Reason (R) below and choose the correct option.\nAssertion (A): A single thruster firing off-centre on a free-floating spacecraft cannot produce pure rotation without also accelerating the spacecraft's centre of mass.\nReason (R): Pure rotation without translational acceleration requires the net external force to be zero while the net turning moment is non-zero, which is achieved by a couple.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "By Newton's second law, a single unbalanced force always produces linear acceleration of the centre of mass (a = F ÷ m). Achieving pure rotation with zero linear acceleration requires a couple so that the vector sum of forces is zero while the net torque is non-zero.",
+      "difficulty": "Advanced",
+      "topicTag": "Couple: A Turning Pair of Forces"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q5",
+      "question": "A uniform steel footbridge plank of length 6.0 m and weight 1200 N rests horizontally on two concrete pillars, P at the left end (0 m) and Q at the right end (6.0 m). A technician of weight 800 N stands 1.5 m from pillar P. What are the upward normal reaction forces R_P and R_Q exerted by pillars P and Q respectively?",
+      "options": [
+        "R_P = 1000 N, R_Q = 1000 N",
+        "R_P = 800 N, R_Q = 1200 N",
+        "R_P = 1400 N, R_Q = 600 N",
+        "R_P = 1200 N, R_Q = 800 N"
+      ],
+      "correctIndex": 3,
+      "explanation": "Taking moments about pillar P: R_Q × 6.0 m = (1200 N × 3.0 m) + (800 N × 1.5 m) = 4800 N·m, giving R_Q = 800 N. For vertical equilibrium, R_P = (1200 + 800) − 800 = 1200 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q6",
+      "question": "In a physics laboratory, a uniform metre rule (length 100 cm) balances horizontally on a knife-edge placed at the 35 cm mark when a 60 gf weight is suspended from the 10 cm mark. What is the mass of the metre rule?",
+      "options": [
+        "40 g",
+        "100 g",
+        "120 g",
+        "150 g"
+      ],
+      "correctIndex": 1,
+      "explanation": "The weight W of a uniform metre rule acts at the 50 cm mark (15 cm to the right of the 35 cm pivot), while the 60 gf load acts 25 cm to the left of the pivot. By the principle of moments, W × 15 cm = 60 gf × 25 cm, so W = 100 gf (mass = 100 g).",
+      "difficulty": "Advanced",
+      "topicTag": "Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q7",
+      "question": "A cargo elevator of total mass 1500 kg ascends at a constant velocity of 2.0 m/s in a vertical shaft, while a crane holds a 1500 kg steel girder motionless in mid-air. Which statement accurately describes the equilibrium state of the elevator and the girder?",
+      "options": [
+        "Only the girder is in equilibrium; the elevator has a net upward force to maintain 2.0 m/s",
+        "Both are in static equilibrium because their accelerations are zero",
+        "The elevator is in dynamic equilibrium and the girder is in static equilibrium, with zero net force on each",
+        "Neither is in equilibrium because gravity acts downward on both bodies"
+      ],
+      "correctIndex": 2,
+      "explanation": "A body moving at constant velocity has zero linear and angular acceleration, placing it in dynamic equilibrium with zero net force. A body completely at rest is in static equilibrium, also with zero net force and zero net moment.",
+      "difficulty": "Advanced",
+      "topicTag": "Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q8",
+      "question": "A student investigates a 100 cm non-uniform wooden rod by hanging a known mass m from the 0 cm end and recording the pivot position x (measured from the 0 cm end) where the rod balances horizontally:\n• Trial 1: m = 100 g, pivot x = 30 cm\n• Trial 2: m = 50 g, pivot x = 40 cm\nWhat are the mass M of the rod and the distance d of its centre of gravity from the 0 cm end?",
+      "options": [
+        "M = 100 g, d = 60 cm",
+        "M = 150 g, d = 50 cm",
+        "M = 100 g, d = 50 cm",
+        "M = 200 g, d = 70 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "From Trial 1, 100 × 30 = M(d − 30) = 3000; from Trial 2, 50 × 40 = M(d − 40) = 2000. Subtracting gives M × 10 = 1000, so M = 100 g, and substituting back gives 100(d − 40) = 2000, hence d = 60 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q9",
+      "question": "In the Fosbury Flop high-jump technique, an athlete arches their back while crossing the bar. Why does this technique allow the athlete to clear a higher bar than an upright jump with the same take-off energy?",
+      "options": [
+        "Arching the back reduces the athlete's weight momentarily at the peak of the jump",
+        "The curved posture shifts the athlete's centre of gravity outside the body so it can pass beneath the bar",
+        "The horizontal speed increases at the highest point, creating an upward centripetal force",
+        "Bending the spine lowers the mass of the upper torso relative to the legs"
+      ],
+      "correctIndex": 1,
+      "explanation": "The centre of gravity of a body depends on its mass distribution and does not need to lie inside the physical material. Arching the body places the centre of gravity outside the torso so it can pass just beneath the bar while the body clears it.",
+      "difficulty": "Advanced",
+      "topicTag": "Centre of Gravity: A Single Point for Weight"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q10",
+      "question": "An engineer builds a straight sensor boom by joining two uniform rods end-to-end along the x-axis: Rod A (length 0.40 m, mass 1.0 kg) spans from x = 0 to x = 0.40 m, and Rod B (length 0.80 m, mass 3.0 kg) spans from x = 0.40 m to x = 1.20 m. At what distance from x = 0 does the centre of gravity of the combined boom lie?",
+      "options": [
+        "0.50 m",
+        "0.60 m",
+        "0.65 m",
+        "0.75 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rod A has its centre of gravity at x₁ = 0.20 m (mass 1.0 kg) and Rod B has its centre of gravity at x₂ = 0.40 + 0.40 = 0.80 m (mass 3.0 kg). Thus x_CG = (1.0 × 0.20 + 3.0 × 0.80) ÷ (1.0 + 3.0) = 2.60 ÷ 4.0 = 0.65 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Centre of Gravity: A Single Point for Weight"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q11",
+      "question": "In a laboratory experiment using a plumb line to locate the centre of gravity of an irregular cardboard lamina, the lamina is hung freely from a pin near its edge. Why must its centre of gravity come to rest vertically below the suspension pin?",
+      "options": [
+        "Because the pin exerts zero upward reaction force when the centre of gravity is directly below it",
+        "Because the mass of the lamina is always concentrated at the bottom edge when hung vertically",
+        "Because any horizontal offset between the pin and the centre of gravity creates a restoring moment due to weight until they align vertically",
+        "Because air resistance pushes the lamina until its largest area faces downward"
+      ],
+      "correctIndex": 2,
+      "explanation": "If the centre of gravity is offset horizontally from the suspension pin, the weight produces a turning moment about the pin. The lamina rotates until the line of action of weight passes directly through the pin, reducing the moment to zero.",
+      "difficulty": "Advanced",
+      "topicTag": "Centre of Gravity: A Single Point for Weight"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q12",
+      "question": "A uniform cylindrical metal flask of height 2.0 m is completely filled with water and rests upright on a flat bench. A small tap at its base is opened so that the water drains out steadily until the flask is completely empty. How does the height of the centre of gravity of the flask-and-water system change during this process?",
+      "options": [
+        "It falls continuously until the flask is empty",
+        "It remains fixed at 1.0 m throughout because the flask is uniform",
+        "It rises continuously as the water leaves from the bottom",
+        "It first falls below 1.0 m and then rises back to 1.0 m when completely empty"
+      ],
+      "correctIndex": 3,
+      "explanation": "Both the completely full flask and the completely empty uniform flask have their centre of gravity at the midpoint (1.0 m). While partially full, the remaining water sits in the lower half, pulling the combined centre of gravity below 1.0 m before it rises back to 1.0 m as the last water drains out.",
+      "difficulty": "Advanced",
+      "topicTag": "Centre of Gravity: A Single Point for Weight"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q13",
+      "question": "A uniform rectangular shipping crate of width 1.0 m and height 1.73 m rests on a flatbed ramp that is slowly tilted. Assuming the crate does not slide, at what maximum angle of inclination θ from the horizontal will the crate just begin to topple? (Take tan 30° ≈ 0.58 and tan 60° ≈ 1.73)",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "75°"
+      ],
+      "correctIndex": 0,
+      "explanation": "Toppling begins when the vertical line through the centre of gravity passes through the lower base edge, which occurs when tan θ = (w ÷ 2) ÷ (h ÷ 2) = w ÷ h. Here tan θ = 1.0 ÷ 1.73 ≈ 0.58, giving θ = 30°.",
+      "difficulty": "Advanced",
+      "topicTag": "Stability: When Does It Topple, When Does It Stand?"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q14",
+      "question": "A uniform upright refrigerator of weight 800 N is 0.80 m wide and 2.0 m tall. A mover pushes horizontally against its top edge to tilt it about the opposite bottom edge without slipping. What minimum horizontal force F is needed to just start tipping the refrigerator?",
+      "options": [
+        "80 N",
+        "160 N",
+        "320 N",
+        "400 N"
+      ],
+      "correctIndex": 1,
+      "explanation": "Taking moments about the opposite bottom edge, the overturning moment F × 2.0 m must equal the restoring moment of the weight W × (w ÷ 2) = 800 N × 0.40 m = 320 N·m. Hence F = 320 ÷ 2.0 = 160 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Stability: When Does It Topple, When Does It Stand?"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q15",
+      "question": "A sculptor places three solid bronze objects on a flat marble floor: (I) a bowling ball, (II) a pyramid resting on its flat square base, and (III) an identical pyramid balanced on its pointed apex. If each is given a very small sideways nudge, how does the height of its centre of gravity (CG) change, and what type of equilibrium does each represent?",
+      "options": [
+        "(I) CG rises (stable); (II) CG unchanged (neutral); (III) CG falls (unstable)",
+        "(I) CG unchanged (neutral); (II) CG falls (stable); (III) CG rises (unstable)",
+        "(I) CG unchanged (neutral); (II) CG rises (stable); (III) CG falls (unstable)",
+        "(I) CG falls (unstable); (II) CG rises (stable); (III) CG unchanged (neutral)"
+      ],
+      "correctIndex": 2,
+      "explanation": "A rolling sphere keeps its centre of gravity at constant height (neutral equilibrium), a pyramid on its base lifts its centre of gravity when tilted (stable equilibrium), and a pyramid on its apex lowers its centre of gravity on any nudge (unstable equilibrium).",
+      "difficulty": "Advanced",
+      "topicTag": "Stability: When Does It Topple, When Does It Stand?"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q16",
+      "question": "Why do transport safety standards require double-decker city buses to pass a 28° static tilt test with full sandbags placed on the upper deck and an empty lower deck, rather than the reverse?",
+      "options": [
+        "Weight on the upper deck lowers the bus's centre of gravity, making the test easier to measure",
+        "Loading only the upper deck increases the wheelbase width of the tyres under compression",
+        "Weight on the lower deck would create an upward buoyant force that distorts the test",
+        "Loading only the upper deck raises the centre of gravity to its highest position, testing the worst-case toppling risk"
+      ],
+      "correctIndex": 3,
+      "explanation": "Stability decreases as the centre of gravity rises because a smaller tilt angle shifts the vertical line of action of weight outside the base. Loading only the upper deck maximizes the centre of gravity height, verifying that the bus will not topple even in the worst-case passenger distribution.",
+      "difficulty": "Advanced",
+      "topicTag": "Stability: When Does It Topple, When Does It Stand?"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q17",
+      "question": "A 1200 kg electric car rounds a flat circular highway exit ramp of radius 50 m at a steady speed of 54 km/h. What magnitude of sideways frictional force must the road exert on the tyres to provide the required centripetal force?",
+      "options": [
+        "360 N",
+        "5400 N",
+        "2700 N",
+        "69 984 N"
+      ],
+      "correctIndex": 1,
+      "explanation": "First convert speed to SI units: v = 54 × (5 ÷ 18) = 15 m/s. The required centripetal force provided by sideways friction is F_c = m v² ÷ r = (1200 × 15²) ÷ 50 = 5400 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q18",
+      "question": "A communications satellite orbits Earth in a perfectly circular path at a constant speed of 3.1 km/s. Which statement about its motion is completely correct?",
+      "options": [
+        "Its velocity is constant, so no net force acts on it",
+        "Its acceleration is constant in both magnitude and direction",
+        "Its speed is constant, its acceleration always points toward Earth's centre, and gravity does zero work on it",
+        "A tangential forward force balances gravity to keep it moving at 3.1 km/s"
+      ],
+      "correctIndex": 2,
+      "explanation": "In uniform circular motion, speed is constant while velocity direction changes continuously, requiring a centripetal acceleration directed toward the centre. Because this gravitational force is always perpendicular to the satellite's displacement, it does zero work.",
+      "difficulty": "Advanced",
+      "topicTag": "Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q19",
+      "question": "A laboratory centrifuge spins a 20 g blood sample tube in a horizontal circle of radius 10 cm at 300 revolutions per minute (rpm). Taking π² ≈ 10, what is the centripetal force acting on the sample tube?",
+      "options": [
+        "0.40 N",
+        "7200 N",
+        "20 N",
+        "2.0 N"
+      ],
+      "correctIndex": 3,
+      "explanation": "Convert to SI units: m = 0.020 kg, r = 0.10 m, and frequency f = 300 ÷ 60 = 5 rev/s. Using v = 2πrf = π m/s, the centripetal force is F_c = m v² ÷ r = (0.020 × π²) ÷ 0.10 = 0.20 × 10 = 2.0 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q20",
+      "question": "A hammer-throw athlete whirls a heavy steel ball in a horizontal circle on a wire and releases it at the exact instant the ball reaches the northernmost point of its clockwise circular path (viewed from above). In which direction does the ball travel immediately after release, and why?",
+      "options": [
+        "Due East, along the tangent to the circle, because no net horizontal force acts on it after release",
+        "Due North, radially outward, pushed away by the centrifugal force",
+        "Due West, opposite to the centripetal force",
+        "In a curved outward spiral, because circular inertia keeps bending its path"
+      ],
+      "correctIndex": 0,
+      "explanation": "Viewed from above, clockwise motion at the northernmost (12 o'clock) point has an instantaneous velocity directed due East (toward 3 o'clock). When the wire is released, the centripetal force vanishes and inertia carries the ball straight along that eastern tangent.",
+      "difficulty": "Advanced",
+      "topicTag": "Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q21",
+      "question": "An SUV of track width (distance between left and right wheels) 1.6 m and centre of gravity height 1.0 m above the road takes a flat circular turn of radius 50 m. Taking g = 10 m/s² and assuming the tyres do not skid, what is the maximum speed at which the SUV can round the curve without its inner wheels lifting off the ground?",
+      "options": [
+        "14.1 m/s",
+        "22.4 m/s",
+        "28.3 m/s",
+        "20.0 m/s"
+      ],
+      "correctIndex": 3,
+      "explanation": "At the verge of tipping, the overturning moment of the inward tyre friction about the CG equals the restoring moment of the outer normal force: (m v² ÷ r) × h = m g × (w ÷ 2). Thus v² = g r w ÷ (2h) = (10 × 50 × 1.6) ÷ (2 × 1.0) = 400, giving v = 20.0 m/s.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q22",
+      "question": "A construction tower crane has a uniform horizontal jib of total length 30 m and mass 6000 kg, extending 20 m to the right of the central mast and 10 m to the left. A fixed concrete counterweight of mass 12 000 kg is mounted at the far left end (10 m from the mast). What maximum load mass M can the crane lift at the far right tip (20 m from the mast) without creating a net clockwise turning moment about the mast?",
+      "options": [
+        "3000 kg",
+        "4500 kg",
+        "6000 kg",
+        "7500 kg"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 30 m uniform jib has its centre of gravity at its midpoint, which lies 5.0 m to the right of the mast. Balancing moments about the mast: 12 000 × 10 = (6000 × 5.0) + (M × 20), giving 20 M = 90 000 and M = 4500 kg.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q23",
+      "question": "A horizontal flywheel of radius 0.25 m is driven clockwise by a motor delivering a pure couple of 15 N·m. To hold the flywheel stationary during a brake test, a single brake pad presses against the top of the outer rim, exerting a tangential friction force F_b. What must be the magnitude of F_b, and what horizontal reaction force does the central axle exert on the flywheel for complete equilibrium?",
+      "options": [
+        "F_b = 30 N; axle reaction = 0 N",
+        "F_b = 30 N; axle reaction = 30 N",
+        "F_b = 60 N; axle reaction = 0 N",
+        "F_b = 60 N; axle reaction = 60 N"
+      ],
+      "correctIndex": 3,
+      "explanation": "To balance the 15 N·m clockwise couple at radius 0.25 m, the tangential brake force must be F_b = 15 ÷ 0.25 = 60 N. Because the motor couple contributes zero net translational force, the central axle must exert an equal and opposite 60 N horizontal reaction force to keep the flywheel in translational equilibrium.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q24",
+      "question": "In a circular-motion lab experiment, a student whirls a rubber stopper of mass m in a horizontal circle of fixed radius r = 0.50 m and plots the string tension T on the vertical axis against the square of the speed v² on the horizontal axis. The best-fit straight line passes through the origin and through the point (v² = 16 m²/s², T = 0.80 N). What is the mass m of the rubber stopper?",
+      "options": [
+        "25 g",
+        "50 g",
+        "100 g",
+        "200 g"
+      ],
+      "correctIndex": 0,
+      "explanation": "From T = (m ÷ r) v², the gradient of the T against v² graph equals m ÷ r = 0.80 ÷ 16 = 0.050 kg/m. Multiplying by r = 0.50 m yields m = 0.025 kg = 25 g.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q25",
+      "question": "A Ferris wheel rotates at a constant speed in a vertical plane, with each passenger cabin suspended freely from a pivot at its roof so it always hangs upright. Consider these four statements:\nI. The cabin's centre of gravity hangs directly below its roof pivot, keeping it in stable equilibrium.\nII. The net force on a passenger at the very top of the wheel is zero because they feel lighter.\nIII. The passenger's speed is constant, while a constant-magnitude centripetal force always acts toward the wheel's hub.\nIV. The motor applies a driving couple to overcome axle friction and maintain steady rotation.\nWhich of the statements are correct?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, III, and IV only",
+        "I, II, III, and IV"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statements I, III, and IV are correct: hanging below the pivot ensures stable equilibrium, steady circular motion requires a constant-magnitude inward centripetal force, and a driving couple overcomes friction. Statement II is false because at the top, the net force is non-zero and equals the downward centripetal force (mg − N = mv² ÷ r).",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q26",
+      "question": "A bus driver turns a circular steering wheel of radius 25 cm by applying two equal and opposite tangential forces of 16 N at diametrically opposite points on the rim. What is the magnitude of the couple produced, and how would its moment change if calculated about a point on the rim instead of the centre?",
+      "options": [
+        "4.0 N·m; it doubles when calculated about a point on the rim",
+        "8.0 N·m; it remains 8.0 N·m about any point in the plane of the wheel",
+        "8.0 N·m; it becomes 4.0 N·m when calculated about a point on the rim",
+        "4.0 N·m; it remains 4.0 N·m about any point in the plane of the wheel"
+      ],
+      "correctIndex": 1,
+      "explanation": "The moment of a couple is F × d = 16 N × (2 × 0.25 m) = 8.0 N·m, and a couple produces the exact same turning moment about every point in its plane.",
+      "difficulty": "Advanced",
+      "topicTag": "Couple: A Turning Pair of Forces"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q27",
+      "question": "In a torque-calibration rig, a rigid horizontal bar free to rotate about a frictionless vertical axle is acted upon by a clockwise couple of two 25 N forces separated by 30 cm. To hold the bar in rotational equilibrium using an anti-clockwise couple of two parallel forces separated by 12 cm, what must be the magnitude of each force in the second couple?",
+      "options": [
+        "10.0 N",
+        "31.25 N",
+        "62.5 N",
+        "125.0 N"
+      ],
+      "correctIndex": 2,
+      "explanation": "For rotational equilibrium, the counter-clockwise couple must equal the clockwise couple: F₂ × 0.12 m = 25 N × 0.30 m = 7.5 N·m, giving F₂ = 7.5 ÷ 0.12 = 62.5 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Couple: A Turning Pair of Forces"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q28",
+      "question": "A robotics engineer tests a horizontal rectangular inspection hatch (width 0.50 m, height 0.40 m) with four forces acting along its edges: two 10 N forces along the top and bottom edges (0.40 m apart) tend to rotate it clockwise, while two 12 N forces along the left and right edges (0.50 m apart) tend to rotate it anti-clockwise. What are the net turning effect and net linear force on the hatch?",
+      "options": [
+        "2.0 N·m anti-clockwise; net linear force is 0 N",
+        "2.0 N·m clockwise; net linear force is 0 N",
+        "10.0 N·m anti-clockwise; net linear force is 4 N",
+        "2.0 N·m anti-clockwise; net linear force is 2 N"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each pair of equal and opposite forces cancels out linearly (net force = 0 N). The net turning effect is the difference of the two couples: (12 N × 0.50 m) − (10 N × 0.40 m) = 6.0 − 4.0 = 2.0 N·m anti-clockwise.",
+      "difficulty": "Advanced",
+      "topicTag": "Couple: A Turning Pair of Forces"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q29",
+      "question": "A watchmaker uses a precision screwdriver to apply a pure couple of 0.18 N·m to a brass screw by gripping the cylindrical handle of diameter 12 mm between thumb and forefinger. What tangential force does each finger exert on the handle?",
+      "options": [
+        "1.5 N",
+        "7.5 N",
+        "30 N",
+        "15 N"
+      ],
+      "correctIndex": 3,
+      "explanation": "Convert the handle diameter to metres: d = 12 mm = 0.012 m. Since the couple is τ = F × d, each finger exerts F = 0.18 ÷ 0.012 = 15 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Couple: A Turning Pair of Forces"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q30",
+      "question": "A uniform swimming-pool diving board of length 4.0 m and weight 400 N is bolted to the deck at its rear end A (0 m) and rests on a fulcrum roller at B (1.0 m from A). When a diver of weight 600 N stands at the free tip C (4.0 m from A), what is the upward force from fulcrum B, and what force does bolt A exert on the board?",
+      "options": [
+        "3200 N; bolt A pulls downward with 2200 N",
+        "3200 N; bolt A pushes upward with 2200 N",
+        "1000 N; bolt A exerts zero force",
+        "2200 N; bolt A pulls downward with 1200 N"
+      ],
+      "correctIndex": 0,
+      "explanation": "Taking moments about bolt A: R_B × 1.0 m = (400 N × 2.0 m) + (600 N × 4.0 m) = 3200 N·m, so R_B = 3200 N upward. Vertical force balance (3200 + F_A = 400 + 600) gives F_A = −2200 N, meaning bolt A pulls downward with 2200 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q31",
+      "question": "A student balances a uniform 100 cm metre rule horizontally on a knife-edge at the 35 cm mark by hanging a load W at different positions x to the left of the pivot: at x = 5 cm, W = 0.60 N; at x = 15 cm, W = 0.90 N; at x = 25 cm, W = 1.80 N. What is the weight of the metre rule?",
+      "options": [
+        "0.90 N",
+        "1.20 N",
+        "1.80 N",
+        "2.40 N"
+      ],
+      "correctIndex": 1,
+      "explanation": "In every trial, the anti-clockwise load moment about the 35 cm pivot is constant: 0.60 × 30 = 0.90 × 20 = 1.80 × 10 = 18 N·cm. Since the uniform rule's weight acts at 50 cm (15 cm from the pivot), W_rule = 18 ÷ 15 = 1.20 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q32",
+      "question": "Four systems are observed in a physics study: (I) a high-speed train gliding along a straight, level track at a constant 300 km/h; (II) a skydiver descending vertically at constant terminal velocity; (III) a pendulum bob momentarily at rest at the highest point of its swing; (IV) a racing car rounding a flat circular corner at a constant 80 km/h. Which of these systems are in mechanical equilibrium?",
+      "options": [
+        "Only (II) and (III)",
+        "Only (I), (II), and (IV)",
+        "Only (I) and (II)",
+        "All four: (I), (II), (III), and (IV)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mechanical equilibrium requires zero net force and zero net moment, which holds for both (I) constant-velocity linear motion and (II) constant terminal velocity. A pendulum at its extreme experiences a restoring force, and a cornering car experiences a net centripetal force.",
+      "difficulty": "Advanced",
+      "topicTag": "Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q33",
+      "question": "A uniform horizontal shop sign of length 2.0 m and weight 120 N is hinged to a vertical wall at its left end. A light support cable attached to the right end makes an angle of 30° with the horizontal sign and is anchored to the wall above the hinge. What is the tension in the cable? (Take sin 30° = 0.50, cos 30° = 0.87)",
+      "options": [
+        "60 N",
+        "69 N",
+        "120 N",
+        "240 N"
+      ],
+      "correctIndex": 2,
+      "explanation": "Taking moments about the hinge: (T sin 30°) × 2.0 m = 120 N × 1.0 m. Since sin 30° = 0.50, we get 1.0 × T = 120 N, so T = 120 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Equilibrium: When Nothing Shifts or Rotates"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q34",
+      "question": "An aerospace technician starts with a uniform square metal plate of side 12 cm whose bottom-left corner lies at the origin (0, 0), and cuts away a 6 cm × 6 cm square from its top-right corner. What are the coordinates (x, y) of the centre of gravity of the remaining L-shaped plate?",
+      "options": [
+        "(4.5 cm, 4.5 cm)",
+        "(5.0 cm, 5.0 cm)",
+        "(5.5 cm, 5.5 cm)",
+        "(6.0 cm, 6.0 cm)"
+      ],
+      "correctIndex": 1,
+      "explanation": "The remaining L-shape consists of three equal 6 cm × 6 cm squares with centres at (3, 3), (9, 3), and (3, 9). Averaging their coordinates gives x_CG = (3 + 9 + 3) ÷ 3 = 5.0 cm and y_CG = (3 + 3 + 9) ÷ 3 = 5.0 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Centre of Gravity: A Single Point for Weight"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q35",
+      "question": "A delivery van of mass 2000 kg has its centre of gravity 1.80 m behind the front axle. A 500 kg generator is loaded into the rear cargo bay at 3.80 m behind the front axle. By how much, and in which direction, does the combined centre of gravity shift?",
+      "options": [
+        "0.50 m toward the rear",
+        "0.40 m toward the front",
+        "1.00 m toward the rear",
+        "0.40 m toward the rear"
+      ],
+      "correctIndex": 3,
+      "explanation": "The combined CG lies at x = (2000 × 1.8 + 500 × 3.8) ÷ (2000 + 500) = 5500 ÷ 2500 = 2.20 m behind the front axle. Thus it shifts 2.20 − 1.80 = 0.40 m toward the rear.",
+      "difficulty": "Advanced",
+      "topicTag": "Centre of Gravity: A Single Point for Weight"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q36",
+      "question": "Read the Assertion (A) and Reason (R) below and choose the correct option.\nAssertion (A): The centre of gravity of a uniform circular lifebuoy ring lies at its geometric centre, even though there is only empty space at that point.\nReason (R): The centre of gravity of a body is the point where the algebraic sum of moments of the weights of all its particles is zero, so it need not lie within the solid material of the body.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because the ring is symmetric, the gravitational moments of all opposite mass elements cancel at its geometric centre, proving that a body's centre of gravity can lie outside its solid material.",
+      "difficulty": "Advanced",
+      "topicTag": "Centre of Gravity: A Single Point for Weight"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q37",
+      "question": "A uniform straight copper wire of length 40 cm has its centre of gravity at its midpoint. A student bends the wire at its midpoint into an exact 90° L-shape with two 20 cm arms. Where is the centre of gravity of the bent wire located now?",
+      "options": [
+        "At the bend itself, because equal lengths of wire lie on both sides",
+        "In the empty space inside the 90° angle, 5 cm from each arm (about 7.1 cm from the bend)",
+        "Midway along the line joining the two free ends, about 14.1 cm from the bend",
+        "10 cm from each arm, because each arm's own centre of gravity is at its 10 cm midpoint"
+      ],
+      "correctIndex": 1,
+      "explanation": "The two 20 cm arms have their individual centres of gravity at (10 cm, 0) and (0, 10 cm) from the bend. Their midpoint is at (5 cm, 5 cm)—5 cm from each arm and √(5² + 5²) ≈ 7.1 cm from the bend in the empty space inside the angle.",
+      "difficulty": "Advanced",
+      "topicTag": "Centre of Gravity: A Single Point for Weight"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q38",
+      "question": "A uniform solid wooden block with a square base of width b = 20 cm and height h = 50 cm rests on a rough adjustable ramp whose tilt angle θ is slowly increased from 0°. The block would start sliding when tan θ reaches the coefficient of static friction μ = 0.50. What happens first?",
+      "options": [
+        "The block topples first, because b ÷ h = 0.40 is less than μ = 0.50",
+        "The block slides first, because μ = 0.50 is greater than b ÷ h = 0.40",
+        "The block slides and topples simultaneously at tan θ = 0.45",
+        "Neither occurs until θ exceeds 45°, because the base is square"
+      ],
+      "correctIndex": 0,
+      "explanation": "A uniform block topples when the vertical through its CG passes the base edge, at tan θ = b ÷ h = 20 ÷ 50 = 0.40. Since 0.40 < μ = 0.50, the toppling angle is reached before the sliding angle.",
+      "difficulty": "Advanced",
+      "topicTag": "Stability: When Does It Topple, When Does It Stand?"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q39",
+      "question": "A harbour navigation buoy has a heavy cast-iron ballast fixed inside its rounded hemispherical base and a lightweight hollow aluminium mast on top. When a wave tilts the buoy by 30° from the vertical, why does it automatically swing back upright?",
+      "options": [
+        "Tilting lowers the centre of gravity, creating a moment that locks the buoy upright",
+        "Tilting raises the centre of gravity, and the weight produces a restoring moment about the new point of contact",
+        "The aluminium mast creates a downward couple that cancels the wave's force",
+        "The centre of gravity stays at the exact same height during tilting, placing the buoy in neutral equilibrium"
+      ],
+      "correctIndex": 1,
+      "explanation": "With the heavy ballast keeping the CG low inside the rounded base, tilting raises the CG and places the weight's line of action on the upright side of the new contact point, creating a restoring moment (stable equilibrium).",
+      "difficulty": "Advanced",
+      "topicTag": "Stability: When Does It Topple, When Does It Stand?"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q40",
+      "question": "A steel ball bearing rests on a smooth sculpted track at three horizontal locations: a valley bottom (P), a hilltop peak (Q), and a flat horizontal shelf (R). Which option correctly matches each position with its equilibrium type and the change in the ball's centre of gravity upon a tiny sideways nudge?",
+      "options": [
+        "P: Unstable (CG rises); Q: Stable (CG falls); R: Neutral (CG unchanged)",
+        "P: Stable (CG falls); Q: Unstable (CG rises); R: Neutral (CG rises)",
+        "P: Stable (CG rises); Q: Unstable (CG falls); R: Neutral (CG unchanged)",
+        "P: Neutral (CG unchanged); Q: Unstable (CG falls); R: Stable (CG rises)"
+      ],
+      "correctIndex": 2,
+      "explanation": "In stable equilibrium (valley P) a small nudge raises the CG; in unstable equilibrium (peak Q) a nudge lowers the CG; in neutral equilibrium (flat shelf R) the CG height remains unchanged.",
+      "difficulty": "Advanced",
+      "topicTag": "Stability: When Does It Topple, When Does It Stand?"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q41",
+      "question": "A mobile rescue crane of weight 40 000 N rests on left and right outrigger pads spaced 4.0 m apart, with its own centre of gravity midway between them (2.0 m from each pad). Ignoring the boom's weight, what is the maximum weight of a rescue pod the crane can suspend at a horizontal distance of 8.0 m to the right of the right outrigger pad before the left outrigger begins to lift off the ground?",
+      "options": [
+        "5 000 N",
+        "16 000 N",
+        "20 000 N",
+        "10 000 N"
+      ],
+      "correctIndex": 3,
+      "explanation": "Just before tipping about the right outrigger pad, the left pad's reaction drops to zero: W_pod × 8.0 m = 40 000 N × 2.0 m = 80 000 N·m, giving W_pod = 10 000 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Stability: When Does It Topple, When Does It Stand?"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q42",
+      "question": "A cyclist and bicycle of combined mass 75 kg round a flat circular track of radius 25 m at a constant speed of 36 km/h. What is the minimum horizontal static friction force between the tyres and the track required to prevent skidding?",
+      "options": [
+        "30 N",
+        "300 N",
+        "600 N",
+        "3888 N"
+      ],
+      "correctIndex": 1,
+      "explanation": "First convert speed to m/s: v = 36 × (1000 ÷ 3600) = 10 m/s. The required centripetal friction force is F_c = m v² ÷ r = (75 × 10²) ÷ 25 = 300 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q43",
+      "question": "A washing machine drum spins a 0.80 kg wet towel in a circular path of radius 0.25 m at a constant speed of 6.0 m/s. Over exactly half a revolution, what are the work done by the centripetal force on the towel and the magnitude of the change in the towel's velocity?",
+      "options": [
+        "Work done = 0 J; magnitude of velocity change = 0 m/s",
+        "Work done = 90 J; magnitude of velocity change = 12.0 m/s",
+        "Work done = 0 J; magnitude of velocity change = 12.0 m/s",
+        "Work done = 180 J; magnitude of velocity change = 6.0 m/s"
+      ],
+      "correctIndex": 2,
+      "explanation": "The centripetal force is always at 90° to the instantaneous displacement, so it does 0 J of work. After half a revolution, the velocity has reversed direction from +6.0 m/s to −6.0 m/s, giving |Δv| = |−6.0 − 6.0| = 12.0 m/s.",
+      "difficulty": "Advanced",
+      "topicTag": "Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q44",
+      "question": "A highway engineer redesigns a flat circular exit ramp so that cars can safely travel around it at twice the original maximum speed without requiring any greater friction between tyres and asphalt. By what factor must the radius of the ramp be multiplied?",
+      "options": [
+        "2",
+        "√2",
+        "8",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since F_max = m v² ÷ r, keeping F_max and m constant gives r ∝ v². Doubling the maximum speed (2v) therefore requires multiplying the radius by 2² = 4.",
+      "difficulty": "Advanced",
+      "topicTag": "Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q45",
+      "question": "Read the Assertion (A) and Reason (R) below and choose the correct option.\nAssertion (A): When a car makes a sharp left turn on a level road, an unfastened briefcase resting on the smooth dashboard slides toward the right side of the car.\nReason (R): A real outward centrifugal force pushes the briefcase toward the right whenever the car turns toward the left.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 2,
+      "explanation": "The briefcase does slide right relative to the car (A is true), but no real outward force pushes it—by inertia, it tends to continue straight while the car accelerates left underneath it (R is false).",
+      "difficulty": "Advanced",
+      "topicTag": "Circular Motion and Centripetal Force"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q46",
+      "question": "A cyclist rounds a flat circular curve of radius 20 m at a constant speed of 10 m/s and leans inward at an angle θ to the vertical so that the resultant of the normal reaction and inward friction passes directly through the cyclist's centre of gravity. Taking g = 10 m/s², what must tan θ equal?",
+      "options": [
+        "0.25",
+        "1.00",
+        "2.00",
+        "0.50"
+      ],
+      "correctIndex": 3,
+      "explanation": "For rotational equilibrium about the CG, tan θ = f ÷ N = (m v² ÷ r) ÷ (m g) = v² ÷ (r g) = 10² ÷ (20 × 10) = 0.50.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q47",
+      "question": "A 4.0 m non-uniform steel girder of weight 800 N rests horizontally on two end supports A (at 0 m) and B (at 4.0 m), with its centre of gravity 1.5 m from A. An external motor also applies a pure clockwise couple of 400 N·m to the girder. What is the upward normal reaction at support B?",
+      "options": [
+        "400 N",
+        "300 N",
+        "200 N",
+        "500 N"
+      ],
+      "correctIndex": 0,
+      "explanation": "Taking moments about A: R_B × 4.0 m = (800 N × 1.5 m) + 400 N·m = 1600 N·m, because a pure couple contributes the same 400 N·m moment about every point. Hence R_B = 1600 ÷ 4.0 = 400 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q48",
+      "question": "In a circular-motion lab, a 0.50 kg brass bob on a light string is whirled in a horizontal circle so the string sweeps out a cone at a steady angle of 37° to the vertical. Taking g = 10 m/s², sin 37° = 0.60, and cos 37° = 0.80, what are the tension T in the string and the centripetal force F_c on the bob?",
+      "options": [
+        "T = 6.25 N; F_c = 3.75 N",
+        "T = 5.00 N; F_c = 3.00 N",
+        "T = 8.33 N; F_c = 6.67 N",
+        "T = 6.25 N; F_c = 5.00 N"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vertical equilibrium gives T cos 37° = m g = 0.50 × 10 = 5.0 N, so T = 5.0 ÷ 0.80 = 6.25 N. The horizontal component supplies the centripetal force: F_c = T sin 37° = 6.25 × 0.60 = 3.75 N.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q49",
+      "question": "A student whirls a rubber bung of mass m in a horizontal circle of fixed radius r = 0.50 m and plots the centripetal force F (y-axis, in N) against the square of the speed v² (x-axis, in m²/s²). The best-fit straight line passes through (0, 0) and (20 m²/s², 4.0 N). What is the mass m of the rubber bung?",
+      "options": [
+        "0.05 kg",
+        "0.20 kg",
+        "0.40 kg",
+        "0.10 kg"
+      ],
+      "correctIndex": 3,
+      "explanation": "From F = (m ÷ r) v², the slope of the F versus v² graph equals m ÷ r = 4.0 ÷ 20 = 0.20 kg/m. Multiplying by r = 0.50 m gives m = 0.20 × 0.50 = 0.10 kg.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-moments-and-circular-motion-s10-q50",
+      "question": "An automotive engineering team is optimizing a racing car to corner faster on a flat circuit without either skidding or rolling over. Which combination of design changes simultaneously improves both its resistance to toppling and its maximum safe cornering speed?",
+      "options": [
+        "Raise the chassis for higher ground clearance, narrow the track width, and double the car's mass",
+        "Lower the centre of gravity, narrow the track width, and reduce tyre grip to decrease centrifugal force",
+        "Double the car's mass while keeping the centre of gravity high, because heavier cars always corner faster without skidding",
+        "Lower the centre of gravity, widen the track width, and use higher-grip tyres to increase maximum static friction"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lowering the CG and widening the track width increase the rollover margin (b ÷ 2h), while higher-grip tyres increase the maximum static friction available to provide centripetal force at higher cornering speeds.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

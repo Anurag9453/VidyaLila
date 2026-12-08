@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-current-electricity-ii",
+  "chapterTitle": "Current Electricity II: Cells, Networks and Real Components",
+  "classGrade": 10,
+  "subject": "Physics",
+  "setNumber": 10,
+  "difficulty": "Advanced",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": "class-10-current-electricity-ii-s10-q1",
+      "question": "A 12 V car battery with an internal resistance of 0.08 Ω is being recharged by the vehicle's alternator with a steady current of 25 A. What is the terminal potential difference across the battery during charging?",
+      "options": [
+        "10.0 V",
+        "12.0 V",
+        "14.0 V",
+        "14.8 V"
+      ],
+      "correctIndex": 2,
+      "explanation": "During charging, current is forced into the positive terminal, so terminal voltage is V = E + Ir = 12 + (25 × 0.08) = 14.0 V.",
+      "difficulty": "Advanced",
+      "topicTag": "EMF and Internal Resistance: The Secret Inside a Cell"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q2",
+      "question": "In a laboratory test of a rechargeable lithium-ion cell, a graph of terminal voltage V (vertical axis) against current I (horizontal axis) is a straight line cutting the V-axis at 3.6 V and the I-axis at 9.0 A. What are the cell's EMF (E), internal resistance (r), and terminal voltage when delivering 2.5 A?",
+      "options": [
+        "E = 3.6 V, r = 2.5 Ω, V = 1.1 V",
+        "E = 3.6 V, r = 0.4 Ω, V = 2.6 V",
+        "E = 3.6 V, r = 0.4 Ω, V = 4.6 V",
+        "E = 9.0 V, r = 0.4 Ω, V = 8.0 V"
+      ],
+      "correctIndex": 1,
+      "explanation": "From V = E − Ir, the V-intercept gives E = 3.6 V and the I-intercept gives r = E ÷ I_max = 3.6 ÷ 9.0 = 0.4 Ω. At I = 2.5 A, V = 3.6 − (2.5 × 0.4) = 2.6 V.",
+      "difficulty": "Advanced",
+      "topicTag": "EMF and Internal Resistance: The Secret Inside a Cell"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q3",
+      "question": "A battery pack powering a remote weather station supplies 2.0 A to a 4 Ω heater, and 1.0 A when the heater is replaced by a 9 Ω radio transmitter. What are the EMF and internal resistance of the battery pack?",
+      "options": [
+        "E = 10 V, r = 1.0 Ω",
+        "E = 9 V, r = 0.5 Ω",
+        "E = 12 V, r = 2.0 Ω",
+        "E = 8 V, r = 1.0 Ω"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using E = I(R + r) for both loads gives 2.0(4 + r) = 1.0(9 + r), which solves to r = 1.0 Ω and E = 1.0 × (9 + 1) = 10 V.",
+      "difficulty": "Advanced",
+      "topicTag": "EMF and Internal Resistance: The Secret Inside a Cell"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q4",
+      "question": "A field transceiver is powered by a battery of EMF 12 V and internal resistance 3 Ω. To deliver the maximum possible power to an external load resistor R, what value of R is required, and what is the electrical efficiency of the circuit at maximum power transfer?",
+      "options": [
+        "R = 6 Ω, efficiency = 75%",
+        "R = 3 Ω, efficiency = 100%",
+        "R = 1.5 Ω, efficiency = 33%",
+        "R = 3 Ω, efficiency = 50%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Maximum power is transferred to the load when R = r = 3 Ω. At this condition, half the total power is dissipated inside the cell and half in the load, giving an efficiency of R ÷ (R + r) = 50%.",
+      "difficulty": "Advanced",
+      "topicTag": "EMF and Internal Resistance: The Secret Inside a Cell"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q5",
+      "question": "A technician builds a series pack of 6 identical cells (each 1.5 V, 0.5 Ω) to power a 7.0 Ω drone searchlight, but accidentally inserts 1 cell with reversed polarity. What current flows through the searchlight?",
+      "options": [
+        "0.60 A",
+        "0.67 A",
+        "0.75 A",
+        "0.90 A"
+      ],
+      "correctIndex": 0,
+      "explanation": "One reversed cell cancels one forward cell, leaving E_net = (5 − 1) × 1.5 = 6.0 V, while all 6 internal resistances still add in series (r_net = 6 × 0.5 = 3.0 Ω). Hence I = 6.0 ÷ (7.0 + 3.0) = 0.60 A.",
+      "difficulty": "Advanced",
+      "topicTag": "Combination of Cells: Series, Parallel, and Battery Packs"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q6",
+      "question": "Two hospital backup batteries are connected in parallel (positive to positive, negative to negative) across a DC bus: Battery A has EMF 12 V and internal resistance 2 Ω, while Battery B has EMF 6 V and internal resistance 1 Ω. What are the equivalent EMF and equivalent internal resistance of this combination?",
+      "options": [
+        "E_eq = 9.0 V, r_eq = 0.67 Ω",
+        "E_eq = 8.0 V, r_eq = 0.67 Ω",
+        "E_eq = 8.0 V, r_eq = 3.0 Ω",
+        "E_eq = 18.0 V, r_eq = 0.67 Ω"
+      ],
+      "correctIndex": 1,
+      "explanation": "For cells in parallel, E_eq = (E₁/r₁ + E₂/r₂) ÷ (1/r₁ + 1/r₂) = (12/2 + 6/1) ÷ (0.5 + 1) = 12 ÷ 1.5 = 8.0 V, and r_eq = (2 × 1) ÷ (2 + 1) = 0.67 Ω.",
+      "difficulty": "Advanced",
+      "topicTag": "Combination of Cells: Series, Parallel, and Battery Packs"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q7",
+      "question": "An engineer has 24 identical cells (each 2 V, 0.5 Ω) to drive a planetary rover motor of resistance 3 Ω. How should the cells be arranged in m parallel rows of n cells in series to deliver the maximum possible current?",
+      "options": [
+        "1 row of 24 cells in series",
+        "4 parallel rows of 6 cells in series",
+        "2 parallel rows of 12 cells in series",
+        "3 parallel rows of 8 cells in series"
+      ],
+      "correctIndex": 2,
+      "explanation": "Maximum current in mixed grouping occurs when nr ÷ m = R, so 0.5n ÷ m = 3 → n = 6m. Combining with mn = 24 gives 6m² = 24 → m = 2 parallel rows of n = 12 cells in series.",
+      "difficulty": "Advanced",
+      "topicTag": "Combination of Cells: Series, Parallel, and Battery Packs"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q8",
+      "question": "Assertion (A): Connecting identical cells in parallel delivers a larger current than connecting them in series when the external load resistance R is much smaller than a single cell's internal resistance r.\nReason (R): In parallel, the equivalent internal resistance drops to r/n while the equivalent EMF stays E, whereas in series both EMF and internal resistance scale by n.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "When R ≪ r, series current is nE ÷ (R + nr) ≈ E/r, whereas parallel current is E ÷ (R + r/n) ≈ nE/r, which is larger because parallel connection cuts internal resistance to r/n while keeping EMF at E.",
+      "difficulty": "Advanced",
+      "topicTag": "Combination of Cells: Series, Parallel, and Battery Packs"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q9",
+      "question": "A suspension bridge strain-gauge circuit forms a Wheatstone bridge between nodes A, B, C, and D with a 12 V supply across A and C. Given R_AB = 4 Ω, R_BC = 6 Ω, R_AD = 8 Ω, R_DC = 12 Ω, and a 10 Ω galvanometer between B and D, what are the currents through the galvanometer and from the supply?",
+      "options": [
+        "0.6 A through galvanometer, 1.8 A from supply",
+        "0 A through galvanometer, 1.2 A from supply",
+        "0 A through galvanometer, 0.4 A from supply",
+        "0 A through galvanometer, 1.8 A from supply"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since R_AB ÷ R_BC = 4 ÷ 6 = 2/3 equals R_AD ÷ R_DC = 8 ÷ 12 = 2/3, the bridge is balanced and zero current flows through the galvanometer. The 10 Ω upper branch and 20 Ω lower branch in parallel draw 12/10 + 12/20 = 1.8 A total.",
+      "difficulty": "Advanced",
+      "topicTag": "Solving Tricky Circuits Easily: Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q10",
+      "question": "A smart thermostat voltage divider consists of two 4 kΩ resistors (R₁ and R₂) in series across a 12 V supply. When a voltmeter of resistance 4 kΩ is connected across R₂ to measure the output voltage, what reading does it display?",
+      "options": [
+        "6.0 V",
+        "4.0 V",
+        "3.0 V",
+        "8.0 V"
+      ],
+      "correctIndex": 1,
+      "explanation": "Connecting the 4 kΩ voltmeter across R₂ (4 kΩ) reduces the lower resistance to (4 × 4) ÷ (4 + 4) = 2 kΩ. By voltage division, V_out = 12 × 2 ÷ (4 + 2) = 4.0 V.",
+      "difficulty": "Advanced",
+      "topicTag": "Solving Tricky Circuits Easily: Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q11",
+      "question": "A total current of 9.0 A from an LED driver enters a parallel junction of three resistors: 6 Ω, 12 Ω, and 4 Ω. What current flows through the 12 Ω resistor?",
+      "options": [
+        "3.0 A",
+        "4.5 A",
+        "1.5 A",
+        "2.0 A"
+      ],
+      "correctIndex": 2,
+      "explanation": "The parallel equivalent resistance is 1/R_eq = 1/6 + 1/12 + 1/4 = 6/12 → R_eq = 2 Ω, giving a common branch voltage V = 9.0 × 2 = 18 V. Thus the current in the 12 Ω branch is 18 ÷ 12 = 1.5 A.",
+      "difficulty": "Advanced",
+      "topicTag": "Solving Tricky Circuits Easily: Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q12",
+      "question": "Twelve identical 6 Ω resistors are soldered along the 12 edges of a hollow cube for an electronics lab demonstration. What is the equivalent resistance measured between two diametrically opposite corners (across the body diagonal) of the cube?",
+      "options": [
+        "3.0 Ω",
+        "4.5 Ω",
+        "5.0 Ω",
+        "7.2 Ω"
+      ],
+      "correctIndex": 2,
+      "explanation": "By symmetry across a cube's body diagonal, current splits through 3 parallel edges (R/3), then 6 parallel edges (R/6), then 3 parallel edges (R/3), giving R_eq = (5/6)R = (5/6) × 6 = 5.0 Ω.",
+      "difficulty": "Advanced",
+      "topicTag": "Solving Tricky Circuits Easily: Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q13",
+      "question": "Three 12 Ω resistors R₁, R₂, and R₃ are connected end-to-end in a line between terminals A and D (A–R₁–B–R₂–C–R₃–D). Two negligible-resistance jumper wires connect A directly to C and B directly to D. What is the equivalent resistance between A and D?",
+      "options": [
+        "36 Ω",
+        "12 Ω",
+        "6.0 Ω",
+        "4.0 Ω"
+      ],
+      "correctIndex": 3,
+      "explanation": "The jumper wires make nodes A and C equipotential (say X) and nodes B and D equipotential (say Y). Each of the three 12 Ω resistors then lies directly between X and Y in parallel, giving R_eq = 12 ÷ 3 = 4.0 Ω.",
+      "difficulty": "Advanced",
+      "topicTag": "Solving Tricky Circuits Easily: Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q14",
+      "question": "In a cable factory, a copper wire of resistance 4.0 Ω is uniformly drawn through a die so that its radius decreases to half its original value while its volume remains unchanged. What is the new resistance of the wire?",
+      "options": [
+        "8.0 Ω",
+        "16 Ω",
+        "32 Ω",
+        "64 Ω"
+      ],
+      "correctIndex": 3,
+      "explanation": "Halving the radius reduces cross-sectional area to A/4; at constant volume, length quadruples to 4L. Hence R' = ρ(4L) ÷ (A/4) = 16R = 16 × 4.0 = 64 Ω.",
+      "difficulty": "Advanced",
+      "topicTag": "Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q15",
+      "question": "A platinum resistance thermometer in an industrial kiln has a resistance of 50 Ω at 20 °C and 70 Ω at 120 °C. Assuming linear variation with temperature, what is α (referenced to 20 °C) and what temperature corresponds to a resistance of 90 Ω?",
+      "options": [
+        "α = 4.0 × 10⁻³ °C⁻¹, T = 220 °C",
+        "α = 4.0 × 10⁻³ °C⁻¹, T = 200 °C",
+        "α = 2.0 × 10⁻³ °C⁻¹, T = 220 °C",
+        "α = 4.0 × 10⁻⁴ °C⁻¹, T = 240 °C"
+      ],
+      "correctIndex": 0,
+      "explanation": "From R = R₀[1 + α(T − T₀)], α = (70 − 50) ÷ (50 × 100) = 4.0 × 10⁻³ °C⁻¹. For R = 90 Ω, ΔR = 40 Ω (twice the 20 Ω rise), so ΔT = 200 °C and T = 20 + 200 = 220 °C.",
+      "difficulty": "Advanced",
+      "topicTag": "Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q16",
+      "question": "While repairing an audio amplifier, a technician inspects a 4-band carbon resistor marked Yellow, Violet, Red, Gold. What are its nominal resistance and allowable resistance range?",
+      "options": [
+        "4.7 kΩ; 4.230 kΩ to 5.170 kΩ",
+        "4.7 kΩ; 4.465 kΩ to 4.935 kΩ",
+        "47 kΩ; 44.65 kΩ to 49.35 kΩ",
+        "4.6 kΩ; 4.370 kΩ to 4.830 kΩ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yellow = 4, Violet = 7, Red = ×10², and Gold = ±5%, giving a nominal resistance of 4700 Ω (4.7 kΩ). Since 5% of 4.7 kΩ is 0.235 kΩ, the allowable range is 4.465 kΩ to 4.935 kΩ.",
+      "difficulty": "Advanced",
+      "topicTag": "Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q17",
+      "question": "Why are precision standard resistors in metrology laboratories wound from alloys like manganin or constantan rather than pure copper or silicon?",
+      "options": [
+        "Alloys have zero resistivity at room temperature, eliminating heat loss",
+        "Alloys have high resistivity and a large negative temperature coefficient",
+        "Alloys have moderately high resistivity and a negligible temperature coefficient of resistance",
+        "Alloys obey Ohm's law only at extremely high currents"
+      ],
+      "correctIndex": 2,
+      "explanation": "Alloys such as manganin and constantan combine high resistivity (allowing compact wire lengths) with a nearly zero temperature coefficient of resistance, keeping their resistance stable despite temperature changes.",
+      "difficulty": "Advanced",
+      "topicTag": "Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q18",
+      "question": "Two incandescent bulbs rated \"220 V, 60 W\" and \"220 V, 120 W\" are connected in series across a 220 V mains supply. Which bulb glows brighter, and what is the total power consumed by the pair?",
+      "options": [
+        "120 W bulb glows brighter; total power = 180 W",
+        "60 W bulb glows brighter; total power = 40 W",
+        "120 W bulb glows brighter; total power = 40 W",
+        "60 W bulb glows brighter; total power = 90 W"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since R = V² ÷ P, the 60 W bulb has twice the resistance of the 120 W bulb and dissipates more power (P = I²R) in series, so it glows brighter. Total series power at rated voltage is (60 × 120) ÷ (60 + 120) = 40 W.",
+      "difficulty": "Advanced",
+      "topicTag": "Power and Energy: What Ratings Mean and Calculating Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q19",
+      "question": "An electric kettle rated \"240 V, 1800 W\" is operated during a grid brownout when the wall voltage drops to 120 V. Assuming its heating element's resistance stays constant, what power does it draw, and how does the time required to boil a fixed amount of water change?",
+      "options": [
+        "900 W; boiling time doubles",
+        "450 W; boiling time halves",
+        "1800 W; boiling time stays the same",
+        "450 W; boiling time quadruples"
+      ],
+      "correctIndex": 3,
+      "explanation": "For constant resistance, P = V² ÷ R, so halving the supply voltage reduces power to one-fourth (1800 ÷ 4 = 450 W). Because the energy required to boil the water is fixed (E = Pt), the boiling time quadruples.",
+      "difficulty": "Advanced",
+      "topicTag": "Power and Energy: What Ratings Mean and Calculating Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q20",
+      "question": "A studio apartment uses a 1.5 kW air conditioner for 4 hours/day, five 20 W LED lamps for 6 hours/day, and a 150 W refrigerator whose compressor runs 16 hours/day. At €0.20 per kWh, what is the electricity bill for a 30-day month?",
+      "options": [
+        "€54.00",
+        "€50.40",
+        "€61.20",
+        "€1.80"
+      ],
+      "correctIndex": 0,
+      "explanation": "Daily energy is (1.5 × 4) + (5 × 0.02 × 6) + (0.15 × 16) = 6.0 + 0.6 + 2.4 = 9.0 kWh. Over 30 days, total energy is 270 kWh, costing 270 × €0.20 = €54.00.",
+      "difficulty": "Advanced",
+      "topicTag": "Power and Energy: What Ratings Mean and Calculating Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q21",
+      "question": "A 230 V kitchen circuit is protected by a 20 A circuit breaker. A 2300 W oven and a 1380 W kettle are already operating in parallel on this line. What is the maximum power rating of a toaster that can be safely plugged into the same circuit without tripping the breaker?",
+      "options": [
+        "460 W",
+        "690 W",
+        "920 W",
+        "1150 W"
+      ],
+      "correctIndex": 2,
+      "explanation": "The 20 A breaker allows a maximum power of 230 × 20 = 4600 W. With 2300 W + 1380 W = 3680 W already in use, the remaining safe capacity is 4600 − 3680 = 920 W.",
+      "difficulty": "Advanced",
+      "topicTag": "Power and Energy: What Ratings Mean and Calculating Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q22",
+      "question": "A 48 V solar battery bank (internal resistance 1.0 Ω) feeds a 9.0 Ω cabin heater through a two-wire copper cable of total length 200 m, cross-sectional area 1.7 mm², and resistivity 1.7 × 10⁻⁸ Ω·m. What is the useful power delivered to the cabin heater?",
+      "options": [
+        "256 W",
+        "192 W",
+        "144 W",
+        "176 W"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cable resistance is R_cable = ρL ÷ A = (1.7 × 10⁻⁸ × 200) ÷ (1.7 × 10⁻⁶) = 2.0 Ω, so total resistance is 1.0 + 2.0 + 9.0 = 12.0 Ω and I = 48 ÷ 12.0 = 4.0 A. Useful heater power is I²R_heater = 4² × 9.0 = 144 W.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q23",
+      "question": "Four identical cells (each 1.5 V, 0.25 Ω) are connected in series to power two identical camping lantern bulbs, each rated \"6.0 V, 4.5 W\", wired in parallel across the pack. What is the terminal voltage across the bulbs?",
+      "options": [
+        "4.8 V",
+        "6.0 V",
+        "5.3 V",
+        "3.0 V"
+      ],
+      "correctIndex": 0,
+      "explanation": "The battery pack has E = 6.0 V and r = 1.0 Ω, while each bulb has resistance R = V² ÷ P = 36 ÷ 4.5 = 8.0 Ω (4.0 Ω in parallel). Thus I = 6.0 ÷ (4.0 + 1.0) = 1.2 A, and V = E − Ir = 6.0 − 1.2 = 4.8 V.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q24",
+      "question": "A fire-alarm Wheatstone bridge is balanced at 20 °C with four 100 Ω arms across a 12 V supply. One arm is a metallic sensor with temperature coefficient α = 5.0 × 10⁻³ °C⁻¹. If a fire heats only this sensor arm to 120 °C while the other three stay at 100 Ω, what is the open-circuit voltage difference between the two bridge midpoints?",
+      "options": [
+        "0.0 V",
+        "1.2 V",
+        "2.4 V",
+        "4.8 V"
+      ],
+      "correctIndex": 1,
+      "explanation": "At 120 °C (ΔT = 100 °C), R_x = 100[1 + 0.005 × 100] = 150 Ω. The reference arm midpoint sits at 12 × (100 ÷ 200) = 6.0 V, while the sensor arm midpoint sits at 12 × (100 ÷ 250) = 4.8 V (or 7.2 V), giving a voltage difference of 1.2 V.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q25",
+      "question": "A 4-band resistor with colour code Brown, Blue, Red, Gold has a maximum safe power rating of 0.25 W. Using its nominal resistance, what is the maximum DC voltage that can be safely applied across it?",
+      "options": [
+        "16 V",
+        "40 V",
+        "400 V",
+        "20 V"
+      ],
+      "correctIndex": 3,
+      "explanation": "Brown (1), Blue (6), Red (×10²) gives a nominal resistance of 1600 Ω. From P_max = V_max² ÷ R, the maximum safe voltage is V_max = √(0.25 × 1600) = √400 = 20 V.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q26",
+      "question": "An emergency marine beacon battery has an EMF of 15 V. When connected to a 12 Ω load, its terminal potential difference is 12 V. What is the maximum current the battery would deliver if its terminals were accidentally short-circuited, and what percentage of the battery's total power is dissipated internally while powering the 12 Ω load?",
+      "options": [
+        "1.25 A and 20%",
+        "5.0 A and 25%",
+        "5.0 A and 20%",
+        "4.0 A and 80%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Load current I = V ÷ R = 20 V ÷ 10 Ω? Wait: here I = 12 V ÷ 12 Ω = 1.0 A, so lost volts = 15 − 12 = 3.0 V and internal resistance r = 3.0 V ÷ 1.0 A = 3.0 Ω. Thus short-circuit current I_sc = E ÷ r = 15 ÷ 3.0 = 5.0 A, and internal power fraction = r ÷ (R + r) = 3 ÷ 15 = 20%.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: EMF and Internal Resistance: The Secret Inside a Cell"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q27",
+      "question": "A student checks an aging 9.0 V smoke-detector battery (internal resistance 100 Ω) using an inexpensive analogue voltmeter with an internal resistance of 900 Ω. What voltage does the voltmeter display, and why?",
+      "options": [
+        "8.1 V, because the voltmeter draws current and causes a 0.9 V drop across the internal resistance",
+        "9.0 V, because a voltmeter always displays the true chemical EMF of a cell",
+        "8.0 V, because connecting a meter lowers the battery's EMF by 1.0 V",
+        "0.9 V, because most of the potential drop occurs inside the 900 Ω voltmeter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total loop resistance is 900 Ω + 100 Ω = 1000 Ω, so the voltmeter draws I = 9.0 V ÷ 1000 Ω = 9.0 mA. This current creates a 0.9 V drop across the 100 Ω internal resistance, leaving a displayed reading of V = 9.0 − 0.9 = 8.1 V.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: EMF and Internal Resistance: The Secret Inside a Cell"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q28",
+      "question": "During a solar-cell bench test, an engineer observes that a single cell delivers the exact same electrical power to a 4 Ω external resistor as it does to a 9 Ω external resistor. What is the internal resistance of the cell?",
+      "options": [
+        "2.5 Ω",
+        "5.0 Ω",
+        "6.5 Ω",
+        "6.0 Ω"
+      ],
+      "correctIndex": 3,
+      "explanation": "Equal power in two different external loads R₁ and R₂ requires R₁ ÷ (R₁ + r)² = R₂ ÷ (R₂ + r)², which simplifies to r = √(R₁ × R₂). Therefore, r = √(4 × 9) = √36 = 6.0 Ω.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: EMF and Internal Resistance: The Secret Inside a Cell"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q29",
+      "question": "A diagnostic monitor logs the terminal voltage of a 48 V hybrid-bus battery module (internal resistance 0.25 Ω) across three modes: Mode X supplying 20 A to the motor, Mode Y stationary with 0 A drawn, and Mode Z regenerative braking pushing 16 A back into the battery. What are the terminal voltages (V_X, V_Y, V_Z)?",
+      "options": [
+        "53 V, 48 V, 44 V",
+        "43 V, 48 V, 52 V",
+        "43 V, 0 V, 52 V",
+        "43 V, 48 V, 44 V"
+      ],
+      "correctIndex": 1,
+      "explanation": "During discharge V = E − I r = 48 − 20(0.25) = 43 V; at zero current V = E = 48 V; and during charging current enters the positive terminal, so V = E + I r = 48 + 16(0.25) = 52 V.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: EMF and Internal Resistance: The Secret Inside a Cell"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q30",
+      "question": "A camping lantern uses 8 identical AA cells (each 1.5 V, 0.25 Ω) connected in series with a 4.0 Ω LED driver. By mistake, a hiker inserts 2 of the 8 cells backwards. What current flows through the lantern circuit?",
+      "options": [
+        "2.0 A",
+        "1.5 A",
+        "1.2 A",
+        "1.0 A"
+      ],
+      "correctIndex": 3,
+      "explanation": "All 8 internal resistances still add in series (r_total = 8 × 0.25 = 2.0 Ω), while the 2 reversed cells oppose 2 forward cells, leaving net EMF = (6 − 2) × 1.5 V = 6.0 V. Thus I = 6.0 V ÷ (4.0 + 2.0) Ω = 1.0 A.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Combination of Cells: Series, Parallel, and Battery Packs"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q31",
+      "question": "In an electronics lab, Cell A (12 V, 1.0 Ω) and Cell B (4.0 V, 1.0 Ω) are connected in opposition (positive to positive) in a single loop with an external 2.0 Ω resistor. What is the terminal potential difference across Cell B?",
+      "options": [
+        "2.0 V",
+        "6.0 V",
+        "4.0 V",
+        "10.0 V"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cell A drives a loop current I = (12 − 4.0) V ÷ (1.0 + 1.0 + 2.0) Ω = 2.0 A backwards through Cell B. Because Cell B is being charged, its terminal potential difference is V_B = E_B + I r_B = 4.0 + 2.0(1.0) = 6.0 V.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Combination of Cells: Series, Parallel, and Battery Packs"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q32",
+      "question": "An electric-bicycle battery pack contains 40 identical lithium-ion cells, each rated at 3.6 V, 0.05 Ω internal resistance, and 2.5 Ah capacity. They are wired as 4 parallel strings of 10 cells in series. What are the pack's open-circuit voltage, total internal resistance, and total charge capacity?",
+      "options": [
+        "36 V, 0.125 Ω, 10 Ah",
+        "36 V, 2.0 Ω, 10 Ah",
+        "14.4 V, 0.125 Ω, 25 Ah",
+        "36 V, 0.125 Ω, 100 Ah"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ten cells in series give V_pack = 10 × 3.6 V = 36 V and string resistance 10 × 0.05 = 0.50 Ω. Connecting 4 such strings in parallel divides internal resistance by 4 (0.50 ÷ 4 = 0.125 Ω) and multiplies capacity by 4 (4 × 2.5 = 10 Ah).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Combination of Cells: Series, Parallel, and Battery Packs"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q33",
+      "question": "Two backup power supplies are connected in parallel across a variable load resistor R: Supply 1 has EMF 12 V and internal resistance 2.0 Ω, while Supply 2 has EMF 8.0 V and internal resistance 1.0 Ω. For what value of R will Supply 2 carry zero current (neither charging nor discharging)?",
+      "options": [
+        "1.0 Ω",
+        "2.0 Ω",
+        "4.0 Ω",
+        "3.0 Ω"
+      ],
+      "correctIndex": 2,
+      "explanation": "For Supply 2 to carry zero current, the terminal voltage across R must equal E₂ = 8.0 V, with all current supplied by Supply 1. Solving 12 × R ÷ (R + 2.0) = 8.0 gives 12 R = 8 R + 16, so R = 4.0 Ω.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Combination of Cells: Series, Parallel, and Battery Packs"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q34",
+      "question": "A microcontroller ADC pin with an input resistance of 12 kΩ is connected across the lower resistor R₂ of a voltage divider made of R₁ = 6 kΩ (top) and R₂ = 12 kΩ (bottom) powered by a 12 V supply. What voltage does the ADC pin actually read?",
+      "options": [
+        "8.0 V",
+        "6.0 V",
+        "4.0 V",
+        "9.0 V"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 12 kΩ ADC input is in parallel with the lower 12 kΩ resistor R₂, reducing the lower branch resistance to 12 kΩ ÷ 2 = 6 kΩ. With R₁ = 6 kΩ on top and 6 kΩ effective on the bottom, the 12 V supply divides equally to 6.0 V.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Solving Tricky Circuits Easily: Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q35",
+      "question": "A protective grounding mesh consists of four identical 10 Ω resistors forming a square ABCD, plus one 10 Ω resistor along diagonal BD and another 10 Ω resistor along diagonal AC. What is the equivalent resistance between opposite corners A and C?",
+      "options": [
+        "5.0 Ω",
+        "10.0 Ω",
+        "6.0 Ω",
+        "4.0 Ω"
+      ],
+      "correctIndex": 0,
+      "explanation": "By symmetry between opposite corners A and C, nodes B and D are at equal potential, so zero current flows through diagonal BD and it can be removed. The remaining three parallel paths between A and C are 20 Ω (A–B–C), 20 Ω (A–D–C), and 10 Ω (direct A–C), giving 1 ÷ R_eq = 1/20 + 1/20 + 1/10 = 1/5, or R_eq = 5.0 Ω.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Solving Tricky Circuits Easily: Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q36",
+      "question": "A strain-gauge Wheatstone bridge has arms P = 20 Ω, Q = 40 Ω, R = 30 Ω, and S = 120 Ω, where balance requires P ÷ Q = R ÷ S. To restore balance so the galvanometer reads zero, a technician connects a shunt resistor R_x in parallel with S. What must R_x be?",
+      "options": [
+        "40 Ω",
+        "60 Ω",
+        "180 Ω",
+        "120 Ω"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bridge balance requires P ÷ Q = R ÷ S_eff, so 20 ÷ 40 = 30 ÷ S_eff, giving S_eff = 60 Ω. To reduce S = 120 Ω to 60 Ω with a parallel shunt R_x, 1/60 = 1/120 + 1/R_x, which gives R_x = 120 Ω.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Solving Tricky Circuits Easily: Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q37",
+      "question": "A long signal-attenuation cable is modelled as an infinite repeating ladder of identical 1.0 Ω resistors, where each section has one 1.0 Ω resistor in series along the top rail and one 1.0 Ω resistor connected vertically between the top and bottom rails. What is the input resistance measured across the start of the infinite ladder?",
+      "options": [
+        "1.0 Ω",
+        "1.5 Ω",
+        "1.62 Ω",
+        "2.0 Ω"
+      ],
+      "correctIndex": 2,
+      "explanation": "Removing the first repeating section leaves an identical infinite ladder of resistance R_in, so R_in = 1 + (1 × R_in) ÷ (1 + R_in). Rearranging gives R_in² − R_in − 1 = 0, whose positive root is (1 + √5) ÷ 2 ≈ 1.62 Ω.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Solving Tricky Circuits Easily: Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q38",
+      "question": "An aerospace engineer compares two cylindrical power cables of the same length and the same electrical resistance: one of copper (resistivity 1.7 × 10⁻⁸ Ω·m, density 8900 kg/m³) and one of aluminium (resistivity 2.8 × 10⁻⁸ Ω·m, density 2700 kg/m³). How does the mass of the aluminium cable compare to that of the copper cable?",
+      "options": [
+        "About 1.65 times the mass of the copper cable",
+        "About half the mass of the copper cable",
+        "About one-third the mass of the copper cable",
+        "Almost the exact same mass as the copper cable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since R = ρ L ÷ A gives A = ρ L ÷ R, the cable mass is m = density × A × L = (density × ρ × L²) ÷ R. Thus m_Al ÷ m_Cu = (2700 × 2.8) ÷ (8900 × 1.7) = 7560 ÷ 15130 ≈ 0.50, meaning the aluminium cable has about half the mass.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q39",
+      "question": "A precision instrument needs a 100 Ω resistor whose resistance stays constant near 20 °C. An engineer wires a metal-film resistor R₁ (α₁ = +0.004 °C⁻¹) in series with a carbon-composition resistor R₂ (α₂ = −0.001 °C⁻¹). What values of R₁ and R₂ at 20 °C give zero net change in resistance per °C?",
+      "options": [
+        "R₁ = 20 Ω and R₂ = 80 Ω",
+        "R₁ = 50 Ω and R₂ = 50 Ω",
+        "R₁ = 80 Ω and R₂ = 20 Ω",
+        "R₁ = 25 Ω and R₂ = 75 Ω"
+      ],
+      "correctIndex": 0,
+      "explanation": "For zero net change per °C, R₁ α₁ + R₂ α₂ = 0 → R₁(0.004) − R₂(0.001) = 0, so R₂ = 4 R₁. Combined with R₁ + R₂ = 100 Ω, this yields 5 R₁ = 100 Ω → R₁ = 20 Ω and R₂ = 80 Ω.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q40",
+      "question": "During quality control, a technician measures a 4-band resistor with a multimeter and obtains 4.95 kΩ. Its colour bands are Green, Blue, Red, Silver (Green = 5, Blue = 6, Red = ×10², Silver = ±10%). Is this resistor within its manufacturer's tolerance range?",
+      "options": [
+        "Yes, because its acceptable range is 4.48 kΩ to 6.72 kΩ",
+        "Yes, because its nominal value is 5.6 kΩ and 4.95 kΩ lies within ±10%",
+        "No, because its nominal value is 560 Ω, making 4.95 kΩ nearly nine times too high",
+        "No, because its acceptable range is 5.04 kΩ to 6.16 kΩ, so 4.95 kΩ is too low"
+      ],
+      "correctIndex": 3,
+      "explanation": "Green (5), Blue (6), Red (×10²) gives a nominal resistance of 56 × 100 = 5600 Ω = 5.6 kΩ, and Silver indicates ±10% (±0.56 kΩ). The acceptable range is 5.04 kΩ to 6.16 kΩ, so 4.95 kΩ is out of specification.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q41",
+      "question": "Read the two statements about a tungsten lamp filament and choose the correct option.\nAssertion (A): The resistance of a tungsten filament glowing at 2200 °C is roughly ten times higher than its resistance at 20 °C.\nReason (R): Although thermal expansion slightly changes the filament's dimensions, the dominant effect is a large rise in tungsten's resistivity due to more frequent collisions between conduction electrons and vibrating lattice ions.",
+      "options": [
+        "Assertion (A) is true, but Reason (R) is false",
+        "Assertion (A) is false, but Reason (R) is true",
+        "Both Assertion (A) and Reason (R) are true, and R is the correct explanation of A",
+        "Both Assertion (A) and Reason (R) are true, but R is not the correct explanation of A"
+      ],
+      "correctIndex": 2,
+      "explanation": "In metals like tungsten, elevated temperatures cause much stronger lattice vibrations that scatter conduction electrons far more frequently, increasing resistivity roughly tenfold by 2200 °C while geometric expansion is minor. Thus both statements are true and R correctly explains A.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q42",
+      "question": "An electric kettle has two independent heating coils, A and B. Operated alone across the 230 V mains, coil A boils a full pot of water in 12 minutes, while coil B boils the same pot in 4 minutes. Assuming negligible heat loss, how long will it take to boil the same pot if both coils are wired in parallel versus in series across 230 V?",
+      "options": [
+        "3 minutes in parallel and 16 minutes in series",
+        "16 minutes in parallel and 3 minutes in series",
+        "8 minutes in parallel and 16 minutes in series",
+        "3 minutes in parallel and 8 minutes in series"
+      ],
+      "correctIndex": 0,
+      "explanation": "At constant supply voltage V, boiling time t = Q R ÷ V² is directly proportional to resistance R. Thus in series t_s = t_A + t_B = 12 + 4 = 16 min, and in parallel 1 ÷ t_p = 1/12 + 1/4 = 1/3, giving t_p = 3 min.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Power and Energy: What Ratings Mean and Calculating Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q43",
+      "question": "Two stage-lighting lamps are rated \"120 V, 60 W\" (Lamp X) and \"120 V, 240 W\" (Lamp Y). A technician accidentally connects them in series across a 240 V supply. Assuming constant resistances, what happens?",
+      "options": [
+        "Both lamps operate safely at their rated power because 120 V + 120 V = 240 V",
+        "Lamp X (60 W) receives 192 V and burns out, while Lamp Y (240 W) receives only 48 V",
+        "Lamp Y (240 W) receives 192 V and burns out, while Lamp X (60 W) receives only 48 V",
+        "Both lamps burn out immediately because the supply voltage is 240 V"
+      ],
+      "correctIndex": 1,
+      "explanation": "From R = V² ÷ P, R_X = 120² ÷ 60 = 240 Ω and R_Y = 120² ÷ 240 = 60 Ω. In series across 240 V, current is I = 240 ÷ 300 = 0.8 A, so Lamp X drops 0.8 × 240 = 192 V (far above its 120 V rating) and burns out, while Lamp Y gets only 48 V.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Power and Energy: What Ratings Mean and Calculating Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q44",
+      "question": "A hydroelectric plant delivers 500 kW of electrical power to a town through transmission cables of total resistance 2.0 Ω. What power is wasted as heat in the cables when transmitted at 10 kV, and by what factor does this loss decrease compared to transmission at 2.0 kV?",
+      "options": [
+        "25 kW; decreases by a factor of 5",
+        "5.0 kW; decreases by a factor of 5",
+        "10 kW; decreases by a factor of 10",
+        "5.0 kW; decreases by a factor of 25"
+      ],
+      "correctIndex": 3,
+      "explanation": "At 10 kV, line current is I = P ÷ V = 500,000 W ÷ 10,000 V = 50 A, so cable loss is I² R = 50² × 2.0 = 5000 W = 5.0 kW. Increasing voltage by a factor of 5 cuts current by 5 and reduces I² R loss by 5² = 25 (from 125 kW down to 5.0 kW).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Power and Energy: What Ratings Mean and Calculating Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q45",
+      "question": "An electric car needs 36 kWh of energy stored in its battery overnight, and its home wall-charger operates at 90% efficiency. If off-peak electricity costs €0.15 per kWh compared to €0.35 per kWh during peak hours, how much energy is drawn from the grid and how much money is saved by charging off-peak?",
+      "options": [
+        "36 kWh drawn; €7.20 saved",
+        "32.4 kWh drawn; €6.48 saved",
+        "40 kWh drawn; €8.00 saved",
+        "40 kWh drawn; €6.00 saved"
+      ],
+      "correctIndex": 2,
+      "explanation": "At 90% efficiency, grid energy drawn = 36 kWh ÷ 0.90 = 40 kWh. The off-peak tariff saves €0.35 − €0.15 = €0.20 per kWh, giving total savings of 40 × €0.20 = €8.00.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Power and Energy: What Ratings Mean and Calculating Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q46",
+      "question": "A 12 V laboratory DC source (internal resistance 2.0 Ω) powers a nichrome heating wire whose resistance is 4.0 Ω at 20 °C. After a few seconds, the wire heats up and its resistance rises to 6.0 Ω. How does the terminal potential difference across the power source change?",
+      "options": [
+        "It increases from 8.0 V to 9.0 V",
+        "It decreases from 9.0 V to 8.0 V",
+        "It remains constant at 12.0 V because the EMF does not change",
+        "It decreases from 8.0 V to 6.0 V"
+      ],
+      "correctIndex": 0,
+      "explanation": "At 20 °C, I₁ = 12 ÷ (4.0 + 2.0) = 2.0 A, giving terminal voltage V₁ = 12 − 2.0(2.0) = 8.0 V. When hot, I₂ = 12 ÷ (6.0 + 2.0) = 1.5 A, so V₂ = 12 − 1.5(2.0) = 9.0 V—terminal voltage rises as current drops.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q47",
+      "question": "Three identical 6.0 V, 1.0 Ω batteries are connected in series to power a 9.0 Ω portable incubator heater for 20 minutes. How much thermal energy is delivered to the incubator heater, and how much is wasted inside the batteries?",
+      "options": [
+        "32.4 kJ to the heater and 8.1 kJ wasted internally",
+        "24.3 kJ to the heater and 2.7 kJ wasted internally",
+        "24.3 kJ to the heater and 8.1 kJ wasted internally",
+        "43.2 kJ to the heater and 0 kJ wasted internally"
+      ],
+      "correctIndex": 2,
+      "explanation": "In series, E_total = 18.0 V and r_total = 3.0 Ω, so I = 18.0 ÷ (9.0 + 3.0) = 1.5 A over t = 1200 s. Heater energy is I² R t = 2.25 × 9.0 × 1200 = 24,300 J (24.3 kJ), and internal waste is I² r_total t = 2.25 × 3.0 × 1200 = 8100 J (8.1 kJ).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q48",
+      "question": "A Wheatstone bridge has arms R₁ = 6 Ω, R₂ = 12 Ω, R₃ = 3 Ω, and R₄ = 6 Ω, with a 50 Ω galvanometer connected across the centre. The bridge is powered by a 16 V battery of internal resistance 2.0 Ω. What is the total power dissipated by the bridge network?",
+      "options": [
+        "8.0 W",
+        "24.0 W",
+        "32.0 W",
+        "42.7 W"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since 6 ÷ 12 = 3 ÷ 6, the bridge is balanced and the 50 Ω galvanometer carries zero current, leaving 18 Ω in parallel with 9 Ω for R_bridge = 6.0 Ω. Total current is I = 16 ÷ (6.0 + 2.0) = 2.0 A, so power dissipated in the bridge is I² R_bridge = 2.0² × 6.0 = 24.0 W.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q49",
+      "question": "Two 4-band carbon resistors are connected in parallel across a 12 V regulated supply: Resistor A has bands Red, Black, Brown, Gold (2, 0, ×10¹, ±5%) and Resistor B has bands Brown, Green, Brown, Gold (1, 5, ×10¹, ±5%). Using their nominal values, what is the total current drawn from the supply and the power dissipated in Resistor A?",
+      "options": [
+        "140 mA and 0.96 W",
+        "34.3 mA and 0.72 W",
+        "60 mA and 0.72 W",
+        "140 mA and 0.72 W"
+      ],
+      "correctIndex": 3,
+      "explanation": "Resistor A (Red = 2, Black = 0, Brown = ×10¹) is 200 Ω and Resistor B (Brown = 1, Green = 5, Brown = ×10¹) is 150 Ω. Across 12 V in parallel, I_A = 12 ÷ 200 = 60 mA and I_B = 12 ÷ 150 = 80 mA, giving I_total = 140 mA and P_A = 12 × 0.06 = 0.72 W.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s10-q50",
+      "question": "A remote Arctic sensor cabin draws 4.0 A from two 12 V, 0.25 Ω batteries connected in series. Power travels 100 m out and 100 m back along a twin-core copper cable (200 m total wire length), where each conductor has cross-sectional area 1.7 × 10⁻⁶ m² and resistivity 1.7 × 10⁻⁸ Ω·m. What voltage reaches the sensor cabin, and how much power is delivered to it?",
+      "options": [
+        "14.0 V and 56 W",
+        "18.0 V and 72 W",
+        "16.0 V and 64 W",
+        "24.0 V and 96 W"
+      ],
+      "correctIndex": 0,
+      "explanation": "The series bank has E = 24 V and r = 0.50 Ω, while the 200 m round-trip cable has R_cable = ρ L ÷ A = (1.7 × 10⁻⁸ × 200) ÷ (1.7 × 10⁻⁶) = 2.0 Ω. At 4.0 A, voltage drops are 2.0 V internally and 8.0 V in the cable, leaving V_cabin = 24 − 10 = 14.0 V and P_cabin = 14.0 × 4.0 = 56 W.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

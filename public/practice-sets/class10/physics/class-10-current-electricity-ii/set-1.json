@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-current-electricity-ii",
+  "chapterTitle": "Current Electricity II: Cells, Networks and Real Components",
+  "classGrade": 10,
+  "subject": "Physics",
+  "setNumber": 1,
+  "difficulty": "Basic",
+  "durationMinutes": 45,
+  "questions": [
+    {
+      "id": "class-10-current-electricity-ii-s1-q1",
+      "question": "When a digital voltmeter with extremely high resistance is connected across a fresh 1.5 V AA cell that is not connected to any device, it reads 1.50 V. What physical quantity does this open-circuit reading represent?",
+      "options": [
+        "The terminal potential difference under maximum load",
+        "The electromotive force (EMF) of the cell",
+        "The voltage drop across the cell's internal resistance",
+        "The electrical power rating of the cell"
+      ],
+      "correctIndex": 1,
+      "explanation": "When no current is drawn from a cell (I = 0), V = E − I × r gives V = E, so the open-circuit voltage equals the electromotive force (EMF).",
+      "difficulty": "Basic",
+      "topicTag": "EMF and Internal Resistance"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q2",
+      "question": "When a car's starter motor draws a large current from the 12 V battery, the headlights briefly dim. Why does the terminal voltage of the battery drop below its EMF during this moment?",
+      "options": [
+        "The battery's EMF permanently decreases whenever current flows",
+        "The starter motor reverses the polarity of the battery",
+        "Part of the EMF is lost as a voltage drop (I × r) across the battery's internal resistance",
+        "The copper wiring to the headlights becomes an insulator under high current"
+      ],
+      "correctIndex": 2,
+      "explanation": "Terminal voltage is V = E − I × r; when the starter motor draws a large current I, the internal voltage drop (I × r) increases, reducing the voltage V available to the headlights.",
+      "difficulty": "Basic",
+      "topicTag": "EMF and Internal Resistance"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q3",
+      "question": "What is the primary physical cause of internal resistance inside a standard dry cell or car battery?",
+      "options": [
+        "Opposition to the flow of ions through the electrolyte and electrodes inside the cell",
+        "Friction between the outer metal casing of the cell and the battery holder",
+        "Resistance of the external copper wires connected to the cell's terminals",
+        "Magnetic attraction between the positive and negative terminals"
+      ],
+      "correctIndex": 0,
+      "explanation": "Internal resistance is the opposition offered by the cell's electrolyte and internal electrodes to the movement of ions completing the circuit inside the cell.",
+      "difficulty": "Basic",
+      "topicTag": "EMF and Internal Resistance"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q4",
+      "question": "A portable camping lantern runs on a 6.0 V battery whose internal resistance is 0.5 Ω. If the lantern draws a steady current of 0.4 A, what is the terminal potential difference across the battery?",
+      "options": [
+        "6.2 V",
+        "6.0 V",
+        "5.5 V",
+        "5.8 V"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using V = E − I × r, we get V = 6.0 V − (0.4 A × 0.5 Ω) = 6.0 V − 0.2 V = 5.8 V.",
+      "difficulty": "Basic",
+      "topicTag": "EMF and Internal Resistance"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q5",
+      "question": "While a rechargeable smartphone battery of EMF 3.8 V is being charged by a wall adapter, how does the terminal potential difference V across the battery compare with its EMF E?",
+      "options": [
+        "V is always less than E because current is flowing",
+        "V is equal to zero during charging",
+        "V is greater than E because the charger pushes current into the positive terminal",
+        "V is strictly equal to E regardless of the charging current"
+      ],
+      "correctIndex": 2,
+      "explanation": "During charging, current is forced into the cell against its EMF, so the terminal voltage is V = E + I × r, which is greater than E.",
+      "difficulty": "Basic",
+      "topicTag": "EMF and Internal Resistance"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q6",
+      "question": "A handheld torch uses three identical 1.5 V AA cells placed end-to-end so the positive terminal of each cell touches the negative terminal of the next. What is the total EMF of this series battery pack?",
+      "options": [
+        "4.5 V",
+        "1.5 V",
+        "3.0 V",
+        "0.5 V"
+      ],
+      "correctIndex": 0,
+      "explanation": "For cells connected in series with aiding polarity, the total EMF is the sum of individual EMFs: E_total = 1.5 V + 1.5 V + 1.5 V = 4.5 V.",
+      "difficulty": "Basic",
+      "topicTag": "Combination of Cells"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q7",
+      "question": "A TV remote takes two identical 1.5 V cells in series, but a user accidentally inserts one cell backwards (negative-to-negative). What is the net EMF supplied to the remote?",
+      "options": [
+        "3.0 V",
+        "0 V",
+        "1.5 V",
+        "0.75 V"
+      ],
+      "correctIndex": 1,
+      "explanation": "When two identical cells are connected in opposition, their EMFs cancel out: E_net = 1.5 V − 1.5 V = 0 V, so the remote will not turn on.",
+      "difficulty": "Basic",
+      "topicTag": "Combination of Cells"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q8",
+      "question": "Two identical 1.2 V rechargeable cells, each with an internal resistance of 0.4 Ω, are connected in parallel to power a solar garden lamp. What are the effective EMF and effective internal resistance of this parallel combination?",
+      "options": [
+        "2.4 V and 0.8 Ω",
+        "2.4 V and 0.2 Ω",
+        "1.2 V and 0.8 Ω",
+        "1.2 V and 0.2 Ω"
+      ],
+      "correctIndex": 3,
+      "explanation": "Identical cells in parallel keep the same EMF (1.2 V) while their internal resistance halves: r_eff = r ÷ 2 = 0.4 Ω ÷ 2 = 0.2 Ω.",
+      "difficulty": "Basic",
+      "topicTag": "Combination of Cells"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q9",
+      "question": "Why do electric car battery packs connect cells in both series strings and parallel groups rather than only in series?",
+      "options": [
+        "Parallel connections increase the voltage while series connections reduce the voltage",
+        "Series connections eliminate internal resistance completely",
+        "Series connections raise the output voltage, while parallel connections increase current capacity and lower total internal resistance",
+        "Parallel connections prevent the battery from ever discharging"
+      ],
+      "correctIndex": 2,
+      "explanation": "Connecting cells in series adds their voltages to reach the required operating voltage, while connecting strings in parallel increases total current capacity and reduces effective internal resistance.",
+      "difficulty": "Basic",
+      "topicTag": "Combination of Cells"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q10",
+      "question": "Two resistors of 10 Ω and 30 Ω are connected in series across a 12 V battery to form a voltage divider for a sensor circuit. What is the voltage measured across the 30 Ω resistor?",
+      "options": [
+        "3 V",
+        "9 V",
+        "6 V",
+        "12 V"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the voltage divider rule, V₂ = V × R₂ ÷ (R₁ + R₂) = 12 V × 30 Ω ÷ (10 Ω + 30 Ω) = 9 V.",
+      "difficulty": "Basic",
+      "topicTag": "Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q11",
+      "question": "In a Wheatstone bridge circuit used in a laboratory to measure an unknown resistance, what condition indicates that the bridge is balanced?",
+      "options": [
+        "The potential difference between the two central junctions is zero, so no current flows through the galvanometer",
+        "The current through the galvanometer reaches its maximum possible value",
+        "All four resistors must have zero resistance",
+        "The battery stops supplying any current to the entire bridge"
+      ],
+      "correctIndex": 0,
+      "explanation": "A Wheatstone bridge is balanced when the two central nodes are at the same electric potential (P ÷ Q = R ÷ S), causing zero current to flow through the galvanometer.",
+      "difficulty": "Basic",
+      "topicTag": "Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q12",
+      "question": "A digital weighing scale uses a Wheatstone bridge with P = 10 Ω, Q = 20 Ω, and R = 15 Ω. What value of the fourth resistor S will balance the bridge so no current flows through the central detector?",
+      "options": [
+        "7.5 Ω",
+        "25 Ω",
+        "15 Ω",
+        "30 Ω"
+      ],
+      "correctIndex": 3,
+      "explanation": "At balance, P ÷ Q = R ÷ S, so 10 ÷ 20 = 15 ÷ S, which gives S = (15 × 20) ÷ 10 = 30 Ω.",
+      "difficulty": "Basic",
+      "topicTag": "Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q13",
+      "question": "In a symmetrical resistor network, a 50 Ω resistor connects two junctions A and B that are at the exact same electric potential. How can you simplify this circuit before calculating the equivalent resistance?",
+      "options": [
+        "Replace the 50 Ω resistor with a battery",
+        "Double the value of the 50 Ω resistor to 100 Ω",
+        "Remove the 50 Ω resistor completely because no current flows through it",
+        "Remove all other resistors connected to junction A"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since junctions A and B are at equal potential, the potential difference across the 50 Ω resistor is zero (I = 0 ÷ 50 Ω = 0 A), so it can be removed without changing the circuit.",
+      "difficulty": "Basic",
+      "topicTag": "Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q14",
+      "question": "Why are copper wires preferred over nichrome wires for carrying electricity through the walls of a home?",
+      "options": [
+        "Copper has a much higher resistivity, which stops current from leaking",
+        "Copper has a very low resistivity, minimizing energy wasted as heat in the cables",
+        "Copper is an insulator at room temperature",
+        "Copper's resistance does not depend on the wire's length or thickness"
+      ],
+      "correctIndex": 1,
+      "explanation": "Copper has very low electrical resistivity, so copper cables have low resistance and waste very little electrical energy as heat during transmission.",
+      "difficulty": "Basic",
+      "topicTag": "Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q15",
+      "question": "Which property makes nichrome alloy ideal for the heating element inside a kitchen toaster or electric kettle?",
+      "options": [
+        "High resistivity and a high melting point without oxidizing easily when red-hot",
+        "Extremely low resistivity so it stays cool during use",
+        "Resistance that drops to zero as soon as it warms up",
+        "Ability to generate its own EMF without being plugged in"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nichrome has high resistivity (converting electrical energy efficiently into heat) and a high melting point without burning or oxidizing easily at red-hot temperatures.",
+      "difficulty": "Basic",
+      "topicTag": "Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q16",
+      "question": "A uniform copper wire of length 2 m and cross-sectional area A is cut into two equal 1 m pieces. How does the resistivity (ρ) of one 1 m piece compare with that of the original 2 m wire at the same temperature?",
+      "options": [
+        "It becomes half as large",
+        "It becomes twice as large",
+        "It becomes one-fourth as large",
+        "It remains unchanged"
+      ],
+      "correctIndex": 3,
+      "explanation": "Resistivity (ρ) is a material property that depends only on the substance and temperature, not on dimensions; cutting the wire halves its resistance, but its resistivity remains unchanged.",
+      "difficulty": "Basic",
+      "topicTag": "Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q17",
+      "question": "As a metallic tungsten filament in an incandescent bulb heats up from room temperature (20 °C) to glowing white-hot (2000 °C), how does its electrical resistance change?",
+      "options": [
+        "It decreases sharply to nearly zero",
+        "It remains completely constant",
+        "It increases because metal atoms vibrate more vigorously and obstruct electron flow",
+        "It first drops to zero and then becomes negative"
+      ],
+      "correctIndex": 2,
+      "explanation": "In metals like tungsten, higher temperature causes lattice atoms to vibrate more vigorously, increasing collisions with free electrons and raising the resistance.",
+      "difficulty": "Basic",
+      "topicTag": "Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q18",
+      "question": "A carbon resistor in an electronics kit has four colour bands: Brown, Black, Red, Gold (digit codes: Black = 0, Brown = 1, Red = 2; Gold = ±5%). What is its resistance value?",
+      "options": [
+        "1000 Ω ± 5% (1 kΩ ± 5%)",
+        "102 Ω ± 5%",
+        "120 Ω ± 5%",
+        "100 Ω ± 5%"
+      ],
+      "correctIndex": 0,
+      "explanation": "The first two bands give digits 1 and 0 (10), the third band (Red) is the multiplier ×10² (×100), and Gold gives ±5% tolerance: 10 × 100 = 1000 Ω ± 5%.",
+      "difficulty": "Basic",
+      "topicTag": "Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q19",
+      "question": "A household light bulb is stamped with the rating \"230 V, 60 W\". What does this label tell you?",
+      "options": [
+        "The bulb consumes 60 J of energy every hour at any voltage",
+        "When connected across a 230 V supply, the bulb consumes electrical energy at a rate of 60 J per second",
+        "The bulb can carry a maximum current of 60 A safely",
+        "The bulb has an internal resistance of exactly 60 Ω"
+      ],
+      "correctIndex": 1,
+      "explanation": "Power in watts equals joules per second (1 W = 1 J/s), so \"230 V, 60 W\" means that when operated at 230 V, the bulb uses 60 J of electrical energy every second.",
+      "difficulty": "Basic",
+      "topicTag": "Power and Energy: Ratings and Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q20",
+      "question": "A domestic electric iron rated at 1100 W is plugged into a 220 V wall socket. How much current does the iron draw while operating normally?",
+      "options": [
+        "0.2 A",
+        "2.0 A",
+        "10.0 A",
+        "5.0 A"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using P = V × I, the current drawn is I = P ÷ V = 1100 W ÷ 220 V = 5.0 A.",
+      "difficulty": "Basic",
+      "topicTag": "Power and Energy: Ratings and Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q21",
+      "question": "On a household electricity bill, 1 commercial \"unit\" of electrical energy equals 1 kilowatt-hour (1 kWh). How many joules of energy is 1 kWh?",
+      "options": [
+        "1000 J",
+        "3.6 × 10³ J",
+        "3.6 × 10⁶ J",
+        "6.0 × 10⁴ J"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since 1 kW = 1000 J/s and 1 hour = 3600 s, 1 kWh = 1000 × 3600 = 3.6 × 10⁶ J.",
+      "difficulty": "Basic",
+      "topicTag": "Power and Energy: Ratings and Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q22",
+      "question": "A 2000 W electric room heater is operated for 3 hours on a cold evening. If electricity costs 0.20 EUR per kWh, how much does it cost to run the heater?",
+      "options": [
+        "1.20 EUR",
+        "0.60 EUR",
+        "2.40 EUR",
+        "6.00 EUR"
+      ],
+      "correctIndex": 0,
+      "explanation": "Energy used = Power (kW) × Time (h) = 2 kW × 3 h = 6 kWh; total cost = 6 kWh × 0.20 EUR/kWh = 1.20 EUR.",
+      "difficulty": "Basic",
+      "topicTag": "Power and Energy: Ratings and Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q23",
+      "question": "Two incandescent bulbs are both rated for a 220 V mains supply: Bulb A is rated 100 W and Bulb B is rated 40 W. Which bulb has the higher filament resistance?",
+      "options": [
+        "Bulb A (100 W), because higher power always means higher resistance",
+        "Bulb B (40 W), because at the same voltage, R = V² ÷ P so lower power means higher resistance",
+        "Both bulbs have the exact same resistance because both are rated for 220 V",
+        "Neither bulb has resistance until it is connected in series"
+      ],
+      "correctIndex": 1,
+      "explanation": "From P = V² ÷ R, we get R = V² ÷ P; at the same rated voltage (220 V), the lower-power 40 W bulb (Bulb B) has the higher resistance.",
+      "difficulty": "Basic",
+      "topicTag": "Power and Energy: Ratings and Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q24",
+      "question": "A 4.5 V battery with an internal resistance of 0.5 Ω is connected to an external 4.0 Ω load resistor. What total current flows in the circuit?",
+      "options": [
+        "1.125 A",
+        "9.0 A",
+        "2.0 A",
+        "1.0 A"
+      ],
+      "correctIndex": 3,
+      "explanation": "Total resistance is R + r = 4.0 Ω + 0.5 Ω = 4.5 Ω, so the circuit current is I = E ÷ (R + r) = 4.5 V ÷ 4.5 Ω = 1.0 A.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q25",
+      "question": "Read the two statements about household electrical circuits and choose the correct option:\nStatement I: Household appliances such as a fridge, TV, and desk lamp are connected in parallel across the mains supply.\nStatement II: In a parallel connection, each appliance receives the full mains voltage and can be switched on or off independently.",
+      "options": [
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true",
+        "Both Statement I and Statement II are true, and Statement II correctly explains Statement I",
+        "Both Statement I and Statement II are false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Household circuits use parallel wiring so every appliance receives the full rated mains voltage independently and switching off one device does not cut current to the others.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q26",
+      "question": "Despite its name, what physical quantity does the electromotive force (EMF) of a dry cell actually measure, and what is its SI unit?",
+      "options": [
+        "Electrical energy supplied per unit charge; volt (V)",
+        "Mechanical pushing force on electrons; newton (N)",
+        "Total electrical energy stored in the cell; joule (J)",
+        "Rate of flow of electric charge; ampere (A)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Electromotive force (EMF) is not a mechanical force; it is the electrical energy supplied by a cell per unit charge (E = W ÷ q), measured in joules per coulomb, or volts (V).",
+      "difficulty": "Basic",
+      "topicTag": "EMF and Internal Resistance"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q27",
+      "question": "An old, nearly drained AA cell reads 1.45 V when checked alone with a digital multimeter, yet it cannot make a motorized toy car move. What is the main reason for this?",
+      "options": [
+        "Its EMF drops to zero the instant its terminals touch copper wires",
+        "Its internal resistance has grown very high, causing a large internal voltage drop when current is drawn",
+        "The multimeter temporarily recharges the cell during the test",
+        "The toy car's wires increase in resistivity when connected to an old cell"
+      ],
+      "correctIndex": 1,
+      "explanation": "On open circuit with a high-resistance multimeter, almost no current flows (I ≈ 0), so V ≈ E. When powering the motor, the high internal resistance r of the old cell causes a large internal drop Ir, making V = E − Ir too small to run the toy.",
+      "difficulty": "Basic",
+      "topicTag": "EMF and Internal Resistance"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q28",
+      "question": "A solar garden light uses a 3.0 V battery. When the LED lamp draws a current of 0.2 A, the terminal voltage across the battery falls to 2.8 V. What is the internal resistance of the battery?",
+      "options": [
+        "0.2 Ω",
+        "0.4 Ω",
+        "1.0 Ω",
+        "14.0 Ω"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using V = E − Ir, the internal voltage drop is Ir = E − V = 3.0 V − 2.8 V = 0.2 V. Dividing by the current gives r = 0.2 V ÷ 0.2 A = 1.0 Ω.",
+      "difficulty": "Basic",
+      "topicTag": "EMF and Internal Resistance"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q29",
+      "question": "In a simple wet cell assembled in a school physics laboratory, which change will decrease the cell's internal resistance?",
+      "options": [
+        "Moving the two electrodes farther apart",
+        "Diluting the electrolyte solution with more water",
+        "Cooling the electrolyte to a lower temperature",
+        "Increasing the submerged surface area of the electrodes"
+      ],
+      "correctIndex": 3,
+      "explanation": "A larger submerged electrode area gives ions a wider path to move through the electrolyte, which reduces the internal resistance of the cell.",
+      "difficulty": "Basic",
+      "topicTag": "EMF and Internal Resistance"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q30",
+      "question": "A cordless drill battery pack connects four identical 3.6 V lithium-ion cells in series, each with an internal resistance of 0.05 Ω. What are the total EMF and total internal resistance of the pack?",
+      "options": [
+        "3.6 V and 0.20 Ω",
+        "14.4 V and 0.20 Ω",
+        "14.4 V and 0.0125 Ω",
+        "3.6 V and 0.0125 Ω"
+      ],
+      "correctIndex": 1,
+      "explanation": "For cells connected in series, both EMFs and internal resistances add: E_total = 4 × 3.6 V = 14.4 V and r_total = 4 × 0.05 Ω = 0.20 Ω.",
+      "difficulty": "Basic",
+      "topicTag": "Combination of Cells"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q31",
+      "question": "A portable power bank connects three identical 3.7 V lithium cells in parallel. Compared to a single cell, what is the main advantage of this parallel arrangement?",
+      "options": [
+        "It triples the output voltage to 11.1 V",
+        "It triples the effective internal resistance to prevent short circuits",
+        "It converts direct current (DC) into alternating current (AC)",
+        "It keeps the voltage at 3.7 V while lowering effective internal resistance and supplying current for longer"
+      ],
+      "correctIndex": 3,
+      "explanation": "Identical cells in parallel maintain the same EMF (3.7 V) as one cell, while dividing the internal resistance by the number of cells (r ÷ 3) and increasing total charge capacity.",
+      "difficulty": "Basic",
+      "topicTag": "Combination of Cells"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q32",
+      "question": "Why do battery manufacturers warn against connecting a brand-new 1.5 V cell in parallel with a heavily drained 1.1 V cell?",
+      "options": [
+        "The two cells cancel each other out to produce exactly 0 V",
+        "The higher-voltage cell drives a circulating current through the lower-voltage cell, wasting energy and causing heating",
+        "Parallel cells cannot supply any current unless they have different voltages",
+        "The internal resistance of both cells drops to zero"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because the two cells have different EMFs, the higher-voltage cell drives a continuous circulating current through the lower-voltage cell even with no external load, wasting energy and causing overheating.",
+      "difficulty": "Basic",
+      "topicTag": "Combination of Cells"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q33",
+      "question": "Two identical 1.5 V cells, each with an internal resistance of 0.5 Ω, are connected in series to power a 5.0 Ω bicycle tail-light bulb. What current flows through the bulb?",
+      "options": [
+        "0.25 A",
+        "0.30 A",
+        "0.60 A",
+        "0.50 A"
+      ],
+      "correctIndex": 3,
+      "explanation": "In series, E_total = 1.5 + 1.5 = 3.0 V and r_total = 0.5 + 0.5 = 1.0 Ω. Total circuit resistance is 5.0 + 1.0 = 6.0 Ω, so I = 3.0 V ÷ 6.0 Ω = 0.50 A.",
+      "difficulty": "Basic",
+      "topicTag": "Combination of Cells"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q34",
+      "question": "In an automatic streetlamp circuit, a light-dependent resistor (LDR) is wired in series with a fixed resistor across a 12 V supply to form a voltage divider. What is the main purpose of this voltage divider?",
+      "options": [
+        "To produce a fraction of the 12 V supply that changes as the LDR's resistance changes",
+        "To step up the 12 V supply to 240 V for the streetlamp",
+        "To store electrical energy during daylight hours like a rechargeable cell",
+        "To force the same current to flow through every parallel branch of the streetlamp"
+      ],
+      "correctIndex": 0,
+      "explanation": "A voltage divider uses two series resistors to output a fraction of the supply voltage; when one is a sensor like an LDR, the output voltage changes with light level to trigger the lamp.",
+      "difficulty": "Basic",
+      "topicTag": "Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q35",
+      "question": "In a speaker circuit, a total current of 6 A enters a parallel combination of a 4 Ω resistor and an 8 Ω resistor. How does the current divide between them?",
+      "options": [
+        "3 A through the 4 Ω resistor and 3 A through the 8 Ω resistor",
+        "2 A through the 4 Ω resistor and 4 A through the 8 Ω resistor",
+        "4 A through the 4 Ω resistor and 2 A through the 8 Ω resistor",
+        "6 A through the 4 Ω resistor and 0 A through the 8 Ω resistor"
+      ],
+      "correctIndex": 2,
+      "explanation": "In a parallel current divider, current splits inversely with resistance: I₁ = 6 × [8 ÷ (4 + 8)] = 4 A through the 4 Ω resistor, and I₂ = 6 − 4 = 2 A through the 8 Ω resistor.",
+      "difficulty": "Basic",
+      "topicTag": "Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q36",
+      "question": "Four identical 10 Ω resistors form the outer arms of a Wheatstone bridge, with a 50 Ω resistor connected across the central diagonal between the two midpoints. What is the equivalent resistance between the input and output terminals of the bridge?",
+      "options": [
+        "10 Ω",
+        "20 Ω",
+        "40 Ω",
+        "90 Ω"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because all four outer arms are equal (10 ÷ 10 = 10 ÷ 10), the bridge is balanced and no current flows through the 50 Ω diagonal. The two parallel branches of (10 + 10) = 20 Ω each give R_eq = 20 ÷ 2 = 10 Ω.",
+      "difficulty": "Basic",
+      "topicTag": "Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q37",
+      "question": "In a symmetric resistor network, two junctions P and Q are at the exact same electric potential. If a student connects a copper wire directly between P and Q, what happens to the total current drawn from the battery?",
+      "options": [
+        "It doubles because the copper wire creates a short circuit",
+        "It drops to zero because the wire blocks the main path",
+        "It halves because adding a wire doubles the network resistance",
+        "It stays completely unchanged because no current flows between points at the same potential"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since the two junctions are at the exact same electric potential (ΔV = 0), no current flows through the wire connecting them, leaving the total battery current unchanged.",
+      "difficulty": "Basic",
+      "topicTag": "Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q38",
+      "question": "A materials handbook lists the electrical resistivity ρ of copper as 1.7 × 10⁻⁸ in SI units. What is the correct SI unit of resistivity?",
+      "options": [
+        "Ω/m",
+        "Ω·m",
+        "Ω/m²",
+        "m/Ω"
+      ],
+      "correctIndex": 1,
+      "explanation": "From R = ρL ÷ A, rearranging gives ρ = RA ÷ L, which has SI units of Ω·m² ÷ m = Ω·m.",
+      "difficulty": "Basic",
+      "topicTag": "Wires and Resistors"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q39",
+      "question": "Why does a kitchen electric oven require a much thicker copper supply cable than a bedside table lamp?",
+      "options": [
+        "A thicker wire has a larger cross-sectional area, giving lower resistance and less heating under large currents",
+        "A thicker wire has a lower resistivity than a thin wire made of the same copper",
+        "A thicker wire increases the mains voltage supplied to the oven",
+        "A thicker wire has higher resistance to limit the current entering the oven"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since R = ρL ÷ A, a larger cross-sectional area A lowers the wire's resistance R, reducing unwanted heat generation (P = I²R) when carrying large currents.",
+      "difficulty": "Basic",
+      "topicTag": "Wires and Resistors"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q40",
+      "question": "Two aluminium overhead cables have the same length, but Cable B has twice the cross-sectional area of Cable A. If Cable A has a resistance of 6 Ω, what is the resistance of Cable B?",
+      "options": [
+        "1.5 Ω",
+        "3 Ω",
+        "6 Ω",
+        "12 Ω"
+      ],
+      "correctIndex": 1,
+      "explanation": "For wires of the same material and length, resistance is inversely proportional to cross-sectional area (R ∝ 1 ÷ A). Doubling the area halves the resistance: 6 Ω ÷ 2 = 3 Ω.",
+      "difficulty": "Basic",
+      "topicTag": "Wires and Resistors"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q41",
+      "question": "A digital medical thermometer uses a semiconductor thermistor to sense body temperature. How does the resistance of a typical semiconductor behave as its temperature increases?",
+      "options": [
+        "It increases steadily, just like copper wire",
+        "It remains strictly constant at all temperatures",
+        "It decreases as temperature rises",
+        "It drops immediately to zero above 37 °C"
+      ],
+      "correctIndex": 2,
+      "explanation": "Unlike metals, semiconductors release more charge carriers as temperature rises, so their electrical resistance decreases with increasing temperature.",
+      "difficulty": "Basic",
+      "topicTag": "Wires and Resistors"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q42",
+      "question": "On a standard 4-band carbon resistor found on a circuit board, what does the fourth colour band (typically gold or silver) indicate?",
+      "options": [
+        "The maximum power rating of the resistor in watts",
+        "The number of zeros to add after the first two digits",
+        "The maximum voltage the resistor can withstand",
+        "The tolerance (allowed percentage variation) of the resistance value"
+      ],
+      "correctIndex": 3,
+      "explanation": "In a 4-band resistor code, the first two bands give significant digits, the third gives the power-of-10 multiplier, and the fourth (such as gold ±5% or silver ±10%) indicates the tolerance.",
+      "difficulty": "Basic",
+      "topicTag": "Wires and Resistors"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q43",
+      "question": "A bread toaster's heating coil has a resistance of 25 Ω and carries a current of 4 A. At what rate does it convert electrical energy into heat?",
+      "options": [
+        "100 W",
+        "200 W",
+        "400 W",
+        "2500 W"
+      ],
+      "correctIndex": 2,
+      "explanation": "Electrical power dissipated as heat is given by P = I²R = (4 A)² × 25 Ω = 16 × 25 = 400 W.",
+      "difficulty": "Basic",
+      "topicTag": "Power and Energy"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q44",
+      "question": "A light bulb rated \"220 V, 100 W\" is connected to a 110 V supply instead. Assuming its filament resistance stays constant, how much power does it consume?",
+      "options": [
+        "25 W",
+        "50 W",
+        "100 W",
+        "200 W"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since P = V² ÷ R and the resistance R is constant, halving the voltage reduces the power to (1/2)² = 1/4 of its rated value: 100 W ÷ 4 = 25 W.",
+      "difficulty": "Basic",
+      "topicTag": "Power and Energy"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q45",
+      "question": "A kitchen electric kettle is rated at 1760 W on a 220 V mains supply. Which fuse rating should be fitted in its plug for safe normal operation?",
+      "options": [
+        "3 A",
+        "5 A",
+        "10 A",
+        "30 A"
+      ],
+      "correctIndex": 2,
+      "explanation": "The kettle's normal operating current is I = P ÷ V = 1760 W ÷ 220 V = 8 A. A 10 A fuse is the safest choice because it handles 8 A without blowing while melting quickly during an overload.",
+      "difficulty": "Basic",
+      "topicTag": "Power and Energy"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q46",
+      "question": "A bedroom LED bulb rated at 10 W is switched on for 10 hours every day for 30 days. How many kilowatt-hours (kWh) of electrical energy does it consume in those 30 days?",
+      "options": [
+        "0.3 kWh",
+        "30 kWh",
+        "3000 kWh",
+        "3 kWh"
+      ],
+      "correctIndex": 3,
+      "explanation": "Convert power to kilowatts: 10 W = 0.01 kW. Over 30 days at 10 hours per day (300 hours total), Energy = 0.01 kW × 300 h = 3 kWh.",
+      "difficulty": "Basic",
+      "topicTag": "Power and Energy"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q47",
+      "question": "On home appliance labels and electricity bills, which statement correctly distinguishes between the kilowatt (kW) and the kilowatt-hour (kWh)?",
+      "options": [
+        "kW is a unit of electrical energy, whereas kWh is a unit of electrical power",
+        "kW is a unit of electric current, whereas kWh is a unit of voltage",
+        "Both kW and kWh measure electrical power over different time intervals",
+        "kW is a unit of electrical power (rate of energy use), whereas kWh is a unit of electrical energy"
+      ],
+      "correctIndex": 3,
+      "explanation": "A kilowatt (kW) measures power—the rate of energy use—whereas a kilowatt-hour (kWh) is power multiplied by time, measuring total electrical energy consumed.",
+      "difficulty": "Basic",
+      "topicTag": "Power and Energy"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q48",
+      "question": "A 12 V car battery with an internal resistance of 1.0 Ω powers an external 5.0 Ω auxiliary heater. How much power is dissipated in the 5.0 Ω heater?",
+      "options": [
+        "20 W",
+        "24 W",
+        "28.8 W",
+        "4 W"
+      ],
+      "correctIndex": 0,
+      "explanation": "Circuit current is I = E ÷ (R + r) = 12 V ÷ (5.0 Ω + 1.0 Ω) = 2.0 A. Power dissipated in the external 5.0 Ω heater is P = I²R = (2.0 A)² × 5.0 Ω = 20 W.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q49",
+      "question": "Read the two statements below about battery packs and choose the correct option:\\nStatement I: Connecting identical cells in series increases the total EMF of the battery pack.\\nStatement II: Connecting identical cells in series decreases the total internal resistance of the battery pack.",
+      "options": [
+        "Both Statement I and Statement II are true",
+        "Both Statement I and Statement II are false",
+        "Statement I is true, but Statement II is false",
+        "Statement I is false, but Statement II is true"
+      ],
+      "correctIndex": 2,
+      "explanation": "Connecting n identical cells in series increases the total EMF to nE (Statement I is true), but it also increases the total internal resistance to nr rather than decreasing it (Statement II is false).",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s1-q50",
+      "question": "An engineer designing a household electric iron must choose suitable materials for its power cord, internal heating element, and safety fuse wire. Which set of properties is correct?",
+      "options": [
+        "Power cord: high resistivity; Heating element: low resistivity; Fuse wire: high melting point",
+        "Power cord: low resistivity; Heating element: high resistivity and high melting point; Fuse wire: low melting point",
+        "Power cord: high resistivity; Heating element: low melting point; Fuse wire: low resistivity",
+        "Power cord: low melting point; Heating element: low resistivity; Fuse wire: high melting point"
+      ],
+      "correctIndex": 1,
+      "explanation": "Power cords need low resistivity (like copper) to minimize energy loss, heating elements need high resistivity and a high melting point (like nichrome), and fuse wires need a low melting point to melt safely during overcurrent.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together"
+    }
+  ]
+}

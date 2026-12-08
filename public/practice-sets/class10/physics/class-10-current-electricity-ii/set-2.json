@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-current-electricity-ii",
+  "chapterTitle": "Current Electricity II: Cells, Networks and Real Components",
+  "classGrade": 10,
+  "subject": "Physics",
+  "setNumber": 2,
+  "difficulty": "Basic",
+  "durationMinutes": 45,
+  "questions": [
+    {
+      "id": "class-10-current-electricity-ii-s2-q1",
+      "question": "A student connects a high-resistance digital voltmeter directly across the terminals of a fresh AA battery resting on a lab bench with no other components attached. The meter reads 1.5 V. What quantity does this reading directly measure?",
+      "options": [
+        "The potential drop across the internal resistance",
+        "The electromotive force (EMF) of the cell",
+        "The short-circuit current of the cell",
+        "The power dissipated inside the cell"
+      ],
+      "correctIndex": 1,
+      "explanation": "When a cell supplies no current (open circuit, I = 0), its terminal voltage equals its electromotive force (V = E − Ir = E). Therefore, a high-resistance voltmeter across an unconnected cell directly measures its EMF.",
+      "difficulty": "Basic",
+      "topicTag": "EMF and Internal Resistance"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q2",
+      "question": "When a driver turns the ignition key to start a car engine, the headlights momentarily dim. Which property of the car battery causes its terminal voltage to drop during this heavy current surge?",
+      "options": [
+        "Its internal resistance (r)",
+        "Its electromotive force (E)",
+        "Its external load resistance (R)",
+        "Its colour-code tolerance"
+      ],
+      "correctIndex": 0,
+      "explanation": "During engine cranking, a large current I flows, causing a significant voltage drop (I × r) across the battery's internal resistance r. Because terminal voltage V = E − Ir, the voltage available to the headlights drops.",
+      "difficulty": "Basic",
+      "topicTag": "EMF and Internal Resistance"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q3",
+      "question": "A torch cell of EMF 1.5 V and internal resistance 0.5 Ω is connected to a bulb of resistance 2.5 Ω. What is the current flowing through the torch circuit?",
+      "options": [
+        "0.3 A",
+        "0.6 A",
+        "0.5 A",
+        "3.0 A"
+      ],
+      "correctIndex": 2,
+      "explanation": "Total circuit resistance is R + r = 2.5 Ω + 0.5 Ω = 3.0 Ω. By Ohm's law for a complete circuit, I = E ÷ (R + r) = 1.5 V ÷ 3.0 Ω = 0.5 A.",
+      "difficulty": "Basic",
+      "topicTag": "EMF and Internal Resistance"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q4",
+      "question": "In a school laboratory, a student prepares a simple liquid-electrolyte cell. Which change will DECREASE the internal resistance of this cell?",
+      "options": [
+        "Moving the two electrodes further apart",
+        "Reducing the dipped surface area of the electrodes",
+        "Cooling the electrolyte to a lower temperature",
+        "Increasing the dipped surface area of the electrodes"
+      ],
+      "correctIndex": 3,
+      "explanation": "Internal resistance decreases when ions have a wider cross-sectional path between the electrodes. Increasing the dipped surface area of the electrodes lowers internal resistance, whereas separating them further or cooling the electrolyte increases it.",
+      "difficulty": "Basic",
+      "topicTag": "EMF and Internal Resistance"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q5",
+      "question": "When a rechargeable smartphone battery of EMF E and internal resistance r is being charged by a wall charger with charging current I, what is the correct expression for the terminal potential difference V across the battery?",
+      "options": [
+        "V = E − Ir",
+        "V = E + Ir",
+        "V = E × Ir",
+        "V = E ÷ (R + r)"
+      ],
+      "correctIndex": 1,
+      "explanation": "During charging, the wall charger drives current into the battery's positive terminal against its EMF. The terminal voltage must overcome both the EMF and the internal drop, giving V = E + Ir.",
+      "difficulty": "Basic",
+      "topicTag": "EMF and Internal Resistance"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q6",
+      "question": "A television remote control uses two identical 1.5 V AAA cells, each with internal resistance 0.4 Ω, connected in aiding series (positive terminal of one to negative terminal of the next). What are the equivalent EMF and equivalent internal resistance of this pair?",
+      "options": [
+        "3.0 V and 0.8 Ω",
+        "3.0 V and 0.2 Ω",
+        "1.5 V and 0.8 Ω",
+        "1.5 V and 0.2 Ω"
+      ],
+      "correctIndex": 0,
+      "explanation": "For cells connected in aiding series, both EMFs and internal resistances add directly: E_eq = 1.5 V + 1.5 V = 3.0 V and r_eq = 0.4 Ω + 0.4 Ω = 0.8 Ω.",
+      "difficulty": "Basic",
+      "topicTag": "Combination of Cells"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q7",
+      "question": "A camper places three identical 1.5 V cells in series inside a lantern, but accidentally inserts the middle cell backwards (opposing polarity). What is the net EMF of this three-cell combination?",
+      "options": [
+        "4.5 V",
+        "3.0 V",
+        "1.5 V",
+        "0 V"
+      ],
+      "correctIndex": 2,
+      "explanation": "The reversed cell opposes the others and cancels the EMF of one aiding cell: E_net = 1.5 V − 1.5 V + 1.5 V = 1.5 V.",
+      "difficulty": "Basic",
+      "topicTag": "Combination of Cells"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q8",
+      "question": "Two identical 12 V backup batteries, each with internal resistance 0.6 Ω, are connected in parallel (positive to positive, negative to negative) to power a remote weather station. What are the equivalent EMF and equivalent internal resistance of the pair?",
+      "options": [
+        "24 V and 1.2 Ω",
+        "24 V and 0.3 Ω",
+        "12 V and 1.2 Ω",
+        "12 V and 0.3 Ω"
+      ],
+      "correctIndex": 3,
+      "explanation": "Connecting n identical cells in parallel keeps the equivalent EMF unchanged (E_eq = 12 V) while dividing the internal resistance by n (r_eq = 0.6 Ω ÷ 2 = 0.3 Ω).",
+      "difficulty": "Basic",
+      "topicTag": "Combination of Cells"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q9",
+      "question": "Under which condition is connecting identical cells in PARALLEL preferred over connecting them in SERIES to obtain a larger current through an external load R?",
+      "options": [
+        "When the external load resistance R is much larger than the cell's internal resistance r",
+        "When the external load resistance R is much smaller than the cell's internal resistance r",
+        "When the external load resistance R is infinite (open circuit)",
+        "When the cells have zero internal resistance"
+      ],
+      "correctIndex": 1,
+      "explanation": "Parallel connection reduces the effective internal resistance to r ÷ n. This yields the greatest current increase when the external resistance R is much smaller than r, where internal resistance otherwise limits the current.",
+      "difficulty": "Basic",
+      "topicTag": "Combination of Cells"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q10",
+      "question": "In a laboratory Wheatstone bridge circuit with four resistor arms P, Q, R, and S, a sensitive galvanometer connected between the middle junctions shows zero deflection (null point). Which equation must hold true?",
+      "options": [
+        "P ÷ Q = R ÷ S",
+        "P + Q = R + S",
+        "P × Q = R × S",
+        "P − Q = R − S"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zero deflection in the galvanometer means the two middle junctions are at equal electric potential, which occurs when the bridge is balanced: P ÷ Q = R ÷ S.",
+      "difficulty": "Basic",
+      "topicTag": "Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q11",
+      "question": "A strain-gauge bridge used to monitor stress in a steel footbridge has resistor arms P = 10 Ω, Q = 20 Ω, and R = 15 Ω. What value of the fourth resistor S will balance the bridge so no current flows through the central detector?",
+      "options": [
+        "7.5 Ω",
+        "25 Ω",
+        "30 Ω",
+        "45 Ω"
+      ],
+      "correctIndex": 2,
+      "explanation": "For a balanced bridge, P ÷ Q = R ÷ S, so 10 ÷ 20 = 15 ÷ S. Solving gives S = 15 × (20 ÷ 10) = 30 Ω.",
+      "difficulty": "Basic",
+      "topicTag": "Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q12",
+      "question": "A simple potential divider inside a portable speaker consists of a 4 Ω resistor and an 8 Ω resistor connected in series across a 12 V battery. What is the potential difference across the 8 Ω resistor?",
+      "options": [
+        "4 V",
+        "6 V",
+        "12 V",
+        "8 V"
+      ],
+      "correctIndex": 3,
+      "explanation": "By the potential divider rule, the voltage across the 8 Ω resistor is V₂ = V × [R₂ ÷ (R₁ + R₂)] = 12 V × (8 Ω ÷ 12 Ω) = 8 V.",
+      "difficulty": "Basic",
+      "topicTag": "Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q13",
+      "question": "A total current of 6 A enters a parallel junction splitting into two branches of an LED strip: Branch A has resistance 2 Ω and Branch B has resistance 4 Ω. How much current flows through Branch A?",
+      "options": [
+        "2 A",
+        "4 A",
+        "3 A",
+        "6 A"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a parallel current divider, the branch with lower resistance carries the larger share of current: I_A = I_total × [R_B ÷ (R_A + R_B)] = 6 A × (4 Ω ÷ 6 Ω) = 4 A.",
+      "difficulty": "Basic",
+      "topicTag": "Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q14",
+      "question": "An electrician compares two copper wires of the same length, where Wire X has twice the cross-sectional area of Wire Y. How do their resistivities (ρ) compare at the same room temperature?",
+      "options": [
+        "Wire X has half the resistivity of Wire Y",
+        "Wire X has twice the resistivity of Wire Y",
+        "Both wires have the exact same resistivity",
+        "Wire X has four times the resistivity of Wire Y"
+      ],
+      "correctIndex": 2,
+      "explanation": "Resistivity (ρ) is an intrinsic property of a material at a given temperature and does not depend on wire length or cross-sectional area. Since both wires are copper at the same temperature, their resistivities are identical.",
+      "difficulty": "Basic",
+      "topicTag": "Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q15",
+      "question": "Using the resistance formula R = ρ × (L ÷ A), what is the SI unit of electrical resistivity (ρ)?",
+      "options": [
+        "Ω·m (ohm-metre)",
+        "Ω ÷ m (ohm per metre)",
+        "Ω·m² (ohm-square metre)",
+        "Ω ÷ m² (ohm per square metre)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rearranging R = ρ × (L ÷ A) gives ρ = (R × A) ÷ L. Substituting SI units yields (Ω × m²) ÷ m = Ω·m (ohm-metre).",
+      "difficulty": "Basic",
+      "topicTag": "Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q16",
+      "question": "A technician replaces a 2 m long nichrome heating wire of resistance 6 Ω with another nichrome wire of the same thickness (cross-sectional area) that is 4 m long. What is the resistance of the new 4 m wire?",
+      "options": [
+        "1.5 Ω",
+        "3 Ω",
+        "6 Ω",
+        "12 Ω"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since R = ρ × (L ÷ A) and both material (ρ) and cross-sectional area (A) remain unchanged, resistance is directly proportional to length. Doubling the length from 2 m to 4 m doubles the resistance to 12 Ω.",
+      "difficulty": "Basic",
+      "topicTag": "Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q17",
+      "question": "When an incandescent tungsten lamp is switched on, its filament heats up from 25 °C to over 2000 °C. How does the electrical resistance of a pure metal like tungsten change as its temperature increases?",
+      "options": [
+        "It decreases steadily to nearly zero",
+        "It increases because vibrating metal ions scatter electrons more frequently",
+        "It remains strictly constant at all temperatures",
+        "It drops by half for every 100 °C rise"
+      ],
+      "correctIndex": 1,
+      "explanation": "In pure metals like tungsten, rising temperature causes metal lattice ions to vibrate more vigorously, increasing collisions with free electrons and therefore increasing electrical resistance.",
+      "difficulty": "Basic",
+      "topicTag": "Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q18",
+      "question": "A student inspects a 4-band carbon resistor from an electronics kit with colour bands in order: Red, Violet, Brown, Gold. Using the standard colour code (Black = 0, Brown = 1, Red = 2, Orange = 3, Yellow = 4, Green = 5, Blue = 6, Violet = 7; Gold = ±5%), what is its resistance value?",
+      "options": [
+        "270 Ω ± 5%",
+        "27 Ω ± 5%",
+        "2700 Ω ± 5%",
+        "720 Ω ± 5%"
+      ],
+      "correctIndex": 0,
+      "explanation": "The first two bands give the significant digits (Red = 2, Violet = 7 → 27), the third band gives the multiplier (Brown = ×10¹), and Gold gives ±5% tolerance, resulting in 270 Ω ± 5%.",
+      "difficulty": "Basic",
+      "topicTag": "Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q19",
+      "question": "An electric water kettle is labelled \"220 V, 1100 W\". When plugged into a standard 220 V wall socket, what current does the kettle draw?",
+      "options": [
+        "0.2 A",
+        "2.0 A",
+        "5.0 A",
+        "22 A"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using the electrical power formula P = V × I, the current drawn at rated voltage is I = P ÷ V = 1100 W ÷ 220 V = 5.0 A.",
+      "difficulty": "Basic",
+      "topicTag": "Power and Energy: Ratings and Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q20",
+      "question": "Two household incandescent bulbs are both rated for 230 V: Bulb A is rated 100 W and Bulb B is rated 40 W. Which bulb has the HIGHER filament resistance when operating at its rated voltage?",
+      "options": [
+        "Bulb A (100 W), because higher power always means higher resistance",
+        "Bulb B (40 W), because resistance is inversely proportional to rated power at the same voltage",
+        "Both bulbs have the exact same resistance because both are rated for 230 V",
+        "Neither bulb has resistance once it starts glowing"
+      ],
+      "correctIndex": 1,
+      "explanation": "From P = V² ÷ R, the filament resistance is R = V² ÷ P. At the same rated voltage (230 V), the lower-power bulb (40 W) has the higher resistance.",
+      "difficulty": "Basic",
+      "topicTag": "Power and Energy: Ratings and Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q21",
+      "question": "Utility companies measure household electricity consumption in kilowatt-hours (kWh), often called \"units\" on an electricity bill. How many joules of energy are equal to 1 kWh?",
+      "options": [
+        "1000 J",
+        "3.6 × 10³ J",
+        "3.6 × 10⁵ J",
+        "3.6 × 10⁶ J"
+      ],
+      "correctIndex": 3,
+      "explanation": "One kilowatt-hour equals 1000 watts operating for 3600 seconds: 1 kWh = 1000 J/s × 3600 s = 3.6 × 10⁶ J.",
+      "difficulty": "Basic",
+      "topicTag": "Power and Energy: Ratings and Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q22",
+      "question": "A 1500 W room heater is used for 4 hours every day for 30 days in winter. If electricity costs USD 0.10 per kWh, what is the total cost of running the heater for the month?",
+      "options": [
+        "USD 18.00",
+        "USD 6.00",
+        "USD 180.00",
+        "USD 1.80"
+      ],
+      "correctIndex": 0,
+      "explanation": "Energy consumed = Power (kW) × Time (h) = 1.5 kW × (4 h/day × 30 days) = 180 kWh. At USD 0.10 per kWh, the monthly cost is 180 × 0.10 = USD 18.00.",
+      "difficulty": "Basic",
+      "topicTag": "Power and Energy: Ratings and Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q23",
+      "question": "A microwave oven draws 6 A of current during normal operation on a 230 V mains line. Which fuse rating should be installed in its plug to protect the circuit safely without blowing during normal use?",
+      "options": [
+        "3 A",
+        "5 A",
+        "10 A",
+        "50 A"
+      ],
+      "correctIndex": 2,
+      "explanation": "A safety fuse should have a current rating slightly above the appliance's normal operating current (6 A) so it does not melt during normal operation, yet melts quickly during an overload or fault. Thus, 10 A is the appropriate choice.",
+      "difficulty": "Basic",
+      "topicTag": "Power and Energy: Ratings and Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q24",
+      "question": "In a lab experiment, a student plots a graph of terminal voltage V (on the y-axis) against current I (on the x-axis) for a real battery. The graph is a straight line sloping downwards, crossing the y-axis at 6.0 V and the x-axis at 3.0 A. What are the EMF and internal resistance of this battery?",
+      "options": [
+        "EMF = 3.0 V, internal resistance = 2.0 Ω",
+        "EMF = 6.0 V, internal resistance = 2.0 Ω",
+        "EMF = 6.0 V, internal resistance = 0.5 Ω",
+        "EMF = 6.0 V, internal resistance = 18.0 Ω"
+      ],
+      "correctIndex": 1,
+      "explanation": "From V = E − Ir, the y-intercept (at I = 0) gives the EMF (E = 6.0 V), and the magnitude of the slope gives the internal resistance: r = ΔV ÷ ΔI = 6.0 V ÷ 3.0 A = 2.0 Ω.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q25",
+      "question": "A portable radio battery of EMF 9 V and internal resistance 1 Ω powers a speaker load of resistance 8 Ω. How much electrical power is delivered to the 8 Ω speaker load?",
+      "options": [
+        "1 W",
+        "9 W",
+        "10.125 W",
+        "8 W"
+      ],
+      "correctIndex": 3,
+      "explanation": "First calculate the circuit current: I = E ÷ (R + r) = 9 V ÷ (8 Ω + 1 Ω) = 1 A. The electrical power delivered to the 8 Ω speaker load is P = I² × R = (1 A)² × 8 Ω = 8 W.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q26",
+      "question": "A student sees the label \"Electromotive Force (EMF)\" on a bicycle lamp battery specification sheet. What physical quantity does EMF actually represent, and what is its SI unit?",
+      "options": [
+        "Mechanical push on electrons; newton (N)",
+        "Electrical energy supplied per unit charge; volt (V)",
+        "Rate of flow of electric charge; ampere (A)",
+        "Maximum electrical power output; watt (W)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Despite the word \"force\" in its name, EMF is the electrical energy supplied by a cell per unit charge (E = W ÷ q), and its SI unit is the volt (V, or J/C).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: EMF and Internal Resistance: The Secret Inside a Cell"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q27",
+      "question": "During a physics lab safety demonstration, a teacher warns against touching a thick copper wire directly across both terminals of a 1.5 V dry cell that has an internal resistance of 0.3 Ω. What short-circuit current would momentarily flow through the cell?",
+      "options": [
+        "0.45 A",
+        "1.8 A",
+        "5.0 A",
+        "15.0 A"
+      ],
+      "correctIndex": 2,
+      "explanation": "In a direct short circuit, external resistance R = 0, so the maximum current is limited only by internal resistance: I = E ÷ r = 1.5 V ÷ 0.3 Ω = 5.0 A.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: EMF and Internal Resistance: The Secret Inside a Cell"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q28",
+      "question": "A quadcopter drone battery with an EMF of 12 V and an internal resistance of 0.4 Ω supplies a steady current of 5 A to its motors while hovering. What is the terminal potential difference across the battery terminals?",
+      "options": [
+        "10 V",
+        "12 V",
+        "14 V",
+        "2 V"
+      ],
+      "correctIndex": 0,
+      "explanation": "During discharging, the terminal voltage is V = E − (I × r) = 12 V − (5 A × 0.4 Ω) = 12 V − 2 V = 10 V.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: EMF and Internal Resistance: The Secret Inside a Cell"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q29",
+      "question": "An old AA battery from a wall clock still reads 1.4 V on a high-resistance digital voltmeter when disconnected, yet it cannot spin the motor of a toy car. Which internal change best explains why the old cell fails under load?",
+      "options": [
+        "Its open-circuit EMF has permanently dropped to zero",
+        "Its metal terminals have become perfect insulators",
+        "Its positive and negative polarities have reversed with age",
+        "Its internal resistance has increased sharply, causing a large voltage drop under load"
+      ],
+      "correctIndex": 3,
+      "explanation": "As a cell ages, chemical depletion sharply raises its internal resistance r; when a motor draws current I, the internal voltage drop (I × r) consumes most of the EMF, leaving too little terminal voltage.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: EMF and Internal Resistance: The Secret Inside a Cell"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q30",
+      "question": "An emergency camp radio is powered by connecting a 6 V cell (internal resistance 0.5 Ω) and a 3 V cell (internal resistance 0.25 Ω) in series in the same aiding direction. What are the net EMF and net internal resistance of this combination?",
+      "options": [
+        "9 V and 0.17 Ω",
+        "3 V and 0.75 Ω",
+        "9 V and 0.75 Ω",
+        "4.5 V and 0.375 Ω"
+      ],
+      "correctIndex": 2,
+      "explanation": "When cells are connected in series in the same aiding direction, both their EMFs and internal resistances add directly: E_net = 6 V + 3 V = 9 V and r_net = 0.5 Ω + 0.25 Ω = 0.75 Ω.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Combination of Cells: Series, Parallel, and Battery Packs"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q31",
+      "question": "An electric scooter engineer wants to maximise current through a high-resistance motor coil (R ≫ r) using n identical lithium-ion cells, each of EMF E and internal resistance r. How should the cells be connected, and why?",
+      "options": [
+        "In series, because the total EMF multiplies to nE while nr stays small compared to R",
+        "In parallel, because the total EMF multiplies to nE while internal resistance drops",
+        "In series, because the total internal resistance drops to r ÷ n",
+        "In parallel, because the external motor resistance R is divided by n"
+      ],
+      "correctIndex": 0,
+      "explanation": "For n cells in series, I = nE ÷ (R + nr); when R ≫ nr, the current becomes approximately nE ÷ R, which is n times the current of a single cell.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Combination of Cells: Series, Parallel, and Battery Packs"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q32",
+      "question": "A solar streetlamp battery pack has 2 parallel branches, and each branch contains 3 identical 2 V cells connected in series (each cell has internal resistance 0.2 Ω). What are the effective EMF and effective internal resistance of the entire pack?",
+      "options": [
+        "12 V and 1.2 Ω",
+        "6 V and 1.2 Ω",
+        "2 V and 0.3 Ω",
+        "6 V and 0.3 Ω"
+      ],
+      "correctIndex": 3,
+      "explanation": "Each 3-cell series branch has EMF = 3 × 2 V = 6 V and internal resistance = 3 × 0.2 Ω = 0.6 Ω. Connecting two identical branches in parallel keeps the EMF at 6 V and halves the internal resistance to 0.6 Ω ÷ 2 = 0.3 Ω.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Combination of Cells: Series, Parallel, and Battery Packs"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q33",
+      "question": "Hospital backup-power guidelines warn technicians never to connect a fully charged 12 V battery directly in parallel with a partially discharged 9 V battery. What happens if two cells of unequal EMF are connected in parallel?",
+      "options": [
+        "The two batteries combine to deliver a steady 21 V output",
+        "A circulating current flows from the 12 V battery into the 9 V battery, causing energy loss and overheating",
+        "No current can flow between them because their positive terminals are at the same node",
+        "The 9 V battery immediately boosts the 12 V battery's EMF to 15 V"
+      ],
+      "correctIndex": 1,
+      "explanation": "A potential difference between parallel branches drives a continuous circulating current from the 12 V battery into the 9 V battery even with no external load, wasting energy and overheating both cells.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Combination of Cells: Series, Parallel, and Battery Packs"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q34",
+      "question": "In a balanced Wheatstone bridge made of four 10 Ω resistors arranged in a diamond, a fifth 20 Ω resistor is connected directly across the two middle junctions. What is the equivalent resistance of the entire network between the supply terminals?",
+      "options": [
+        "10 Ω",
+        "20 Ω",
+        "30 Ω",
+        "60 Ω"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because the bridge is balanced (10 ÷ 10 = 10 ÷ 10), the two middle junctions are at equal potential and no current flows through the 20 Ω resistor; removing it leaves two 20 Ω branches in parallel, giving R_eq = 20 Ω ÷ 2 = 10 Ω.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Solving Tricky Circuits Easily: Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q35",
+      "question": "Inside an audio amplifier, a rotary volume knob acts as a potential divider using a uniform 100 Ω resistance track connected across a 10 V supply. If the sliding wiper is set 30% of the way from the 0 V (ground) end, what output voltage is tapped?",
+      "options": [
+        "1.0 V",
+        "7.0 V",
+        "10.0 V",
+        "3.0 V"
+      ],
+      "correctIndex": 3,
+      "explanation": "For a uniform potential divider, the tapped voltage is proportional to the fraction of resistance from the ground end: V_out = 10 V × (30 Ω ÷ 100 Ω) = 3.0 V.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Solving Tricky Circuits Easily: Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q36",
+      "question": "Four identical resistors of resistance R each are joined to form a square ABCD, and a battery is connected across opposite corners A and C. By circuit symmetry, which two corners are always at the same electric potential?",
+      "options": [
+        "Corners A and C",
+        "Corners B and D",
+        "Corners A and B",
+        "Corners C and D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Paths A → B → C and A → D → C are identical, so the potential drops equally across AB and AD, placing corners B and D at the exact same electric potential.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Solving Tricky Circuits Easily: Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q37",
+      "question": "A garden lighting circuit splits a main supply line into two parallel branches: Branch 1 has a resistance of 3 Ω and Branch 2 has a resistance of 6 Ω. How does the current in Branch 1 compare to the current in Branch 2?",
+      "options": [
+        "Branch 1 carries half the current of Branch 2",
+        "Branch 1 carries the same current as Branch 2",
+        "Branch 1 carries twice the current of Branch 2",
+        "Branch 1 carries four times the current of Branch 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "In parallel branches the voltage V is identical, so current divides inversely with resistance (I = V ÷ R): I₁ ÷ I₂ = R₂ ÷ R₁ = 6 Ω ÷ 3 Ω = 2.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Solving Tricky Circuits Easily: Symmetry, Bridges, and Dividers"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q38",
+      "question": "An electrical contractor cuts a 10 m aluminium power cable into two unequal pieces of lengths 3 m and 7 m at the same room temperature. How does the electrical resistivity (ρ) of the 3 m piece compare to that of the 7 m piece?",
+      "options": [
+        "The 3 m piece has 3 ÷ 7 of the resistivity of the 7 m piece",
+        "The 7 m piece has lower resistivity because it contains more metal",
+        "The 3 m piece has higher resistivity because electrons travel a shorter path",
+        "Both pieces have the exact same resistivity"
+      ],
+      "correctIndex": 3,
+      "explanation": "Electrical resistivity (ρ) is an intrinsic property of the material and temperature; cutting a wire changes its resistance R, not its resistivity ρ.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q39",
+      "question": "Why are heating coils inside electric toasters made of nichrome alloy rather than pure copper?",
+      "options": [
+        "Nichrome has much higher resistivity than copper and does not oxidise easily at high temperatures",
+        "Nichrome has lower resistivity than copper, allowing far more current to flow",
+        "Copper loses all electrical conductivity above 100 °C",
+        "Nichrome has zero electrical resistance at room temperature"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nichrome has high resistivity (generating substantial heat for a compact coil length) and resists oxidation at red-hot temperatures without melting or burning out.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q40",
+      "question": "A digital kitchen thermometer uses a semiconductor thermistor probe to measure soup temperature. As the probe warms up from 20 °C to 80 °C, how does its electrical resistance typically change?",
+      "options": [
+        "Its resistance increases linearly, just like a copper wire",
+        "Its resistance stays strictly constant at all temperatures",
+        "Its resistance decreases as heating releases more free charge carriers",
+        "Its resistance drops to exactly zero at 80 °C"
+      ],
+      "correctIndex": 2,
+      "explanation": "In semiconductors such as a thermistor, rising temperature frees many more charge carriers, causing the electrical resistance to decrease rather than increase.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q41",
+      "question": "On a standard 4-band carbon resistor mounted on a computer motherboard, what does the fourth coloured band (typically gold or silver) indicate?",
+      "options": [
+        "The maximum safe voltage across the resistor",
+        "The tolerance (percentage accuracy) of the resistor's value",
+        "The power rating in watts",
+        "The maximum operating temperature in °C"
+      ],
+      "correctIndex": 1,
+      "explanation": "On a standard 4-band carbon resistor, the first two bands give significant digits, the third gives the decimal multiplier, and the fourth (such as gold ±5% or silver ±10%) indicates the tolerance.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q42",
+      "question": "In a metal-drawing workshop, a cylindrical copper wire of resistance 4 Ω is stretched uniformly until its length doubles while its volume stays constant. What is the new resistance of the wire?",
+      "options": [
+        "16 Ω",
+        "8 Ω",
+        "2 Ω",
+        "4 Ω"
+      ],
+      "correctIndex": 0,
+      "explanation": "At constant volume (A × L = constant), doubling length L halves cross-sectional area A; therefore R' = ρ × (2L) ÷ (A ÷ 2) = 4R = 4 × 4 Ω = 16 Ω.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Wires and Resistors: Resistivity, Temperature and Colour Code"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q43",
+      "question": "An engineer wants to calculate the heat power P dissipated in a fixed resistor of resistance R when a known steady current I flows through it. Which formula gives P directly?",
+      "options": [
+        "P = I × R",
+        "P = I × R²",
+        "P = I² ÷ R",
+        "P = I² × R"
+      ],
+      "correctIndex": 3,
+      "explanation": "Combining P = V × I with Ohm's law (V = I × R) gives P = I² × R directly in terms of current and resistance.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Power and Energy: What Ratings Mean and Calculating Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q44",
+      "question": "An electric iron with a heating element of resistance 20 Ω draws a steady current of 5 A for 10 seconds during a thermostat cycle. Using Joule's law of heating, how much thermal energy is produced?",
+      "options": [
+        "1000 J",
+        "5000 J",
+        "2000 J",
+        "10,000 J"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Joule's law of heating, H = I² × R × t = (5 A)² × 20 Ω × 10 s = 25 × 20 × 10 = 5000 J.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Power and Energy: What Ratings Mean and Calculating Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q45",
+      "question": "A hairdryer is labelled \"200 V, 1000 W\". Treating it as a simple resistive load operating at its rated voltage, what is the resistance of its heating element?",
+      "options": [
+        "5 Ω",
+        "20 Ω",
+        "40 Ω",
+        "200 Ω"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using P = V² ÷ R rearranged for resistance: R = V² ÷ P = (200 V)² ÷ 1000 W = 40,000 ÷ 1000 = 40 Ω.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Power and Energy: What Ratings Mean and Calculating Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q46",
+      "question": "A table lamp rated \"220 V, 100 W\" is plugged into a 110 V travel outlet (half its rated voltage). Assuming its filament resistance remains constant, what electrical power does the lamp actually consume?",
+      "options": [
+        "25 W",
+        "50 W",
+        "100 W",
+        "200 W"
+      ],
+      "correctIndex": 0,
+      "explanation": "For constant resistance R, power scales with the square of voltage (P = V² ÷ R); halving the voltage reduces power to (1 ÷ 2)² = 1 ÷ 4 of its rated value, giving 100 W ÷ 4 = 25 W.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Power and Energy: What Ratings Mean and Calculating Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q47",
+      "question": "In household electrical wiring, in which wire must a safety fuse or circuit breaker always be connected, and why?",
+      "options": [
+        "In the neutral wire, so current still flows safely through the appliance",
+        "In the earth wire, to record monthly energy consumption",
+        "In the live wire, so that a blown fuse isolates the appliance from the high-voltage supply",
+        "Connected in parallel across the live and neutral wires to boost voltage"
+      ],
+      "correctIndex": 2,
+      "explanation": "Placing the fuse in the live wire ensures that when it melts during an overload or fault, the appliance is completely disconnected from the high-voltage supply, preventing electric shock.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Power and Energy: What Ratings Mean and Calculating Electricity Bills"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q48",
+      "question": "In a lab experiment, a student connects different external load resistors R one by one across a battery of EMF E and internal resistance r = 2 Ω. At what value of R does the battery deliver maximum power to the load?",
+      "options": [
+        "R = 0 Ω",
+        "R = 2 Ω",
+        "R = 1 Ω",
+        "R = 4 Ω"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the maximum power transfer theorem, a cell delivers maximum power to an external load when the load resistance equals the cell's internal resistance: R = r = 2 Ω.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q49",
+      "question": "When setting up a lab circuit to measure a cell's EMF and internal resistance, how should an ammeter and a voltmeter be connected, and what are their ideal resistances?",
+      "options": [
+        "Ammeter in parallel (ideally zero resistance) and voltmeter in series (ideally infinite resistance)",
+        "Both connected in series with very high resistance",
+        "Ammeter in series (ideally infinite resistance) and voltmeter in parallel (ideally zero resistance)",
+        "Ammeter in series (ideally zero resistance) and voltmeter in parallel (ideally infinite resistance)"
+      ],
+      "correctIndex": 3,
+      "explanation": "An ammeter measures current through a branch so it goes in series with ideally zero resistance (avoiding voltage drop), while a voltmeter measures potential difference across a component so it goes in parallel with ideally infinite resistance (drawing no current).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-current-electricity-ii-s2-q50",
+      "question": "A camping lantern uses two identical 3 V cells (each with internal resistance 0.5 Ω) connected in series to power two 4 Ω bulbs connected in parallel. What total current flows through the battery pack?",
+      "options": [
+        "2.0 A",
+        "0.67 A",
+        "3.0 A",
+        "1.5 A"
+      ],
+      "correctIndex": 0,
+      "explanation": "Two 3 V cells (0.5 Ω each) in series give E_net = 6 V and r_net = 1 Ω; two 4 Ω bulbs in parallel give R_ext = 4 Ω ÷ 2 = 2 Ω. Total resistance is 2 Ω + 1 Ω = 3 Ω, so I = 6 V ÷ 3 Ω = 2.0 A.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

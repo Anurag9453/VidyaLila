@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-arithmetic-progressions",
+  "chapterTitle": "Arithmetic Progressions (AP)",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 7,
+  "difficulty": "Intermediate",
+  "durationMinutes": 50,
+  "questions": [
+    {
+      "id": "class-10-arithmetic-progressions-s7-q1",
+      "question": "A laboratory sensor records the temperature of a cooling metal block every 5 minutes as 92 °C, 85 °C, 78 °C, 71 °C. A student claims: 'The common difference is d = 7 °C, so the 6th reading will be 92 + 5(7) = 127 °C.' Which error did the student make?",
+      "options": [
+        "Used n = 6 instead of n = 5 in the formula",
+        "Assumed 5 minutes is the common difference instead of 7 °C",
+        "Concluded the sequence is an AP when the differences are unequal",
+        "Took d as +7 °C instead of −7 °C, reversing the cooling trend"
+      ],
+      "correctIndex": 3,
+      "explanation": "For a decreasing sequence, d = a₂ − a₁ = 85 − 92 = −7 °C, not +7 °C. Using the correct sign gives a₆ = 92 + 5(−7) = 57 °C.",
+      "difficulty": "Intermediate",
+      "topicTag": "From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q2",
+      "question": "Four couriers log their daily cycling distances (in km) for 4 days: Rider A (12, 16, 20, 24), Rider B (30, 27, 24, 21), Rider C (10, 15, 21, 28), and Rider D (18, 18, 18, 18). Which riders' distances form an Arithmetic Progression?",
+      "options": [
+        "Rider A only",
+        "Riders A and B only",
+        "Riders A, B, and D",
+        "All four riders"
+      ],
+      "correctIndex": 2,
+      "explanation": "An AP requires a constant difference d between consecutive terms, which can be positive (Rider A, d = 4), negative (Rider B, d = −3), or zero (Rider D, d = 0). Rider C's differences are 5, 6, and 7, so it is not an AP.",
+      "difficulty": "Intermediate",
+      "topicTag": "From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q3",
+      "question": "Assertion (A): In a fitness challenge, a runner covers 2.5 km in Week 1, 3.2 km in Week 2, and 3.9 km in Week 3; if this AP continues, the weekly distance will first cross 10 km in Week 12.\nReason (R): In an AP with first term a and common difference d, the nth term is aₙ = a + (n − 1)d.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+        "Assertion (A) is true, but Reason (R) is false.",
+        "Assertion (A) is false, but Reason (R) is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Using aₙ = a + (n − 1)d with a = 2.5 and d = 0.7 gives a₁₁ = 9.5 km and a₁₂ = 2.5 + 11(0.7) = 10.2 km, so the runner crosses 10 km in Week 12. Both statements are true, and Reason (R) directly explains Assertion (A).",
+      "difficulty": "Intermediate",
+      "topicTag": "From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q4",
+      "question": "A backup generator starts with 95 L of diesel, and an automated gauge logs the fuel every 15 minutes, showing a steady drop of 2,500 mL between consecutive readings. If the 1st reading is 95 L, which reading number will record exactly 45 L?",
+      "options": [
+        "21st reading",
+        "20th reading",
+        "19th reading",
+        "22nd reading"
+      ],
+      "correctIndex": 0,
+      "explanation": "Converting 2,500 mL to 2.5 L gives d = −2.5 L with a₁ = 95 L. Solving 45 = 95 + (n − 1)(−2.5) yields n − 1 = 20, so n = 21.",
+      "difficulty": "Intermediate",
+      "topicTag": "The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q5",
+      "question": "A staircase has 30 steps. The 1st step from the bottom is 18 cm above the floor, and each subsequent step rises by 16 cm. To find the height of the 15th step from the top, Rohan writes:\nStep 1: a = 18, d = 16, n = 30.\nStep 2: The 15th step from the top is the (30 − 15)th = 15th step from the bottom.\nStep 3: a₁₅ = 18 + (15 − 1) × 16 = 242 cm.\nWhich statement accurately identifies Rohan's mistake?",
+      "options": [
+        "Step 1 is wrong because d should be −16.",
+        "Step 2 is wrong because the 15th step from the top is the 16th step from the bottom (30 − 15 + 1), giving 258 cm.",
+        "Step 3 is wrong because the formula should be a + n × d = 258 cm.",
+        "Step 2 is wrong because the 15th step from the top is the 14th step from the bottom, giving 226 cm."
+      ],
+      "correctIndex": 1,
+      "explanation": "The kth term from the end of an n-term AP is the (n − k + 1)th term from the start, so the 15th step from the top is the 16th from the bottom: 18 + 15(16) = 258 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q6",
+      "question": "Three consecutive temperature readings (in °C) from a controlled chemistry water-bath at equal time intervals form an AP: (2k + 3), (4k − 1), and (5k + 2). What are the value of k and the common temperature step d?",
+      "options": [
+        "k = 5, d = 8 °C",
+        "k = 7, d = 17 °C",
+        "k = 9, d = 12 °C",
+        "k = 7, d = 10 °C"
+      ],
+      "correctIndex": 3,
+      "explanation": "For three terms in AP, 2a₂ = a₁ + a₃, so 2(4k − 1) = (2k + 3) + (5k + 2), giving 8k − 2 = 7k + 5 and k = 7. The readings are 17 °C, 27 °C, and 37 °C, so d = 10 °C.",
+      "difficulty": "Intermediate",
+      "topicTag": "The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q7",
+      "question": "AP Detective Puzzle: A satellite's solar panel output decreases in an AP across orbit cycles. Output is 410 W in Cycle 7 and 378 W in Cycle 15. What was the output in Cycle 1, and in which cycle will output first fall below 300 W?",
+      "options": [
+        "Cycle 1: 434 W; falls below 300 W in Cycle 35",
+        "Cycle 1: 434 W; falls below 300 W in Cycle 34",
+        "Cycle 1: 438 W; falls below 300 W in Cycle 35",
+        "Cycle 1: 430 W; falls below 300 W in Cycle 36"
+      ],
+      "correctIndex": 0,
+      "explanation": "Subtracting a₇ = a + 6d = 410 from a₁₅ = a + 14d = 378 gives 8d = −32, so d = −4 W and a = 434 W. Solving 434 − 4(n − 1) < 300 yields n > 34.5, so output first falls below 300 W in Cycle 35 (298 W).",
+      "difficulty": "Intermediate",
+      "topicTag": "AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q8",
+      "question": "AP Detective Puzzle: In an underground geothermal borehole, rock temperature changes in an AP at equally spaced depth markers. At the 5th marker, the temperature is 0 °C. How does the temperature at the 19th marker compare with that at the 12th marker?",
+      "options": [
+        "It is 1.5 times the temperature at the 12th marker",
+        "It is 7 °C higher than the temperature at the 12th marker",
+        "It is 3 times the temperature at the 12th marker",
+        "It is double the temperature at the 12th marker"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since a₅ = a + 4d = 0, we have a = −4d. Thus a₁₂ = −4d + 11d = 7d and a₁₉ = −4d + 18d = 14d, which is always double a₁₂.",
+      "difficulty": "Intermediate",
+      "topicTag": "AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q9",
+      "question": "AP Detective Puzzle: A music hall's rows have seat counts forming an AP. The sum of seats in the 4th and 8th rows is 56, while the sum of seats in the 6th and 10th rows is 72. How many seats are in the 1st row?",
+      "options": [
+        "8 seats",
+        "10 seats",
+        "12 seats",
+        "16 seats"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using aₙ = a + (n − 1)d gives 2a + 10d = 56 (so a + 5d = 28) and 2a + 14d = 72 (so a + 7d = 36). Subtracting gives 2d = 8, hence d = 4 and a = 28 − 20 = 8 seats.",
+      "difficulty": "Intermediate",
+      "topicTag": "AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q10",
+      "question": "Assertion (A): If a cyclist rides 14 km on Day 3 and 26 km on Day 7, and the daily distances form an AP, then the cyclist rode 8 km on Day 1.\nReason (R): The common difference of an AP equals (aₘ − aₙ) ÷ (m − n) for any two distinct term positions m and n.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+        "Assertion (A) is true, but Reason (R) is false.",
+        "Assertion (A) is false, but Reason (R) is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Using d = (a₇ − a₃) ÷ (7 − 3) = (26 − 14) ÷ 4 = 3 km gives a₁ = a₃ − 2d = 14 − 6 = 8 km. Both statements are true, and Reason (R) explains how d is determined.",
+      "difficulty": "Intermediate",
+      "topicTag": "AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q11",
+      "question": "Case Study — Rooftop Solar Array (1 of 3): A sloped eco-roof has solar panels arranged in rows forming an AP: 12 panels in Row 1, 15 in Row 2, 18 in Row 3, and so on up to 16 rows. Using Gauss's pairing method, what is the total number of solar panels on the roof?",
+      "options": [
+        "456 panels",
+        "528 panels",
+        "552 panels",
+        "576 panels"
+      ],
+      "correctIndex": 2,
+      "explanation": "The 16th row has a₁₆ = 12 + 15(3) = 57 panels. By Gauss's formula Sₙ = (n/2)(a + l), the total is (16/2)(12 + 57) = 8 × 69 = 552 panels.",
+      "difficulty": "Intermediate",
+      "topicTag": "Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q12",
+      "question": "Case Study — Rooftop Solar Array (2 of 3): Each panel in the array (12, 15, 18, … panels per row) generates 0.4 kWh per sunny day. If the complex wants to install enough consecutive rows starting from Row 1 to generate at least 100 kWh per day, what is the minimum number of rows needed?",
+      "options": [
+        "9 rows",
+        "10 rows",
+        "11 rows",
+        "12 rows"
+      ],
+      "correctIndex": 1,
+      "explanation": "Generating 100 kWh requires at least 100 ÷ 0.4 = 250 panels. With a = 12 and d = 3, S₉ = 216 panels (86.4 kWh) whereas S₁₀ = (10/2)[24 + 9(3)] = 255 panels (102 kWh), so at least 10 rows are needed.",
+      "difficulty": "Intermediate",
+      "topicTag": "Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q13",
+      "question": "Case Study — Rooftop Solar Array (3 of 3): A technician checks the total of the first 15 rows and notes that Row 8 has 33 panels. She claims: 'Because 15 is odd, the total of the first 15 rows is simply 15 × (panels in Row 8) = 495.' Is her shortcut valid, and why?",
+      "options": [
+        "Invalid, because Gauss's formula only works when n is an even number",
+        "Invalid, because Row 8 has 36 panels, not 33 panels",
+        "Valid only when the common difference d is 1; here S₁₅ = 480",
+        "Valid, because for an odd number of terms, the average equals the middle term (Row 8 = 33), so S₁₅ = 15 × 33 = 495"
+      ],
+      "correctIndex": 3,
+      "explanation": "For an AP with an odd number of terms n = 15, the average of all terms equals the middle term a₈ = 12 + 7(3) = 33, so S₁₅ = 15 × 33 = 495 panels.",
+      "difficulty": "Intermediate",
+      "topicTag": "Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q14",
+      "question": "A freight company ships crates only in weights that are multiples of 6 kg, strictly between 50 kg and 200 kg. To find the total mass of one crate of each valid weight, Maya writes:\nStep 1: First valid weight a = 54 kg, last valid weight l = 198 kg, d = 6 kg.\nStep 2: Number of valid weights n = (198 − 54) ÷ 6 = 24.\nStep 3: Total mass = (24/2) × (54 + 198) = 3,024 kg.\nWhere did Maya make an error?",
+      "options": [
+        "Step 1: 50 and 200 should be included, so a = 50 and l = 200",
+        "Step 1: The last multiple of 6 below 200 is 196, not 198",
+        "Step 2: Dividing (l − a) by d counts intervals, so n = 24 + 1 = 25, giving 3,150 kg",
+        "Step 3: The sum formula is n × (a + l), so the answer should be 6,048 kg"
+      ],
+      "correctIndex": 2,
+      "explanation": "In Step 2, (l − a) ÷ d gives the number of intervals (24), not the number of terms; adding 1 gives n = 25, and S₂₅ = (25/2)(54 + 198) = 3,150 kg.",
+      "difficulty": "Intermediate",
+      "topicTag": "Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q15",
+      "question": "The daily net water-level change in a reservoir (in mm) follows the AP +54, +50, +46, … (positive = rise, negative = drop). After how many days from Day 1 will the cumulative water-level rise equal +390 mm?",
+      "options": [
+        "13 days only",
+        "14 days only",
+        "15 days only",
+        "Either 13 days or 15 days"
+      ],
+      "correctIndex": 3,
+      "explanation": "Solving (n/2)[108 + (n − 1)(−4)] = 390 simplifies to n² − 28n + 195 = 0, giving n = 13 or n = 15. Both are valid because Day 14 adds +2 mm and Day 15 drops by −2 mm, returning the cumulative change to +390 mm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q16",
+      "question": "The total distance (in metres) covered by an automated warehouse robot in the first n minutes is given by Sₙ = 3n² + 5n. How far does the robot travel during the 10th minute alone?",
+      "options": [
+        "56 m",
+        "62 m",
+        "68 m",
+        "350 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "The distance travelled during the 10th minute is a₁₀ = S₁₀ − S₉ = [3(100) + 50] − [3(81) + 45] = 350 − 288 = 62 m (avoiding the trap of reporting total distance S₁₀ = 350 m).",
+      "difficulty": "Intermediate",
+      "topicTag": "Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q17",
+      "question": "Case Study — Laptop Instalment Plan (1 of 2): Anisha buys a laptop on an interest-free 12-month plan where her instalments form an AP: €150 in Month 1, €142 in Month 2, €134 in Month 3, and so on. What is her final (12th) instalment, and what is the total price of the laptop?",
+      "options": [
+        "Final instalment €62; total price €1,272",
+        "Final instalment €54; total price €1,224",
+        "Final instalment €62; total price €1,320",
+        "Final instalment €70; total price €1,320"
+      ],
+      "correctIndex": 0,
+      "explanation": "With a = 150 and d = −8, the 12th instalment is a₁₂ = 150 + 11(−8) = €62. The total price is S₁₂ = (12/2)(150 + 62) = 6 × 212 = €1,272.",
+      "difficulty": "Intermediate",
+      "topicTag": "Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q18",
+      "question": "Case Study — Laptop Instalment Plan (2 of 2): In the same instalment plan (€150, €142, €134, …), after which month will Anisha's cumulative payments first reach or exceed half of the laptop's €1,272 price (€636)?",
+      "options": [
+        "Month 3",
+        "Month 4",
+        "Month 5",
+        "Month 6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Summing the first 4 instalments gives S₄ = (4/2)[300 + 3(−8)] = €552 (under €636), and adding Month 5's €118 brings the cumulative payment to €670, so she reaches €636 in Month 5.",
+      "difficulty": "Intermediate",
+      "topicTag": "Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q19",
+      "question": "A carpenter builds a wooden A-frame ladder with 10 rungs whose lengths decrease uniformly (in an AP) from 54 cm at the bottom rung to 27 cm at the top rung. What is the total length of wood required for all 10 rungs, and by how much do two consecutive rungs differ?",
+      "options": [
+        "Total 405 cm; consecutive rungs differ by 2.7 cm",
+        "Total 405 cm; consecutive rungs differ by 3.0 cm",
+        "Total 378 cm; consecutive rungs differ by 3.0 cm",
+        "Total 432 cm; consecutive rungs differ by 3.0 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using S₁₀ = (10/2)(54 + 27) = 5 × 81 = 405 cm gives the total wood needed. The step between consecutive rungs is (54 − 27) ÷ (10 − 1) = 27 ÷ 9 = 3.0 cm (dividing by 9 intervals, not 10 rungs).",
+      "difficulty": "Intermediate",
+      "topicTag": "Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q20",
+      "question": "Assertion (A): A tree-planting drive plants 5 trees in Week 1, 8 in Week 2, 11 in Week 3, and so on in an AP; after 10 weeks, 160 trees have been planted in total.\nReason (R): If an AP has first term a and nth term l, the sum of the first n terms is Sₙ = (n/2)(a + l).",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+        "Assertion (A) is true, but Reason (R) is false.",
+        "Assertion (A) is false, but Reason (R) is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "The 10th term is a₁₀ = 5 + 9(3) = 32, so the correct sum is S₁₀ = (10/2)(5 + 32) = 185, not 160 (which omits the first term a = 5). Thus Assertion (A) is false while Reason (R) is true.",
+      "difficulty": "Intermediate",
+      "topicTag": "Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q21",
+      "question": "Assertion (A): If a city bus leaves a depot with 40 passengers and picks up 4 passengers while dropping off 6 passengers at every stop, the passenger counts at successive stops form a decreasing AP with d = −2.\nReason (R): For any AP, the common difference d must be a positive integer.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+        "Assertion (A) is true, but Reason (R) is false.",
+        "Assertion (A) is false, but Reason (R) is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "Net change per stop is +4 − 6 = −2, giving the decreasing AP 40, 38, 36, … (Assertion A is true). Reason R is false because the common difference d of an AP can be negative, zero, or fractional.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q22",
+      "question": "Two water pumps fill separate tanks. Pump A delivers 20 L in Minute 1 and increases output by 4 L each minute. Pump B delivers 32 L in Minute 1 and increases output by 2 L each minute. After how many minutes will both pumps have delivered the same total volume of water?",
+      "options": [
+        "7 minutes",
+        "11 minutes",
+        "12 minutes",
+        "13 minutes"
+      ],
+      "correctIndex": 3,
+      "explanation": "Equating total volumes Sₙ(A) = Sₙ(B) gives (n/2)[40 + 4(n − 1)] = (n/2)[64 + 2(n − 1)], which simplifies to 4n + 36 = 2n + 62, so n = 13 minutes (7 minutes is when their per-minute rates match, not their cumulative totals).",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q23",
+      "question": "A weather station logs atmospheric pressure every 2 hours: 1018 hPa at 06:00, 1014.5 hPa at 08:00, 1011 hPa at 10:00, and 1007.5 hPa at 12:00. If this AP trend continues, what pressure will it log at 20:00?",
+      "options": [
+        "990.0 hPa",
+        "993.5 hPa",
+        "997.0 hPa",
+        "969.0 hPa"
+      ],
+      "correctIndex": 1,
+      "explanation": "From 06:00 (n = 1) to 20:00 in 2-hour intervals is (20 − 6) ÷ 2 + 1 = 8 readings (n = 8). With a = 1018 and d = −3.5, a₈ = 1018 + 7(−3.5) = 993.5 hPa.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q24",
+      "question": "AP Detective Puzzle: In a concert hall, the number of VIP seats in rows 1 to 11 forms an AP. The hall manager spills coffee on the blueprint and can read only one entry: Row 6 has 28 seats. Can the total number of VIP seats in all 11 rows still be determined, and if so, what is it?",
+      "options": [
+        "No, because the common difference d is unknown",
+        "No, because both the first term a and last term l are missing",
+        "Yes, the total is 308 seats, because S₁₁ = 11 × a₆ regardless of d",
+        "Yes, the total is 336 seats, because S₁₁ = 12 × a₆"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since S₁₁ = (11/2)(2a + 10d) = 11(a + 5d) = 11 × a₆, knowing only the middle term a₆ = 28 uniquely determines S₁₁ = 11 × 28 = 308 seats without needing a or d individually.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q25",
+      "question": "Assertion (A): In an auditorium whose rows have 20, 24, 28, … seats (forming an AP), the 15th row has 76 seats.\nReason (R): The sum of the first n terms of an AP is Sₙ = (n/2)[2a + (n − 1)d].",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+        "Assertion (A) is true, but Reason (R) is false.",
+        "Assertion (A) is false, but Reason (R) is true."
+      ],
+      "correctIndex": 1,
+      "explanation": "With a = 20 and d = 4, a₁₅ = 20 + 14(4) = 76 seats (Assertion A is true). Reason (R) is also a true AP formula, but the sum formula Sₙ does not explain how to compute the 15th term a₁₅.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q26",
+      "question": "Error Spotting: A technician logs a smartphone's maximum battery capacity every 3 months: 100%, 97.5%, 95.0%, 92.0%. A trainee concludes it is an AP with common difference d = −2.5%. Which statement accurately identifies the trainee's error?",
+      "options": [
+        "The list is not an AP because the difference between the 3rd and 4th terms is −3.0%, not −2.5%.",
+        "The common difference should be +2.5% instead of −2.5% because percentages are positive.",
+        "The list is an AP, but only after converting the percentages to decimals 1.00, 0.975, 0.950, 0.920.",
+        "The trainee started from Month 0 as a₁ instead of Month 3 as a₁."
+      ],
+      "correctIndex": 0,
+      "explanation": "For an AP, every consecutive difference must be identical: 97.5 − 100 = −2.5% and 95.0 − 97.5 = −2.5%, whereas 92.0 − 95.0 = −3.0% ≠ −2.5%. Because the fourth difference changes, the list is not an AP.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q27",
+      "question": "A leaky kitchen tap drips into a measuring beaker. Readings recorded every 20 minutes are: 120 mL at 10:00, 0.20 L at 10:20, 280 mL at 10:40, and 0.36 L at 11:00. If this pattern continues, what volume will be in the beaker at 12:00?",
+      "options": [
+        "440 mL",
+        "520 mL",
+        "600 mL",
+        "680 mL"
+      ],
+      "correctIndex": 2,
+      "explanation": "Converting litres to millilitres (0.20 L = 200 mL, 0.36 L = 360 mL) gives the AP 120, 200, 280, 360, … with a = 120 mL and d = 80 mL per 20-minute interval. At 12:00 (the 7th reading, n = 7), the volume is a₇ = 120 + (7 − 1)(80) = 600 mL.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q28",
+      "question": "Error Spotting: A mine-shaft elevator is at −15 m (15 m below ground) at t = 0 min and descends 8 m each minute, giving −15, −23, −31, … (where a₁ = −15 is at t = 0, a₂ at t = 1 min, etc.). To find its depth at t = 10 min (a₁₁), Maya writes:\nStep 1: a = −15, d = 8\nStep 2: n = 11\nStep 3: a₁₁ = −15 + (11 − 1)(8) = 65 m\nWhich option identifies Maya's first error?",
+      "options": [
+        "Step 1: the common difference d should be −8, not +8.",
+        "Step 2: at t = 10 min, n should be 10, not 11.",
+        "Step 3: the formula should be a₁₁ = a + nd instead of a + (n − 1)d.",
+        "No error; the elevator reaches +65 m."
+      ],
+      "correctIndex": 0,
+      "explanation": "Because the elevator descends, each subsequent term decreases by 8 m: d = −23 − (−15) = −8, not +8. Substituting d = −8 gives the correct depth at t = 10 min (a₁₁) as −15 + 10(−8) = −95 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q29",
+      "question": "Assertion (A): If a battery's remaining charge (in %) at the start of consecutive hours follows the AP 95, 89, 83, …, the first negative value in the mathematical sequence occurs at the 17th term.\nReason (R): For an AP with first term a > 0 and common difference d < 0, the first negative term occurs at the smallest positive integer n satisfying a + (n − 1)d < 0.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true, but Reason (R) is NOT the correct explanation of Assertion (A).",
+        "Assertion (A) is true, but Reason (R) is false.",
+        "Assertion (A) is false, but Reason (R) is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Using aₙ = a + (n − 1)d < 0 with a = 95 and d = −6 gives 95 − 6(n − 1) < 0, so n − 1 > 95 ÷ 6 ≈ 15.83, meaning n ≥ 17 (a₁₆ = 5, a₁₇ = −1). Both statements are true, and Reason (R) directly explains Assertion (A).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q30",
+      "question": "In a greenhouse trial, Sapling A measures 18 cm in Week 1 and grows 3.5 cm each week, while Sapling B measures 6 cm in Week 1 and grows 5.5 cm each week. In which week will both saplings have the exact same height?",
+      "options": [
+        "Week 5",
+        "Week 6",
+        "Week 7",
+        "Week 8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Equating the nth-week heights aₙ(A) = 18 + (n − 1)(3.5) and aₙ(B) = 6 + (n − 1)(5.5) gives 12 = 2(n − 1), so n − 1 = 6 and n = 7. In Week 7, both saplings measure 39 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q31",
+      "question": "AP Detective Puzzle: The vertical hanger cables on one half of a suspension bridge increase in length in an AP from the centre outward. The 5th cable is 29 m long and the 12th cable is 57 m long. How long is the 20th cable?",
+      "options": [
+        "85 m",
+        "89 m",
+        "93 m",
+        "105 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "From a₅ = a + 4d = 29 and a₁₂ = a + 11d = 57, subtracting gives 7d = 28, so d = 4 m and a = 29 − 16 = 13 m. Thus the 20th cable measures a₂₀ = 13 + (20 − 1)(4) = 89 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q32",
+      "question": "AP Detective Puzzle: A delivery drone's energy usage per trip increases in an AP as payload increases by 0.5 kg per tier. Tier 7 uses twice the energy of Tier 3, and Tier 12 uses 78 Wh. How much energy does Tier 1 use?",
+      "options": [
+        "12 Wh",
+        "6 Wh",
+        "6.5 Wh",
+        "18 Wh"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since a₇ = 2a₃, we have a + 6d = 2(a + 2d), which simplifies to a = 2d. Substituting into a₁₂ = a + 11d = 78 gives 13d = 78, so d = 6 Wh and Tier 1 uses a = 2(6) = 12 Wh.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q33",
+      "question": "Assertion (A): In a tiered cloud-storage plan where monthly prices form an AP, Tier 5 costs €31 and Tier 9 costs €23, so Tier 14 costs €13.\nReason (R): In any AP, if the p-th term is q and the q-th term is p (for p ≠ q), then the common difference is −1 and the (p + q)-th term is 0.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true, but Reason (R) is NOT the correct explanation of Assertion (A).",
+        "Assertion (A) is true, but Reason (R) is false.",
+        "Assertion (A) is false, but Reason (R) is true."
+      ],
+      "correctIndex": 1,
+      "explanation": "In (A), 4d = 23 − 31 = −8 so d = −2 and a₁₄ = 23 + 5(−2) = €13 (true). In (R), solving a + (p − 1)d = q and a + (q − 1)d = p gives d = −1 and a_(p+q) = 0 (also true), but (A) does not have aₚ = q and d = −1, so (R) does not explain (A).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q34",
+      "question": "AP Detective Puzzle: An audio engineer mounts acoustic baffle rows along a studio wall whose lengths form an AP. The sum of the 3rd and 8th row lengths is 52 m, and the 10th row is 16 m longer than the 6th row. What is the length of the 1st row?",
+      "options": [
+        "4 m",
+        "11.6 m",
+        "16 m",
+        "8 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "The condition a₁₀ − a₆ = 4d = 16 gives d = 4 m. Using a₃ + a₈ = (a + 2d) + (a + 7d) = 2a + 9d = 52 with d = 4 yields 2a + 36 = 52, so the 1st row length is a = 8 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q35",
+      "question": "Error Spotting: A vineyard plants 24 rows of grapevines, starting with 18 vines in Row 1 and adding 3 vines in each subsequent row. To find the total number of vines, Leo writes:\nStep 1: a = 18, d = 3, n = 24\nStep 2: S₂₄ = (24 ÷ 2)[2(18) + (24 − 1)(3)]\nStep 3: S₂₄ = 12[36 + 72]\nStep 4: S₂₄ = 1296 vines\nWhich option correctly diagnoses the error and gives the true total?",
+      "options": [
+        "In Step 2, the formula should use 24d instead of (24 − 1)d; the true total is 1296 vines.",
+        "In Step 3, (24 − 1)(3) equals 69, not 72; the true total is 1260 vines.",
+        "In Step 1, d should be −3 because rows are counted backward; the true total is −396 vines.",
+        "In Step 3, 2(18) should be 18² = 324; the true total is 4752 vines."
+      ],
+      "correctIndex": 1,
+      "explanation": "In Step 3, (24 − 1)(3) = 23 × 3 = 69, whereas Leo multiplied 24 × 3 = 72. Correcting this gives S₂₄ = 12(36 + 69) = 12 × 105 = 1260 vines.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q36",
+      "question": "A community library builds a pyramid book display where shelf counts form an AP. The top shelf holds 4 books, the bottom shelf holds 46 books, and the display contains 375 books in total. How many shelves are in the display?",
+      "options": [
+        "12",
+        "14",
+        "30",
+        "15"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using Gauss's sum formula Sₙ = (n ÷ 2)(a + l) with a = 4, l = 46, and Sₙ = 375 gives 375 = (n ÷ 2)(50) = 25n, so n = 375 ÷ 25 = 15 shelves.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q37",
+      "question": "A solar microgrid logs its cumulative energy generated over the first n weeks as Sₙ = 15n² + 85n (in kWh). In which week does the weekly energy generation reach 400 kWh?",
+      "options": [
+        "Week 10",
+        "Week 11",
+        "Week 12",
+        "Week 21"
+      ],
+      "correctIndex": 1,
+      "explanation": "The nth-week output is aₙ = Sₙ − Sₙ₋₁ = [15n² + 85n] − [15(n − 1)² + 85(n − 1)] = 30n + 70. Setting 30n + 70 = 400 gives 30n = 330, so n = 11 (Week 11).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q38",
+      "question": "Assertion (A): If an architect designs a stepped plaza with 11 tiers whose widths (in m) form an AP and the 6th tier is 14 m wide, the combined width of all 11 tiers is 140 m.\nReason (R): For any AP with an odd number of terms n, the sum Sₙ equals n multiplied by the middle term, the ((n + 1) ÷ 2)-th term.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true, but Reason (R) is NOT the correct explanation of Assertion (A).",
+        "Assertion (A) is true, but Reason (R) is false.",
+        "Assertion (A) is false, but Reason (R) is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "For an odd count n = 2k − 1, Sₙ = (n ÷ 2)[2a + (2k − 2)d] = n[a + (k − 1)d] = n × a_k, so Reason (R) is true. For 11 tiers, the middle (6th) tier is 14 m, giving S₁₁ = 11 × 14 = 154 m ≠ 140 m, so Assertion (A) is false.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q39",
+      "question": "Case Study — Automated Vertical Farm (1 of 3): An indoor vertical farm stacks 16 hydroponic trays from bottom to top. Tray 1 (bottom) holds 85 lettuce pods, Tray 2 holds 81 pods, Tray 3 holds 77 pods, and so on in an AP. How many lettuce pods does Tray 12 hold?",
+      "options": [
+        "37 pods",
+        "45 pods",
+        "129 pods",
+        "41 pods"
+      ],
+      "correctIndex": 3,
+      "explanation": "Here a = 85 and d = 81 − 85 = −4. Using a₁₂ = a + (12 − 1)d gives 85 + 11(−4) = 85 − 44 = 41 pods.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q40",
+      "question": "Case Study — Automated Vertical Farm (2 of 3): In the same 16-tray vertical farm (85, 81, 77, … pods from Tray 1 upward), what is the total number of lettuce pods across all 16 trays?",
+      "options": [
+        "848 pods",
+        "1760 pods",
+        "880 pods",
+        "1840 pods"
+      ],
+      "correctIndex": 2,
+      "explanation": "For n = 16, a₁₆ = 85 + 15(−4) = 25 pods. By S₁₆ = (16 ÷ 2)(a₁ + a₁₆), the total is 8 × (85 + 25) = 8 × 110 = 880 pods.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q41",
+      "question": "Case Study — Automated Vertical Farm (3 of 3): The farm manager plans to stack extra trays above Tray 16 following the same AP (85, 81, 77, …) while keeping at least 10 pods on every tray. How many extra trays can be added above Tray 16?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "19"
+      ],
+      "correctIndex": 1,
+      "explanation": "Requiring aₙ = 85 − 4(n − 1) ≥ 10 gives 4(n − 1) ≤ 75, so n − 1 ≤ 18.75 and n ≤ 19 (Tray 19 has 13 pods; Tray 20 would have 9). Therefore 19 − 16 = 3 extra trays can be added above Tray 16.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q42",
+      "question": "A tech startup's monthly net cash flow (in €1000s) follows an AP: −18 in Month 1, −15 in Month 2, −12 in Month 3, and so on. After how many months will its cumulative net cash flow reach +€45,000?",
+      "options": [
+        "15 months",
+        "13 months",
+        "14 months",
+        "18 months"
+      ],
+      "correctIndex": 0,
+      "explanation": "With a = −18 and d = 3 (in €1000s), Sₙ = (n ÷ 2)[−36 + 3(n − 1)] = 45 gives n(3n − 39) = 90, or n² − 13n − 30 = 0. Factoring (n − 15)(n + 2) = 0 yields the positive solution n = 15 months.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q43",
+      "question": "Case Study — Stadium Roof Trusses (1 of 2): An engineering team installs 15 triangular steel trusses along a curved stadium canopy. Their lengths form an AP, with Truss 1 measuring 12.5 m and Truss 15 measuring 33.5 m. What is the constant length increase from one truss to the next?",
+      "options": [
+        "1.4 m",
+        "1.5 m",
+        "1.75 m",
+        "2.1 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "With a₁ = 12.5 m, a₁₅ = 33.5 m, and n = 15, the 15th-term formula gives 33.5 = 12.5 + (15 − 1)d, so 14d = 21 and d = 1.5 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q44",
+      "question": "Case Study — Stadium Roof Trusses (2 of 2): In the same 15-truss canopy (lengths increasing in an AP from 12.5 m to 33.5 m), steel cabling costs €120 per metre of truss length. What is the total cabling cost for all 15 trusses combined?",
+      "options": [
+        "€34,500",
+        "€38,640",
+        "€41,400",
+        "€82,800"
+      ],
+      "correctIndex": 2,
+      "explanation": "The total truss length is S₁₅ = (15 ÷ 2)(12.5 + 33.5) = (15 ÷ 2)(46) = 345 m. At €120 per metre, the total cabling cost is 345 × €120 = €41,400.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q45",
+      "question": "Assertion (A): A logistics hub assigns 2-digit locker numbers (from 10 to 99) that are multiples of 7 to express parcels; there are exactly 13 such lockers.\nReason (R): Since the smallest 2-digit multiple of 7 is 14 and the largest is 98, the number of such multiples is (98 − 14) ÷ 7 = 12.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true, but Reason (R) is NOT the correct explanation of Assertion (A).",
+        "Assertion (A) is true, but Reason (R) is false.",
+        "Assertion (A) is false, but Reason (R) is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "From 98 = 14 + (n − 1)(7), we get n − 1 = (98 − 14) ÷ 7 = 12, so n = 13 lockers; thus Assertion (A) is true. Reason (R) forgets to add 1 for the inclusive starting term, making (R) false.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q46",
+      "question": "AP Detective Puzzle: A research grant disburses annual stipends that increase in an AP, starting with €2000 in Year 1. The total disbursed in the first 5 years is one-fourth of the total disbursed in the first 10 years. What is the stipend in Year 10?",
+      "options": [
+        "€11,000",
+        "€20,000",
+        "€38,000",
+        "€42,000"
+      ],
+      "correctIndex": 2,
+      "explanation": "Setting S₅ = (1 ÷ 4)S₁₀ gives 4 × 5(a + 2d) = 5(2a + 9d), so 4a + 8d = 2a + 9d and d = 2a = €4000. Thus the Year 10 stipend is a₁₀ = 2000 + 9(4000) = €38,000.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q47",
+      "question": "Error Spotting: A railway line has 45 signal posts positioned in an AP from the terminal: 12 km, 17 km, 22 km, …, 232 km. To locate the 10th signal post from the end, Ravi calculates 45 − 10 = 35 and finds the 35th post from the start as 12 + (35 − 1)(5) = 182 km. Which statement identifies Ravi's error?",
+      "options": [
+        "Ravi should have computed the 36th post from the start (45 − 10 + 1), giving 187 km.",
+        "Ravi should have computed the 34th post from the start (45 − 10 − 1), giving 177 km.",
+        "Ravi should have used d = −5 with a = 12, giving −158 km.",
+        "Ravi's method and answer of 182 km are both completely correct."
+      ],
+      "correctIndex": 0,
+      "explanation": "Counting backward from 45 posts, the 10th post from the end is the (45 − 10 + 1) = 36th post from the start, located at 12 + 35(5) = 187 km (equivalently, 232 − 9(5) = 187 km). Ravi's subtraction 45 − 10 = 35 missed the inclusive +1.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q48",
+      "question": "A carpentry workshop cuts three wooden trim pieces of lengths (2k + 5) cm, (3k + 12) cm, and (6k − 1) cm that form three consecutive terms of an AP. What is the length of the longest piece?",
+      "options": [
+        "10 cm",
+        "25 cm",
+        "42 cm",
+        "59 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "In an AP, (3k + 12) − (2k + 5) = (6k − 1) − (3k + 12), which simplifies to k + 7 = 3k − 13, giving k = 10. Substituting k = 10 yields piece lengths 25 cm, 42 cm, and 59 cm, so the longest piece is 59 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q49",
+      "question": "In a dual-lane warehouse conveyor test, the distances moved in successive minutes by Belt A and Belt B each form an AP. The ratio of their total distances in the first n minutes is Sₙ(A) : Sₙ(B) = (7n + 1) : (4n + 27). What is the ratio of the distances moved in the 9th minute, a₉(A) : a₉(B)?",
+      "options": [
+        "64 : 63",
+        "113 : 91",
+        "127 : 99",
+        "24 : 19"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since Sₙ(A) ÷ Sₙ(B) = [a_A + ((n − 1) ÷ 2)d_A] ÷ [a_B + ((n − 1) ÷ 2)d_B], matching (n − 1) ÷ 2 = 8 (for a₉ = a + 8d) gives n = 17. Evaluating (7n + 1) : (4n + 27) at n = 17 yields 120 : 95 = 24 : 19.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s7-q50",
+      "question": "A museum curator arranges 20 ceramic vases in a row so their heights form an AP. If the sum of the heights of the 4th vase and the 17th vase is 86 cm, what is the combined height of all 20 vases (in metres)?",
+      "options": [
+        "4.30 m",
+        "17.20 m",
+        "86.0 m",
+        "8.60 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "Because 4 + 17 = 1 + 20 = 21, the symmetric sum property gives a₁ + a₂₀ = a₄ + a₁₇ = 86 cm. Thus S₂₀ = (20 ÷ 2)(a₁ + a₂₀) = 10 × 86 cm = 860 cm = 8.60 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    }
+  ]
+}

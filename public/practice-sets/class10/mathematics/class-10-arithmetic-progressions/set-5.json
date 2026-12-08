@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-arithmetic-progressions",
+  "chapterTitle": "Arithmetic Progressions (AP)",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 5,
+  "difficulty": "Intermediate",
+  "durationMinutes": 50,
+  "questions": [
+    {
+      "id": "class-10-arithmetic-progressions-s5-q1",
+      "question": "A farmer repays an interest-free equipment loan of 33,900 INR in monthly instalments. She pays 2,000 INR in the first month and increases each subsequent monthly payment by 150 INR until the loan is cleared. What is the amount of her final instalment?",
+      "options": [
+        "3,350 INR",
+        "3,500 INR",
+        "3,650 INR",
+        "3,800 INR"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using Sₙ = (n/2)[2a + (n − 1)d] with a = 2,000, d = 150, and Sₙ = 33,900 gives 3n² + 77n − 1,356 = 0, so (n − 12)(3n + 113) = 0 and n = 12 months. The final instalment is a₁₂ = 2,000 + (12 − 1)(150) = 3,650 INR.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q2",
+      "question": "In a physics laboratory, a metal block at 85.0 °C cools in a chamber so that its temperature drops by 1.5 °C every 30 seconds. After how many minutes from the start will the block reach 40.0 °C?",
+      "options": [
+        "15.0 minutes",
+        "15.5 minutes",
+        "30.0 minutes",
+        "45.0 minutes"
+      ],
+      "correctIndex": 0,
+      "explanation": "The total temperature drop required is 85.0 − 40.0 = 45.0 °C, which takes 45.0 ÷ 1.5 = 30 intervals of 30 seconds (0.5 min each). Equivalently, 40.0 = 85.0 + (n − 1)(−1.5) gives n = 31 readings, meaning 30 elapsed intervals = 30 × 0.5 = 15.0 minutes.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q3",
+      "question": "A deep-space probe's solar panel output decreases by a fixed amount each month due to cosmic dust. In Month 4, its output is 432 W, and in Month 10, its output is 384 W. In which month will its output drop to 320 W?",
+      "options": [
+        "Month 15",
+        "Month 16",
+        "Month 17",
+        "Month 18"
+      ],
+      "correctIndex": 3,
+      "explanation": "Subtracting a₄ = a + 3d = 432 from a₁₀ = a + 9d = 384 gives 6d = −48, so d = −8 W and a = 456 W. Setting aₙ = 456 + (n − 1)(−8) = 320 yields n − 1 = 17, so n = 18 (Month 18).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q4",
+      "question": "A student hangs weights on a spring in steps of 100 g and measures the spring's total length: 12.4 cm at 100 g, 14.2 cm at 200 g, 16.0 cm at 300 g, 17.8 cm at 400 g, and 19.9 cm at 500 g. Which conclusion from the AP test is correct?",
+      "options": [
+        "The readings form an AP only up to 400 g (d = 1.8 cm); at 500 g the step increases to 2.1 cm.",
+        "All five readings form an AP with common difference d = 1.8 cm.",
+        "The readings do not form an AP at all because the load increases by 100 g each time.",
+        "The readings form an AP up to 500 g with a common difference of 1.875 cm."
+      ],
+      "correctIndex": 0,
+      "explanation": "Consecutive differences are 14.2 − 12.4 = 1.8 cm, 16.0 − 14.2 = 1.8 cm, and 17.8 − 16.0 = 1.8 cm, confirming an AP up to 400 g. However, 19.9 − 17.8 = 2.1 cm, showing the constant difference breaks down at 500 g.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q5",
+      "question": "An amphitheatre is designed with seats arranged in an AP across consecutive rows. The first row has 24 seats, and the first 15 rows contain a total of 675 seats. How many seats are in the 15th row?",
+      "options": [
+        "45 seats",
+        "60 seats",
+        "63 seats",
+        "66 seats"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using Sₙ = (n/2)(a₁ + aₙ) with n = 15, S₁₅ = 675, and a₁ = 24 gives (15/2)(24 + a₁₅) = 675. Solving yields 24 + a₁₅ = 90, so a₁₅ = 66 seats.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q6",
+      "question": "A train braking uniformly covers 46 m in the 1st second, 42 m in the 2nd second, 38 m in the 3rd second, and continues decreasing by 4 m each second until it covers 2 m in its final second before stopping. What total distance does it cover while braking?",
+      "options": [
+        "240 m",
+        "264 m",
+        "288 m",
+        "312 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Here a = 46, d = −4, and the final term is aₙ = 2. Solving 2 = 46 + (n − 1)(−4) gives n = 12 seconds, so the total distance is S₁₂ = (12/2)(46 + 2) = 288 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q7",
+      "question": "In a charity step-challenge, a sponsor pledges a starting amount on Day 1 and adds a fixed bonus each day. The total pledged over the first 5 days is 1,250 USD, and the total pledged over the first 10 days is 3,500 USD. How much is pledged on Day 1 alone?",
+      "options": [
+        "170 USD",
+        "190 USD",
+        "210 USD",
+        "250 USD"
+      ],
+      "correctIndex": 0,
+      "explanation": "From S₅ = (5/2)(2a + 4d) = 1,250 we get a + 2d = 250, and from S₁₀ = (10/2)(2a + 9d) = 3,500 we get 2a + 9d = 700. Subtracting 2a + 4d = 500 from 2a + 9d = 700 gives 5d = 200 (d = 40 USD), so a = 250 − 2(40) = 170 USD.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q8",
+      "question": "Two solar-powered pumps fill separate irrigation tanks. Pump A delivers 120 L in the 1st hour and increases its output by 15 L each subsequent hour; Pump B delivers 180 L in the 1st hour and increases its output by 5 L each subsequent hour. After how many hours will both pumps have delivered the same total volume of water?",
+      "options": [
+        "6 hours",
+        "7 hours",
+        "12 hours",
+        "13 hours"
+      ],
+      "correctIndex": 3,
+      "explanation": "Equating cumulative volumes Sₙ(A) = Sₙ(B) gives (n/2)[240 + 15(n − 1)] = (n/2)[360 + 5(n − 1)]. Cancelling n/2 (since n > 0) yields 10(n − 1) = 120, so n = 13 hours (with 2,730 L delivered by each pump).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q9",
+      "question": "A home backup battery's remaining charge (%) at the start of hour n follows Cₙ = 92 − 8(n − 1). Consider the following statements:\nAssertion (A): The battery charge never reaches exactly 0% at the start of any whole hour n.\nReason (R): Solving 92 − 8(n − 1) = 0 gives n = 12.5, which is not a positive integer.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Setting Cₙ = 92 − 8(n − 1) = 0 gives n − 1 = 11.5, or n = 12.5. Because n must be a positive integer for whole hours (C₁₂ = 4% and C₁₃ = −4%), the charge never equals 0% at the start of any whole hour, and R directly explains A.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q10",
+      "question": "A runner follows a 9-week marathon training plan in which her weekly running distance forms an AP. In Week 5, she runs 36 km. What is the total distance she runs across all 9 weeks?",
+      "options": [
+        "324 km",
+        "360 km",
+        "405 km",
+        "Cannot be determined without knowing the weekly increase d"
+      ],
+      "correctIndex": 0,
+      "explanation": "In a 9-term AP, the 5th term is the middle term: a₅ = a + 4d = 36. Therefore, S₉ = (9/2)(2a + 8d) = 9(a + 4d) = 9 × 36 = 324 km, regardless of d.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q11",
+      "question": "A warehouse stacks pipes in horizontal layers: 20 pipes in the bottom layer, 19 in the second layer, 18 in the third, and so on. If 155 pipes are stacked in total, how many layers are formed and how many pipes are in the top layer?",
+      "options": [
+        "10 layers; 11 pipes in the top layer",
+        "10 layers; 10 pipes in the top layer",
+        "31 layers; 10 pipes in the top layer",
+        "11 layers; 10 pipes in the top layer"
+      ],
+      "correctIndex": 0,
+      "explanation": "With a = 20, d = −1, and Sₙ = 155, Gauss's formula gives n(41 − n) = 310, or (n − 10)(n − 31) = 0. Since n = 31 would require a₃₁ = −10 pipes (physically impossible), n = 10 layers and the top layer has a₁₀ = 20 + 9(−1) = 11 pipes.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q12",
+      "question": "In a microbiology experiment, the cumulative number of bacterial colonies observed up to hour n follows Sₙ = 3n² + 5n (for n ≥ 1). How many new colonies appeared during the 6th hour?",
+      "options": [
+        "32",
+        "38",
+        "41",
+        "138"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 6th-hour term equals S₆ − S₅, where S₆ = 3(36) + 5(6) = 138 and S₅ = 3(25) + 5(5) = 100. Thus, 138 − 100 = 38 new colonies appeared during the 6th hour.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q13",
+      "question": "A botanist tracks a bamboo shoot's daily growth. On Day 1, it grows 18 cm, and on each subsequent day its daily growth decreases by 15 mm due to soil drying. What is the shoot's total growth over the first 10 days (in metres)?",
+      "options": [
+        "1.050 m",
+        "1.125 m",
+        "2.475 m",
+        "11.25 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Converting 15 mm to 1.5 cm gives a = 18 cm, d = −1.5 cm, and n = 10. Thus S₁₀ = (10/2)[2(18) + 9(−1.5)] = 5 × 22.5 = 112.5 cm = 1.125 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q14",
+      "question": "A smart thermostat lowers a room's temperature by an equal step every 15 minutes. At 2:00 PM the room is 29.5 °C, and at 3:15 PM it reaches 22.0 °C. What is the temperature step per 15 minutes, and what will the temperature be at 3:45 PM?",
+      "options": [
+        "−1.25 °C per 15 min; 19.5 °C at 3:45 PM",
+        "−1.50 °C per 15 min; 17.5 °C at 3:45 PM",
+        "+1.50 °C per 15 min; 25.0 °C at 3:45 PM",
+        "−1.50 °C per 15 min; 19.0 °C at 3:45 PM"
+      ],
+      "correctIndex": 3,
+      "explanation": "Counting 15-minute intervals from 2:00 PM (n = 1) puts 3:15 PM at n = 6 and 3:45 PM at n = 8. From 22.0 = 29.5 + 5d, we get d = −1.50 °C per 15 min, so at 3:45 PM the temperature is a₈ = 22.0 + 2(−1.50) = 19.0 °C.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q15",
+      "question": "The vertical suspension cables on a pedestrian bridge increase in length in an AP from the centre toward the tower. The 6th cable is twice as long as the 2nd cable, and the 10th cable is 24 m long. How long is the 1st cable?",
+      "options": [
+        "2 m",
+        "4 m",
+        "6 m",
+        "8 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using a₆ = 2a₂ gives a + 5d = 2(a + d), so a = 3d. Substituting into a₁₀ = a + 9d = 24 yields 12d = 24, giving d = 2 m and a₁ = 3(2) = 6 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q16",
+      "question": "In a chemistry titration, a student adds NaOH solution in increasing drops: 4 drops in Trial 1, 7 drops in Trial 2, 10 drops in Trial 3, and so on in an AP. If each drop has a volume of 0.05 mL, what total volume of NaOH has been added after 12 trials?",
+      "options": [
+        "1.85 mL",
+        "12.30 mL",
+        "13.20 mL",
+        "24.60 mL"
+      ],
+      "correctIndex": 1,
+      "explanation": "The number of drops forms an AP with a = 4, d = 3, and n = 12, giving S₁₂ = (12/2)[2(4) + 11(3)] = 6 × 41 = 246 drops. Multiplying by 0.05 mL per drop yields 246 × 0.05 = 12.30 mL.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q17",
+      "question": "An engineer compares two 8-year salary offers: Offer X starts at 48,000 USD in Year 1 with an annual increment of 4,000 USD, while Offer Y starts at 52,000 USD in Year 1 with an annual increment of 3,000 USD. Which offer pays more in total over the 8 years, and by how much?",
+      "options": [
+        "Offer X by 3,000 USD",
+        "Offer X by 4,000 USD",
+        "Offer Y by 3,000 USD",
+        "Offer Y by 4,000 USD"
+      ],
+      "correctIndex": 3,
+      "explanation": "Over 8 years, S₈(X) = 4[2(48,000) + 7(4,000)] = 496,000 USD, whereas S₈(Y) = 4[2(52,000) + 7(3,000)] = 500,000 USD. Thus Offer Y pays 4,000 USD more in total (even though Offer X has a higher Year 8 salary).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q18",
+      "question": "A homeowner plots her monthly heating bill B (in EUR) against the month number n (n = 1, 2, 3, 4) as (1, 74), (2, 86), (3, 98), (4, 110). Which AP formula matches this data, and what does the constant 62 represent when the formula is simplified to Bₙ = 12n + 62?",
+      "options": [
+        "Bₙ = 74 + 12n; 62 EUR is the monthly increase",
+        "Bₙ = 74 + 12(n − 1); 62 EUR is the fixed base charge before any heating month (n = 0)",
+        "Bₙ = 62 + 12(n − 1); 62 EUR is the Month 1 bill",
+        "Bₙ = 74 + 12(n − 1); 62 EUR is the difference between Month 4 and Month 1 bills"
+      ],
+      "correctIndex": 1,
+      "explanation": "With a = 74 and d = 12, the AP formula gives Bₙ = 74 + 12(n − 1) = 12n + 62. Setting n = 0 yields B₀ = 62 EUR, which is the fixed monthly base charge before any heating month.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q19",
+      "question": "A geothermal well's pressure surplus starts at 115 kPa in Year 1 and drops by 6 kPa each subsequent year due to steam extraction. In which year does the pressure surplus first become negative?",
+      "options": [
+        "Year 19",
+        "Year 20",
+        "Year 21",
+        "Year 22"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using aₙ = 115 + (n − 1)(−6) < 0 gives 121 − 6n < 0, so n > 20.17. Since a₂₀ = +1 kPa and a₂₁ = −5 kPa, the pressure surplus first turns negative in Year 21.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q20",
+      "question": "Three gears in a clockwork mechanism have tooth counts forming an AP. The sum of their teeth is 54, and the product of the smallest and largest tooth counts is 288. What are the three tooth counts?",
+      "options": [
+        "10, 18, 26",
+        "12, 18, 24",
+        "14, 18, 22",
+        "15, 18, 21"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let the three tooth counts be (a − d), a, and (a + d). Their sum 3a = 54 gives a = 18, and (18 − d)(18 + d) = 288 gives 324 − d² = 288, so d = ±6 and the gears have 12, 18, and 24 teeth.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q21",
+      "question": "An automated warehouse drone checks aisles numbered 1 to 250, pausing for a deep scan only at aisle numbers that are multiples of 7. What is the sum of all aisle numbers where the drone performs a deep scan?",
+      "options": [
+        "4,165",
+        "4,284",
+        "4,340",
+        "4,410"
+      ],
+      "correctIndex": 3,
+      "explanation": "The multiples of 7 between 1 and 250 form an AP from a = 7 to l = 35 × 7 = 245, with n = 35 terms. Their sum is S₃₅ = (35/2)(7 + 245) = 35 × 126 = 4,410.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q22",
+      "question": "A satellite fires thruster pulses that raise its orbit altitude by 2.4 km on the 1st pulse, 2.8 km on the 2nd pulse, 3.2 km on the 3rd pulse, and so on in an AP. What is the total altitude gained from the 6th pulse through the 15th pulse inclusive?",
+      "options": [
+        "55.8 km",
+        "57.6 km",
+        "62.0 km",
+        "78.0 km"
+      ],
+      "correctIndex": 2,
+      "explanation": "With a = 2.4 and d = 0.4, the 6th pulse gives a₆ = 2.4 + 5(0.4) = 4.4 km and the 15th pulse gives a₁₅ = 2.4 + 14(0.4) = 8.0 km. There are 15 − 6 + 1 = 10 pulses in this range, so the total gain is (10/2)(4.4 + 8.0) = 62.0 km.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q23",
+      "question": "Five resistor values R₁, R₂, R₃, R₄, R₅ (in Ω) form an AP with common difference 4 Ω. A technician modifies each value according to R'ₙ = 2(Rₙ + 10). Consider the statements:\nAssertion (A): The modified resistances R'₁, R'₂, R'₃, R'₄, R'₅ still form an AP.\nReason (R): Adding 10 Ω to each term and multiplying by 2 produces a new AP with common difference 4 Ω.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "Since R'ₙ₊₁ − R'ₙ = 2(Rₙ₊₁ + 10) − 2(Rₙ + 10) = 2(Rₙ₊₁ − Rₙ) = 2 × 4 = 8 Ω, the new values still form an AP (A is true), but their common difference is 8 Ω rather than 4 Ω (R is false).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q24",
+      "question": "A stage backdrop has 12 vertical LED light bars whose heights form an AP. The 4th bar is 2.6 m tall and the 9th bar is 4.1 m tall. What is the total length of LED strip needed to cover all 12 bars?",
+      "options": [
+        "38.4 m",
+        "40.2 m",
+        "42.0 m",
+        "51.0 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Subtracting a₄ = a + 3d = 2.6 from a₉ = a + 8d = 4.1 gives 5d = 1.5, so d = 0.3 m and a = 1.7 m. Over 12 bars, S₁₂ = (12/2)[2(1.7) + 11(0.3)] = 6 × 6.7 = 40.2 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q25",
+      "question": "During a lab reaction, the volume of H₂ gas evolved is 45 mL in Minute 1, 41 mL in Minute 2, 37 mL in Minute 3, and continues decreasing by 4 mL each minute until gas evolution ceases. What is the maximum total volume of H₂ gas that can be collected?",
+      "options": [
+        "273 mL",
+        "275 mL",
+        "276 mL",
+        "280 mL"
+      ],
+      "correctIndex": 2,
+      "explanation": "The volume per minute is aₙ = 45 + (n − 1)(−4), which stays positive up to n = 12 (a₁₂ = 1 mL, whereas a₁₃ = −3 mL is impossible). Thus the maximum total volume collected is S₁₂ = (12/2)(45 + 1) = 276 mL.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q26",
+      "question": "In a physics experiment, a marble rolls down an inclined track and covers 15 cm in the 1st second, 45 cm in the 2nd second, 75 cm in the 3rd second, and 105 cm in the 4th second. If this pattern continues, during which second does the marble cover a distance of 4.05 m?",
+      "options": [
+        "13th second",
+        "14th second",
+        "15th second",
+        "27th second"
+      ],
+      "correctIndex": 1,
+      "explanation": "Convert 4.05 m to 405 cm. Using aₙ = a + (n − 1)d with a = 15 cm and d = 30 cm gives 405 = 15 + 30(n − 1), so n − 1 = 13 and n = 14 (the 14th second).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q27",
+      "question": "A café purchases a commercial espresso machine for 2,400 USD. In Month 1, it generates 150 USD in net profit, and each subsequent month the net profit increases by 30 USD (180 USD in Month 2, 210 USD in Month 3, and so on). After how many complete months will the cumulative net profit first recover the full 2,400 USD cost of the machine?",
+      "options": [
+        "9 months",
+        "8 months",
+        "10 months",
+        "16 months"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using Sₙ = (n/2)[2a + (n − 1)d] with a = 150 and d = 30, after 8 months S₈ = 4 × [300 + 210] = 2,040 USD, and after 9 months S₉ = (9/2) × [300 + 240] = 2,430 USD. Thus, the cumulative profit first reaches or exceeds 2,400 USD after 9 months.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q28",
+      "question": "An underwater remotely operated vehicle (ROV) descends into an ocean trench and logs water temperature every 100 m of depth, where Reading n is taken at depth 100n m. Reading 4 (at 400 m) is 11.6 °C and Reading 11 (at 1,100 m) is 7.4 °C. Assuming the temperature decreases in an AP with every 100 m, at what depth does the temperature reach 2.0 °C?",
+      "options": [
+        "1,600 m",
+        "1,800 m",
+        "1,900 m",
+        "2,000 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "From a₁₁ − a₄ = 7d = 7.4 − 11.6 = −4.2, the common difference is d = −0.6 °C per 100 m, giving a₁ = 11.6 − 3(−0.6) = 13.4 °C. Setting 13.4 + (n − 1)(−0.6) = 2.0 gives n − 1 = 19, so n = 20 and the depth is 20 × 100 = 2,000 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q29",
+      "question": "A municipal water meter records the cumulative volume Vₙ (in thousands of litres) pumped after n hours of operation as Vₙ = 3n² + 5n. What volume of water is pumped specifically during the 7th hour?",
+      "options": [
+        "26,000 L",
+        "38,000 L",
+        "44,000 L",
+        "182,000 L"
+      ],
+      "correctIndex": 2,
+      "explanation": "The volume pumped during the 7th hour alone is a₇ = V₇ − V₆. Since V₇ = 3(7)² + 5(7) = 182 and V₆ = 3(6)² + 5(6) = 138, a₇ = 182 − 138 = 44 thousand litres, or 44,000 L.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q30",
+      "question": "Four physical processes are recorded at equal 1-minute intervals (n = 1, 2, 3, ...):\nI. Excess temperature of a cooling drink: ΔTₙ = 40 × (0.8)ⁿ⁻¹ °C\nII. Height of water in a steadily draining tank: Hₙ = 120 − 7.5(n − 1) cm\nIII. Total distance fallen from rest under gravity: Dₙ = 4.9n² m\nIV. Voltage across a charging capacitor: Vₙ = 12(1 − 2⁻ⁿ) V\nWhich process produces a sequence forming an arithmetic progression?",
+      "options": [
+        "Process I only",
+        "Process II only",
+        "Processes II and III only",
+        "Processes I and IV only"
+      ],
+      "correctIndex": 1,
+      "explanation": "An AP requires a constant difference between consecutive terms, which corresponds to a linear function of n. Only Process II (Hₙ = 120 − 7.5(n − 1)) has a constant step d = −7.5 cm; I and IV are exponential, and III is quadratic.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q31",
+      "question": "A wind farm has 19 turbines arranged along a coastal ridge so that their rated power capacities (in kW) form an AP from west to east. If the 10th (middle) turbine is rated at 1,400 kW, what is the total rated capacity of all 19 turbines combined?",
+      "options": [
+        "13,300 kW",
+        "25,200 kW",
+        "26,600 kW",
+        "Cannot be determined without the common difference"
+      ],
+      "correctIndex": 2,
+      "explanation": "For an AP with 19 terms, the 10th term is a₁₀ = a + 9d = 1,400 kW. The total sum is S₁₉ = (19/2)(2a + 18d) = 19(a + 9d) = 19 × 1,400 = 26,600 kW, independent of d.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q32",
+      "question": "During a defrost cycle, a freezer sensor logs the evaporator coil temperature at the end of every 5 minutes: −16.1 °C at 5 min, −13.7 °C at 10 min, −11.3 °C at 15 min, and so on in an AP. After how many minutes will the logged temperature first rise above 0 °C?",
+      "options": [
+        "40 min",
+        "35 min",
+        "45 min",
+        "30 min"
+      ],
+      "correctIndex": 0,
+      "explanation": "Here a₁ = −16.1 °C and d = +2.4 °C per 5-minute interval. Solving −16.1 + 2.4(n − 1) > 0 gives n − 1 > 6.71, so n = 8 (at 35 min it is −1.7 °C, and at 8 × 5 = 40 min it reaches +0.7 °C).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q33",
+      "question": "Two orchards harvest apples daily starting on Day 1. Orchard P harvests 120 kg on Day 1 and increases its daily harvest by 15 kg each day. Orchard Q harvests 180 kg on Day 1 and increases its daily harvest by 5 kg each day. After how many days will Orchard P's cumulative total harvest equal Orchard Q's cumulative total harvest?",
+      "options": [
+        "7 days",
+        "11 days",
+        "12 days",
+        "13 days"
+      ],
+      "correctIndex": 3,
+      "explanation": "Equating Sₙ for both orchards gives (n/2)[240 + 15(n − 1)] = (n/2)[360 + 5(n − 1)]. Simplifying for n > 0 yields 225 + 15n = 355 + 5n, so 10n = 130 and n = 13 days (2,730 kg each).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q34",
+      "question": "In a pipe organ, the lengths of consecutive pipes in a rank form an AP. The 3rd pipe is 3 times as long as the 11th pipe, and the 6th pipe is 72 cm long. What is the length of the 1st pipe?",
+      "options": [
+        "96 cm",
+        "112 cm",
+        "104 cm",
+        "120 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "From a + 2d = 3(a + 10d), we get −2a = 28d, so a = −14d. Substituting into a₆ = a + 5d = 72 gives −9d = 72, so d = −8 cm and the 1st pipe is a = −14(−8) = 112 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q35",
+      "question": "A hot-air balloon's net vertical displacement per minute forms an AP: it rises 360 m in Minute 1, 320 m in Minute 2, 280 m in Minute 3, and so on (eventually descending once the displacement per minute becomes negative). At the end of which minute(s) is the balloon at an altitude of 1,680 m above its launch point?",
+      "options": [
+        "Minute 7 only",
+        "Minute 12 only",
+        "Both Minute 7 and Minute 12",
+        "Both Minute 9 and Minute 10"
+      ],
+      "correctIndex": 2,
+      "explanation": "Setting Sₙ = (n/2)[720 − 40(n − 1)] = 1,680 simplifies to n² − 19n + 84 = 0, or (n − 7)(n − 12) = 0. Both roots are valid: the balloon passes 1,680 m while ascending in Minute 7 and again while descending in Minute 12.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q36",
+      "question": "A quality-control lab numbers 100 consecutive microchip batches from 101 to 200. Every batch whose number is divisible by 5 undergoes an extended stress test. What is the sum of the batch numbers of all batches that undergo the extended stress test?",
+      "options": [
+        "3,050",
+        "2,897.5",
+        "3,000",
+        "3,150"
+      ],
+      "correctIndex": 0,
+      "explanation": "The batches divisible by 5 from 101 to 200 form the AP 105, 110, ..., 200, which has n = (200 − 105) ÷ 5 + 1 = 20 terms. Their sum is S₂₀ = (20/2)(105 + 200) = 10 × 305 = 3,050.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q37",
+      "question": "In a fluid-column experiment, a technician measures total pressure Pₙ (in kPa) at depth index n (where n = 1 corresponds to 1 m depth, n = 2 to 2 m, and so on). The measurements form an AP with P₃ = 130.7 kPa and P₈ = 179.7 kPa. Based on this linear model, what is the pressure at the water surface (0 m depth)?",
+      "options": [
+        "9.8 kPa",
+        "101.3 kPa",
+        "111.1 kPa",
+        "120.9 kPa"
+      ],
+      "correctIndex": 1,
+      "explanation": "The common difference (pressure increase per metre) is d = (179.7 − 130.7) ÷ (8 − 3) = 9.8 kPa. Stepping back 3 m from P₃ (at 3 m) gives the surface pressure at 0 m: 130.7 − 3(9.8) = 101.3 kPa.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q38",
+      "question": "The four interior angles of a convex quadrilateral skylight frame form an AP in increasing order, and the largest angle is 3 times the smallest angle. What is the measure of the second-largest angle?",
+      "options": [
+        "45°",
+        "75°",
+        "105°",
+        "135°"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let the angles be x, x + d, x + 2d, x + 3d. Their sum is 4x + 6d = 360° (so 2x + 3d = 180°), and x + 3d = 3x gives 2x = 3d. Hence 6d = 180°, so d = 30°, x = 45°, and the second-largest angle is 45° + 2(30°) = 105°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q39",
+      "question": "A courier service charges 12.00 USD for the 1st kilometre, 10.50 USD for the 2nd kilometre, 9.00 USD for the 3rd kilometre, and so on (decreasing by 1.50 USD per kilometre) up to the 7th kilometre. Every additional kilometre beyond the 7th is billed at a flat rate of 3.00 USD per km. What is the total delivery charge for a 10 km trip?",
+      "options": [
+        "52.50 USD",
+        "55.50 USD",
+        "58.50 USD",
+        "61.50 USD"
+      ],
+      "correctIndex": 3,
+      "explanation": "For the first 7 km, a = 12.00 USD and a₇ = 12.00 + 6(−1.50) = 3.00 USD, giving S₇ = (7/2)(12.00 + 3.00) = 52.50 USD. Adding 3 × 3.00 = 9.00 USD for kilometres 8 to 10 yields 61.50 USD.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q40",
+      "question": "A museum catalogues 35 ceramic tiles ordered by thickness in an AP. The thinnest tile (Tile 1) is 6.0 mm thick, and each subsequent tile is 0.4 mm thicker than the one before it. What is the thickness of the 8th tile from the thickest end?",
+      "options": [
+        "16.8 mm",
+        "16.4 mm",
+        "17.2 mm",
+        "8.8 mm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tile 35 (thickest) measures 6.0 + 34(0.4) = 19.6 mm. The 8th tile from the thickest end is Tile (35 − 8 + 1) = Tile 28, whose thickness is 19.6 − 7(0.4) = 16.8 mm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q41",
+      "question": "To calibrate a precision scale, an engineer places 6 evenly spaced test masses between 250 g and 1,300 g so that all 8 masses (including the two endpoints) form an AP in increasing order. What is the mass of the 4th test mass inserted between the endpoints?",
+      "options": [
+        "700 g",
+        "850 g",
+        "775 g",
+        "950 g"
+      ],
+      "correctIndex": 1,
+      "explanation": "With 6 inserted masses, the full AP has 8 terms: a₁ = 250 g and a₈ = 1,300 g. Thus 7d = 1,300 − 250 = 1,050, giving d = 150 g, so the 4th inserted mass (a₅) is 250 + 4(150) = 850 g.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q42",
+      "question": "A solar thermal plant stores heat over several consecutive days. It stores 14 MJ on Day 1, and its daily stored energy increases by a fixed amount each day until it stores 50 MJ on the final day. If the total energy stored across all these days is 416 MJ, what is the daily increase in stored energy?",
+      "options": [
+        "2 MJ",
+        "2.5 MJ",
+        "3 MJ",
+        "4 MJ"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using Sₙ = (n/2)(a + l) gives 416 = (n/2)(14 + 50) = 32n, so n = 13 days. Then 50 = 14 + (13 − 1)d gives 12d = 36, so d = 3 MJ per day.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q43",
+      "question": "Two startups, AlphaTech and BetaLabs, each grow their monthly revenue in an AP. For any number of months n, the ratio of their cumulative revenues over the first n months is (7n + 1) : (4n + 27). What is the ratio of AlphaTech's revenue in the 9th month to BetaLabs' revenue in the 9th month?",
+      "options": [
+        "24 : 19",
+        "64 : 63",
+        "57 : 59",
+        "127 : 99"
+      ],
+      "correctIndex": 0,
+      "explanation": "The ratio of the 9th terms is (a + 8d)/(a' + 8d') = [2a + 16d]/[2a' + 16d'] = S₁₇/S'₁₇. Substituting n = 17 into (7n + 1)/(4n + 27) gives 120/95 = 24 : 19.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q44",
+      "question": "An electric delivery van starts a mountain highway route with 80.0 kWh of usable battery energy. It consumes 14.5 kWh during the 1st hour, and as the slope eases, its consumption drops by 1.2 kWh in each subsequent hour (13.3 kWh in Hour 2, 12.1 kWh in Hour 3, and so on). How much usable battery energy remains at the end of the 5th hour?",
+      "options": [
+        "9.7 kWh",
+        "60.5 kWh",
+        "29.2 kWh",
+        "19.5 kWh"
+      ],
+      "correctIndex": 3,
+      "explanation": "Total energy consumed over 5 hours is S₅ = (5/2)[2(14.5) + 4(−1.2)] = 2.5 × 24.2 = 60.5 kWh. Subtracting from the starting 80.0 kWh leaves 80.0 − 60.5 = 19.5 kWh.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q45",
+      "question": "For a spectrophotometer calibration, three standard dye concentrations (in mg/L) are prepared as (2x + 1), (4x − 3), and (5x + 1) so that they form consecutive terms of an AP in that order. What is the concentration of the middle standard?",
+      "options": [
+        "8 mg/L",
+        "17 mg/L",
+        "29 mg/L",
+        "41 mg/L"
+      ],
+      "correctIndex": 2,
+      "explanation": "In an AP, twice the middle term equals the sum of the outer two: 2(4x − 3) = (2x + 1) + (5x + 1), which gives 8x − 6 = 7x + 2 and x = 8. The middle standard's concentration is 4(8) − 3 = 29 mg/L.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q46",
+      "question": "A physics student uses a motion sensor to log a motorized trolley's position along a straight track at 1-second intervals, expecting uniform motion (an AP):\nTime (s): 1, 2, 3, 4, 5\nPosition (cm): 18, 33, 48, 65, 78\nFour readings lie on an exact AP, while one reading contains a sensor glitch. Which reading is erroneous, and what should its true value be?",
+      "options": [
+        "The t = 4 s reading should be 63 cm",
+        "The t = 5 s reading should be 82 cm",
+        "The t = 3 s reading should be 50 cm",
+        "The t = 1 s reading should be 16 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "The first three readings increase by 15 cm each second (18, 33, 48). Continuing with d = 15 cm gives 48 + 15 = 63 cm at t = 4 s and 63 + 15 = 78 cm at t = 5 s, so the t = 4 s reading (65 cm) is erroneous and should be 63 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q47",
+      "question": "A landscape architect designs a garden border using 14 concentric semicircular stone strips of radii 0.5 m, 1.0 m, 1.5 m, ..., 7.0 m. Using arc length = πr and π ≈ 22/7, what is the total arc length of all 14 semicircular strips combined?",
+      "options": [
+        "52.5 m",
+        "165 m",
+        "176 m",
+        "330 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "The radii form an AP with a = 0.5 m, l = 7.0 m, and n = 14, so their sum is (14/2)(0.5 + 7.0) = 52.5 m. Multiplying by π ≈ 22/7 gives total arc length = (22/7) × 52.5 = 165 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q48",
+      "question": "A kinetic sculpture consists of 25 hanging brass rods whose lengths form an AP. The sum of the lengths of the first 5 rods is 110 cm, and the sum of the lengths of the last 5 rods (Rods 21 to 25) is 410 cm. What is the length of the 13th (middle) rod?",
+      "options": [
+        "48 cm",
+        "60 cm",
+        "104 cm",
+        "52 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "By symmetry of 5 consecutive terms, the sum of Rods 1 to 5 is 5a₃ = 110 cm (so a₃ = 22 cm) and the sum of Rods 21 to 25 is 5a₂₃ = 410 cm (so a₂₃ = 82 cm). Since Rod 13 is midway between Rod 3 and Rod 23, a₁₃ = (22 + 82) ÷ 2 = 52 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q49",
+      "question": "A water reservoir's weekly net volume change (inflow minus demand, in megalitres) follows an AP during an autumn season. The cumulative net change over the first 6 weeks equals the cumulative net change over the first 10 weeks. What is the cumulative net change over the first 16 weeks?",
+      "options": [
+        "0 megalitres",
+        "Equal to Week 1's net change",
+        "Twice the 6-week cumulative change",
+        "Cannot be determined without Week 1's net change"
+      ],
+      "correctIndex": 0,
+      "explanation": "Setting S₆ = S₁₀ gives 3(2a + 5d) = 5(2a + 9d), which simplifies to 4a + 30d = 0, or 2a + 15d = 0. Therefore S₁₆ = (16/2)(2a + 15d) = 8(0) = 0 megalitres.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s5-q50",
+      "question": "A botanical greenhouse arranges 20 planting trays in a row, with the number of seedlings per tray forming an AP from Tray 1 to Tray 20. The total number of seedlings in the even-numbered trays (Trays 2, 4, ..., 20) is 360, while the total in the odd-numbered trays (Trays 1, 3, ..., 19) is 330. How many seedlings are in Tray 1?",
+      "options": [
+        "3",
+        "9",
+        "30",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Each even-numbered tray has d more seedlings than the preceding odd-numbered tray, so across 10 pairs 10d = 360 − 330 = 30, giving d = 3. Substituting d = 3 into S_odd = (10/2)(2a + 18d) = 10a + 90d = 330 yields 10a = 60, so Tray 1 has a = 6 seedlings.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

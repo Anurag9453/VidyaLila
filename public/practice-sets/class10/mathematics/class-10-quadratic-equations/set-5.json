@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-quadratic-equations",
+  "chapterTitle": "Quadratic Equations",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 5,
+  "difficulty": "Intermediate",
+  "durationMinutes": 50,
+  "questions": [
+    {
+      "id": "class-10-quadratic-equations-s5-q1",
+      "question": "A delivery drone's height h (in metres) above a landing pad t seconds after starting its descent is modelled by h = 60 + 14t − 2t². If the drone moves forward horizontally at a constant 4 m/s throughout the descent, how far horizontally from the start of the descent does it touch the landing pad (h = 0)?",
+      "options": [
+        "12 m",
+        "28 m",
+        "40 m",
+        "60 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Setting h = 0 gives −2(t² − 7t − 30) = 0, which factorises to (t − 10)(t + 3) = 0. Rejecting t = −3 s as time cannot be negative gives t = 10 s, so the horizontal distance is 4 m/s × 10 s = 40 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q2",
+      "question": "An engineer simplifies the calibration equation (x + 2)³ − x(x² + 6x + 5) = 29 to determine a sensor offset x. Which statement accurately describes the simplified equation and its solution?",
+      "options": [
+        "It is a cubic equation with three distinct roots, including x = 3.",
+        "It reduces to a linear equation with a unique solution x = 3.",
+        "It reduces to a quadratic equation with roots x = 3 and x = −3.",
+        "It reduces to a linear equation with no real solution."
+      ],
+      "correctIndex": 1,
+      "explanation": "Expanding gives (x³ + 6x² + 12x + 8) − (x³ + 6x² + 5x) = 29. Both the x³ and x² terms cancel completely, leaving the linear equation 7x + 8 = 29, which has the unique solution x = 3.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q3",
+      "question": "In a motion-sensor experiment, a cart rolled up a ramp follows s = 16t − 2t² (matching recorded pairs t = 1 s → s = 14 cm, t = 2 s → s = 24 cm, t = 3 s → s = 30 cm). At what non-zero time does the cart return to the sensor (s = 0), and for how long is it more than 30 cm away from the sensor?",
+      "options": [
+        "Returns at t = 8 s; stays beyond 30 cm for 2 s",
+        "Returns at t = 8 s; stays beyond 30 cm for 5 s",
+        "Returns at t = 4 s; stays beyond 30 cm for 2 s",
+        "Returns at t = 6 s; stays beyond 30 cm for 3 s"
+      ],
+      "correctIndex": 0,
+      "explanation": "Setting s = 0 gives 2t(8 − t) = 0, so the cart returns to the sensor at t = 8 s. Setting s = 30 gives 2t² − 16t + 30 = 0, or (t − 3)(t − 5) = 0, meaning it is beyond 30 cm between t = 3 s and t = 5 s, a duration of 5 − 3 = 2 s.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q4",
+      "question": "Two heating coils in a toaster oven are connected in parallel (1/R_eq = 1/R₁ + 1/R₂), producing an equivalent resistance of 4 Ω. If the second coil has a resistance 6 Ω greater than the first, what would their combined resistance be if reconnected in series (R_series = R₁ + R₂)?",
+      "options": [
+        "6 Ω",
+        "12 Ω",
+        "14 Ω",
+        "18 Ω"
+      ],
+      "correctIndex": 3,
+      "explanation": "From 1/R₁ + 1/(R₁ + 6) = 1/4, clearing fractions gives 4(2R₁ + 6) = R₁² + 6R₁, so R₁² − 2R₁ − 24 = 0, or (R₁ − 6)(R₁ + 4) = 0. Since R₁ > 0, R₁ = 6 Ω and R₂ = 12 Ω, giving a series resistance of 6 + 12 = 18 Ω.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q5",
+      "question": "A solar-powered river ferry travels 30 km downstream and 30 km back upstream in a total of 4 hours 30 minutes. If the river current flows steadily at 5 km/h, what is the speed of the ferry in still water?",
+      "options": [
+        "15 km/h",
+        "10 km/h",
+        "18 km/h",
+        "20 km/h"
+      ],
+      "correctIndex": 0,
+      "explanation": "Converting 4 hours 30 minutes to 9/2 hours gives 30/(v + 5) + 30/(v − 5) = 9/2. Clearing fractions yields 40v = 3(v² − 25), or 3v² − 40v − 75 = (3v + 5)(v − 15) = 0, so v = 15 km/h (since v > 5).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q6",
+      "question": "Two irrigation pumps working together fill a farm reservoir in 6 hours. Pump A alone can fill the reservoir in 5 hours less than Pump B alone. How many hours would Pump A take to fill the reservoir on its own?",
+      "options": [
+        "2 hours",
+        "10 hours",
+        "12 hours",
+        "15 hours"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let Pump B take t hours and Pump A take (t − 5) hours, so 1/t + 1/(t − 5) = 1/6, which simplifies to t² − 17t + 30 = (t − 15)(t − 2) = 0. Rejecting t = 2 because t − 5 = −3 < 0 gives t = 15 hours for Pump B, so Pump A alone takes 15 − 5 = 10 hours.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q7",
+      "question": "In an audio-amplifier impedance-matching circuit, the gain ratio r (with r > 1) satisfies 2(r + 1/r)² − 9(r + 1/r) + 10 = 0. Using substitution, what is the value of r?",
+      "options": [
+        "0.5",
+        "1",
+        "2",
+        "2.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Substituting u = r + 1/r gives 2u² − 9u + 10 = (2u − 5)(u − 2) = 0, so u = 5/2 or u = 2. Since r > 1 implies r + 1/r > 2, we use r + 1/r = 5/2 → 2r² − 5r + 2 = (2r − 1)(r − 2) = 0, yielding r = 2.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q8",
+      "question": "A park fountain shoots a stream of water whose height y (in metres) at horizontal distance x (in metres) from the nozzle is given by y = −x² + 6x + 1.6. By completing the square, find the maximum height of the stream and the horizontal distance at which it occurs.",
+      "options": [
+        "Maximum height 10.6 m at x = 3 m",
+        "Maximum height 4.6 m at x = 3 m",
+        "Maximum height 9.0 m at x = 3 m",
+        "Maximum height 10.6 m at x = 6 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Factoring out −1 from the first two terms and completing the square gives y = −(x² − 6x + 9) + 9 + 1.6 = 10.6 − (x − 3)². Since (x − 3)² ≥ 0, the maximum height is 10.6 m when x = 3 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q9",
+      "question": "To find the equilibrium times of a damped pendulum, a student solves 3t² − 12t + 7 = 0 by completing the square:\nStep 1: 3(t² − 4t) = −7\nStep 2: 3(t² − 4t + 4) = −7 + 4\nStep 3: 3(t − 2)² = −3 → no real roots.\nWhat mistake did the student make, and what is the correct solution?",
+      "options": [
+        "In Step 1, 12t ÷ 3 should be 6t; the correct roots are t = 3 ± √(5/3).",
+        "In Step 2, 4 should be subtracted from the right-hand side; the correct roots are t = 2 ± √(11/3).",
+        "The student made no mistake; the equation has no real roots.",
+        "In Step 2, 12 should be added to the right-hand side instead of 4; the correct roots are t = 2 ± √(5/3)."
+      ],
+      "correctIndex": 3,
+      "explanation": "Adding 4 inside the bracket 3(t² − 4t + 4) actually adds 3 × 4 = 12 to the left-hand side, so 12 must also be added to the right-hand side. This gives 3(t − 2)² = −7 + 12 = 5, so (t − 2)² = 5/3 and t = 2 ± √(5/3).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q10",
+      "question": "A community farm uses 80 m of electric fencing to enclose a rectangular paddock against an existing straight stone wall (so fencing is required on only three sides). By expressing the area in terms of the width x and completing the square, what is the maximum possible area of the paddock?",
+      "options": [
+        "400 m²",
+        "600 m²",
+        "800 m²",
+        "1,600 m²"
+      ],
+      "correctIndex": 2,
+      "explanation": "With two widths of x metres, the length is (80 − 2x) m, so the area is A = x(80 − 2x) = −2(x² − 40x). Completing the square gives A = −2(x − 20)² + 800, so the maximum possible area is 800 m² (at 20 m × 40 m).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q11",
+      "question": "In wet weather, a train's braking distance d (in metres) from speed v (in m/s) is modelled by d = 0.05v² + 0.5v. If the driver spots an obstacle 40 m ahead, what is the maximum safe speed v (in exact simplified surd form) at which the train can stop before hitting it?",
+      "options": [
+        "5√33 + 5 m/s",
+        "10√33 − 10 m/s",
+        "5√31 − 5 m/s",
+        "5√33 − 5 m/s"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiplying 0.05v² + 0.5v = 40 by 20 gives v² + 10v − 800 = 0. Applying the quadratic formula gives v = (−10 ± √3300)/2 = −5 ± 5√33; since speed v > 0, the maximum safe speed is 5√33 − 5 m/s.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q12",
+      "question": "A rectangular skylight of height 2 m and width w metres (w < 2) is built with Golden Ratio proportions satisfying (2 + w)/2 = 2/w. Using the quadratic formula, what are the exact width w and perimeter of the skylight?",
+      "options": [
+        "w = √5 − 1 m; perimeter = 2 + 2√5 m",
+        "w = √5 + 1 m; perimeter = 6 + 2√5 m",
+        "w = 2√5 − 2 m; perimeter = 4√5 m",
+        "w = √3 − 1 m; perimeter = 2 + 2√3 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cross-multiplying (2 + w)/2 = 2/w gives w² + 2w − 4 = 0. The quadratic formula yields w = (−2 + √20)/2 = √5 − 1 m (since w > 0), so the perimeter is 2(2 + √5 − 1) = 2 + 2√5 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q13",
+      "question": "During a rocket test, the vertical height h of a micro-rocket launched upward at initial speed u under gravity g satisfies h = ut − ½gt². Assuming u² > 2gh, which rearranged formula gives the two times t when the rocket passes height h?",
+      "options": [
+        "t = [u ± √(u² − 2gh)] / (2g)",
+        "t = [u ± √(u² − gh)] / g",
+        "t = [−u ± √(u² − 2gh)] / g",
+        "t = [u ± √(u² − 2gh)] / g"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiplying by 2 and rearranging gives gt² − 2ut + 2h = 0. Applying the quadratic formula with a = g, b = −2u, and c = 2h gives t = [2u ± √(4u² − 8gh)]/(2g) = [u ± √(u² − 2gh)]/g.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q14",
+      "question": "A saver deposits £1,000 at the start of Year 1 and another £1,000 at the start of Year 2 into a green-energy bond paying a fixed annual compound interest rate r. If the account balance reaches £2,310 at the end of Year 2, what is the annual interest rate?",
+      "options": [
+        "8%",
+        "10%",
+        "12%",
+        "15.5%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Letting x = 1 + r, the balance after 2 years is [1,000x + 1,000]x = 2,310, or 100x² + 100x − 231 = 0. The quadratic formula gives x = (−100 + √102,400)/200 = (−100 + 320)/200 = 1.10, so r = 0.10 = 10%.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q15",
+      "question": "A rescue flare is launched vertically upward from a ship's deck so its height h (in metres) after t seconds is h = 30t − 5t². Using the discriminant, determine whether the flare can reach a cliff-top lookout 50 m above the deck.",
+      "options": [
+        "No, it never reaches 50 m because the discriminant is negative (its peak is 45 m).",
+        "Yes, it reaches 50 m twice because the discriminant is positive.",
+        "Yes, it just grazes 50 m at its peak because the discriminant is zero.",
+        "No, because one root is negative and only positive times are valid."
+      ],
+      "correctIndex": 0,
+      "explanation": "Setting 30t − 5t² = 50 gives t² − 6t + 10 = 0, whose discriminant is Δ = (−6)² − 4(1)(10) = −4 < 0. Because the discriminant is negative, there are no real solutions for t, so the flare never reaches 50 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q16",
+      "question": "A parabolic solar concentrator has cross-section y = x² − 2x + 5, and a laser alignment beam follows the straight line y = kx + 1. For what positive value of k does the laser beam touch the parabolic dish at exactly one point (tangent)?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "14"
+      ],
+      "correctIndex": 0,
+      "explanation": "Equating the two curves gives x² − (k + 2)x + 4 = 0. For tangency (one repeated root), Δ = [−(k + 2)]² − 4(1)(4) = 0, so (k + 2)² = 16 → k + 2 = ±4, giving the positive value k = 2.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q17",
+      "question": "In an engineering threshold equation ax² + bx + c = 0 (with real coefficients and a ≠ 0), it is known that a and c have opposite signs (ac < 0). Which conclusion is guaranteed to hold regardless of the value of b?",
+      "options": [
+        "The equation has two distinct positive real roots.",
+        "The equation has equal real roots when b = 0.",
+        "The nature of the roots cannot be determined without knowing b.",
+        "The equation has two distinct real roots, one positive and one negative."
+      ],
+      "correctIndex": 3,
+      "explanation": "Because b² ≥ 0 and ac < 0 implies −4ac > 0, the discriminant Δ = b² − 4ac is strictly positive regardless of b, guaranteeing two distinct real roots. Furthermore, the product of roots c/a is negative, so one root must be positive and the other negative.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q18",
+      "question": "A tyre manufacturer models braking efficiency as P(x) = kx² − 6x + 3, where x is the pressure offset. For what values of the calibration constant k does P(x) = 0 have no real roots (keeping P(x) > 0 for all x)?",
+      "options": [
+        "k < 3",
+        "k ≥ 3",
+        "k > 3",
+        "k > 9"
+      ],
+      "correctIndex": 2,
+      "explanation": "For kx² − 6x + 3 = 0 to have no real roots, k ≠ 0 and the discriminant Δ = (−6)² − 4(k)(3) = 36 − 12k < 0, which gives k > 3 (and k > 0 ensures the parabola opens upward with P(x) > 0 everywhere).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q19",
+      "question": "A cinema charges £12 per ticket and sells 200 tickets per evening. For every £1 increase in ticket price, 10 fewer tickets are sold. If the cinema sets the lower of the two ticket prices that yield exactly £2,520 in evening revenue, how much should it charge per ticket?",
+      "options": [
+        "£2",
+        "£14",
+        "£16",
+        "£18"
+      ],
+      "correctIndex": 1,
+      "explanation": "If x is the number of £1 increases, revenue is (12 + x)(200 − 10x) = 2,520, which simplifies to x² − 8x + 12 = (x − 2)(x − 6) = 0. Thus x = 2 or x = 6, making the lower ticket price £12 + £2 = £14.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q20",
+      "question": "Two coastguard boats leave a harbour simultaneously: Boat A sails due north at v km/h, while Boat B sails due east at (v − 4) km/h. After 2 hours, the straight-line distance between them is 40 km. What is the speed v of Boat A?",
+      "options": [
+        "12 km/h",
+        "16 km/h",
+        "20 km/h",
+        "32 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "In 2 hours, Boat A travels 2v km north and Boat B travels 2(v − 4) km east. By the Pythagorean theorem, (2v)² + [2(v − 4)]² = 40², which reduces to v² − 4v − 192 = (v − 16)(v + 12) = 0, giving v = 16 km/h.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q21",
+      "question": "A science club hires a minibus for £360, split equally among the members who sign up. When 3 members drop out at the last minute, each remaining member has to pay £6 more. How many members actually went on the trip?",
+      "options": [
+        "10",
+        "15",
+        "18",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "If n members originally signed up, 360/(n − 3) − 360/n = 6 simplifies to n² − 3n − 180 = (n − 15)(n + 12) = 0, so n = 15. Subtracting the 3 dropouts leaves 15 − 3 = 12 members who actually went.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q22",
+      "question": "A manufacturer cuts identical 4 cm × 4 cm squares from all four corners of a rectangular cardboard sheet whose length is 6 cm greater than its width, then folds up the sides to form an open-top box of volume 640 cm³. What were the original dimensions of the cardboard sheet?",
+      "options": [
+        "10 cm by 16 cm",
+        "14 cm by 20 cm",
+        "18 cm by 24 cm",
+        "20 cm by 26 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cutting 4 cm squares from all four corners subtracts 8 cm from both width w and length (w + 6), giving volume 4(w − 8)(w − 2) = 640. This reduces to w² − 10w − 144 = (w − 18)(w + 8) = 0, so the original dimensions are 18 cm by 24 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q23",
+      "question": "In an electrical heater test, two positive current values I₁ and I₂ (with I₂ = 2I₁) that yield a target power satisfy the equation 2I² − kI + 16 = 0. What is the value of k?",
+      "options": [
+        "6",
+        "8",
+        "24",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "The product of roots is I₁ · (2I₁) = 16/2 = 8, so I₁² = 4 and I₁ = 2 A (since I₁ > 0), making I₂ = 4 A. Then the sum of roots gives 2 + 4 = k/2, so k = 12.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q24",
+      "question": "A marine biologist models an algae bloom's density N (in thousands per litre) after t days as N(t) = −2t² + bt + c. Lab logs show N = 10 at t = 0 and that the bloom reaches its maximum density at t = 3 days. According to this model, after how many days does the algae density drop back to zero?",
+      "options": [
+        "6 days",
+        "3 + √14 days",
+        "5 days",
+        "6 + √14 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using N(0) = 10 gives c = 10, and the peak at t = −b/(2 × −2) = 3 gives b = 12. Solving −2t² + 12t + 10 = 0 (or t² − 6t − 5 = 0) by completing the square gives (t − 3)² = 14, so the positive time is t = 3 + √14 days.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q25",
+      "question": "A suspension bridge cable hangs along the parabola y = 0.01x² − 1.2x + 40, where y is height (in m) above the deck and x is horizontal distance (in m) from the left tower. Two identical 20 m vertical support hangers connect the cable to the deck at y = 20 m. What is the horizontal distance between these two hangers?",
+      "options": [
+        "20 m",
+        "60 m",
+        "80 m",
+        "100 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Setting 0.01x² − 1.2x + 40 = 20 and multiplying by 100 yields x² − 120x + 2,000 = 0, which factorises to (x − 20)(x − 100) = 0. The two hangers are at x = 20 m and x = 100 m, so the horizontal distance between them is 100 − 20 = 80 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q26",
+      "question": "In a fluid-mechanics experiment, the water depth h (in cm) inside a draining tank t minutes after opening the valve is modelled by h = 0.5t² − 10t + 50 until the tank empties completely. At what time(s) after opening the valve is the water depth 18 cm?",
+      "options": [
+        "4 minutes only",
+        "4 minutes and 16 minutes",
+        "16 minutes only",
+        "4 minutes and 10 minutes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Setting 0.5t² − 10t + 50 = 18 gives t² − 20t + 64 = (t − 4)(t − 16) = 0, so t = 4 or t = 16. However, the tank empties completely when 0.5t² − 10t + 50 = 0, i.e., (t − 10)² = 0 at t = 10 minutes, so t = 16 minutes lies outside the draining period and only t = 4 minutes is valid.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q27",
+      "question": "A technician tests a variable-speed fan whose power draw P (in watts) at speed setting n (n ≥ 0) follows P = an² + bn + 12. Measurements record P = 26 W at n = 2 and P = 56 W at n = 4. At what speed setting n will the power draw reach 77 W?",
+      "options": [
+        "n = 6.5",
+        "n = 5.5",
+        "n = 5",
+        "n = 6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using the two readings, 4a + 2b + 12 = 26 gives 2a + b = 7 and 16a + 4b + 12 = 56 gives 4a + b = 11, so a = 2 and b = 3. Setting 2n² + 3n + 12 = 77 gives 2n² + 3n − 65 = (2n + 13)(n − 5) = 0, which yields n = 5 (since n ≥ 0).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q28",
+      "question": "A rectangular solar farm has an area of 1.2 hectares and a perimeter of 440 m. Using 1 hectare = 10,000 m², what are the dimensions (length × width) of the solar farm?",
+      "options": [
+        "150 m × 80 m",
+        "160 m × 60 m",
+        "200 m × 60 m",
+        "120 m × 100 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "Converting area gives 1.2 × 10,000 = 12,000 m², and half the perimeter gives L + W = 220 m. Substituting W = 220 − L into L(220 − L) = 12,000 gives L² − 220L + 12,000 = (L − 120)(L − 100) = 0, so the dimensions are 120 m × 100 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q29",
+      "question": "While analysing a resonant circuit, a student must find all frequencies f (in Hz) satisfying f(f − 50) = 3(f − 50). The student divides both sides by (f − 50) and concludes that f = 3 Hz is the only solution. Which statement correctly evaluates the student's reasoning?",
+      "options": [
+        "The student is correct because (f − 50) is a common factor on both sides and cancels out cleanly.",
+        "The student is incorrect because dividing by (f − 50) assumes f ≠ 50 and drops the valid solution f = 50 Hz.",
+        "The student is incorrect because expanding the brackets produces a cubic equation with three distinct roots.",
+        "The student is incorrect because f = 50 Hz is the only valid solution while f = 3 Hz is extraneous."
+      ],
+      "correctIndex": 1,
+      "explanation": "Rearranging gives f(f − 50) − 3(f − 50) = (f − 3)(f − 50) = 0, so both f = 3 Hz and f = 50 Hz satisfy the equation. Dividing both sides by (f − 50) is only valid when f ≠ 50 and therefore illegally discards the valid solution f = 50 Hz.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q30",
+      "question": "In an optics laboratory using a converging lens of focal length 12 cm, the object distance p and image distance q (both positive, in cm) satisfy 1/p + 1/q = 1/12. A student adjusts the screen so that q is 10 cm greater than p. What is the object distance p?",
+      "options": [
+        "6 cm",
+        "10 cm",
+        "20 cm",
+        "30 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Substituting q = p + 10 into 1/p + 1/q = 1/12 gives (2p + 10) ÷ [p(p + 10)] = 1/12, which simplifies to p² − 14p − 120 = 0. Factorising as (p − 20)(p + 6) = 0 and taking p > 0 yields p = 20 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q31",
+      "question": "A courier van is scheduled to cover a 240 km motorway route. After a 40-minute loading delay at the depot, the driver increases cruising speed by 12 km/h above the planned speed v (in km/h) and arrives right on schedule. What is the planned speed v?",
+      "options": [
+        "60 km/h",
+        "72 km/h",
+        "48 km/h",
+        "80 km/h"
+      ],
+      "correctIndex": 0,
+      "explanation": "Converting 40 minutes to 2/3 hour gives 240/v − 240/(v + 12) = 2/3, which clears denominators to v² + 12v − 4320 = 0. Factorising as (v + 72)(v − 60) = 0 and taking v > 0 gives a planned speed of 60 km/h.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q32",
+      "question": "In an acid-equilibrium experiment, the hydrogen-ion concentration x = [H⁺] (in mol/L, with 0 < x < 0.12) satisfies x² ÷ (0.12 − x) = 0.01. What is the exact concentration x?",
+      "options": [
+        "0.04 mol/L",
+        "0.035 mol/L",
+        "0.01 mol/L",
+        "0.03 mol/L"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cross-multiplying x² ÷ (0.12 − x) = 0.01 gives x² + 0.01x − 0.0012 = 0. Letting u = 100x yields u² + u − 12 = (u + 4)(u − 3) = 0, so u = 3 (since x > 0) and x = 0.03 mol/L.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q33",
+      "question": "In a wind-tunnel test, a dimensionless drag factor r (r > 0) satisfies 2r − 5√r − 3 = 0, where √r denotes the principal (non-negative) square root of r. Which value(s) of r satisfy this equation?",
+      "options": [
+        "r = 9 and r = 1/4",
+        "r = 9 only",
+        "r = 3 only",
+        "r = 3 and r = 1/4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Substituting u = √r ≥ 0 gives 2u² − 5u − 3 = (2u + 1)(u − 3) = 0, so u = 3 and u = −1/2 is rejected because √r cannot be negative. Therefore √r = 3, giving r = 9 only (checking r = 1/4 gives −5 ≠ 0).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q34",
+      "question": "An electric ferry's energy consumption E (in kWh per trip) at speed v (in knots, v > 0) is modelled by E(v) = 2v² − 36v + 210. By completing the square, find the speed v that minimises energy consumption and the minimum energy consumed per trip.",
+      "options": [
+        "v = 9 knots, minimum E = 129 kWh",
+        "v = 18 knots, minimum E = 48 kWh",
+        "v = 9 knots, minimum E = 372 kWh",
+        "v = 9 knots, minimum E = 48 kWh"
+      ],
+      "correctIndex": 3,
+      "explanation": "Factoring out 2 from the v-terms gives E(v) = 2(v² − 18v) + 210 = 2[(v − 9)² − 81] + 210 = 2(v − 9)² + 48. Since 2(v − 9)² ≥ 0, the minimum energy consumption is 48 kWh at v = 9 knots.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q35",
+      "question": "To find the span intercepts of a parabolic arch modelled by 4x² − 12x + 5 = 0, a student completes the square as follows:\nStep 1: 4x² − 12x = −5\nStep 2: x² − 3x = −5/4\nStep 3: x² − 3x + (3/2)² = −5/4 + 9/2\nStep 4: (x − 3/2)² = 13/4\nIn which step did the student first make an error, and what is the correct larger root?",
+      "options": [
+        "Error in Step 2; larger root is 5/2",
+        "Error in Step 3; larger root is (3 + √13)/2",
+        "Error in Step 3; larger root is 5/2",
+        "Error in Step 4; larger root is 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "In Step 3, adding (3/2)² = 9/4 to the left side requires adding 9/4 (not 9/2) to the right side. The correct equation is (x − 3/2)² = −5/4 + 9/4 = 1, giving x = 3/2 ± 1, so the larger root is 5/2.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q36",
+      "question": "A spring launcher fires a ball vertically from a 1.5 m stand so its height h (in metres) after t seconds is h = −5t² + 12t + 1.5. Rewriting −5t² + 12t + 1.5 = 0 by completing the square gives (t − p)² = q for the impact time. What are p and q?",
+      "options": [
+        "p = 1.2, q = 1.74",
+        "p = 1.2, q = 1.14",
+        "p = 2.4, q = 1.74",
+        "p = 1.2, q = 8.70"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dividing −5t² + 12t + 1.5 = 0 by −5 gives t² − (12/5)t = 3/10. Adding (6/5)² = 36/25 to both sides produces (t − 1.2)² = 0.30 + 1.44 = 1.74, so p = 1.2 and q = 1.74.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q37",
+      "question": "A geologist drops a stone from rest into a vertical mine shaft and hears the splash 4.0 s later. Using d = 5t₁² for the free-fall time t₁ (in s) and t₂ = d ÷ 320 for the sound return time (with t₁ + t₂ = 4.0 s), what is the exact free-fall time t₁?",
+      "options": [
+        "(−32 + 16√3) s",
+        "(−32 + 16√5) s",
+        "(−32 + 32√5) s",
+        "(32 + 16√5) s"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equating depths gives 5t₁² = 320(4 − t₁), which simplifies to t₁² + 64t₁ − 256 = 0. By the quadratic formula, t₁ = [−64 ± √(4096 + 1024)] ÷ 2 = (−64 ± 32√5) ÷ 2 = −32 ± 16√5, and t₁ > 0 gives (−32 + 16√5) s.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q38",
+      "question": "A 12 V battery with internal resistance 2 Ω delivers power P = [12 ÷ (R + 2)]² × R (in watts) to a load resistor R (in Ω). Which two values of R cause the load resistor to dissipate 12 W?",
+      "options": [
+        "(4 ± 4√3) Ω",
+        "(4 ± 2√5) Ω",
+        "(8 ± 2√3) Ω",
+        "(4 ± 2√3) Ω"
+      ],
+      "correctIndex": 3,
+      "explanation": "Substituting into 12 = [12 ÷ (R + 2)]² × R and dividing by 12 gives (R + 2)² = 12R, or R² − 8R + 4 = 0. Applying the quadratic formula yields R = [8 ± √(64 − 16)] ÷ 2 = (8 ± 4√3) ÷ 2 = (4 ± 2√3) Ω, both of which are positive.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q39",
+      "question": "A packaging company designs a closed cylindrical tin of radius r (in cm) and height 10 cm with total surface area 100π cm², using A = 2πr² + 2πrh. What is the exact radius r of the tin?",
+      "options": [
+        "(5√3 − 5) cm",
+        "(5√3 + 5) cm",
+        "(10√2 − 10) cm",
+        "(10√3 − 5) cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Substituting h = 10 and A = 100π into 2πr² + 2πrh = A and dividing by 2π gives r² + 10r − 50 = 0. The quadratic formula yields r = (−10 ± √300) ÷ 2 = −5 ± 5√3, so r > 0 gives (5√3 − 5) cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q40",
+      "question": "An urban planner designs a rectangular courtyard whose length is 5 m greater than its width w (in m), with a diagonal walkway measuring 15 m. What is the exact width w of the courtyard?",
+      "options": [
+        "(−5 + 5√15) ÷ 2 m",
+        "(5 + 5√17) ÷ 2 m",
+        "(−5 + 5√17) ÷ 2 m",
+        "(−5 + 25√17) ÷ 2 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "By Pythagoras' theorem, w² + (w + 5)² = 15² simplifies to 2w² + 10w − 200 = 0, or w² + 5w − 100 = 0. Applying the quadratic formula gives w = (−5 ± √425) ÷ 2 = (−5 ± 5√17) ÷ 2, and w > 0 gives (−5 + 5√17) ÷ 2 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q41",
+      "question": "In a biochemistry experiment, an enzyme's reaction rate R (in μmol/min) at temperature T (in °C) is modelled by R = −0.2T² + 12T − 140. Using the discriminant, can the reaction rate ever reach 45 μmol/min?",
+      "options": [
+        "Yes, at two distinct temperatures, because Δ = 800 > 0.",
+        "Yes, at two distinct temperatures, because Δ = 1700 > 0.",
+        "Yes, at exactly T = 30 °C, because Δ = 0.",
+        "No, it can never reach 45 μmol/min, because Δ = −100 < 0."
+      ],
+      "correctIndex": 3,
+      "explanation": "Setting −0.2T² + 12T − 140 = 45 and multiplying by −5 yields T² − 60T + 925 = 0. Its discriminant is Δ = (−60)² − 4(1)(925) = 3600 − 3700 = −100 < 0, proving that R can never reach 45 μmol/min.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q42",
+      "question": "In a vibration-damping analysis, the characteristic equation for oscillation timing is kx² − 4x + k = 0, where k is a non-zero real constant. For which values of k does this equation have no real roots?",
+      "options": [
+        "−2 < k < 2 (with k ≠ 0)",
+        "k > 2 or k < −2",
+        "k > 2 only",
+        "k ≥ 2 or k ≤ −2"
+      ],
+      "correctIndex": 1,
+      "explanation": "For kx² − 4x + k = 0 (with k ≠ 0) to have no real roots, the discriminant must satisfy Δ = (−4)² − 4k² = 16 − 4k² < 0. This gives k² > 4, which holds when k > 2 or k < −2.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q43",
+      "question": "A city planner wants to enclose a rectangular park of area 625 m² using exactly P metres of perimeter fencing. What is the minimum perimeter P required for such a rectangular park to be physically possible?",
+      "options": [
+        "50 m",
+        "25 m",
+        "100 m",
+        "200 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using width w and length L = P/2 − w gives w(P/2 − w) = 625, or w² − (P/2)w + 625 = 0. Real dimensions exist only when Δ = (P/2)² − 4(625) ≥ 0, which gives P² ≥ 10,000 and thus a minimum perimeter of 100 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q44",
+      "question": "In a chemical calculation where x represents a physical mass in grams (x > 0), a student arrives at x² + 5x + 6 = 0. Computing Δ = 5² − 4(1)(6) = 1 > 0, the student concludes there are two valid positive masses satisfying the equation. Which statement is correct?",
+      "options": [
+        "The student is wrong: Δ = 1 > 0 yields two distinct real roots (x = −2 and x = −3), neither of which is positive.",
+        "The student is right: Δ > 0 guarantees two distinct positive real solutions.",
+        "The student is wrong: Δ = 1 > 0 implies there is one positive root and one negative root.",
+        "The student is wrong: when all coefficients are positive, the discriminant must be negative."
+      ],
+      "correctIndex": 0,
+      "explanation": "Although Δ = 1 > 0 guarantees two distinct real roots, solving x² + 5x + 6 = (x + 2)(x + 3) = 0 gives x = −2 and x = −3. Since both roots are negative, neither is physically valid for a positive mass x > 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q45",
+      "question": "A rectangular swimming pool measures 20 m by 12 m. A tiled walkway of uniform width w metres is built completely around the outside of the pool. If the area of the walkway alone is 144 m², what is the width w?",
+      "options": [
+        "1.5 m",
+        "4 m",
+        "6 m",
+        "2 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "Because the walkway adds w on both sides, the outer dimensions are (20 + 2w) by (12 + 2w). Setting (20 + 2w)(12 + 2w) − 240 = 144 simplifies to 4w² + 64w − 144 = 0, or w² + 16w − 36 = (w + 18)(w − 2) = 0, giving w = 2 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q46",
+      "question": "In a science Olympiad, every pair of teams plays once in Stage 1, and the top 4 teams advance to a final stage where every pair among the 4 plays twice. If 90 matches are played in total across both stages, how many teams entered Stage 1?",
+      "options": [
+        "12 teams",
+        "13 teams",
+        "14 teams",
+        "15 teams"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 4 finalists play 4 × 3 = 12 matches in Stage 2, leaving 90 − 12 = 78 matches for Stage 1. Setting n(n − 1) ÷ 2 = 78 gives n² − n − 156 = (n − 13)(n + 12) = 0, so n = 13 teams entered Stage 1.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q47",
+      "question": "A solar-battery supplier reduces the £250 price of a battery pack by x% in January, and then reduces the discounted price by (x + 10)% in July (with 0 < x < 90). If the final July price is £140, what is x?",
+      "options": [
+        "17",
+        "22",
+        "20",
+        "30"
+      ],
+      "correctIndex": 2,
+      "explanation": "Applying both reductions gives 250(1 − x/100)(0.9 − x/100) = 140, so (1 − x/100)(0.9 − x/100) = 0.56. Expanding gives x² − 190x + 3400 = (x − 20)(x − 170) = 0; since 0 < x < 100, x = 20.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q48",
+      "question": "In a two-stage gear drive, the acceptable gear ratios r₁ and r₂ are the real roots of r² − kr + (7 − k) = 0, where k is a real tuning constant. If r₁² + r₂² = 10, which value(s) of k are valid?",
+      "options": [
+        "k = 4 only",
+        "k = 4 and k = −6",
+        "k = −6 only",
+        "k = 6 and k = −4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using Vieta's relations, r₁ + r₂ = k and r₁r₂ = 7 − k, so r₁² + r₂² = k² − 2(7 − k) = 10 gives k² + 2k − 24 = (k + 6)(k − 4) = 0 (k = 4 or k = −6). Checking Δ = k² + 4k − 28 gives Δ = 4 > 0 for k = 4, whereas Δ = −16 < 0 for k = −6 (no real roots), leaving k = 4 only.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q49",
+      "question": "A greenhouse has a parabolic roof cross-section h = −0.25x² + 2x + 1.25, where h is roof height (in m) and x is horizontal distance (in m) from the left wall (x ≥ 0). What is the maximum width of a 3.25 m tall rectangular shelving rack that can fit under the roof?",
+      "options": [
+        "2√2 m",
+        "(4 + 2√2) m",
+        "8 m",
+        "4√2 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "Setting −0.25x² + 2x + 1.25 = 3.25 and multiplying by −4 gives x² − 8x + 8 = 0, whose roots are x = 4 ± 2√2 (both positive). The maximum rack width is the distance between them: (4 + 2√2) − (4 − 2√2) = 4√2 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-quadratic-equations-s5-q50",
+      "question": "In a materials test, an alloy's stress limit S (in MPa) varies quadratically with temperature T (in hundreds of °C). It reaches a maximum of 180 MPa at T = 3 (300 °C) and drops to 0 MPa at T = 6 (600 °C). At what temperature (in °C) below 300 °C does the stress limit equal 100 MPa?",
+      "options": [
+        "150 °C",
+        "100 °C",
+        "200 °C",
+        "500 °C"
+      ],
+      "correctIndex": 1,
+      "explanation": "In vertex form, S(T) = a(T − 3)² + 180, and S(6) = 9a + 180 = 0 gives a = −20. Setting −20(T − 3)² + 180 = 100 yields (T − 3)² = 4, so T = 1 or T = 5; for temperature below 300 °C (T < 3), T = 1, corresponding to 100 °C.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

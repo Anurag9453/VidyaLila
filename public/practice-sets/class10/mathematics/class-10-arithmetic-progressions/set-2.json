@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-arithmetic-progressions",
+  "chapterTitle": "Arithmetic Progressions (AP)",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 2,
+  "difficulty": "Basic",
+  "durationMinutes": 45,
+  "questions": [
+    {
+      "id": "class-10-arithmetic-progressions-s2-q1",
+      "question": "A city taxi charges a base flag-down fee of USD 4.00 plus USD 2.50 for each kilometre travelled. The total fares (in USD) after 1 km, 2 km, 3 km, and 4 km are 6.50, 9.00, 11.50, and 14.00. Does this list form an arithmetic progression (AP), and what is its common difference d?",
+      "options": [
+        "Yes, it is an AP with d = 4.00",
+        "Yes, it is an AP with d = 2.50",
+        "No, because the first term is 6.50 instead of 2.50",
+        "Yes, it is an AP with d = 6.50"
+      ],
+      "correctIndex": 1,
+      "explanation": "Check consecutive differences: 9.00 − 6.50 = 2.50, 11.50 − 9.00 = 2.50, and 14.00 − 11.50 = 2.50. Since the difference between every pair of consecutive terms is constant, the sequence is an AP with common difference d = 2.50.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q2",
+      "question": "During a laboratory cooling experiment, a beaker of heated liquid cools uniformly and its temperature is recorded every minute: 84 °C, 78.5 °C, 73 °C, 67.5 °C. What is the common difference d of this arithmetic progression?",
+      "options": [
+        "5.5 °C",
+        "−6.5 °C",
+        "−5.5 °C",
+        "6.5 °C"
+      ],
+      "correctIndex": 2,
+      "explanation": "The common difference is found using d = a₂ − a₁ = 78.5 − 84 = −5.5 °C (and similarly 73 − 78.5 = −5.5 °C). Because the temperature decreases each minute, d must be negative.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q3",
+      "question": "Which of the following real-world sequences forms an arithmetic progression?",
+      "options": [
+        "A water tank holding 500 L from which 35 L is pumped out every hour: 500, 465, 430, 395",
+        "A bank balance of USD 1,000 growing by 10% each year: 1000, 1100, 1210, 1331",
+        "Areas of square garden tiles with sides 1 m, 2 m, 3 m, and 4 m: 1, 4, 9, 16",
+        "A laboratory culture doubling in mass each day from 5 g: 5, 10, 20, 40"
+      ],
+      "correctIndex": 0,
+      "explanation": "An AP has a constant difference d = aₙ₊₁ − aₙ between consecutive terms. Only 500, 465, 430, 395 has a constant difference (d = −35 L), whereas the other sequences change by varying amounts.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q4",
+      "question": "In a physics lab, a student adds identical slotted weights one at a time to a spring and plots the spring extension yₙ (in mm) against the load number n (1, 2, 3, 4, …). Given that the extensions form an AP with common difference d, how do the plotted points (n, yₙ) appear on the graph?",
+      "options": [
+        "The plotted points form a curved parabola opening upwards.",
+        "The plotted points lie on a single straight line with slope d.",
+        "The plotted points form a horizontal step curve that drops to zero.",
+        "The plotted points lie on a straight line only when d = 0."
+      ],
+      "correctIndex": 1,
+      "explanation": "Since aₙ = a + (n − 1)d = dn + (a − d) is a linear function of n, plotting (n, aₙ) produces collinear points lying on a straight line of slope d.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q5",
+      "question": "A smart thermostat holds a greenhouse at a steady 24 °C at 08:00, 09:00, 10:00, and 11:00, giving the sequence 24, 24, 24, 24. Which statement about this sequence is true?",
+      "options": [
+        "It is not an AP because the terms neither increase nor decrease.",
+        "It is an AP with first term a = 24 and common difference d = 24.",
+        "It is an AP with first term a = 24 and common difference d = 1.",
+        "It is an AP with first term a = 24 and common difference d = 0."
+      ],
+      "correctIndex": 3,
+      "explanation": "A constant sequence still satisfies aₙ₊₁ − aₙ = 0 for every consecutive pair, so it is a valid AP with first term a = 24 and common difference d = 0.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q6",
+      "question": "Row 1 of an outdoor amphitheatre has 18 seats, and each subsequent row has 4 more seats than the row in front of it. How many seats are in Row 15?",
+      "options": [
+        "74",
+        "78",
+        "70",
+        "56"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using aₙ = a + (n − 1)d with a = 18, d = 4, and n = 15 gives a₁₅ = 18 + (15 − 1) × 4 = 18 + 56 = 74 seats.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q7",
+      "question": "A survey drone descends steadily so that its altitude is 420 m at Minute 1, 405 m at Minute 2, 390 m at Minute 3, and so on. In which minute does its altitude reach 150 m?",
+      "options": [
+        "Minute 18",
+        "Minute 17",
+        "Minute 19",
+        "Minute 20"
+      ],
+      "correctIndex": 2,
+      "explanation": "Set a = 420, d = −15, and aₙ = 150 in aₙ = a + (n − 1)d: 150 = 420 + (n − 1)(−15), so −270 = −15(n − 1), giving n − 1 = 18 and n = 19.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q8",
+      "question": "A marathon runner runs 2.5 km in Week 1 of training and increases her weekly distance by 750 m each week. What distance (in km) does she run in Week 9?",
+      "options": [
+        "7.75 km",
+        "9.25 km",
+        "8.00 km",
+        "8.50 km"
+      ],
+      "correctIndex": 3,
+      "explanation": "First convert 750 m to 0.75 km so all units match. Then a₉ = a + (9 − 1)d = 2.5 + 8 × 0.75 = 2.5 + 6.0 = 8.50 km.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q9",
+      "question": "A water storage tank holds 100 L in Hour 1, 88 L in Hour 2, 76 L in Hour 3, and continues decreasing in an AP. Consider the two statements below:\nAssertion (A): The difference between the 10th term and the 6th term (a₁₀ − a₆) is −48 L.\nReason (R): For any AP with common difference d, the difference aₘ − aₖ equals (m − k)d.\nWhich option is correct?",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "With d = −12 L, a₁₀ − a₆ = (10 − 6)d = 4 × (−12) = −48 L, so Assertion A is true. Reason R states the general identity aₘ − aₖ = (m − k)d, which directly proves A.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q10",
+      "question": "A weather satellite logs battery voltage readings (in millivolts) at equal intervals, forming the AP 3,420, 3,455, 3,490, 3,525, … . Which of the following readings can appear later in this sequence?",
+      "options": [
+        "3,580 mV",
+        "3,700 mV",
+        "3,650 mV",
+        "3,720 mV"
+      ],
+      "correctIndex": 1,
+      "explanation": "Here a = 3,420 and d = 35. A reading x belongs to this AP if x ≥ 3,420 and (x − 3,420) is divisible by 35; only 3,700 − 3,420 = 280 = 8 × 35 is an exact multiple of 35 (the 9th term).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q11",
+      "question": "In a botany experiment, a sunflower's height increases by a fixed amount each week. Its height is 23 cm in Week 4 and 41 cm in Week 10. What is its weekly growth (the common difference d)?",
+      "options": [
+        "2.5 cm",
+        "4.5 cm",
+        "3 cm",
+        "6 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Subtracting a₄ = a + 3d = 23 from a₁₀ = a + 9d = 41 eliminates a to give 6d = 18, so d = 3 cm.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q12",
+      "question": "A library charges an initial registration fee in Month 1 and a constant monthly fee thereafter, so the cumulative amount paid forms an AP. A member has paid USD 34 in total by Month 3 and USD 62 in total by Month 7. What was the amount paid in Month 1?",
+      "options": [
+        "USD 7",
+        "USD 13",
+        "USD 27",
+        "USD 20"
+      ],
+      "correctIndex": 3,
+      "explanation": "From a₃ = a + 2d = 34 and a₇ = a + 6d = 62, we get 4d = 28, so d = 7. Substituting d = 7 back gives a = 34 − 2(7) = USD 20.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q13",
+      "question": "Three consecutive hourly air-pressure readings (in hPa) recorded at a weather station form an AP: 1008, p, 1020. What is the value of p?",
+      "options": [
+        "1014",
+        "1012",
+        "1016",
+        "1015"
+      ],
+      "correctIndex": 0,
+      "explanation": "When three consecutive terms a, b, c form an AP, the middle term equals their arithmetic mean: p = (1008 + 1020) ÷ 2 = 2028 ÷ 2 = 1014.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q14",
+      "question": "An engineer's annual salary increases by a constant amount each year. Her salary is USD 48,000 in Year 5 and USD 57,000 in Year 8. What will her salary be in Year 12?",
+      "options": [
+        "USD 66,000",
+        "USD 69,000",
+        "USD 72,000",
+        "USD 63,000"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using a₈ − a₅ = 3d = 57,000 − 48,000 = 9,000 gives d = USD 3,000 per year. Therefore a₁₂ = a₈ + 4d = 57,000 + 4(3,000) = USD 69,000.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q15",
+      "question": "Maya saves USD 10 in Week 1, USD 15 in Week 2, USD 20 in Week 3, and continues increasing her weekly deposit by USD 5 each week. How much money does she save in total over the first 12 weeks?",
+      "options": [
+        "USD 390",
+        "USD 420",
+        "USD 450",
+        "USD 480"
+      ],
+      "correctIndex": 2,
+      "explanation": "Apply Sₙ = (n ÷ 2)[2a + (n − 1)d] with a = 10, d = 5, and n = 12: S₁₂ = 6[20 + 11 × 5] = 6 × 75 = USD 450.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q16",
+      "question": "A mason stacks decorative bricks in 10 horizontal rows for a garden wall, decreasing by a fixed number of bricks per row. The bottom row has 25 bricks and the top row has 7 bricks. How many bricks are in the wall altogether?",
+      "options": [
+        "144",
+        "320",
+        "150",
+        "160"
+      ],
+      "correctIndex": 3,
+      "explanation": "When the first term a = 25, last term l = 7, and number of terms n = 10 are known, use Sₙ = (n ÷ 2)(a + l) = (10 ÷ 2)(25 + 7) = 5 × 32 = 160 bricks.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q17",
+      "question": "A solar microgrid records its cumulative energy output Sₙ (in kWh) over the first n days of operation. If S₅ = 140 kWh and S₆ = 177 kWh, how much energy was generated specifically on Day 6?",
+      "options": [
+        "37 kWh",
+        "29.5 kWh",
+        "317 kWh",
+        "28 kWh"
+      ],
+      "correctIndex": 0,
+      "explanation": "The nth term of any sequence is the difference between the cumulative sum of n terms and n − 1 terms: a₆ = S₆ − S₅ = 177 − 140 = 37 kWh.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q18",
+      "question": "A student finishes a 210-page novel in 7 days by increasing the number of pages read by the same amount d each day. If she reads 12 pages on Day 1, what is the daily increase d?",
+      "options": [
+        "3 pages",
+        "6 pages",
+        "8 pages",
+        "12 pages"
+      ],
+      "correctIndex": 1,
+      "explanation": "Substitute S₇ = 210, n = 7, and a = 12 into Sₙ = (n ÷ 2)[2a + (n − 1)d]: 210 = (7 ÷ 2)(24 + 6d), so 60 = 24 + 6d, giving 6d = 36 and d = 6 pages.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q19",
+      "question": "During an automated titration test, a burette dispenses liquid in 11 bursts whose volumes form an AP as shown:\nBurst 1: 2.0 mL | Burst 2: 2.4 mL | Burst 3: 2.8 mL | … | Burst 11: 6.0 mL\nWhat is the total volume of liquid dispensed across all 11 bursts?",
+      "options": [
+        "40.0 mL",
+        "48.0 mL",
+        "44.0 mL",
+        "88.0 mL"
+      ],
+      "correctIndex": 2,
+      "explanation": "The burst volumes form an AP with a = 2.0 mL, last term l = 6.0 mL, and n = 11 terms. Using Gauss's sum formula, S₁₁ = (11 ÷ 2)(2.0 + 6.0) = 5.5 × 8.0 = 44.0 mL.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q20",
+      "question": "A courier van delivers parcels along a straight avenue with equally spaced drop-off points. Drop-off 1 is 400 m from the depot, Drop-off 2 is 650 m from the depot, Drop-off 3 is 900 m from the depot, and so on. How far from the depot is Drop-off 17, in kilometres?",
+      "options": [
+        "4.00 km",
+        "4.15 km",
+        "4.65 km",
+        "4.40 km"
+      ],
+      "correctIndex": 3,
+      "explanation": "Here a = 400 m, d = 250 m, and n = 17, so a₁₇ = 400 + (17 − 1) × 250 = 400 + 4,000 = 4,400 m. Converting to kilometres gives 4,400 ÷ 1,000 = 4.40 km.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q21",
+      "question": "A solar water heater warms water steadily so that its temperature is 26 °C at 07:00 (Reading 1), 29.5 °C at 08:00 (Reading 2), 33 °C at 09:00 (Reading 3), and so on each hour. At what time does the water reach 54 °C?",
+      "options": [
+        "15:00",
+        "16:00",
+        "14:00",
+        "15:30"
+      ],
+      "correctIndex": 0,
+      "explanation": "With a₁ = 26, d = 3.5, and aₙ = 54, solving 54 = 26 + (n − 1)(3.5) gives n − 1 = 28 ÷ 3.5 = 8, so n = 9. Reading 9 is 8 hours after 07:00, which is 15:00.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q22",
+      "question": "On Day 1 of a charity cycling challenge, an athlete rides 15 km. Each day thereafter she rides 3 km more than the previous day (18 km on Day 2, 21 km on Day 3, and so on). What total distance does she ride in the first 10 days?",
+      "options": [
+        "270 km",
+        "285 km",
+        "300 km",
+        "42 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using Sₙ = (n ÷ 2)[2a + (n − 1)d] with a = 15, d = 3, and n = 10 gives S₁₀ = 5[30 + 9 × 3] = 5 × 57 = 285 km.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q23",
+      "question": "A farmer repays an interest-free equipment loan in 12 monthly instalments that decrease by USD 25 each month. If the 1st instalment is USD 500, what is the total loan amount repaid?",
+      "options": [
+        "USD 4,200",
+        "USD 7,650",
+        "USD 4,350",
+        "USD 1,650"
+      ],
+      "correctIndex": 2,
+      "explanation": "Because the instalments decrease, d = −25. With a = 500 and n = 12, S₁₂ = (12 ÷ 2)[2(500) + 11(−25)] = 6[1,000 − 275] = 6 × 725 = USD 4,350.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q24",
+      "question": "Five sensors on a weather balloon record temperatures T₁, T₂, T₃, T₄, T₅ (in °C) that form an AP with common difference d = 2.5 °C. If a calibration offset adds 4 °C to every sensor reading, what happens to the sequence of calibrated readings?",
+      "options": [
+        "It is no longer an AP because every term has shifted.",
+        "It remains an AP, and its common difference increases to 6.5 °C.",
+        "It remains an AP, and its common difference is multiplied by 4 to become 10 °C.",
+        "It remains an AP with the same common difference of 2.5 °C."
+      ],
+      "correctIndex": 3,
+      "explanation": "Adding a constant k = 4 °C to every term leaves consecutive differences unchanged: (Tₙ₊₁ + 4) − (Tₙ + 4) = Tₙ₊₁ − Tₙ = 2.5 °C. Thus it remains an AP with d = 2.5 °C.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q25",
+      "question": "In a concert hall, the number of seats in each row forms an AP. Row 3 has 24 seats and Row 7 has 40 seats. How many seats are there in the first 8 rows combined?",
+      "options": [
+        "224",
+        "256",
+        "272",
+        "240"
+      ],
+      "correctIndex": 3,
+      "explanation": "First find d and a from a₃ = a + 2d = 24 and a₇ = a + 6d = 40: 4d = 16 gives d = 4, and a = 24 − 8 = 16. Then S₈ = (8 ÷ 2)[2(16) + 7(4)] = 4[32 + 28] = 240 seats.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q26",
+      "question": "An automated hydrology station plots four graphs of water level (in cm) against hour number n = 1, 2, 3, 4. Which set of plotted points lies on a straight line and therefore forms an arithmetic progression?",
+      "options": [
+        "(1, 1), (2, 4), (3, 9), (4, 16)",
+        "(1, 5), (2, 8), (3, 5), (4, 8)",
+        "(1, 16), (2, 8), (3, 4), (4, 2)",
+        "(1, 12), (2, 9), (3, 6), (4, 3)"
+      ],
+      "correctIndex": 3,
+      "explanation": "An arithmetic progression has a constant common difference d between consecutive terms, so its plotted points (n, aₙ) always lie on a straight line; (1, 12), (2, 9), (3, 6), (4, 3) has constant d = −3.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q27",
+      "question": "During a highway range test, an electric car's battery state of charge is recorded at equal 50 km intervals as 92%, 85%, 78%, 71%. What is the common difference d of this arithmetic progression (in percentage points)?",
+      "options": [
+        "−21",
+        "−7",
+        "7",
+        "21"
+      ],
+      "correctIndex": 1,
+      "explanation": "The common difference is defined as d = a₂ − a₁ = 85 − 92 = −7; a decreasing sequence always has a negative common difference.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q28",
+      "question": "A baker records the mass of flour remaining in a hopper after successive batches: 5 kg initially (Term 1), 4,400 g after Batch 1 (Term 2), 3.8 kg after Batch 2 (Term 3), and 3,200 g after Batch 3 (Term 4). Do these quantities form an arithmetic progression?",
+      "options": [
+        "Yes, with a common difference of −600 g",
+        "Yes, with a common difference of +600 g",
+        "No, because switching between kg and g breaks the progression",
+        "No, because 4,400 − 5 ≠ 3,200 − 3.8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Converting every measurement to grams gives 5,000 g, 4,400 g, 3,800 g, 3,200 g, which has a constant common difference d = −600 g between consecutive terms.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q29",
+      "question": "In an electronics lab, three resistors connected in series have resistances (in Ω) forming an arithmetic progression: (k + 2) Ω, (2k + 3) Ω, and (4k − 1) Ω. What value of k makes these resistances an AP?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "For three terms to form an AP, twice the middle term equals the sum of the outer two: 2(2k + 3) = (k + 2) + (4k − 1), so 4k + 6 = 5k + 1 and k = 5 (giving 7 Ω, 13 Ω, 19 Ω).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q30",
+      "question": "Assertion (A): A commuter train travels on a straight flat track and passes four consecutive kilometre posts at speeds of 80 km/h, 80 km/h, 80 km/h, and 80 km/h; this list of speeds is an arithmetic progression.\nReason (R): The common difference d of an arithmetic progression can be positive, negative, or zero.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is NOT the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Every consecutive pair has difference 80 − 80 = 0; since an AP only requires a constant common difference (which may be positive, negative, or zero), both A and R are true and R explains A.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q31",
+      "question": "At Minute 1 of a dive, an underwater research submersible is at −15 m (15 m below sea level), and each minute thereafter it descends an additional 8 m (reaching −23 m at Minute 2, −31 m at Minute 3, and so on). What is its depth reading at Minute 12?",
+      "options": [
+        "−111 m",
+        "−103 m",
+        "−95 m",
+        "−88 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using aₙ = a + (n − 1)d with a = −15 m, d = −8 m, and n = 12 gives a₁₂ = −15 + (12 − 1)(−8) = −15 − 88 = −103 m.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q32",
+      "question": "A rooftop community garden starts with a harvest of 22 kg of tomatoes in Week 1 and increases its harvest by 3 kg each week (25 kg in Week 2, 28 kg in Week 3, and so on). In which week does the weekly harvest first reach 70 kg?",
+      "options": [
+        "Week 15",
+        "Week 16",
+        "Week 17",
+        "Week 18"
+      ],
+      "correctIndex": 2,
+      "explanation": "Setting aₙ = 70 in aₙ = a + (n − 1)d gives 70 = 22 + (n − 1) × 3, so n − 1 = 48 ÷ 3 = 16 and n = 17 (Week 17).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q33",
+      "question": "Emergency mileposts along a desert railway line are placed at 14 km, 19 km, 24 km, ..., up to 139 km. How many mileposts are there in total along this stretch?",
+      "options": [
+        "23",
+        "24",
+        "25",
+        "26"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using aₙ = a + (n − 1)d with a = 14, d = 5, and aₙ = 139 gives 139 = 14 + (n − 1) × 5, so n − 1 = 125 ÷ 5 = 25 and n = 26 mileposts.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q34",
+      "question": "A stadium designer numbers the seating capacity of VIP boxes in a pattern: 12, 16, 20, 24, ... seats. Could a VIP box in this arithmetic progression have exactly 74 seats?",
+      "options": [
+        "No, because solving for n gives 16.5, which is not a whole number.",
+        "No, because every term in this AP is an odd number.",
+        "Yes, it would be the 16th VIP box.",
+        "Yes, it would be the 17th VIP box."
+      ],
+      "correctIndex": 0,
+      "explanation": "Solving 74 = 12 + (n − 1) × 4 gives n − 1 = 62 ÷ 4 = 15.5, so n = 16.5; since a term's position n must be a positive whole number, 74 cannot belong to this AP.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q35",
+      "question": "The vertical steel suspender cables on a suspension footbridge increase in length uniformly from cable to cable. Cable 4 is 6.5 m long and Cable 9 is 11.5 m long. How long is Cable 1?",
+      "options": [
+        "1.0 m",
+        "2.5 m",
+        "3.5 m",
+        "4.5 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Subtracting a₄ = a + 3d = 6.5 from a₉ = a + 8d = 11.5 gives 5d = 5.0, so d = 1.0 m; substituting back yields a = 6.5 − 3(1.0) = 3.5 m.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q36",
+      "question": "During a cryogenic cooling test, a chamber's temperature drops at a constant rate each hour. It reads 4 °C at Hour 2 and −12 °C at Hour 6. What is the temperature at Hour 10?",
+      "options": [
+        "−32 °C",
+        "−28 °C",
+        "−24 °C",
+        "−20 °C"
+      ],
+      "correctIndex": 1,
+      "explanation": "The hourly change is d = (−12 − 4) ÷ (6 − 2) = −4 °C, so at Hour 10 the temperature is a₁₀ = a₆ + 4d = −12 + 4(−4) = −28 °C.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q37",
+      "question": "A pressurized air tank leaks at a constant rate each hour. At Hour 3 it holds 40 kg of air, and at Hour 7 it holds 24 kg. At which hour will the tank hold 0 kg?",
+      "options": [
+        "Hour 10",
+        "Hour 11",
+        "Hour 12",
+        "Hour 13"
+      ],
+      "correctIndex": 3,
+      "explanation": "First find d = (24 − 40) ÷ (7 − 3) = −4 kg/h and a₁ = 40 − 2(−4) = 48 kg; setting 0 = 48 + (n − 1)(−4) gives n − 1 = 12, so n = 13 (Hour 13).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q38",
+      "question": "A biologist measures the weekly growth of a bamboo shoot's height (in mm), which follows an arithmetic progression. If the height at Week 18 exceeds the height at Week 11 by 42 mm (a₁₈ − a₁₁ = 42), by how much does the height at Week 25 exceed the height at Week 22 (a₂₅ − a₂₂)?",
+      "options": [
+        "6 mm",
+        "14 mm",
+        "18 mm",
+        "24 mm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since a₁₈ − a₁₁ = (18 − 11)d = 7d = 42, we get d = 6 mm, and therefore a₂₅ − a₂₂ = (25 − 22)d = 3 × 6 = 18 mm.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q39",
+      "question": "An athlete follows a 20-day push-up plan, starting with 5 push-ups on Day 1 and increasing by a fixed number each day to finish with 43 push-ups on Day 20. What is the total number of push-ups completed over the 20 days?",
+      "options": [
+        "430",
+        "480",
+        "860",
+        "960"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using Sₙ = (n/2)(a + l) with n = 20, a = 5, and l = 43 gives S₂₀ = (20/2)(5 + 43) = 10 × 48 = 480 push-ups.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q40",
+      "question": "An automated warehouse robot packs 12 parcels in Hour 1, 16 parcels in Hour 2, 20 parcels in Hour 3, and continues increasing by 4 parcels each hour. How many parcels does it pack in total during the first 10 hours?",
+      "options": [
+        "240",
+        "280",
+        "300",
+        "320"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using Sₙ = (n/2)[2a + (n − 1)d] with a = 12, d = 4, and n = 10 gives S₁₀ = (10/2)[2(12) + 9 × 4] = 5 × 60 = 300 parcels.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q41",
+      "question": "A smart water meter records cumulative water usage Sₙ (in litres) from Day 1 through Day n, where daily usage forms an AP. If the cumulative usage is S₇ = 910 L after 7 days and S₈ = 1,060 L after 8 days, how much water was used on Day 8 alone?",
+      "options": [
+        "130 L",
+        "132.5 L",
+        "150 L",
+        "1,970 L"
+      ],
+      "correctIndex": 2,
+      "explanation": "The nth term of any sequence equals the difference between consecutive cumulative sums: a₈ = S₈ − S₇ = 1,060 − 910 = 150 L.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q42",
+      "question": "To find the total of a 10-day walking challenge whose daily step counts are 200, 250, 300, ..., 650, a student applies Gauss's trick by pairing the 1st and 10th terms, the 2nd and 9th terms, and so on. How many pairs are formed, and what is the sum of each pair?",
+      "options": [
+        "5 pairs, each summing to 425",
+        "10 pairs, each summing to 425",
+        "10 pairs, each summing to 850",
+        "5 pairs, each summing to 850"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pairing terms from opposite ends of a 10-term AP creates 10 ÷ 2 = 5 pairs, and every pair has the constant sum a + l = 200 + 650 = 850.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q43",
+      "question": "A school book drive collects 100 books on Day 1 and increases its daily total by a fixed number each day until it collects 460 books on the final day, reaching a grand total of 2,800 books. For how many days did the book drive run?",
+      "options": [
+        "10 days",
+        "12 days",
+        "15 days",
+        "20 days"
+      ],
+      "correctIndex": 0,
+      "explanation": "Substituting Sₙ = 2,800, a = 100, and l = 460 into Sₙ = (n/2)(a + l) gives 2,800 = (n/2)(560) = 280n, so n = 10 days.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q44",
+      "question": "An architect designs a rooftop solar-panel array with 8 rows. Row 1 has 10 panels, each subsequent row has the same fixed number of extra panels, and the entire array uses 164 panels. How many extra panels are added in each successive row?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using Sₙ = (n/2)[2a + (n − 1)d] with n = 8, a = 10, and S₈ = 164 gives 164 = 4(20 + 7d), so 20 + 7d = 41 and d = 3 extra panels per row.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q45",
+      "question": "A runner covers 600 m in Minute 1 of a cool-down jog and reduces her distance by 40 m each subsequent minute (560 m in Minute 2, 520 m in Minute 3, and so on). What total distance does she cover in 8 minutes?",
+      "options": [
+        "3,520 m",
+        "3,680 m",
+        "4,800 m",
+        "5,920 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "With a = 600 m, d = −40 m, and n = 8, S₈ = (8/2)[2(600) + (8 − 1)(−40)] = 4(1,200 − 280) = 3,680 m.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q46",
+      "question": "A greenhouse drip emitter releases 250 mL of water in Hour 1, 300 mL in Hour 2, 350 mL in Hour 3, and continues increasing by 50 mL each hour. What total volume of water (in litres) does it deliver over 12 hours?",
+      "options": [
+        "6.3 L",
+        "6.6 L",
+        "63 L",
+        "66 L"
+      ],
+      "correctIndex": 0,
+      "explanation": "In millilitres, S₁₂ = (12/2)[2(250) + 11(50)] = 6 × 1,050 = 6,300 mL; dividing by 1,000 converts this to 6.3 L.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q47",
+      "question": "A gallery hangs 9 framed photographs in a row whose widths form an AP from narrowest to widest. If the 1st frame is 24 cm wide and the 9th frame is 72 cm wide, what is the width of the 5th (middle) frame?",
+      "options": [
+        "36 cm",
+        "44 cm",
+        "48 cm",
+        "54 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "The 5th frame is the exact middle term of the 9-term AP, so its width equals the average of the first and last terms: (24 + 72) ÷ 2 = 48 cm.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q48",
+      "question": "A bakery orders flour over 6 weeks such that each week's order increases by 4 bags compared to the previous week. If the bakery orders 120 bags in total over the 6 weeks, how many bags were ordered in Week 1?",
+      "options": [
+        "10",
+        "12",
+        "16",
+        "20"
+      ],
+      "correctIndex": 0,
+      "explanation": "Substituting n = 6, d = 4, and S₆ = 120 into Sₙ = (n/2)[2a + (n − 1)d] gives 120 = 3(2a + 20), so 2a + 20 = 40 and a = 10 bags.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q49",
+      "question": "The annual maintenance cost (in USD) of a wind turbine in its nth year of operation is given by the AP formula aₙ = 350n + 1,200. What are the first-year cost a₁ and the annual increase d?",
+      "options": [
+        "a₁ = USD 350 and d = USD 1,200",
+        "a₁ = USD 1,200 and d = USD 350",
+        "a₁ = USD 1,550 and d = USD 1,200",
+        "a₁ = USD 1,550 and d = USD 350"
+      ],
+      "correctIndex": 3,
+      "explanation": "Substituting n = 1 gives a₁ = 350(1) + 1,200 = USD 1,550, and substituting n = 2 gives a₂ = USD 1,900, so the annual increase is d = 1,900 − 1,550 = USD 350.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s2-q50",
+      "question": "A logistics warehouse labels storage bins with serial numbers that are multiples of 6, using every multiple strictly between 50 and 150. How many bins are labelled?",
+      "options": [
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "The multiples of 6 strictly between 50 and 150 form the AP 54, 60, 66, ..., 144; solving 144 = 54 + (n − 1) × 6 gives n − 1 = 15, so n = 16 bins.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

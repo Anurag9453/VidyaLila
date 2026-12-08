@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-polynomials",
+  "chapterTitle": "Polynomials",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 9,
+  "difficulty": "Advanced",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": "class-10-polynomials-s9-q1",
+      "question": "A parabolic floodwall arch over a drainage channel is modelled by P(x) = ax² + bx + c, where P(x) is the elevation (in m) relative to street level at horizontal offset x (in m). Its graph opens downward, touches the street-level line (x-axis) at a single point x = −3, and crosses the vertical axis at (0, −18). What is the value of a − b + c?",
+      "options": [
+        "−32",
+        "−8",
+        "8",
+        "−14"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since the parabola opens downward and touches the x-axis at x = −3, P(x) = a(x + 3)². Using P(0) = 9a = −18 gives a = −2, so P(x) = −2x² − 12x − 18 and a − b + c = −2 − (−12) + (−18) = −8 (or simply P(−1) = −2(−1 + 3)² = −8).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s9-q2",
+      "question": "In a thermal-cycling chamber, the net heat flux (in W) at time t (in min) is modelled by P(t) = (t² − 4)(t² + 4)(t² − 4t + 4)(t² − 4t + 5). At how many distinct points does the graph of y = P(t) intersect or touch the horizontal t-axis?",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Factoring gives P(t) = (t − 2)(t + 2)(t² + 4)(t − 2)²[(t − 2)² + 1] = (t + 2)(t − 2)³(t² + 4)(t² − 4t + 5). Both t² + 4 and t² − 4t + 5 have negative discriminants (no real zeros), leaving only 2 distinct real zeros: t = −2 and t = 2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s9-q3",
+      "question": "During a drone test flight, the altitude h(t) (in m) above a launchpad at time t (in s) follows a cubic polynomial. Telemetry logs record h(0) = −6, h(1) = 0, h(2) = −2, h(3) = 0, and h(4) = 18. What is the altitude h(5), and at which time t does the graph merely graze the t-axis (h = 0) without crossing it?",
+      "options": [
+        "h(5) = 52 m; grazes at t = 1 s",
+        "h(5) = 64 m; grazes at t = 3 s",
+        "h(5) = 64 m; grazes at t = 1 s",
+        "h(5) = 48 m; grazes at t = 3 s"
+      ],
+      "correctIndex": 2,
+      "explanation": "With zeros at t = 1 and t = 3, write h(t) = a(t − 1)(t − 3)(t − r); h(0) = −3ar = −6 gives ar = 2, and h(2) = −a(2 − r) = −2a + 2 = −2 gives a = 2 and r = 1. Hence h(t) = 2(t − 1)²(t − 3), which grazes the t-axis without changing sign at t = 1 s and gives h(5) = 2(4)²(2) = 64 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s9-q4",
+      "question": "A startup's net cashflow curve (in thousand dollars) over quarters x is modelled by P(x) = ax⁴ + bx³ + cx² + dx + e (a > 0), with P(0) = 5 and P(2) = −3.\nAssertion (A): The graph of y = P(x) must cross the positive x-axis at least twice.\nReason (R): Since a > 0, P(x) eventually becomes and stays positive for sufficiently large positive values of x.\nChoose the correct option.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Since P(0) = 5 > 0 and P(2) = −3 < 0, the continuous curve must cross the x-axis at least once in (0, 2). Because a > 0, P(x) → +∞ as x → +∞, forcing P(x) to become positive again for large x > 2 and thus cross the positive x-axis at least one more time in (2, +∞).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s9-q5",
+      "question": "In an electric heater circuit, the power balance yields the quadratic polynomial 2x² − 7x + 4, whose zeros α and β represent two threshold resistance ratios. Without finding α and β individually, determine the exact value of (α² / β) + (β² / α).",
+      "options": [
+        "175/8",
+        "−175/16",
+        "175/16",
+        "511/16"
+      ],
+      "correctIndex": 2,
+      "explanation": "From 2x² − 7x + 4 = 0, α + β = 7/2 and αβ = 2. Thus (α²/β) + (β²/α) = (α³ + β³)/(αβ) = [(α + β)³ − 3αβ(α + β)]/(αβ) = [(343/8) − 21] ÷ 2 = (175/8) ÷ 2 = 175/16.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s9-q6",
+      "question": "In an acoustic resonance experiment, two tuning polynomials P(x) = x² + ax + b and Q(x) = x² + bx + a (where a ≠ b) share a common zero. If the other zero of P(x) exceeds the other zero of Q(x) by 5, what is the value of 2a + b?",
+      "options": [
+        "8",
+        "−1",
+        "1",
+        "−4"
+      ],
+      "correctIndex": 3,
+      "explanation": "If r is the common zero, then r² + ar + b = 0 and r² + br + a = 0; subtracting gives (a − b)(r − 1) = 0, so r = 1 (as a ≠ b) and a + b = −1. By product of zeros, the other zero of P(x) is b/1 = b and of Q(x) is a/1 = a, so b − a = 5; solving gives a = −3, b = 2, and 2a + b = −4.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s9-q7",
+      "question": "In a compound-yield sensitivity model, the polynomial P(x) = kx² − (k² + 4)x + 4k (where k > 0) has zeros α and β satisfying |α − β| = 15/2. What is the sum of all possible values of k?",
+      "options": [
+        "8",
+        "15/2",
+        "17/2",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Here α + β = (k² + 4)/k and αβ = 4k/k = 4. Using (α − β)² = (α + β)² − 4αβ = (15/2)² gives ((k² + 4)/k)² = 225/4 + 16 = 289/4, so (k² + 4)/k = 17/2 (since k > 0), yielding 2k² − 17k + 8 = 0 whose positive roots have sum 17/2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s9-q8",
+      "question": "In an AC load-balancing system, the impedance polynomial is P(x) = x² − (m − 2)x − (m + 1), where m is a real tuning constant and α, β are the zeros of P(x). For what value of m does α² + β² attain its minimum possible value, and what is that minimum value?",
+      "options": [
+        "m = 1, minimum = 5",
+        "m = 2, minimum = 6",
+        "m = −1, minimum = 5",
+        "m = 3, minimum = 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Here α + β = m − 2 and αβ = −(m + 1), and the discriminant (m − 2)² + 4(m + 1) = m² + 8 > 0 guarantees real zeros for all m. Thus α² + β² = (m − 2)² − 2(−m − 1) = m² − 2m + 6 = (m − 1)² + 5, which attains its minimum value of 5 at m = 1.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s9-q9",
+      "question": "In an optical lens calibration, the focal equation produces the polynomial P(x) = x² − 3x + 1 with zeros α and β. Which quadratic polynomial with integer coefficients has zeros (α − 1)/(β + 1) and (β − 1)/(α + 1)?",
+      "options": [
+        "5x² − 7x − 1",
+        "5x² − 5x − 1",
+        "5x² + 5x − 1",
+        "5x² − 5x + 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "From x² − 3x + 1, α + β = 3 and αβ = 1. For the new zeros u and v, u + v = [(α² − 1) + (β² − 1)] / (αβ + α + β + 1) = [(9 − 2) − 2] / (1 + 3 + 1) = 5/5 = 1, and uv = (αβ − α − β + 1)/(αβ + α + β + 1) = −1/5, giving 5(x² − x − 1/5) = 5x² − 5x − 1.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s9-q10",
+      "question": "In a spring-damping study, a quadratic polynomial P(x) = ax² + bx + c has two positive zeros α and β satisfying (1/α) + (1/β) = 3/2 and α² + β² = 5. If P(3) = 4, which of the following is P(x)?",
+      "options": [
+        "x² − 3x + 2",
+        "2x² − 6x + 4",
+        "2x² + 6x + 4",
+        "2x² − 3x + 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let s = α + β and p = αβ (> 0). From (α + β)/(αβ) = 3/2, s = 3p/2; substituting into s² − 2p = 5 gives 9p² − 8p − 20 = 0, so p = 2 (as p > 0) and s = 3. Hence P(x) = a(x² − 3x + 2), and P(3) = 2a = 4 gives a = 2, so P(x) = 2x² − 6x + 4.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s9-q11",
+      "question": "Two junior financial analysts independently construct a monic quadratic cost-deviation model x² + px + q. Analyst A misreads q and gets zeros 3 and 7; Analyst B misreads p and gets zeros −4 and −6. A senior analyst builds the true polynomial and then forms a monic quadratic R(x) whose zeros are the squares of the true polynomial's zeros. What is R(x)?",
+      "options": [
+        "x² − 52x + 576",
+        "x² − 100x + 576",
+        "x² + 52x + 576",
+        "x² − 148x + 576"
+      ],
+      "correctIndex": 0,
+      "explanation": "Analyst A has the true p = −(3 + 7) = −10, and Analyst B has the true q = (−4)(−6) = 24, so the true polynomial is x² − 10x + 24. For zeros α² and β², α² + β² = 10² − 2(24) = 52 and α²β² = 24² = 576, giving R(x) = x² − 52x + 576.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s9-q12",
+      "question": "In a robotic arm control loop, a baseline polynomial P(x) = x² + bx + c has real zeros α and β. When b and c are swapped to form Q(x) = x² + cx + b, the zeros shift to α + 1 and β + 1. What is the value of P(4)?",
+      "options": [
+        "3",
+        "4",
+        "9",
+        "−1"
+      ],
+      "correctIndex": 2,
+      "explanation": "For P(x), α + β = −b and αβ = c; for Q(x), (α + 1) + (β + 1) = −c gives −b + 2 = −c (so c = b − 2), and (α + 1)(β + 1) = b gives c − b + 1 = b. Solving yields b = −1 and c = −3, so P(x) = x² − x − 3 and P(4) = 16 − 4 − 3 = 9.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s9-q13",
+      "question": "In an auditorium acoustics model, the resonant frequencies (in kHz) are the three zeros of P(x) = x³ − 12x² + kx − 28. If these three zeros form an arithmetic progression (AP), what are the value of k and the largest zero?",
+      "options": [
+        "k = 39, largest zero = 7",
+        "k = −39, largest zero = 7",
+        "k = 44, largest zero = 6",
+        "k = 32, largest zero = 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let the zeros in AP be a − d, a, a + d. Their sum is 3a = 12 ⇒ a = 4, and their product is 4(16 − d²) = 28 ⇒ d² = 9 ⇒ d = ±3, giving zeros 1, 4, 7. Hence the largest zero is 7 and k = (1)(4) + (4)(7) + (7)(1) = 39.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s9-q14",
+      "question": "In a multi-stage chemical dilution experiment, the polynomial P(x) = 2x³ − 14x² + kx − 16 has three positive zeros in geometric progression (GP). What is the sum of the reciprocals of its three zeros?",
+      "options": [
+        "1/7",
+        "7/8",
+        "7/4",
+        "7/2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let the positive zeros in GP be a/r, a, ar; their product is a³ = 16/2 = 8 ⇒ a = 2, and their sum is 2/r + 2 + 2r = 14/2 = 7 ⇒ r = 2 or 1/2, giving zeros 1, 2, 4. Thus the sum of their reciprocals is 1 + 1/2 + 1/4 = 7/4.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s9-q15",
+      "question": "In an orbital transfer calculation, the cubic polynomial P(x) = x³ − 5x² + 6x − 1 has zeros α, β, and γ. What is the exact value of α³ + β³ + γ³?",
+      "options": [
+        "32",
+        "35",
+        "98",
+        "38"
+      ],
+      "correctIndex": 3,
+      "explanation": "Here s₁ = α + β + γ = 5, s₂ = αβ + βγ + γα = 6, and s₃ = αβγ = 1, so α² + β² + γ² = s₁² − 2s₂ = 25 − 12 = 13. Using α³ + β³ + γ³ = s₁(α² + β² + γ² − s₂) + 3s₃ gives 5(13 − 6) + 3(1) = 38.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s9-q16",
+      "question": "In an aerodynamic drag study, the polynomial P(x) = 2x³ − 5x² + 3x + 1 has zeros α, β, and γ. What is the exact value of (α² − 1)(β² − 1)(γ² − 1)?",
+      "options": [
+        "−9",
+        "−9/4",
+        "9/4",
+        "−9/2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Writing P(x) = 2(x − α)(x − β)(x − γ), we get P(1) = −2(α − 1)(β − 1)(γ − 1) = 1 ⇒ (α − 1)(β − 1)(γ − 1) = −1/2, and P(−1) = −2(α + 1)(β + 1)(γ + 1) = −9 ⇒ (α + 1)(β + 1)(γ + 1) = 9/2. Multiplying gives (α² − 1)(β² − 1)(γ² − 1) = (−1/2)(9/2) = −9/4.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s9-q17",
+      "question": "In a digital error-correction encoder, a polynomial P(x) leaves remainder (2x + 6) when divided by (x² − 1) and remainder (5x − 3) when divided by (x² − 4). What is the remainder when P(x) is divided by (x² + x − 2)?",
+      "options": [
+        "x + 5",
+        "7x + 3",
+        "7x + 1",
+        "3x + 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "From the given divisions, P(1) = 2(1) + 6 = 8 and P(−2) = 5(−2) − 3 = −13. Since x² + x − 2 = (x − 1)(x + 2), writing P(x) = (x² + x − 2)Q(x) + (ax + b) gives a + b = 8 and −2a + b = −13, so a = 7, b = 1, and R(x) = 7x + 1.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s9-q18",
+      "question": "In a digital signal filter design, the polynomial P(x) = x⁴ + 2x³ + ax² + bx + 6 is exactly divisible by x² + x + 2. What is the value of a + b?",
+      "options": [
+        "7",
+        "11",
+        "15",
+        "17"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since P(x) is monic of degree 4 with constant term 6 and divisor x² + x + 2 has constant term 2, the quotient must be x² + kx + 3. Expanding (x² + x + 2)(x² + kx + 3) and matching the x³ coefficient 1 + k = 2 gives k = 1, so (x² + x + 2)(x² + x + 3) = x⁴ + 2x³ + 6x² + 5x + 6, giving a + b = 6 + 5 = 11.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s9-q19",
+      "question": "In an automated CNC tool-path calibration, a degree-3 polynomial P(x) leaves remainders of 2, 5, and 10 when divided by (x − 1), (x − 2), and (x − 3) respectively, and P(0) = −11. What is the remainder when P(x) is divided by (x − 4)?",
+      "options": [
+        "5",
+        "17",
+        "23",
+        "29"
+      ],
+      "correctIndex": 3,
+      "explanation": "Notice P(1) = 1² + 1, P(2) = 2² + 1, and P(3) = 3² + 1, so P(x) − (x² + 1) = k(x − 1)(x − 2)(x − 3) since P(x) has degree 3. Using P(0) = −11 gives −11 − 1 = −6k ⇒ k = 2, so the remainder on division by (x − 4) is P(4) = 2(3)(2)(1) + 4² + 1 = 29.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s9-q20",
+      "question": "A periodic pulse generator's response is modelled by P(x) = x²⁰²⁶ + 2x²⁰²⁵ + 3x²⁰²⁴ + 4. What is the remainder when P(x) is divided by (x² + x + 1)?",
+      "options": [
+        "3x² + x + 6",
+        "4x + 9",
+        "−2x + 3",
+        "2x + 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since x³ − 1 = (x − 1)(x² + x + 1), every x³ᵏ leaves remainder 1 upon division by x² + x + 1. Using 2026 = 3×675 + 1, 2025 = 3×675, and 2024 = 3×674 + 2, P(x) leaves the same remainder as x + 2 + 3x² + 4 = 3x² + x + 6 = 3(x² + x + 1) − 2x + 3, which is −2x + 3.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s9-q21",
+      "question": "In a CNC milling feed-rate model, a polynomial P(x) leaves remainder 7 when divided by (x − 3), and the resulting quotient Q(x) leaves remainder 4 when divided by (x + 2). What is the remainder when P(x) is divided by (x² − x − 6)?",
+      "options": [
+        "4x − 5",
+        "4x + 11",
+        "4x − 19",
+        "7x + 18"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the division algorithm, P(x) = (x − 3)Q(x) + 7 and Q(x) = (x + 2)Q₁(x) + 4. Substituting Q(x) gives P(x) = (x − 3)(x + 2)Q₁(x) + 4(x − 3) + 7 = (x² − x − 6)Q₁(x) + (4x − 5), so the remainder is 4x − 5.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s9-q22",
+      "question": "A water-reservoir spillway profile is modelled by P(x) = x⁴ + ax³ + bx² + cx + d, which has three zeros equal to 1, −2, and 3, and leaves remainder 36 when divided by (x − 4). What are the fourth zero of P(x) and the value of d?",
+      "options": [
+        "fourth zero = 2, d = 12",
+        "fourth zero = 2, d = −12",
+        "fourth zero = −2, d = 12",
+        "fourth zero = 6, d = −36"
+      ],
+      "correctIndex": 1,
+      "explanation": "Writing P(x) = (x − 1)(x + 2)(x − 3)(x − r), the remainder P(4) = 3 × 6 × 1 × (4 − r) = 36 gives 4 − r = 2, so r = 2. Then d = P(0) = (−1)(2)(−3)(−2) = −12.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s9-q23",
+      "question": "In an investment portfolio growth model, a cubic polynomial P(x) = x³ + px² + qx + r leaves remainder (−3x + 9) when divided by (x² − 1). If the sum of the zeros of P(x) is 3 and their product is −12, what is the value of P(4)?",
+      "options": [
+        "24",
+        "36",
+        "−24",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "From the sum and product of zeros of P(x), −p = 3 ⇒ p = −3 and −r = −12 ⇒ r = 12. The remainder condition gives P(1) = −3(1) + 9 = 6, so 1 − 3 + q + 12 = 6 ⇒ q = −4, giving P(x) = x³ − 3x² − 4x + 12 and P(4) = 64 − 48 − 16 + 12 = 12.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s9-q24",
+      "question": "An ecological population anomaly polynomial P(x) = ax² + bx + c (a ≠ 0) has no real zeros, and a + b + c < 0. Which statement MUST be true?",
+      "options": [
+        "c > 0 and 4a − 2b + c > 0",
+        "a > 0 and c < 0",
+        "c < 0, while 4a − 2b + c can be positive or negative",
+        "c < 0 and 4a − 2b + c < 0"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since P(x) has no real zeros, its graph never meets the x-axis, so P(x) keeps the same sign for all real x. Because P(1) = a + b + c < 0, we must have P(x) < 0 everywhere, meaning both P(0) = c < 0 and P(−2) = 4a − 2b + c < 0.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s9-q25",
+      "question": "A spacecraft navigation trajectory is given by a degree-4 polynomial P(x) with integer coefficients satisfying P(1) = P(2) = P(3) = 2 and P(0) = P(4) = 14. What is the exact value of P(5)?",
+      "options": [
+        "29",
+        "70",
+        "72",
+        "74"
+      ],
+      "correctIndex": 3,
+      "explanation": "Let Q(x) = P(x) − 2 = (x − 1)(x − 2)(x − 3)(ax + b). Using Q(0) = 12 gives −6b = 12 ⇒ b = −2, and Q(4) = 12 gives 6(4a − 2) = 12 ⇒ a = 1. Thus P(x) = (x − 1)(x − 2)²(x − 3) + 2 and P(5) = 4 × 9 × 2 + 2 = 74.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s9-q26",
+      "question": "A suspension bridge cable profile above the roadway (x-axis) is modelled by P(x) = −(x − 1)²(x² − 4x + k), where k is a real constant. The engineer requires the cable to stay strictly above the roadway between its two anchor points r₁ and r₂ (with r₁ < 1 < r₂) while touching the roadway tangentially at x = 1 without dipping below it. Which condition on k must hold, and how many distinct x-intercepts does the graph have?",
+      "options": [
+        "k < 3; 3 distinct x-intercepts (2 crossings, 1 touch)",
+        "k < 4; 3 distinct x-intercepts (2 crossings, 1 touch)",
+        "3 < k < 4; 3 distinct x-intercepts (1 crossing, 2 touches)",
+        "k ≤ 3; 2 distinct x-intercepts (2 crossings, 0 touches)"
+      ],
+      "correctIndex": 0,
+      "explanation": "For the zeros r₁ and r₂ of g(x) = x² − 4x + k to lie on opposite sides of x = 1, we need g(1) = 1 − 4 + k < 0, which gives k < 3 (and ensures discriminant 16 − 4k > 4 > 0). Because −(x − 1)² ≤ 0 and g(1) < 0, P(x) touches the x-axis tangentially from above at x = 1 and crosses it at r₁ and r₂, giving 3 distinct x-intercepts.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s9-q27",
+      "question": "A parabolic skate-ramp profile y = P(x) = ax² + bx + c satisfies P(1) = P(7) = 0 and P(0) = 21. If V is the vertex of the parabola and A and B are its two x-intercepts, what is the area of triangle VAB?",
+      "options": [
+        "40.5 square units",
+        "54 square units",
+        "81 square units",
+        "162 square units"
+      ],
+      "correctIndex": 2,
+      "explanation": "From the zeros 1 and 7, P(x) = a(x − 1)(x − 7); using P(0) = 21 gives 7a = 21, so a = 3. The vertex lies at x = (1 + 7) ÷ 2 = 4 with P(4) = 3(3)(−3) = −27, so triangle VAB has base 7 − 1 = 6, height 27, and area (1/2) × 6 × 27 = 81 square units.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s9-q28",
+      "question": "In a battery-discharge test, the voltage residual is modelled by P(x) = x³ − 6x² + 9x + c. From the oscilloscope trace, the graph of y = P(x) touches the x-axis tangentially at one point and crosses it at one other distinct point. What are the two possible values of c?",
+      "options": [
+        "0 and 4",
+        "0 and −4",
+        "−2 and 4",
+        "1 and 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Touching the x-axis tangentially corresponds to a repeated zero α, so let the zeros be α, α, and β (with β ≠ α). Using cubic relations, 2α + β = 6 gives β = 6 − 2α, and α² + 2αβ = 9 gives −3α² + 12α − 9 = 0, so α = 1 (β = 4) or α = 3 (β = 0); thus c = −α²β equals −4 or 0.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s9-q29",
+      "question": "In an ultrasonic transducer calibration, α and β are the zeros of the polynomial P(x) = x² − 4x + 2. What is the value of α/(β² − 3β + 2) + β/(α² − 3α + 2)?",
+      "options": [
+        "6",
+        "8",
+        "4",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since α and β are zeros of x² − 4x + 2, we have α² − 4α + 2 = 0, so α² − 3α + 2 = α, and similarly β² − 3β + 2 = β (with αβ = 2 ≠ 0). Hence the expression simplifies to α/β + β/α = (α² + β²)/(αβ) = ((α + β)² − 2αβ)/(αβ) = (16 − 4) ÷ 2 = 6.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s9-q30",
+      "question": "A warehouse logistics robot follows a quadratic energy-cost model P(x) = x² − px + (2p + 4), where p is an integer. For how many integer values of p does P(x) have integer zeros?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "With integer zeros α and β, α + β = p and αβ = 2p + 4 = 2(α + β) + 4, which rearranges to (α − 2)(β − 2) = 8. The unordered integer factor pairs of 8 are {1, 8}, {2, 4}, {−1, −8}, and {−2, −4}, yielding 4 distinct integer values of p (13, 10, −5, and −2).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s9-q31",
+      "question": "During a high-speed train braking test, the deceleration error polynomial is P(x) = x² − 2kx + (k² + k − 4), where k is a real parameter. For what range of values of k are both zeros of P(x) real, distinct, and strictly greater than 2?",
+      "options": [
+        "2 < k < 4",
+        "2 < k < 3",
+        "3 < k < 4",
+        "3 ≤ k ≤ 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "For both zeros to be real, distinct, and strictly greater than 2: discriminant 4k² − 4(k² + k − 4) = 16 − 4k > 0 gives k < 4; average of zeros k > 2; and P(2) = 4 − 4k + k² + k − 4 = k(k − 3) > 0 gives k < 0 or k > 3. The intersection of these three conditions is 3 < k < 4.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s9-q32",
+      "question": "A drone's pitch controller has polynomial P(x) = x² − 6x + 2 with distinct non-zero zeros α and β. A secondary stabilizer uses Q(x) = 2x² + rx + s, whose zeros are (α + 1/β) and (β + 1/α). What is the value of r + s?",
+      "options": [
+        "−13",
+        "−9",
+        "−9/2",
+        "27"
+      ],
+      "correctIndex": 1,
+      "explanation": "From P(x) = x² − 6x + 2, α + β = 6 and αβ = 2. For Q(x) = 2x² + rx + s with zeros u = α + 1/β and v = β + 1/α, we get u + v = (α + β)(1 + 1/(αβ)) = 6(3/2) = 9 so r = −18, and uv = αβ + 2 + 1/(αβ) = 9/2 so s = 9; thus r + s = −9.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s9-q33",
+      "question": "In an alloy-tempering experiment, a quadratic polynomial P(x) = ax² + bx + c (a ≠ 0) has real zeros α and β. When evaluated at shifted temperatures, it gives P(α + 1) = 12 and P(β + 1) = −6. What is the exact value of b² − 4ac?",
+      "options": [
+        "9",
+        "36",
+        "162",
+        "81"
+      ],
+      "correctIndex": 3,
+      "explanation": "Writing P(x) = a(x − α)(x − β), we obtain P(α + 1) = a(α − β + 1) = 12 and P(β + 1) = a(β − α + 1) = −6. Adding gives 2a = 6 (so a = 3), subtracting gives 2a(α − β) = 18 (so a(α − β) = 9), and hence b² − 4ac = [a(α − β)]² = 9² = 81.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s9-q34",
+      "question": "In a structural beam deflection study, the quadratic polynomial P(x) = 2x² − 5x + 1 has zeros α and β. Which quadratic polynomial with integer coefficients and smallest positive leading coefficient has zeros (2α − 1)/(α + 1) and (2β − 1)/(β + 1)?",
+      "options": [
+        "8x² − 5x − 4",
+        "8x² + 5x − 4",
+        "8x² − 5x + 4",
+        "4x² − 5x − 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "From 2x² − 5x + 1, α + β = 5/2 and αβ = 1/2. For u = (2α − 1)/(α + 1) and v = (2β − 1)/(β + 1), u + v = [4αβ + (α + β) − 2] ÷ [αβ + α + β + 1] = (5/2) ÷ 4 = 5/8, and uv = [4αβ − 2(α + β) + 1] ÷ 4 = −2/4 = −1/2, giving 8x² − 5x − 4.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s9-q35",
+      "question": "In an acoustic filter bank, three positive resonant frequencies α, β, and γ (in kHz) satisfy α + β + γ = 14, α² + β² + γ² = 84, and β² = αγ. Which monic cubic polynomial has α, β, and γ as its zeros?",
+      "options": [
+        "x³ − 14x² + 56x + 64",
+        "x³ − 14x² + 112x − 64",
+        "x³ − 14x² + 56x − 32",
+        "x³ − 14x² + 56x − 64"
+      ],
+      "correctIndex": 3,
+      "explanation": "First, αβ + βγ + γα = [(α + β + γ)² − (α² + β² + γ²)] ÷ 2 = (196 − 84) ÷ 2 = 56. Substituting αγ = β² gives β(α + β + γ) = 56, so 14β = 56 and β = 4, whence αβγ = β³ = 64 and the monic cubic is x³ − 14x² + 56x − 64.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s9-q36",
+      "question": "In a satellite signal-calibration table, a monic cubic polynomial P(x) satisfies P(1) = 1, P(2) = 1/2, and P(3) = 1/3. What is the value of P(4)?",
+      "options": [
+        "1/4",
+        "6",
+        "25/4",
+        "13/2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since P(x) is a monic cubic, x·P(x) − 1 is a monic degree-4 polynomial vanishing at 1, 2, 3, so x·P(x) − 1 = (x − 1)(x − 2)(x − 3)(x − r). Putting x = 0 gives −1 = (−6)(−r), so r = −1/6; evaluating at x = 4 gives 4·P(4) = 1 + (3)(2)(1)(4 + 1/6) = 26, hence P(4) = 13/2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s9-q37",
+      "question": "In an architectural dome truss model, a monic degree-4 polynomial P(x) with rational coefficients has (2 + √3) and (1 − √5) among its zeros. What is the coefficient of x² in P(x)?",
+      "options": [
+        "−3",
+        "5",
+        "11",
+        "−11"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because P(x) has rational coefficients, the irrational conjugates 2 − √3 and 1 + √5 must also be zeros, giving the minimal factors (x² − 4x + 1) and (x² − 2x − 4). Expanding (x² − 4x + 1)(x² − 2x − 4) yields an x² coefficient of −4 + (−4)(−2) + 1 = 5.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s9-q38",
+      "question": "In an orbital telemetry system, the cubic polynomial P(x) = x³ − 4x² + 2x − 5 has zeros α, β, and γ. What is the value of (α + β)(β + γ)(γ + α)?",
+      "options": [
+        "3",
+        "8",
+        "13",
+        "−3"
+      ],
+      "correctIndex": 0,
+      "explanation": "From P(x) = x³ − 4x² + 2x − 5, α + β + γ = 4, so α + β = 4 − γ, β + γ = 4 − α, and γ + α = 4 − β. Thus (α + β)(β + γ)(γ + α) = (4 − α)(4 − β)(4 − γ) = P(4) = 4³ − 4(4²) + 2(4) − 5 = 3.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s9-q39",
+      "question": "In a multi-lens optical spectrometer, the three positive real zeros α, β, and γ of P(x) = 6x³ − 11x² + kx − 1 are such that their reciprocals 1/α, 1/β, and 1/γ form an arithmetic progression. What is the value of k?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "The reciprocals r₁ = 1/α, r₂ = 1/β, r₃ = 1/γ are positive zeros of y³ − ky² + 11y − 6 = 0 in arithmetic progression (m − d, m, m + d), where k = 3m. Using 3m² − d² = 11 and m(m² − d²) = 6 gives 2m³ − 11m + 6 = (m − 2)(2m² + 4m − 3) = 0; only m = 2 yields m > 0 with d² ≥ 0, giving k = 6.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s9-q40",
+      "question": "In a fluid-vortex simulation, the cubic polynomial P(x) = x³ − 6x² + 9x − 1 has three real zeros α, β, and γ. What is the value of α³ + β³ + γ³?",
+      "options": [
+        "51",
+        "54",
+        "57",
+        "60"
+      ],
+      "correctIndex": 2,
+      "explanation": "From P(x) = x³ − 6x² + 9x − 1, α + β + γ = 6, αβ + βγ + γα = 9, and αβγ = 1. Using α³ + β³ + γ³ = (α + β + γ)[(α + β + γ)² − 3(αβ + βγ + γα)] + 3αβγ gives 6(36 − 27) + 3(1) = 57.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s9-q41",
+      "question": "A right-angled triangular roof truss has side lengths α, β, and hypotenuse γ (in metres) that are the three real zeros of P(x) = x³ − 14x² + kx − 84. Using α² + β² = γ², what is the value of k?",
+      "options": [
+        "62",
+        "97",
+        "48",
+        "56"
+      ],
+      "correctIndex": 0,
+      "explanation": "From α + β = 14 − γ, squaring and using α² + β² = γ² gives αβ = 98 − 14γ; multiplying by γ and using αβγ = 84 yields γ² − 7γ + 6 = 0, so γ = 1 or γ = 6. Since γ = 1 gives non-real α, β (13² − 4·84 < 0), we must have γ = 6, α + β = 8, αβ = 14, and k = αβ + γ(α + β) = 14 + 48 = 62.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s9-q42",
+      "question": "In a digital communication multiplexer, a signal polynomial P(x) = x¹⁰⁰ + 2x⁵⁰ + 3x²⁵ + 4 is divided by (x² + x + 1). What is the remainder?",
+      "options": [
+        "2x − 2",
+        "4x + 2",
+        "6x + 4",
+        "2x + 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since x³ − 1 = (x − 1)(x² + x + 1), terms x⁹⁹ − 1, x⁴⁸ − 1, and x²⁴ − 1 are divisible by x² + x + 1. Thus P(x) leaves the same remainder as x + 2x² + 3x + 4 = 2x² + 4x + 4 = 2(x² + x + 1) + (2x + 2), which is 2x + 2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s9-q43",
+      "question": "In an aerospace fuel-valve control algorithm, the polynomial P(x) = x⁴ + ax³ − 6x² + bx + 8 is exactly divisible by (x − 2)². What is the value of a + b?",
+      "options": [
+        "5",
+        "3",
+        "−3",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Writing x = t + 2, P(t + 2) must have both its constant term (8a + 2b = 0) and t-coefficient (12a + b + 8 = 0) equal to zero so that t² divides P(t + 2). Substituting b = −4a gives 8a + 8 = 0, so a = −1, b = 4, and a + b = 3.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s9-q44",
+      "question": "When a polynomial P(x) is divided by (x − 1), it leaves quotient Q₁(x) and remainder 4. When Q₁(x) is divided by (x + 2), it leaves quotient Q₂(x) and remainder −3. When Q₂(x) is divided by (x − 3), it leaves remainder 2. What is the remainder when P(x) is divided by (x − 1)(x + 2)(x − 3)?",
+      "options": [
+        "2x² − x + 3",
+        "2x² + x + 3",
+        "2x² − 3x + 5",
+        "2x² − x − 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the division chain, P(x) = (x − 1)Q₁(x) + 4, Q₁(x) = (x + 2)Q₂(x) − 3, and Q₂(x) = (x − 3)Q₃(x) + 2. Substituting backward gives P(x) = (x − 1)(x + 2)(x − 3)Q₃(x) + (x − 1)(2x + 1) + 4, so the remainder is 2x² − x + 3.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s9-q45",
+      "question": "In an acoustic waveguide synthesis, the polynomial P(x) = x⁴ + 4 is divided by a monic quadratic polynomial D(x) with integer coefficients satisfying D(1) > 2, leaving a remainder of 0 and quotient Q(x). What is the remainder when Q(x) is divided by (x − 3)?",
+      "options": [
+        "1",
+        "11",
+        "5",
+        "17"
+      ],
+      "correctIndex": 2,
+      "explanation": "Factoring gives P(x) = x⁴ + 4 = (x² + 2)² − (2x)² = (x² − 2x + 2)(x² + 2x + 2). Because D(1) > 2, we must have D(x) = x² + 2x + 2 and quotient Q(x) = x² − 2x + 2; the remainder on dividing Q(x) by (x − 3) is Q(3) = 9 − 6 + 2 = 5.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s9-q46",
+      "question": "In a digital signal processor, a polynomial P(x) leaves remainder (x + 5) when divided by (x² − 3x + 2) and remainder 16 when divided by (x + 1). What is the remainder when P(x) is divided by (x − 1)(x − 2)(x + 1)?",
+      "options": [
+        "2x² − 6x + 9",
+        "2x² − 7x + 9",
+        "3x² − 8x + 11",
+        "2x² − 5x + 9"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since x² − 3x + 2 = (x − 1)(x − 2), we have P(1) = 6 and P(2) = 7, while P(−1) = 16. Writing the remainder on dividing by (x − 1)(x − 2)(x + 1) as c(x² − 3x + 2) + x + 5 and putting x = −1 gives 6c + 4 = 16, so c = 2 and the remainder is 2x² − 5x + 9.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s9-q47",
+      "question": "In an earthquake-damper resonance study, the response polynomial is P(x) = x⁴ − 5x³ + 8x² − 5x + 1. How many distinct real zeros does P(x) have, and what is the sum of its distinct real zeros?",
+      "options": [
+        "3 distinct real zeros; sum = 5",
+        "3 distinct real zeros; sum = 4",
+        "4 distinct real zeros; sum = 5",
+        "2 distinct real zeros; sum = 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dividing P(x) = 0 by x² gives (x + 1/x)² − 5(x + 1/x) + 6 = 0, so x + 1/x = 2 (giving the repeated zero x = 1) or x + 1/x = 3 (giving two distinct real zeros (3 ± √5)/2). Thus P(x) has 3 distinct real zeros, whose sum is 1 + 3 = 4 (not 5, which double-counts x = 1).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s9-q48",
+      "question": "A sensor calibration curve is a polynomial P(x) with integer coefficients such that P(3) = 11 and P(7) = 23. Which of the following CANNOT be the value of P(11)?",
+      "options": [
+        "3",
+        "19",
+        "35",
+        "67"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since P(3) = 11 and P(7) = 23, the integer-coefficient polynomial P(x) − (3x + 2) vanishes at x = 3 and x = 7 and therefore equals (x − 3)(x − 7)Q(x) for some integer-coefficient polynomial Q(x). Consequently, P(11) = 35 + 8 × 4 × Q(11) = 35 + 32·Q(11) ≡ 3 (mod 32); 3, 35, and 67 satisfy this, while 19 does not.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s9-q49",
+      "question": "A monic cubic polynomial P(x) has three real zeros whose sum is 9 and whose pairwise product sum is 23, and leaves remainder −1 when divided by (x − 4). What is the remainder when P(x) is divided by (x² − 2x − 3)?",
+      "options": [
+        "12x + 34",
+        "12x − 38",
+        "11x − 34",
+        "12x − 34"
+      ],
+      "correctIndex": 3,
+      "explanation": "With sum of zeros 9 and pairwise product sum 23, P(x) = x³ − 9x² + 23x + c; using P(4) = −1 gives 64 − 144 + 92 + c = −1, so c = −13. Since x² − 2x − 3 = (x − 3)(x + 1), evaluating P(3) = 2 and P(−1) = −46 determines the linear remainder ax + b via 3a + b = 2 and −a + b = −46, giving 12x − 34.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s9-q50",
+      "question": "In an orbital attitude-control system, a monic quadratic polynomial f(x) = x² + px + q has real zeros α and β satisfying α + β = 4 and α³ + β³ = 40. A monic cubic polynomial g(x) is constructed with zeros (α + 1), (β + 1), and αβ. What is the remainder when g(x) is divided by (x − 6)?",
+      "options": [
+        "12",
+        "24",
+        "28",
+        "40"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using α³ + β³ = (α + β)³ − 3αβ(α + β) gives 40 = 64 − 12αβ, so αβ = 2. For zeros α + 1 and β + 1, their sum is α + β + 2 = 6 and product is αβ + α + β + 1 = 7, so g(x) = (x² − 6x + 7)(x − 2); hence the remainder on dividing by (x − 6) is g(6) = (36 − 36 + 7)(4) = 28.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

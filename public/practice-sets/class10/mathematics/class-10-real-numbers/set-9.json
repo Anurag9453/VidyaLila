@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-real-numbers",
+  "chapterTitle": "Real Numbers",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 9,
+  "difficulty": "Advanced",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": "class-10-real-numbers-s9-q1",
+      "question": "An automated logistics robot sorts parcels into crates. Packing them into crates of 13 leaves 5 parcels left over, while packing them into crates of 17 leaves 9 parcels left over. What is the smallest three-digit total number of parcels satisfying both records, and how many parcels would remain if they are repacked into crates of 21?",
+      "options": [
+        "213 parcels; 5 remain",
+        "213 parcels; 3 remain",
+        "229 parcels; 19 remain",
+        "221 parcels; 11 remain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Notice 13 − 5 = 8 and 17 − 9 = 8, so (N + 8) is divisible by lcm(13, 17) = 221. The smallest three-digit number is N = 221 − 8 = 213, and 213 = 21 × 10 + 3 leaves a remainder of 3.",
+      "difficulty": "Advanced",
+      "topicTag": "Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q2",
+      "question": "During deep-space probe calibration, two pulse intervals A ms and B ms (A > B) are processed using Euclid's Division Algorithm to find their synchronisation interval (HCF). The sequential quotients obtained from start to finish are 2, 1, 3, and 2, and the final non-zero divisor is 15 ms. What is the difference (A − B) in milliseconds?",
+      "options": [
+        "135 ms",
+        "210 ms",
+        "375 ms",
+        "240 ms"
+      ],
+      "correctIndex": 3,
+      "explanation": "Working backwards through Euclid's division steps with HCF = 15 and quotients 2, 3, 1, 2 gives successive dividends 30, 105, B = 135, and A = 135 × 2 + 105 = 375. Thus, A − B = 375 − 135 = 240 ms.",
+      "difficulty": "Advanced",
+      "topicTag": "Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q3",
+      "question": "In an automated greenhouse, misting cycles trigger only on day numbers d that are prime numbers greater than 3, and a diagnostic log checks the value (d² − 1). What is the largest fixed positive integer that must always divide (d² − 1) regardless of which prime d > 3 is selected?",
+      "options": [
+        "24",
+        "12",
+        "36",
+        "48"
+      ],
+      "correctIndex": 0,
+      "explanation": "Every prime d > 3 is odd, so (d − 1) and (d + 1) are consecutive even integers whose product d² − 1 is divisible by 8; also, since 3 does not divide d, Euclid's Division Lemma forces 3 to divide either (d − 1) or (d + 1). Since gcd(8, 3) = 1, 24 always divides d² − 1, and checking d = 5 gives 5² − 1 = 24, so no larger fixed integer can work.",
+      "difficulty": "Advanced",
+      "topicTag": "Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q4",
+      "question": "A CNC laser head moves along a track using only two fixed step motors: Motor X shifts it ±119 mm per step and Motor Y shifts it ±84 mm per step. What is the smallest positive net displacement from the origin the laser head can achieve, and what is the minimum total number of motor steps required to reach it?",
+      "options": [
+        "7 mm in 17 steps",
+        "14 mm in 12 steps",
+        "7 mm in 12 steps",
+        "1 mm in 12 steps"
+      ],
+      "correctIndex": 2,
+      "explanation": "By Euclid's algorithm, HCF(119, 84) = 7 mm, which is the smallest positive net displacement achievable by integer combinations 119x + 84y. Back-substitution gives 7 = 119(5) + 84(−7), requiring a minimum of |5| + |−7| = 12 motor steps.",
+      "difficulty": "Advanced",
+      "topicTag": "Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q5",
+      "question": "A semiconductor fabrication line packages microchips in batches of size N = 24^x × 15^y, where x and y are positive integers. Using the Fundamental Theorem of Arithmetic, if N has exactly 56 positive factors, how many microchips are in one batch?",
+      "options": [
+        "8640",
+        "5400",
+        "12960",
+        "3600"
+      ],
+      "correctIndex": 0,
+      "explanation": "Factorising gives N = 2^(3x) × 3^(x+y) × 5^y, so the number of factors is (3x + 1)(x + y + 1)(y + 1) = 56. Since x, y ≥ 1 and 3x + 1 ≡ 1 (mod 3), testing divisors of 56 gives 3x + 1 = 7 (x = 2), yielding (y + 3)(y + 1) = 8 and y = 1; hence N = 24² × 15 = 8640.",
+      "difficulty": "Advanced",
+      "topicTag": "Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q6",
+      "question": "An engineering sculpture combines 18⁴ × 45² × k identical unit cubes into a single solid cube, where k is a positive integer. What is the smallest possible value of k, and what is the side length of the resulting cube?",
+      "options": [
+        "k = 10; side length = 810 units",
+        "k = 60; side length = 4860 units",
+        "k = 20; side length = 1620 units",
+        "k = 40; side length = 3240 units"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prime factorising gives 18⁴ × 45² = (2 × 3²)⁴ × (3² × 5)² = 2⁴ × 3¹² × 5². To make every exponent a multiple of 3, the smallest multiplier is k = 2² × 5 = 20, producing (2² × 3⁴ × 5)³ = 1620³.",
+      "difficulty": "Advanced",
+      "topicTag": "Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q7",
+      "question": "A logistics hub multiplies the serial numbers of its first 50 crates to generate a verification checksum P = 1 × 2 × 3 × ... × 50. If the system divides P repeatedly by 12 until it is no longer divisible by 12, what is the maximum integer m such that 12^m divides P?",
+      "options": [
+        "16",
+        "22",
+        "23",
+        "47"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since 12 = 2² × 3, the highest power of 12 dividing 50! is min(⌊e₂/2⌋, e₃), where e₂ and e₃ are the exponents of 2 and 3 in 50!. Using repeated division, e₂ = 25 + 12 + 6 + 3 + 1 = 47 (giving ⌊47/2⌋ = 23 pairs of 2²) and e₃ = 16 + 5 + 1 = 22, so the limiting prime is 3 and m = 22.",
+      "difficulty": "Advanced",
+      "topicTag": "Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q8",
+      "question": "A bank vault's three-digit security code N has a prime factorisation containing exactly 3 distinct prime factors and has exactly 12 positive factors in total. What is the smallest possible value of N?",
+      "options": [
+        "150",
+        "132",
+        "140",
+        "126"
+      ],
+      "correctIndex": 3,
+      "explanation": "A number with 3 distinct primes and 12 = 2 × 2 × 3 factors must have the prime-power form p² × q × r. Testing the smallest combinations exceeding 99 gives 2² × 3 × 7 = 84 (two-digit) and 2 × 3² × 7 = 126, which is smaller than 2² × 3 × 11 = 132, 2² × 5 × 7 = 140, and 5² × 2 × 3 = 150.",
+      "difficulty": "Advanced",
+      "topicTag": "Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q9",
+      "question": "Three coastal lighthouse beacons flash together at 20:00. Thereafter, Beacon X flashes every 15 seconds, Beacon Y every 25 seconds, and Beacon Z every 40 seconds. After 20:00 up to and including 20:30, how many times will exactly two beacons flash simultaneously (excluding moments when all three flash together)?",
+      "options": [
+        "48",
+        "39",
+        "45",
+        "42"
+      ],
+      "correctIndex": 1,
+      "explanation": "In 30 minutes (1800 s), pairwise simultaneous flashes occur every lcm(15, 25) = 75 s (24 times), lcm(25, 40) = 200 s (9 times), and lcm(15, 40) = 120 s (15 times), while all three flash together every lcm(15, 25, 40) = 600 s (3 times). Subtracting the 3 triple flashes from each pair gives (24 − 3) + (9 − 3) + (15 − 3) = 39 times.",
+      "difficulty": "Advanced",
+      "topicTag": "HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q10",
+      "question": "In a mechanical watch, two gear sets have tooth counts a and b (with a < b), HCF = 18, and LCM = 2160. If both gears must have strictly more than 50 teeth, how many valid pairs (a, b) exist, and what is the minimum possible difference (b − a)?",
+      "options": [
+        "3 pairs; minimum difference is 126",
+        "4 pairs; minimum difference is 126",
+        "3 pairs; minimum difference is 342",
+        "8 pairs; minimum difference is 126"
+      ],
+      "correctIndex": 0,
+      "explanation": "Write a = 18x and b = 18y with gcd(x, y) = 1 and x < y, so 18xy = 2160 gives xy = 120 = 2³ × 3 × 5. The coprime pairs (x, y) are (1, 120), (3, 40), (5, 24), and (8, 15); requiring a = 18x > 50 excludes (1, 120), leaving 3 valid pairs with minimum difference 18 × (15 − 8) = 126.",
+      "difficulty": "Advanced",
+      "topicTag": "HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q11",
+      "question": "An agricultural irrigation system runs three pumps with cycle times of 72 minutes, 540 minutes, and N minutes. If the HCF of all three cycle times is 36 minutes and their LCM is 5400 minutes, how many distinct positive integer values can N take?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Factorising gives 72 = 2³ × 3², 540 = 2² × 3³ × 5, HCF = 36 = 2² × 3², and LCM = 5400 = 2³ × 3³ × 5². For N = 2^x × 3^y × 5^z to maintain min/max exponents across all three numbers, x ∈ {2, 3}, y ∈ {2, 3}, and z = 2 (forced), yielding 2 × 2 × 1 = 4 distinct values for N.",
+      "difficulty": "Advanced",
+      "topicTag": "HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q12",
+      "question": "Three water reservoirs contain 439 litres, 565 litres, and 733 litres. A technician uses the largest possible measuring container of capacity V litres that leaves the same non-zero remainder r litres when emptying each reservoir in full-container pours. What is the value of (V + r)?",
+      "options": [
+        "42",
+        "23",
+        "51",
+        "61"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since all three volumes leave the same remainder r when divided by V, V must divide the pairwise differences 565 − 439 = 126, 733 − 565 = 168, and 733 − 439 = 294. Thus V = HCF(126, 168, 294) = 42 litres, dividing 439 by 42 leaves r = 19 litres, and V + r = 42 + 19 = 61.",
+      "difficulty": "Advanced",
+      "topicTag": "HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q13",
+      "question": "Two athletes start together from the starting line of a 1200 m circular track and run in the same direction at constant speeds of 10 m/s and 6 m/s. After how many seconds do they first meet again at the starting line, and at how many distinct points on the track (including the starting line) do they meet in total?",
+      "options": [
+        "600 s; 2 distinct points",
+        "300 s; 2 distinct points",
+        "600 s; 4 distinct points",
+        "1200 s; 4 distinct points"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lap times are 1200 ÷ 10 = 120 s and 1200 ÷ 6 = 200 s, so they first return together to the start line after lcm(120, 200) = 600 s. Their relative speed is 10 − 6 = 4 m/s, so they meet every 1200 ÷ 4 = 300 s, giving 600 ÷ 300 = 2 distinct meeting points (at 600 m and 0 m).",
+      "difficulty": "Advanced",
+      "topicTag": "HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q14",
+      "question": "A structural truss combines rods whose base parameters p and q are distinct prime numbers. Which of the following derived length expressions can never evaluate to a rational number for any choice of distinct primes p and q?",
+      "options": [
+        "√(p + q)",
+        "√p + √q",
+        "√(pq + 1)",
+        "√(p + 2q)"
+      ],
+      "correctIndex": 1,
+      "explanation": "If √p + √q = r were a positive rational number, squaring √p = r − √q would give √q = (r² + q − p) ÷ (2r), forcing √q to be rational and contradicting the irrationality of √q for prime q. By contrast, √(p + q) = 3 for p = 2, q = 7; √(pq + 1) = 4 for p = 3, q = 5; and √(p + 2q) = 4 for p = 2, q = 7.",
+      "difficulty": "Advanced",
+      "topicTag": "Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q15",
+      "question": "An automated proof-checker flags a flaw in a student's verification that √12 is irrational: after setting √12 = a/b with HCF(a, b) = 1 to get a² = 12b², the student writes, \"Since 12 divides a², 12 must divide a.\" Which statement correctly identifies the logical flaw?",
+      "options": [
+        "12 divides a² only when b is even, which immediately contradicts HCF(a, b) = 1.",
+        "The implication \"d divides a² implies d divides a\" fails for every composite integer d.",
+        "12 is not square-free (4 divides 12), so 12 can divide a² without dividing a, as shown by a = 6.",
+        "The proof becomes valid only if 12 is factored as 4 × 3 and we first conclude that 4 divides a."
+      ],
+      "correctIndex": 2,
+      "explanation": "The implication \"d divides a² implies d divides a\" holds for all integers a only when d is square-free (no prime squared divides d). Because 12 = 2² × 3 contains 2², 12 can divide a² without dividing a—for example, when a = 6, 12 divides 36 even though 12 does not divide 6.",
+      "difficulty": "Advanced",
+      "topicTag": "Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q16",
+      "question": "A suspension bridge's tension calibration constant is T = √(41 − 24√2) + √(41 + 24√2). When simplified to its exact value, what does T equal?",
+      "options": [
+        "8√2",
+        "6",
+        "8",
+        "6√2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since (4√2 ± 3)² = 32 + 9 ± 24√2 = 41 ± 24√2 and 4√2 > 3, the positive square roots are √(41 − 24√2) = 4√2 − 3 and √(41 + 24√2) = 4√2 + 3. Adding them yields T = (4√2 − 3) + (4√2 + 3) = 8√2.",
+      "difficulty": "Advanced",
+      "topicTag": "Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q17",
+      "question": "A physics simulation engine evaluates the scaling factor S = √(n − 1) + √(n + 1) for positive integers n ≥ 1. Which statement about S is true?",
+      "options": [
+        "S is rational only when n is an even prime.",
+        "S is rational whenever n² − 1 is a perfect square.",
+        "S is rational for infinitely many odd integers, such as n = 5.",
+        "S is never a rational number for any positive integer n ≥ 1."
+      ],
+      "correctIndex": 3,
+      "explanation": "If S = √(n − 1) + √(n + 1) were rational, then √(n + 1) − √(n − 1) = 2 ÷ S would also be rational, forcing both √(n + 1) and √(n − 1) to be rational integers whose squares differ by 2. However, no two perfect squares (a² and b²) satisfy b² − a² = (b − a)(b + a) = 2 because (b − a) and (b + a) share the same parity.",
+      "difficulty": "Advanced",
+      "topicTag": "Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q18",
+      "question": "A chemical concentration ratio in a lab assay is given by R = (21k) ÷ (2³ × 5⁴ × 7 × 3²), where k is a positive integer. What is the smallest value of k for which the decimal expansion of R terminates, and after how many decimal places does it terminate?",
+      "options": [
+        "k = 1; terminates after 4 decimal places",
+        "k = 63; terminates after 4 decimal places",
+        "k = 3; terminates after 4 decimal places",
+        "k = 3; terminates after 7 decimal places"
+      ],
+      "correctIndex": 2,
+      "explanation": "Factorising 21 = 3 × 7 and cancelling common factors reduces R to k ÷ (2³ × 5⁴ × 3). For R to terminate, the remaining factor 3 in the denominator must be cancelled by k (smallest k = 3), leaving 1 ÷ (2³ × 5⁴), which terminates after max(3, 4) = 4 decimal places.",
+      "difficulty": "Advanced",
+      "topicTag": "The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q19",
+      "question": "A precision aerospace sensor outputs the exact rational value 3 ÷ 280 as an infinite decimal expansion. What is the 100th digit after the decimal point?",
+      "options": [
+        "7",
+        "2",
+        "5",
+        "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dividing gives 3 ÷ 280 = 0.010714285714285..., which has 3 non-repeating digits (010, matching 280 = 2³ × 5 × 7) followed by a 6-digit repeating block 714285. Removing the first 3 positions leaves 100 − 3 = 97, and 97 = 6 × 16 + 1 gives the 1st digit of the repeating block, which is 7.",
+      "difficulty": "Advanced",
+      "topicTag": "The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q20",
+      "question": "In a financial audit, a repeating decimal x = 0.ab5ab5ab5... (where the three-digit block ab5 repeats endlessly) simplifies to p ÷ 37, where p is a prime number. What is the value of (a + b + p)?",
+      "options": [
+        "19",
+        "9",
+        "38",
+        "48"
+      ],
+      "correctIndex": 1,
+      "explanation": "Converting gives x = (100a + 10b + 5) ÷ 999 = p ÷ 37; since 999 = 27 × 37, we get 100a + 10b + 5 = 27p. The left side ends in 5, so 5 must divide the prime p, forcing p = 5 and 27 × 5 = 135; hence a = 1, b = 3, and a + b + p = 1 + 3 + 5 = 9.",
+      "difficulty": "Advanced",
+      "topicTag": "The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q21",
+      "question": "A precision laboratory tests calibration weights of n ÷ 360 kg for integers 1 ≤ n ≤ 359. How many of these weights have a decimal expansion that terminates in exactly 2 decimal places?",
+      "options": [
+        "39",
+        "19",
+        "9",
+        "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since 360 = 2³ × 3² × 5, 100 × (n ÷ 360) = 5n ÷ 18 is an integer when 18 divides n (19 values from 18 to 342), while 10 × (n ÷ 360) = n ÷ 36 is an integer when 36 divides n (9 values from 36 to 324). Removing the 9 values that terminate in 1 decimal place leaves 19 − 9 = 10 values terminating in exactly 2 decimal places.",
+      "difficulty": "Advanced",
+      "topicTag": "The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q22",
+      "question": "Two conveyor belts in an automated warehouse run at integer speeds a cm/s and b cm/s (a < b), with HCF(a, b) = 12 and LCM(a, b) = 720. When b is divided by a, the remainder is 36. What is the value of (a + b)?",
+      "options": [
+        "228",
+        "204",
+        "276",
+        "732"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let a = 12x and b = 12y with gcd(x, y) = 1 and x < y; then 12xy = 720 gives xy = 60. Among the coprime pairs (1, 60), (3, 20), (4, 15), and (5, 12), only (a, b) = (48, 180) satisfies 180 = 48 × 3 + 36 (remainder 36), so a + b = 48 + 180 = 228.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q23",
+      "question": "Consider the following three statements regarding parameters in a spacecraft navigation model:\nI. If p is rational and q is irrational, then p × q must be irrational.\nII. If a reduced rational number r = m/n has a non-terminating repeating decimal expansion, then n must have at least one prime factor other than 2 and 5.\nIII. For every positive integer k, the units digit of (6^k + 5^k) is 1.\nWhich statements are always true?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II, and III",
+        "III only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Statement I is false because if the rational number p = 0 and q is irrational, then p × q = 0 is rational. Statements II and III are always true: a reduced repeating rational has a prime factor other than 2 and 5 in its denominator, and for k ≥ 1, 6^k ends in 6 while 5^k ends in 5, so 6^k + 5^k always ends in 1.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q24",
+      "question": "An architect paves a 420 cm × 588 cm hall using square tiles of the largest possible integer side length s cm with no cutting, then finds the smallest positive integer n such that (n × s) is a perfect square. Finally, a diagonal brace of length d = √(s² + (ns)²) cm is checked. What are s and n, and is d rational or irrational?",
+      "options": [
+        "s = 42 cm, n = 42; d is rational",
+        "s = 84 cm, n = 84; d is irrational",
+        "s = 84 cm, n = 21; d is irrational",
+        "s = 84 cm, n = 21; d is rational"
+      ],
+      "correctIndex": 2,
+      "explanation": "By Euclid's algorithm, s = HCF(420, 588) = 84 cm = 2² × 3 × 7. For n × 84 to be a perfect square, the smallest integer is n = 3 × 7 = 21, and d = 84√(1 + 21²) = 84√442 is irrational because 442 = 2 × 13 × 17 is square-free.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q25",
+      "question": "A satellite downlink uses two packet intervals A and B (A < B) with HCF = H and LCM = L, satisfying L ÷ H = 35, A + B = 144, and A ≠ H. What is the value of (B − A), and what are the decimal expansions of H/A and H/B respectively?",
+      "options": [
+        "B − A = 136; H/A terminates, H/B is non-terminating repeating",
+        "B − A = 24; H/A is non-terminating repeating, H/B terminates",
+        "B − A = 24; both H/A and H/B terminate",
+        "B − A = 24; H/A terminates, H/B is non-terminating repeating"
+      ],
+      "correctIndex": 3,
+      "explanation": "Writing A = Hx and B = Hy with gcd(x, y) = 1 and x < y gives xy = L ÷ H = 35; since A ≠ H (x > 1), x = 5 and y = 7. Then 12H = 144 yields H = 12, A = 60, and B = 84, so B − A = 24, H/A = 1/5 (terminating), and H/B = 1/7 (non-terminating repeating).",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q26",
+      "question": "A data-packet checksum computes N = n⁴ − 3n² + 11 for a positive integer n that leaves a remainder of 5 when divided by 8. What is the remainder when N is divided by 16?",
+      "options": [
+        "1",
+        "5",
+        "9",
+        "13"
+      ],
+      "correctIndex": 0,
+      "explanation": "Writing n = 8q + 5 gives n² = 64q² + 80q + 25 = 16(4q² + 5q + 1) + 9, so n² leaves remainder 9 on division by 16 and n⁴ = (16k + 9)² leaves remainder 1. Therefore N = n⁴ − 3n² + 11 leaves remainder 1 − 3(9) + 11 = −15, which is 1 modulo 16.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q27",
+      "question": "A pharmaceutical packaging line runs a three-step batching chain on N vials: dividing N by 5 gives quotient q₁ and remainder 3; dividing q₁ by 7 gives quotient q₂ and remainder 4; dividing q₂ by 9 gives quotient q₃ and remainder 2. If the divisor order is reversed—dividing N first by 9, then its quotient by 7, and then by 5—what is the ordered triple of remainders (r₁, r₂, r₃)?",
+      "options": [
+        "(1, 3, 3)",
+        "(3, 3, 1)",
+        "(3, 4, 1)",
+        "(2, 4, 3)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reconstructing the forward chain gives N = 5(7(9q₃ + 2) + 4) + 3 = 315q₃ + 93. Dividing in reverse: 315q₃ + 93 = 9(35q₃ + 10) + 3 (r₁ = 3); 35q₃ + 10 = 7(5q₃ + 1) + 3 (r₂ = 3); 5q₃ + 1 = 5(q₃) + 1 (r₃ = 1).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q28",
+      "question": "A digital telemetry clock logs an integer tick t that is not divisible by 2 or 3, and computes V = t⁴ − 1. What is the largest positive integer D that must divide V for every such integer t?",
+      "options": [
+        "16",
+        "24",
+        "48",
+        "96"
+      ],
+      "correctIndex": 2,
+      "explanation": "Factorising gives t⁴ − 1 = (t − 1)(t + 1)(t² + 1). Since t is odd, (t − 1) and (t + 1) are consecutive even integers (product divisible by 8) and t² + 1 is even, giving 16 | (t⁴ − 1); since 3 ∤ t, one of t − 1 or t + 1 is divisible by 3, so 48 always divides t⁴ − 1, and t = 5 gives 5⁴ − 1 = 624 = 48 × 13.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q29",
+      "question": "When 1575 solar panels are arranged into equal arrays of size d panels each, exactly 35 panels remain unused. How many distinct integer values are possible for d?",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "24"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Euclid's Division Lemma, 1575 = d × q + 35 with 35 < d, so d must divide 1575 − 35 = 1540 = 2² × 5 × 7 × 11. Out of 1540's (2+1)(1+1)(1+1)(1+1) = 24 positive divisors, the 12 divisors ≤ 35 (1, 2, 4, 5, 7, 10, 11, 14, 20, 22, 28, 35) are invalid, leaving 24 − 12 = 12 valid array sizes.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q30",
+      "question": "In a cryptographic key protocol, sub-keys are positive divisors of M = 2⁵ × 3⁴ × 5³ × 7². How many positive divisors of M are simultaneously perfect squares and multiples of 12?",
+      "options": [
+        "8",
+        "12",
+        "24",
+        "16"
+      ],
+      "correctIndex": 3,
+      "explanation": "For a divisor d = 2ᵃ × 3ᵇ × 5ᶜ × 7ᵉ of M to be both a perfect square and a multiple of 12 = 2² × 3¹, every exponent must be even with a ≥ 2 and b ≥ 1. Thus a ∈ {2, 4}, b ∈ {2, 4}, c ∈ {0, 2}, and e ∈ {0, 2}, giving 2 × 2 × 2 × 2 = 16 such divisors.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q31",
+      "question": "A satellite encryption key is defined by K = 2²⁰ − 1. Using the Fundamental Theorem of Arithmetic, what is the sum of all distinct prime factors of K?",
+      "options": [
+        "80",
+        "86",
+        "91",
+        "96"
+      ],
+      "correctIndex": 2,
+      "explanation": "Factorising K = 2²⁰ − 1 = (2¹⁰ − 1)(2¹⁰ + 1) = 1023 × 1025 gives 1023 = 3 × 11 × 31 and 1025 = 5² × 41. The distinct prime factors are 3, 5, 11, 31, and 41, whose sum is 3 + 5 + 11 + 31 + 41 = 91.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q32",
+      "question": "A robotics stress-test multiplies consecutive step counts 1 × 2 × 3 × ... × n (denoted n!). What is the smallest positive integer n for which n! is divisible by 24¹⁰?",
+      "options": [
+        "24",
+        "30",
+        "32",
+        "36"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since 24¹⁰ = 2³⁰ × 3¹⁰, we need the exponent of 2 in n! to be at least 30 and the exponent of 3 to be at least 10. While 3¹⁰ is reached at n = 24, the exponent of 2 in 31! is 15 + 7 + 3 + 1 = 26 < 30, and first reaches 31 ≥ 30 at n = 32.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q33",
+      "question": "A composite vault code N has exactly 6 positive divisors (including 1 and N), and the sum of all 6 of its positive divisors is 228. What is the second-largest positive divisor of N?",
+      "options": [
+        "49",
+        "21",
+        "57",
+        "73"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since N has 6 divisors, N = p⁵ or N = p²q for distinct primes p, q. The case p⁵ gives divisor sums 63 (p = 2) or 364 (p = 3), neither equal to 228; for N = p²q, (1 + p + p²)(1 + q) = 228 = 57 × 4 forces 1 + p + p² = 57 (p = 7) and 1 + q = 4 (q = 3), so N = 7² × 3 = 147 and its second-largest divisor is 147 ÷ 3 = 49.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q34",
+      "question": "Three automated assembly robots have integer cycle times of 144 seconds, 324 seconds, and T seconds. Their overall HCF is 36 seconds and their overall LCM is 6480 seconds. How many distinct integer values are possible for T?",
+      "options": [
+        "1",
+        "4",
+        "6",
+        "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since 144 = 2⁴ × 3², 324 = 2² × 3⁴, HCF = 2² × 3², and LCM = 2⁴ × 3⁴ × 5¹, any valid T = 2ᵃ × 3ᵇ × 5ᶜ must satisfy 2 ≤ a ≤ 4, 2 ≤ b ≤ 4, and c = 1. This gives 3 choices for a, 3 choices for b, and 1 choice for c, yielding 3 × 3 = 9 distinct values of T.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q35",
+      "question": "Three CNC milling spindles complete one full revolution every 15/14 s, 25/21 s, and 20/49 s respectively, starting simultaneously from their index markers at t = 0. After how many seconds will all three spindles next align simultaneously at their index markers?",
+      "options": [
+        "5/294 s",
+        "50/49 s",
+        "300/7 s",
+        "5/7 s"
+      ],
+      "correctIndex": 2,
+      "explanation": "For fractions in lowest terms, LCM(15/14, 25/21, 20/49) = LCM(15, 25, 20) ÷ HCF(14, 21, 49). Here LCM(15, 25, 20) = 300 and HCF(14, 21, 49) = 7, so the spindles next align simultaneously after 300/7 s.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q36",
+      "question": "A telemetry benchmark uses two integers: A consists of the digit 7 repeated 54 times, and B consists of the digit 7 repeated 36 times. What is the sum of the digits of HCF(A, B)?",
+      "options": [
+        "18",
+        "63",
+        "252",
+        "126"
+      ],
+      "correctIndex": 3,
+      "explanation": "Let C be the 18-digit number 777...7; then A = B × 10¹⁸ + C and B = C × 10¹⁸ + C = C × (10¹⁸ + 1). By Euclid's Division Algorithm, HCF(A, B) = HCF(B, C) = C, whose 18 digits are all 7, giving a digit sum of 18 × 7 = 126.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q37",
+      "question": "Two courier drones have integer loop times a minutes and b minutes (a < b), with HCF(a, b) = 12 minutes and a + b = 156 minutes. If b is not a multiple of a, what is the minimum possible LCM of a and b?",
+      "options": [
+        "144 min",
+        "264 min",
+        "360 min",
+        "504 min"
+      ],
+      "correctIndex": 1,
+      "explanation": "Write a = 12x and b = 12y with HCF(x, y) = 1, x < y, and x + y = 156 ÷ 12 = 13. Excluding (1, 12) since b cannot be a multiple of a, the valid coprime pairs (2, 11), (3, 10), (4, 9), (5, 8), (6, 7) achieve the minimum LCM = 12xy at (2, 11), giving 12 × 2 × 11 = 264 min.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q38",
+      "question": "During a 12-hour detector run (0 < t ≤ 43200 s), Channel A pulses every 18 s, Channel B every 24 s, and Channel C every 30 s, all starting together at t = 0. A 'double-only' event occurs when exactly two of the three channels pulse simultaneously (not all three). How many double-only events occur during the run?",
+      "options": [
+        "1080",
+        "1200",
+        "1320",
+        "1440"
+      ],
+      "correctIndex": 0,
+      "explanation": "In 43200 s, pairwise coincidences occur 43200÷72 = 600 times for (A, B), 43200÷120 = 360 times for (B, C), and 43200÷90 = 480 times for (A, C), while triple coincidences occur 43200÷360 = 120 times. Subtracting the 120 triple events from each pair gives (600 − 120) + (360 − 120) + (480 − 120) = 1080 double-only events.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q39",
+      "question": "In an optics interferometer calibration, the phase constant Φ = (2 + 3√5) ÷ (a + b√5) turns out to be a rational number for some non-zero integers a and b. Which equation must a and b satisfy?",
+      "options": [
+        "2a − 3b = 0",
+        "3a − 2b = 0",
+        "2a + 3b = 0",
+        "3a + 2b = 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Setting (2 + 3√5) ÷ (a + b√5) = r (a non-zero rational) yields (3 − rb)√5 = ra − 2. Because √5 is irrational, both sides must be zero, giving r = 2/a = 3/b and hence 3a − 2b = 0.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q40",
+      "question": "A physics calibration array computes the impedance sum Z = 1÷(√4 + √7) + 1÷(√7 + √10) + 1÷(√10 + √13) + ... + 1÷(√97 + √100). Which classification accurately describes Z?",
+      "options": [
+        "An irrational number",
+        "A positive integer",
+        "A rational number with a terminating decimal expansion",
+        "A rational number with a non-terminating recurring decimal expansion"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rationalising each denominator gives 1 ÷ (√m + √(m + 3)) = (√(m + 3) − √m) ÷ 3, so the telescoping sum collapses to Z = (√100 − √4) ÷ 3 = (10 − 2) ÷ 3 = 8/3. Since 8/3 has prime factor 3 in its reduced denominator, it is a rational number with a non-terminating recurring decimal expansion.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q41",
+      "question": "A researcher claims to have found two distinct positive irrational numbers x and y such that x + y is rational and x² − y² is also rational. Which conclusion is mathematically valid?",
+      "options": [
+        "x − y must be irrational while x × y is rational",
+        "No such pair exists because both x and y would have to be rational",
+        "Such pairs exist whenever x × y is irrational",
+        "x² + y² must be irrational while x ÷ y is rational"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since x and y are positive, x + y ≠ 0; if both x + y and x² − y² = (x + y)(x − y) were rational, their quotient x − y would also be rational. Then x = [(x + y) + (x − y)] ÷ 2 would be rational, contradicting the premise that x is irrational.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q42",
+      "question": "In a structural stress model, the amplification factor is F = (2 + √3)³. What is the integer part of F (the largest integer ≤ F)?",
+      "options": [
+        "51",
+        "49",
+        "50",
+        "52"
+      ],
+      "correctIndex": 0,
+      "explanation": "Expanding the conjugate sum gives (2 + √3)³ + (2 − √3)³ = 2(2³) + 6(2)(√3)² = 16 + 36 = 52. Because 0 < 2 − √3 < 1, its cube (2 − √3)³ lies strictly between 0 and 1, so 51 < (2 + √3)³ < 52 and its integer part is 51.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q43",
+      "question": "A laboratory spectrometer converts the exact rational ratio R = 441 ÷ (2⁴ × 5⁷ × 3 × 7²) into a decimal. Which statement accurately describes R?",
+      "options": [
+        "Non-terminating recurring decimal",
+        "Terminating decimal with 4 decimal places",
+        "Terminating decimal with 11 decimal places",
+        "Terminating decimal with 7 decimal places"
+      ],
+      "correctIndex": 3,
+      "explanation": "Factorising the numerator gives 441 = 3² × 7², so cancelling common factors yields R = 3 ÷ (2⁴ × 5⁷). Because the reduced denominator contains only powers of 2 and 5 with maximum exponent 7, R terminates after 7 decimal places.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q44",
+      "question": "In a digital signal processor, the fraction 23 ÷ 148 is expanded as an infinite decimal 0.d₁d₂d₃... . What is the sum of the first 100 digits after the decimal point (d₁ + d₂ + ... + d₁₀₀)?",
+      "options": [
+        "297",
+        "300",
+        "303",
+        "306"
+      ],
+      "correctIndex": 2,
+      "explanation": "Long division gives 23 ÷ 148 = 0.15540540540..., a 2-digit prefix (1, 5) followed by 32 full cycles of (5, 4, 0) plus the first two digits (5, 4) of the 33rd cycle (since 100 − 2 = 3 × 32 + 2). Thus the sum is (1 + 5) + 32(5 + 4 + 0) + (5 + 4) = 6 + 288 + 9 = 303.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q45",
+      "question": "When the fraction 1980 ÷ (2⁷ × 5⁵ × 3³ × 7 × 11) is expressed in its minimal recurring decimal form, how many non-repeating digits appear after the decimal point before the repeating block begins?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Factorising 1980 = 2² × 3² × 5 × 11 reduces the fraction to 1 ÷ (2⁵ × 5⁴ × 3 × 7) = 5 ÷ (21 × 10⁵). Since 5 ÷ 21 = 0.238095238095... is purely recurring, dividing by 10⁵ shifts the decimal point left by 5 places, leaving exactly 5 non-repeating zeros before 238095 repeats.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q46",
+      "question": "In an automated ledger check, p and q are distinct non-zero digits (p > q) forming the repeating decimals x = 0.pqpqpq... and y = 0.pqqqqq... . If x − y = 1 ÷ 165, how many ordered pairs (p, q) satisfy this equation?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Expressing both decimals as fractions gives x − y = (10p + q)/99 − (9p + q)/90 = (p − q)/990. Setting (p − q)/990 = 1/165 = 6/990 yields p − q = 6, which for non-zero digits 1 ≤ q < p ≤ 9 has exactly 3 solutions: (7, 1), (8, 2), and (9, 3).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q47",
+      "question": "A precision milling machine sets A = 2⁶ × 3² × 5² × 7 and selects the smallest positive integer B such that LCM(A, B) = 2⁶ × 3² × 5³ × 7 and the decimal expansion of B ÷ A terminates. What is the value of B?",
+      "options": [
+        "125",
+        "1125",
+        "504000",
+        "7875"
+      ],
+      "correctIndex": 3,
+      "explanation": "From LCM(A, B) = 2⁶ × 3² × 5³ × 7 with A = 2⁶ × 3² × 5² × 7, B must have 5³ and at most 2⁶, 3², 7¹. For B ÷ A to terminate, its reduced denominator cannot contain 3 or 7, forcing 3² and 7¹ in B; choosing the smallest allowed power 2⁰ gives B = 3² × 5³ × 7 = 7875.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q48",
+      "question": "A combinatorics security module computes M(n) = √(1! + 2! + 3! + ... + n!) for positive integers n ≥ 1 (where k! = 1 × 2 × ... × k). For how many positive integers n is M(n) a rational number?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "Infinitely many"
+      ],
+      "correctIndex": 0,
+      "explanation": "For n = 1, 2, 3, 4, the sum Sₙ = 1! + 2! + ... + n! takes values 1 = 1², 3, 9 = 3², and 33, so M(n) is rational for n = 1 and n = 3. For every n ≥ 5, all terms from 5! onward end in 0, so Sₙ ends in 3; since no perfect square can end in 3, M(n) is irrational for all n ≥ 5.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q49",
+      "question": "Three integer signal frequencies f₁, f₂, and f₃ (in Hz) satisfy HCF(f₁, f₂) = 12, HCF(f₂, f₃) = 18, HCF(f₁, f₃) = 30, and LCM(f₁, f₂, f₃) = 1800. What is the minimum possible value of f₁ + f₂ + f₃?",
+      "options": [
+        "186 Hz",
+        "462 Hz",
+        "582 Hz",
+        "606 Hz"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prime factorisations of the HCFs and LCM = 2³ × 3² × 5² require f₁ = 2ᵃ¹ × 3¹ × 5ᶜ¹, f₂ = 2ᵃ² × 3² × 5⁰, and f₃ = 2¹ × 3² × 5ᶜ³, with {a₁, a₂} containing 2 and 3, and {c₁, c₃} containing 1 and 2. Allocating the larger power 5² to f₁ and 2³ to f₂ minimises the sum at (f₁, f₂, f₃) = (300, 72, 90), giving 300 + 72 + 90 = 462 Hz.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s9-q50",
+      "question": "In an automated logistics network, a calibration fraction F is computed in three steps: (1) A is the largest 3-digit integer that leaves a remainder of 3 when divided by 12, 16, and 20; (2) B is the total number of positive factors of A; (3) F = B ÷ (A − 3). Which statement accurately describes the decimal expansion of F?",
+      "options": [
+        "Non-terminating recurring decimal",
+        "Terminating decimal with 4 decimal places",
+        "Terminating decimal with 6 decimal places",
+        "Terminating decimal with 5 decimal places"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since LCM(12, 16, 20) = 240, the largest 3-digit integer leaving remainder 3 is A = 240 × 4 + 3 = 963 = 3² × 107, which has B = (2 + 1)(1 + 1) = 6 positive factors. Thus F = 6 ÷ (963 − 3) = 6 ÷ 960 = 1 ÷ 160 = 1 ÷ (2⁵ × 5¹), which terminates after 5 decimal places.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

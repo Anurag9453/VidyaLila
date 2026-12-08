@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-arithmetic-progressions",
+  "chapterTitle": "Arithmetic Progressions (AP)",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 4,
+  "difficulty": "Intermediate",
+  "durationMinutes": 50,
+  "questions": [
+    {
+      "id": "class-10-arithmetic-progressions-s4-q1",
+      "question": "Which of the following domestic observations represents an Arithmetic Progression (AP)?",
+      "options": [
+        "A water-purifier cartridge traps 2 g of sediment in Week 1, 4 g in Week 2, 8 g in Week 3, and 16 g in Week 4.",
+        "A solar battery loses 5% of its remaining capacity at the end of each year.",
+        "A freezer's frost layer starts at 2 mm and thickens by 1.5 mm every 10 days (2 mm, 3.5 mm, 5 mm, 6.5 mm).",
+        "A ceiling fan's speed halves every second after being switched off (600 rpm, 300 rpm, 150 rpm, 75 rpm)."
+      ],
+      "correctIndex": 2,
+      "explanation": "An AP has a constant difference between consecutive terms. In the freezer frost sequence, each term increases by a fixed step of d = 1.5 mm, whereas the other three change by constant multipliers (2, 0.95, and 0.5).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q2",
+      "question": "An environmental team measures the height of a fast-growing bamboo shoot every 3 days and records: Day 1: 42 cm, Day 4: 57 cm, Day 7: 72 cm, Day 10: 87 cm. Assuming steady daily growth, by how much does the bamboo grow each day?",
+      "options": [
+        "3 cm",
+        "5 cm",
+        "12 cm",
+        "15 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "From Day 1 to Day 4 (a span of 3 days), the height increases by 57 − 42 = 15 cm, and the same 15 cm increase occurs every 3 days. Thus, the daily growth rate is 15 ÷ 3 = 5 cm per day.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q3",
+      "question": "A doctor prescribes a tapering dose of an anti-inflammatory tablet: 60 mg on Day 1, decreasing by 5 mg each subsequent day (60 mg, 55 mg, 50 mg, ...). On which day will the patient take a 15 mg dose?",
+      "options": [
+        "Day 9",
+        "Day 10",
+        "Day 11",
+        "Day 12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using aₙ = a + (n − 1)d with a = 60, d = −5, and aₙ = 15 gives 15 = 60 + (n − 1)(−5). Solving −45 = −5(n − 1) yields n − 1 = 9, so n = 10 (Day 10).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q4",
+      "question": "A bottling plant increases its daily output uniformly each week: it produces 12,400 bottles per day in Week 1, and increases daily output by 650 bottles each week. In which week will daily production first exceed 18,000 bottles?",
+      "options": [
+        "Week 8",
+        "Week 9",
+        "Week 10",
+        "Week 11"
+      ],
+      "correctIndex": 2,
+      "explanation": "Here a = 12,400 and d = 650. Setting aₙ > 18,000 gives 12,400 + (n − 1)(650) > 18,000, so n − 1 > 5,600 ÷ 650 ≈ 8.62; hence n ≥ 10 (Week 10 produces 18,250 bottles/day, while Week 9 produces 17,600).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q5",
+      "question": "A household loads ₹1,500 onto a prepaid smart electricity meter on Day 1. Due to steady AC use, the balance drops by ₹65 at the end of each day (so the balance at the start of Day 2 is ₹1,435, Day 3 is ₹1,370, and so on). What is the balance at the start of Day 18?",
+      "options": [
+        "₹330",
+        "₹395",
+        "₹460",
+        "₹1,105"
+      ],
+      "correctIndex": 1,
+      "explanation": "The daily starting balances form an AP with a = 1,500 and d = −65. For Day 18, a₁₈ = 1,500 + (18 − 1)(−65) = 1,500 − 1,105 = ₹395.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q6",
+      "question": "In an automated 3D-printing facility, nozzle wear causes layer-thickness error to increase by a constant amount each month. The error is 24 μm in Month 3 and 52 μm in Month 7. What was the error in Month 1?",
+      "options": [
+        "10 μm",
+        "7 μm",
+        "14 μm",
+        "17 μm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using a₃ = a + 2d = 24 and a₇ = a + 6d = 52, subtracting the equations gives 4d = 28, so d = 7 μm. Substituting back gives a = 24 − 2(7) = 10 μm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q7",
+      "question": "A city's clean-air programme reduces average annual PM2.5 levels by a fixed amount each year. The level was 68 μg/m³ in Year 4 and 48 μg/m³ in Year 9. In which year will the PM2.5 level reach the target of 24 μg/m³?",
+      "options": [
+        "Year 14",
+        "Year 15",
+        "Year 16",
+        "Year 18"
+      ],
+      "correctIndex": 1,
+      "explanation": "From a₄ = a + 3d = 68 and a₉ = a + 8d = 48, we get 5d = −20, so d = −4 μg/m³ per year and a = 68 − 3(−4) = 80. Setting 80 + (n − 1)(−4) = 24 gives 4(n − 1) = 56, so n = 15.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q8",
+      "question": "During knee rehabilitation, a patient increases their daily walking time by a fixed number of minutes each week. They walk 26 minutes per day in Week 5 and 50 minutes per day in Week 11. How long will they walk per day in Week 15?",
+      "options": [
+        "58 minutes",
+        "62 minutes",
+        "66 minutes",
+        "70 minutes"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using a₅ = a + 4d = 26 and a₁₁ = a + 10d = 50 gives 6d = 24, so d = 4 minutes/week. Thus, in Week 15, the duration is a₁₅ = a₁₁ + 4d = 50 + 4(4) = 66 minutes.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q9",
+      "question": "Consider the following statements about an industrial cooling tower:\nAssertion (A): If the water temperature drops by 2.5 °C every hour starting from 85 °C (85 °C, 82.5 °C, 80 °C, ...), then the 10th term of this AP is 60 °C.\nReason (R): The nth term of an AP with first term a and common difference d is given by aₙ = a + (n − 1)d.",
+      "options": [
+        "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+        "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+        "(A) is true, but (R) is false.",
+        "(A) is false, but (R) is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "Reason (R) is the standard formula aₙ = a + (n − 1)d, which is true. Applying it with a = 85, d = −2.5, and n = 10 gives a₁₀ = 85 + 9(−2.5) = 62.5 °C (not 60 °C), so Assertion (A) is false.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q10",
+      "question": "A community solar microgrid generates 180 kWh on Day 1 of spring, and increasing daylight boosts daily output by 12 kWh each day. What is the total energy generated over the first 15 days?",
+      "options": [
+        "2,610 kWh",
+        "3,960 kWh",
+        "4,050 kWh",
+        "4,140 kWh"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using Sₙ = (n/2)[2a + (n − 1)d] with a = 180, d = 12, and n = 15 gives S₁₅ = (15/2)[360 + 14 × 12] = (15/2)(528) = 15 × 264 = 3,960 kWh.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q11",
+      "question": "To save for a washing machine, Maya sets aside ₹400 in Month 1, ₹450 in Month 2, ₹500 in Month 3, increasing her deposit by ₹50 each month. What is her total savings at the end of 2 years?",
+      "options": [
+        "₹16,200",
+        "₹18,600",
+        "₹23,400",
+        "₹24,000"
+      ],
+      "correctIndex": 2,
+      "explanation": "Here a = 400, d = 50, and 2 years = 24 months (n = 24). Then S₂₄ = (24/2)[2(400) + 23(50)] = 12(800 + 1,150) = 12 × 1,950 = ₹23,400.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q12",
+      "question": "In a timber yard, 190 logs are stacked in horizontal rows so that there are 28 logs in the bottom row, 26 in the next row above, 24 in the next, and so on. How many rows are formed, and how many logs are in the top row?",
+      "options": [
+        "10 rows, with 10 logs in the top row",
+        "19 rows, with 8 logs in the top row",
+        "10 rows, with 8 logs in the top row",
+        "12 rows, with 6 logs in the top row"
+      ],
+      "correctIndex": 0,
+      "explanation": "With a = 28, d = −2, and Sₙ = 190, we get (n/2)[56 − 2(n − 1)] = 190, which simplifies to n² − 29n + 190 = 0, giving n = 10 or n = 19. Since n = 19 gives a₁₉ = −8 logs (impossible), there are 10 rows with a₁₀ = 28 + 9(−2) = 10 logs in the top row.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q13",
+      "question": "A mobile health clinic administers 140 vaccinations on Day 1 of a drive and increases its daily count by a fixed number each day. Over 10 days, it administers 2,120 vaccinations in total. How many vaccinations did it administer on Day 10?",
+      "options": [
+        "212",
+        "268",
+        "284",
+        "300"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using Sₙ = (n/2)(a + l) with S₁₀ = 2,120, n = 10, and a = 140 gives 2,120 = 5(140 + a₁₀). Dividing by 5 gives 424 = 140 + a₁₀, so a₁₀ = 284.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q14",
+      "question": "A coastal cleanup drive collects 450 kg of plastic waste in Week 1, increasing its weekly collection by 75 kg each week. How many weeks will it take to collect a cumulative total of 6.75 tonnes of plastic waste? (1 tonne = 1,000 kg)",
+      "options": [
+        "8 weeks",
+        "9 weeks",
+        "10 weeks",
+        "15 weeks"
+      ],
+      "correctIndex": 1,
+      "explanation": "Converting 6.75 tonnes to 6,750 kg with a = 450 and d = 75 gives (n/2)[900 + 75(n − 1)] = 6,750. Simplifying yields n² + 11n − 180 = 0, or (n + 20)(n − 9) = 0, so n = 9 weeks.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q15",
+      "question": "A landscaper builds a tiered stone patio with 12 semicircular rows of paving stones. The innermost row uses 14 stones, and each outward row requires 6 more stones than the previous row. If each stone costs ₹45, what is the total cost of the stones needed?",
+      "options": [
+        "₹3,600",
+        "₹21,600",
+        "₹24,300",
+        "₹25,380"
+      ],
+      "correctIndex": 3,
+      "explanation": "With a = 14, d = 6, and n = 12, the total number of stones is S₁₂ = (12/2)[2(14) + 11(6)] = 6 × 94 = 564. At ₹45 per stone, the total cost is 564 × 45 = ₹25,380.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q16",
+      "question": "A CNC lathe purchased by a workshop for ₹8,40,000 depreciates by a fixed amount every year. At the end of 5 years, its value is ₹5,65,000. What will its value be at the end of 9 years?",
+      "options": [
+        "₹3,45,000",
+        "₹2,90,000",
+        "₹4,00,000",
+        "₹4,95,000"
+      ],
+      "correctIndex": 0,
+      "explanation": "Starting from ₹8,40,000 at Year 0, 5 years of equal depreciation total 8,40,000 − 5,65,000 = ₹2,75,000, or ₹55,000 per year. After 9 years, the book value is 8,40,000 − 9(55,000) = ₹3,45,000.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q17",
+      "question": "During a post-exercise recovery test, a patient's heart rate is recorded every 2 minutes:\n0 min: 152 bpm | 2 min: 141 bpm | 4 min: 130 bpm | 6 min: 119 bpm | 8 min: 108 bpm\nIf this constant rate of recovery continues, after how many minutes will the heart rate reach 75 bpm?",
+      "options": [
+        "7 minutes",
+        "8 minutes",
+        "14 minutes",
+        "16 minutes"
+      ],
+      "correctIndex": 2,
+      "explanation": "The heart rate drops by 11 bpm every 2 minutes. To drop from 152 bpm to 75 bpm requires a total decrease of 77 bpm, which takes 77 ÷ 11 = 7 intervals of 2 minutes, or 14 minutes.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q18",
+      "question": "A solar-powered borehole pump delivers 2,400 litres of water in its 1st hour of operation, 2,250 litres in its 2nd hour, 2,100 litres in its 3rd hour, and continues decreasing by 150 litres each hour until it shuts off when hourly output would reach 0 litres. What is the total volume of water pumped before it shuts off?",
+      "options": [
+        "20,400 litres",
+        "19,200 litres",
+        "21,600 litres",
+        "22,800 litres"
+      ],
+      "correctIndex": 0,
+      "explanation": "With a = 2,400 and d = −150, the last positive-output hour is aₙ = 150, giving 2,400 − 150(n − 1) = 150, so n = 16 hours. The total volume is S₁₆ = (16/2)(2,400 + 150) = 8 × 2,550 = 20,400 litres.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q19",
+      "question": "A family buys a solar inverter worth ₹48,000 on an interest-free plan repaid in 12 monthly instalments. Each instalment after the first decreases by ₹400. What is the amount of the first instalment?",
+      "options": [
+        "₹1,800",
+        "₹4,000",
+        "₹5,800",
+        "₹6,200"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using S₁₂ = (12/2)[2a + 11(−400)] = 48,000 gives 6(2a − 4,400) = 48,000, so 2a − 4,400 = 8,000. Solving gives 2a = 12,400, so the first instalment is a = ₹6,200.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q20",
+      "question": "An automated textile loom runs for 11 consecutive shifts, increasing its fabric output by a constant length each shift. If it weaves 290 m in the 4th shift and 410 m in the 8th shift, what is the total length of fabric woven across all 11 shifts?",
+      "options": [
+        "3,190 m",
+        "3,500 m",
+        "3,630 m",
+        "3,850 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "In an 11-term AP, equidistant terms share the same sum: a₁ + a₁₁ = a₄ + a₈ = 290 + 410 = 700 m. Therefore, S₁₁ = (11/2)(a₁ + a₁₁) = (11/2)(700) = 3,850 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q21",
+      "question": "In a 16-week clinical trial, a lab recruits 15 volunteers in Week 1, 19 in Week 2, 23 in Week 3, and continues increasing weekly recruitment by 4. How many MORE volunteers are recruited in the second half of the trial (Weeks 9 to 16) than in the first half (Weeks 1 to 8)?",
+      "options": [
+        "256",
+        "488",
+        "512",
+        "720"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using a = 15 and d = 4, S₈ = 4[30 + 7(4)] = 232 volunteers in Weeks 1–8, and S₁₆ = 8[30 + 15(4)] = 720 volunteers in total. Weeks 9–16 recruit 720 − 232 = 488 volunteers, which is 488 − 232 = 256 more than Weeks 1–8.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q22",
+      "question": "In a geothermal borewell, the rock temperature is 22 °C at the surface (0 m depth) and increases uniformly by 3 °C for every 100 m of depth. At what depth will the rock temperature reach 85 °C?",
+      "options": [
+        "1,900 m",
+        "2,000 m",
+        "2,200 m",
+        "2,100 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "From 22 °C at 0 m, the temperature must rise by 85 − 22 = 63 °C. At 3 °C per 100 m, this requires 63 ÷ 3 = 21 intervals of 100 m, giving a depth of 21 × 100 = 2,100 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q23",
+      "question": "Two packaging lines operate in a factory. Line A starts at 320 boxes/hour in Month 1 and increases by 30 boxes/hour each month. Line B starts at 500 boxes/hour in Month 1 and increases by 15 boxes/hour each month. In which month will both lines have the same hourly rate?",
+      "options": [
+        "Month 11",
+        "Month 12",
+        "Month 13",
+        "Month 14"
+      ],
+      "correctIndex": 2,
+      "explanation": "Equating the nth terms gives 320 + (n − 1)(30) = 500 + (n − 1)(15). Rearranging yields 15(n − 1) = 180, so n − 1 = 12 and n = 13 (Month 13, when both reach 680 boxes/hour).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q24",
+      "question": "Three consecutive monthly electricity bills for a small workshop form an AP: ₹(2k + 100), ₹(3k + 250), and ₹(5k − 100) for January, February, and March respectively. What was the electricity bill in February?",
+      "options": [
+        "₹1,750",
+        "₹500",
+        "₹1,100",
+        "₹2,400"
+      ],
+      "correctIndex": 0,
+      "explanation": "In an AP, twice the middle term equals the sum of the outer two terms: 2(3k + 250) = (2k + 100) + (5k − 100). Solving 6k + 500 = 7k gives k = 500, so the February bill is 3(500) + 250 = ₹1,750.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q25",
+      "question": "A wastewater treatment plant tracks the cumulative sludge removed (in kg) over n days using the formula Sₙ = 3n² + 5n. How much sludge is removed on the 7th day alone?",
+      "options": [
+        "38 kg",
+        "138 kg",
+        "182 kg",
+        "44 kg"
+      ],
+      "correctIndex": 3,
+      "explanation": "The amount removed on Day 7 alone is a₇ = S₇ − S₆. Computing S₇ = 3(7²) + 5(7) = 182 kg and S₆ = 3(6²) + 5(6) = 138 kg gives a₇ = 182 − 138 = 44 kg.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q26",
+      "question": "An environmental monitor records the dissolved oxygen concentration (in mg/L) in an industrial settling pond at equal 2-hour intervals: 9.4, 8.8, 8.2, 7.6, ... Which option correctly gives the common difference d and the concentration at the 6th reading?",
+      "options": [
+        "d = 0.6 mg/L; 6th reading = 6.4 mg/L",
+        "d = −0.6 mg/L; 6th reading = 6.4 mg/L",
+        "d = −0.6 mg/L; 6th reading = 5.8 mg/L",
+        "d = 0.6 mg/L; 6th reading = 5.8 mg/L"
+      ],
+      "correctIndex": 1,
+      "explanation": "The common difference is d = 8.8 − 9.4 = −0.6 mg/L (negative because the concentration decreases). Using aₙ = a + (n − 1)d for the 6th reading gives a₆ = 9.4 + 5(−0.6) = 6.4 mg/L.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q27",
+      "question": "During a steady rainstorm, the water depth in a domestic rain-harvesting tank increases in an AP each hour. The depth is 42 cm at 2:00 PM and 66 cm at 5:00 PM. What is the hourly rise in depth, and what was the depth at 12:00 noon earlier that day?",
+      "options": [
+        "8 cm/hour; 26 cm",
+        "6 cm/hour; 30 cm",
+        "8 cm/hour; 34 cm",
+        "6 cm/hour; 24 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "From 2:00 PM to 5:00 PM is 3 hours, so the hourly rise is d = (66 − 42) ÷ 3 = 8 cm/hour. Moving 2 hours earlier to 12:00 noon gives 42 − 2(8) = 26 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q28",
+      "question": "A medical clinic logs the remaining gas in a portable oxygen cylinder at the start of each hour of continuous use: 680 L at the start of Hour 1, 635 L at the start of Hour 2, 590 L at the start of Hour 3, and so on in an AP. At the start of which hour will the logged volume first fall below 100 L?",
+      "options": [
+        "Hour 12",
+        "Hour 13",
+        "Hour 14",
+        "Hour 15"
+      ],
+      "correctIndex": 2,
+      "explanation": "Here a = 680 and d = −45, so aₙ = 680 + (n − 1)(−45) < 100 gives 45(n − 1) > 580, or n − 1 > 12.89. Thus n − 1 = 13, so n = 14 (at the start of Hour 14, the volume is 95 L, whereas at Hour 13 it is 140 L).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q29",
+      "question": "A homeowner charges an electric scooter using a steady charger that adds 6.5% battery every 20 minutes. The battery level is logged every 20 minutes starting at 15% (0 min), 21.5% (20 min), 28% (40 min), and so on. How long will it take for the battery to reach 93%?",
+      "options": [
+        "3 hours 40 minutes",
+        "4 hours",
+        "4 hours 20 minutes",
+        "4 hours 40 minutes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Setting 15 + (n − 1)(6.5) = 93 gives 6.5(n − 1) = 78, so n − 1 = 12 intervals have elapsed. Since each interval is 20 minutes, the total charging time is 12 × 20 = 240 minutes, or 4 hours.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q30",
+      "question": "Along a straight wind-farm access road, turbines are placed at equal intervals with distance markers from the main gate forming an AP: 150 m, 240 m, 330 m, ..., 2,850 m. How many turbines are on this road, and what is the marker distance of the 4th turbine from the far end (2,850 m)?",
+      "options": [
+        "30 turbines; 2,490 m",
+        "30 turbines; 2,580 m",
+        "31 turbines; 2,490 m",
+        "31 turbines; 2,580 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "With a = 150, d = 90, and l = 2,850, solving 150 + (n − 1)(90) = 2,850 gives n − 1 = 30, so there are 31 turbines. Counting from the far end, the 4th turbine is at l − 3d = 2,850 − 270 = 2,580 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q31",
+      "question": "In an industrial composite-curing oven, the temperature increases in equal hourly steps (an AP). The temperature is 115 °C at the end of Hour 4 and 190 °C at the end of Hour 9. What was the temperature at the end of Hour 1, and at the end of which hour will it reach 265 °C?",
+      "options": [
+        "70 °C; Hour 14",
+        "70 °C; Hour 13",
+        "55 °C; Hour 14",
+        "85 °C; Hour 15"
+      ],
+      "correctIndex": 0,
+      "explanation": "Subtracting a₄ = a + 3d = 115 from a₉ = a + 8d = 190 gives 5d = 75, so d = 15 °C/hour and a = 115 − 45 = 70 °C. Solving 70 + (n − 1)(15) = 265 gives n − 1 = 13, so the oven reaches 265 °C at the end of Hour 14.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q32",
+      "question": "Hydrologists model a district's annual groundwater depth below ground level as an AP. The depth was 18.0 m in Year 3 and 24.0 m in Year 7. Under this model, in which year will the groundwater depth reach exactly twice the Year 2 depth?",
+      "options": [
+        "Year 4",
+        "Year 11",
+        "Year 12",
+        "Year 13"
+      ],
+      "correctIndex": 3,
+      "explanation": "From a₇ − a₃ = 4d = 24.0 − 18.0 = 6.0, we get d = 1.5 m/year, so Year 2 depth is a₂ = 18.0 − 1.5 = 16.5 m and Year 1 depth is 15.0 m. Reaching twice Year 2 depth (33.0 m) requires 15.0 + (n − 1)(1.5) = 33.0, giving n − 1 = 12, or Year 13.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q33",
+      "question": "In a physiotherapy programme, a patient's daily resistance-band repetitions form an AP. The number of repetitions on Day 10 is three times that on Day 3, and on Day 6 the patient performs 39 repetitions. How many repetitions did the patient perform on Day 1?",
+      "options": [
+        "6",
+        "9",
+        "12",
+        "15"
+      ],
+      "correctIndex": 1,
+      "explanation": "The condition a₁₀ = 3a₃ gives a + 9d = 3(a + 2d), so 2a = 3d and d = (2/3)a. Substituting into a₆ = a + 5d = 39 yields a + (10/3)a = (13/3)a = 39, giving a = 9 repetitions on Day 1.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q34",
+      "question": "A carpenter builds a 9-shelf spice rack whose shelf heights from bottom to top decrease in an AP. The sum of the heights of the 3rd and 7th shelves is 48 cm, and the 5th shelf is 4 cm taller than the 7th shelf. What is the height of the bottom (1st) shelf?",
+      "options": [
+        "16 cm",
+        "24 cm",
+        "32 cm",
+        "40 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "In an AP, a₃ + a₇ = 2a₅, so 2a₅ = 48 gives a₅ = 24 cm. Also a₅ − a₇ = −2d = 4 gives d = −2 cm, so the bottom (1st) shelf has height a₁ = a₅ − 4d = 24 − 4(−2) = 32 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q35",
+      "question": "A homeowner runs a garden drip-irrigation system over a 16-day dry spell. Starting at 15 minutes on Day 1, the daily watering duration increases by 3 minutes each day. What is the total watering time (in hours) over all 16 days?",
+      "options": [
+        "8.0 hours",
+        "10.0 hours",
+        "10.4 hours",
+        "12.0 hours"
+      ],
+      "correctIndex": 1,
+      "explanation": "With a = 15 min, d = 3 min, and n = 16 days, S₁₆ = (16/2)[2(15) + 15(3)] = 8(30 + 45) = 600 minutes. Dividing by 60 converts this to 10.0 hours.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q36",
+      "question": "An electrical factory winds insulated copper cable onto a drum in 20 concentric layers whose lengths form an AP. The innermost layer holds 18 m of cable and the outermost (20th) layer holds 56 m. What is the total length of cable on the drum?",
+      "options": [
+        "703 m",
+        "1,480 m",
+        "760 m",
+        "740 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using Gauss's sum formula with first term a = 18 m, last term l = 56 m, and n = 20 layers gives S₂₀ = (20/2)(18 + 56) = 10 × 74 = 740 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q37",
+      "question": "During a 12-day cardiac recovery programme, a patient's daily target step counts form an AP. If the combined steps on Day 1 and Day 12 total 9,500 steps, what is the total number of steps walked over all 12 days?",
+      "options": [
+        "28,500 steps",
+        "Cannot be determined without knowing Day 1's steps",
+        "57,000 steps",
+        "1,14,000 steps"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using Sₙ = (n/2)(a₁ + aₙ) with n = 12 and a₁ + a₁₂ = 9,500 directly gives S₁₂ = (12/2)(9,500) = 6 × 9,500 = 57,000 steps, without needing a₁ or d separately.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q38",
+      "question": "An urban forestry drive plants saplings along a highway over 10 consecutive days, increasing the number planted by 12 each day. If 840 saplings are planted in total over the 10 days, how many saplings were planted on Day 1?",
+      "options": [
+        "30 saplings",
+        "24 saplings",
+        "60 saplings",
+        "84 saplings"
+      ],
+      "correctIndex": 0,
+      "explanation": "Substituting n = 10, d = 12, and S₁₀ = 840 into Sₙ = (n/2)[2a + (n − 1)d] gives 5(2a + 108) = 840, so 2a + 108 = 168 and a = 30 saplings.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q39",
+      "question": "An apartment complex collects 45 kg of kitchen compost in Week 1, and weekly collections rise by 10 kg each week as more households join. After how many weeks will the cumulative compost collected reach 1,200 kg?",
+      "options": [
+        "10 weeks",
+        "11 weeks",
+        "12 weeks",
+        "15 weeks"
+      ],
+      "correctIndex": 2,
+      "explanation": "Setting (n/2)[2(45) + 10(n − 1)] = 1,200 simplifies to 5n² + 40n − 1,200 = 0, or n² + 8n − 240 = 0. Factoring as (n + 20)(n − 12) = 0 gives n = 12 weeks.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q40",
+      "question": "An agricultural warehouse dispatches 185+5 = 190? Wait—let me check! Wait: let's write 190 crates cleanly! Let me edit this in mind—no, I must put the exact clean text right here: A seasonal agricultural warehouse dispatches 190 crates of apples on Day 1, and daily dispatches decrease by 15 crates each day as stock runs low. What is the maximum total number of crates that can be dispatched before daily dispatches drop to zero or below?",
+      "options": [
+        "1,285 crates",
+        "1,290 crates",
+        "1,295 crates",
+        "1,300 crates"
+      ],
+      "correctIndex": 3,
+      "explanation": "Daily dispatches remain positive while 190 − 15(n − 1) > 0, giving 15n < 205, so n = 13 days (with a₁₃ = 10 crates and a₁₄ = −5). The maximum total is S₁₃ = (13/2)(190 + 10) = 1,300 crates.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q41",
+      "question": "Two regional blood banks begin a daily donor drive on the same day. Centre A collects 120 units on Day 1 and increases its daily collection by 20 units each day, while Centre B collects 200 units on Day 1 and increases its daily collection by 10 units each day. After how many days will both centres have collected the exact same cumulative total of blood units?",
+      "options": [
+        "17 days",
+        "9 days",
+        "16 days",
+        "8 days"
+      ],
+      "correctIndex": 0,
+      "explanation": "Setting the two cumulative sums equal gives (n/2)[240 + 20(n − 1)] = (n/2)[400 + 10(n − 1)]. Dividing by n/2 gives 220 + 20n = 390 + 10n, so 10n = 170 and n = 17 days (whereas Day 9 is when their daily collections are equal).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q42",
+      "question": "A municipal river-dredging barge removes 2.4 tonnes of silt in Week 1, and each week it removes 300 kg more than in the previous week. How many tonnes of silt are removed in total over the first 10 weeks?",
+      "options": [
+        "25.5 tonnes",
+        "37.5 tonnes",
+        "39.0 tonnes",
+        "51.0 tonnes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Converting 300 kg to 0.3 tonnes gives a = 2.4, d = 0.3, and n = 10. Thus S₁₀ = (10/2)[2(2.4) + 9(0.3)] = 5(4.8 + 2.7) = 37.5 tonnes.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q43",
+      "question": "Consider the following statements about a household whose cumulative water usage (in litres) over n days is given by Sₙ = 40n² + 120n:\nAssertion (A): The household's daily water usage increases by 40 litres every day.\nReason (R): For an AP, the nth term satisfies aₙ = Sₙ − Sₙ₋₁ (for n ≥ 2), and when Sₙ = An² + Bn, the common difference is d = 2A.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "From Sₙ = 40n² + 120n, we get S₁ = 160 and S₂ = 400, so a₁ = 160 and a₂ = 400 − 160 = 240, meaning daily usage increases by d = 80 litres/day = 2(40), not 40 litres/day. Thus Assertion (A) is false, while Reason (R) is true.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q44",
+      "question": "A solar-cell assembly plant records the number of defective cells rejected during quality checks across four shifts of an AP production run:\nShift 2: 41 cells | Shift 5: 32 cells | Shift 8: 23 cells | Shift 11: 14 cells\nIf this linear reduction continues, how many defective cells are rejected in total across Shifts 1 through 15 combined?",
+      "options": [
+        "300 cells",
+        "330 cells",
+        "345 cells",
+        "360 cells"
+      ],
+      "correctIndex": 2,
+      "explanation": "From Shift 2 (41) to Shift 5 (32) is 3 shifts, so d = (32 − 41) ÷ 3 = −3 cells/shift, giving a₁ = 41 − (−3) = 44 and a₁₅ = 44 + 14(−3) = 2. Therefore S₁₅ = (15/2)(44 + 2) = 15 × 23 = 345 cells.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q45",
+      "question": "Two neighbouring eco-villages expand their rooftop solar capacity each year in Arithmetic Progressions. If the ratio of the total installed capacity of Village P to Village Q after n years is (3n + 5) : (5n + 7), what is the ratio of the capacity added in Year 6 alone by Village P to that added in Year 6 by Village Q?",
+      "options": [
+        "19 : 31",
+        "23 : 37",
+        "5 : 8",
+        "41 : 67"
+      ],
+      "correctIndex": 0,
+      "explanation": "The ratio of nth terms a₆/a'₆ = (a₁ + 5d₁)/(a₂ + 5d₂) matches the ratio of sums Sₙ/S'ₙ = [a₁ + ((n − 1)/2)d₁]/[a₂ + ((n − 1)/2)d₂] when (n − 1)/2 = 5, i.e., n = 11. Substituting n = 11 gives (3×11 + 5) : (5×11 + 7) = 38 : 62 = 19 : 31.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q46",
+      "question": "A wetland bird sanctuary counts migratory cranes every January: 215 cranes were recorded in 2018, and the count increased in an AP to 341 cranes in 2025. If this trend continues, in which year will the count first exceed 450 cranes?",
+      "options": [
+        "2030",
+        "2031",
+        "2032",
+        "2033"
+      ],
+      "correctIndex": 2,
+      "explanation": "Taking 2018 as n = 1 (a₁ = 215) and 2025 as n = 8 (a₈ = 341) gives 7d = 126, so d = 18 cranes/year. Solving 215 + 18(n − 1) > 450 gives 18(n − 1) > 235, so n − 1 ≥ 14 and n = 15, corresponding to 2018 + 14 = 2032 (467 cranes, up from 449 in 2031).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q47",
+      "question": "During a 30-day winter month, a household's daily heating-gas usage starts at 1.2 m³ on Day 1 and rises by 0.1 m³ each day up to Day 15. From Day 16 to Day 30, it drops by 0.1 m³ each day (so Day 16 matches Day 15, Day 17 matches Day 14, and so on down to Day 30). What is the total gas consumed over all 30 days?",
+      "options": [
+        "28.5 m³",
+        "39.0 m³",
+        "79.5 m³",
+        "57.0 m³"
+      ],
+      "correctIndex": 3,
+      "explanation": "For Days 1–15, a = 1.2, d = 0.1, and a₁₅ = 1.2 + 14(0.1) = 2.6 m³, so S₁₅ = (15/2)(1.2 + 2.6) = 28.5 m³. Because Days 16–30 mirror Days 15 down to 1, the total for all 30 days is 2 × 28.5 = 57.0 m³.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q48",
+      "question": "An automated beverage-canning line stamps sequential serial numbers from #101 to #500 on a test batch. Every serial number divisible by 7 is pulled for pressure testing and logged in a ledger. What is the sum of all the serial numbers logged in the ledger?",
+      "options": [
+        "16,856",
+        "17,157",
+        "17,892",
+        "34,314"
+      ],
+      "correctIndex": 1,
+      "explanation": "The serial numbers divisible by 7 between 101 and 500 form an AP from 105 (7 × 15) to 497 (7 × 71), which has n = 71 − 15 + 1 = 57 terms. Their sum is S₅₇ = (57/2)(105 + 497) = 57 × 301 = 17,157.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q49",
+      "question": "During a 9-step vaccine-thawing protocol, target chamber temperatures increase in an AP from Step 1 to Step 9. The temperature is −16 °C at Step 3 and −4 °C at Step 6. What is the temperature at Step 1, and at which step does the chamber reach 0 °C?",
+      "options": [
+        "−24 °C; Step 7",
+        "−24 °C; Step 8",
+        "−8 °C; Step 7",
+        "−28 °C; Step 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "From a₆ − a₃ = 3d = −4 − (−16) = 12, we obtain d = +4 °C per step, so Step 1 is a₁ = −16 − 2(4) = −24 °C. Solving −24 + 4(n − 1) = 0 gives n − 1 = 6, so the chamber reaches 0 °C at Step 7.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s4-q50",
+      "question": "A technician installs 12 solar garden lamps along a straight park path at equal 6 m intervals, with the supply van parked 10 m before the first lamp along the same line. Starting at the van, the technician carries one lamp at a time to its spot and returns to the van for the next, returning to the van once more after installing the 12th lamp. What is the total distance walked?",
+      "options": [
+        "516 m",
+        "956 m",
+        "1,032 m",
+        "1,104 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "The lamps are at distances 10, 16, 22, ..., 76 m from the van, so each round trip doubles these distances: 20, 32, 44, ..., 152 m (a = 20, d = 12, n = 12). Total distance walked is S₁₂ = (12/2)(20 + 152) = 6 × 172 = 1,032 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

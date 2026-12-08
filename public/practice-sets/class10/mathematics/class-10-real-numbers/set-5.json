@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-real-numbers",
+  "chapterTitle": "Real Numbers",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 5,
+  "difficulty": "Intermediate",
+  "durationMinutes": 50,
+  "questions": [
+    {
+      "id": "class-10-real-numbers-s5-q1",
+      "question": "A solar warehouse packs 1,425 LED bulbs into identical cartons of capacity c bulbs each, leaving 9 bulbs unpacked. Packing 1,910 bulbs into the same cartons leaves 14 bulbs unpacked. What is the maximum possible capacity c of each carton?",
+      "options": [
+        "12",
+        "24",
+        "48",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Subtracting the unpacked remainders gives divisible quantities 1425 − 9 = 1416 and 1910 − 14 = 1896, so the maximum capacity is HCF(1416, 1896) = 24. Since 24 > 14, both remainders satisfy Euclid's division lemma condition 0 ≤ r < c.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q2",
+      "question": "An architect is tiling a rectangular courtyard measuring 15.17 m by 9.02 m with the largest possible uniform square granite tiles without cutting any tile. Using Euclid's division algorithm on the dimensions in centimetres, what are the side length of each square tile and the total number of tiles needed?",
+      "options": [
+        "41 cm; 814 tiles",
+        "41 cm; 59 tiles",
+        "82 cm; 203 tiles",
+        "37 cm; 902 tiles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Converting to centimetres gives 1,517 cm and 902 cm; by Euclid's division algorithm (1517 = 902 × 1 + 615, 902 = 615 × 1 + 287, 615 = 287 × 2 + 41, 287 = 41 × 7), the side length is HCF(1517, 902) = 41 cm. The total number of square tiles is (1517 ÷ 41) × (902 ÷ 41) = 37 × 22 = 814.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q3",
+      "question": "A bank's automated cash-sorting machine groups notes into sets of 6 and logs the leftover count r after each batch, so every batch total satisfies N = 6q + r (0 ≤ r < 6). If a technician filters only batches where N is an odd number not divisible by 3, which values of r can appear in the log?",
+      "options": [
+        "1, 3, or 5",
+        "1 or 3",
+        "1 or 5",
+        "2 or 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Writing N = 6q + r with 0 ≤ r < 6, even remainders (0, 2, 4) yield even N, and r = 3 gives N = 6q + 3 = 3(2q + 1), which is divisible by 3. Only r = 1 and r = 5 produce odd batches not divisible by 3.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q4",
+      "question": "A space probe transmits telemetry frames in 210-second cycles and calibration pulses in 55-second cycles. Engineers compute d = HCF(210, 55) and express d = 210x + 55y with 0 < x < 11 to compute phase offsets. What are the values of d and (x, y)?",
+      "options": [
+        "d = 5; (x, y) = (4, −15)",
+        "d = 5; (x, y) = (6, −23)",
+        "d = 10; (x, y) = (1, −3)",
+        "d = 5; (x, y) = (5, −19)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Applying Euclid's division algorithm gives 210 = 55 × 3 + 45, 55 = 45 × 1 + 10, 45 = 10 × 4 + 5, and 10 = 5 × 2 + 0, so d = 5. Back-substituting: 5 = 45 − 4(55 − 45) = 5(45) − 4(55) = 5(210 − 3 × 55) − 4(55) = 210(5) + 55(−19), which satisfies 0 < x < 11.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q5",
+      "question": "In an ecological simulation, a biomass counter takes the value N = 12⁴ × 15⁶ × 7². According to the Fundamental Theorem of Arithmetic, how many consecutive zeros appear at the end of N?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the Fundamental Theorem of Arithmetic, N = (2² × 3)⁴ × (3 × 5)⁶ × 7² = 2⁸ × 3¹⁰ × 5⁶ × 7². Each trailing zero comes from one pair of (2 × 5), so the number of consecutive trailing zeros is min(8, 6) = 6.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q6",
+      "question": "A chemistry lab logs a reaction time constant T (in ms) as T = 7 × 11 × 13 × 17 + 13 × 17. Which of the following gives the unique prime factorisation of T?",
+      "options": [
+        "2 × 3 × 13² × 17",
+        "13 × 17 × 78",
+        "2 × 3 × 13 × 17",
+        "T is a prime number"
+      ],
+      "correctIndex": 0,
+      "explanation": "Factoring out the common terms gives T = 13 × 17 × (7 × 11 + 1) = 13 × 17 × 78. Since 78 is composite (78 = 2 × 3 × 13), the unique prime factorisation of T is 2 × 3 × 13² × 17.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q7",
+      "question": "A logistics warehouse stores 540 identical cubic crates. Let p be the smallest positive integer by which 540 must be multiplied to arrange all crates into a flat square grid (a² crates), and q be the smallest positive integer by which 540 must be multiplied to stack them into a single solid cube (b³ crates). What is the value of q − p?",
+      "options": [
+        "15",
+        "25",
+        "35",
+        "50"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prime factorising gives 540 = 2² × 3³ × 5¹. To make every exponent even (a square), we need p = 3¹ × 5¹ = 15; to make every exponent a multiple of 3 (a cube), we need q = 2¹ × 5² = 50, so q − p = 50 − 15 = 35.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q8",
+      "question": "Consider the following statements for any natural number n:\nAssertion (A): The number 21ⁿ can never end with the digit 0 or 2.\nReason (R): By the Fundamental Theorem of Arithmetic, the unique prime factorisation of 21ⁿ is 3ⁿ × 7ⁿ, which contains neither 2 nor 5 as a prime factor.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+        "Assertion (A) is true, but Reason (R) is false.",
+        "Assertion (A) is false, but Reason (R) is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "A number ending in 0 or 2 must be divisible by 2, yet 21ⁿ = 3ⁿ × 7ⁿ contains neither 2 nor 5 by the uniqueness of prime factorisation. Thus Assertion (A) and Reason (R) are both true, and Reason (R) correctly explains Assertion (A).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q9",
+      "question": "At a busy junction, three automated traffic signals change every 48 seconds, 72 seconds, and 108 seconds respectively. If all three change simultaneously at 08:20:00 AM, at what time will they next change simultaneously, and how many full cycles will the 48-second signal have completed in that interval?",
+      "options": [
+        "08:24:32 AM; 9 cycles",
+        "08:27:12 AM; 9 cycles",
+        "08:27:12 AM; 6 cycles",
+        "08:23:36 AM; 4 cycles"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using prime factorisation (48 = 2⁴ × 3, 72 = 2³ × 3², 108 = 2² × 3³), LCM(48, 72, 108) = 2⁴ × 3³ = 432 seconds, which equals 7 minutes 12 seconds after 08:20:00 AM (08:27:12 AM). In 432 seconds, the 48-second light completes 432 ÷ 48 = 9 full cycles.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q10",
+      "question": "Two cooling pumps in a power plant operate with cycle durations T₁ and T₂ (in minutes) in the ratio 4 : 7. Maintenance logs confirm that HCF(T₁, T₂) + LCM(T₁, T₂) = 348 minutes. What is the positive difference |T₁ − T₂| between their cycle durations?",
+      "options": [
+        "12 minutes",
+        "36 minutes",
+        "48 minutes",
+        "84 minutes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let T₁ = 4x and T₂ = 7x, where x = HCF(T₁, T₂) since HCF(4, 7) = 1, giving LCM(T₁, T₂) = 28x. Solving x + 28x = 348 yields 29x = 348, so x = 12 and |T₁ − T₂| = 3x = 36 minutes.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q11",
+      "question": "A telecommunications engineer configures a frequency divider M = 2ᵃ × 3ᵇ × 5ᶜ (in kHz) satisfying these diagnostic logs:\n• HCF(M, 48) = 24\n• HCF(M, 75) = 15\n• LCM(M, 15) = 360\nWhat is the value of 3a + 2b + c?",
+      "options": [
+        "12",
+        "15",
+        "17",
+        "14"
+      ],
+      "correctIndex": 3,
+      "explanation": "From HCF(M, 48 = 2⁴ × 3) = 2³ × 3, we get a = 3 and b ≥ 1; from HCF(M, 75 = 3 × 5²) = 3 × 5, we get c = 1; and from LCM(M, 15 = 3 × 5) = 2³ × 3² × 5, we get b = 2. Therefore (a, b, c) = (3, 2, 1) and 3a + 2b + c = 9 + 4 + 1 = 14.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q12",
+      "question": "Three swimmers complete one lap of a pool in 12 s, 18 s, and 30 s respectively. A student computes HCF(12, 18, 30) = 6 and claims they will next meet at the starting wall after LCM = (12 × 18 × 30) ÷ 6 = 1,080 s. Why is this calculation wrong, and what is the true LCM?",
+      "options": [
+        "The identity HCF × LCM = product of numbers holds only for two integers, not three; the true LCM is 180 s.",
+        "The HCF of 12, 18, and 30 is 3, not 6; the true LCM is 360 s.",
+        "The product 12 × 18 × 30 must be divided by 2 × HCF = 12; the true LCM is 540 s.",
+        "The identity holds for three numbers, so the true LCM is 1080 s provided all times are converted to minutes first."
+      ],
+      "correctIndex": 0,
+      "explanation": "The relation HCF(a, b) × LCM(a, b) = a × b applies only to two positive integers, not three. Prime factorising 12 = 2² × 3, 18 = 2 × 3², and 30 = 2 × 3 × 5 gives the true LCM = 2² × 3² × 5 = 180 s.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q13",
+      "question": "Two automated factory drones fly circular inspection loops whose flight durations (in minutes) are both greater than 15 minutes. Their HCF is 12 minutes and their LCM is 180 minutes. What is the sum of their two flight durations?",
+      "options": [
+        "72 minutes",
+        "108 minutes",
+        "96 minutes",
+        "192 minutes"
+      ],
+      "correctIndex": 2,
+      "explanation": "Writing the durations as 12x and 12y with HCF(x, y) = 1 gives LCM = 12xy = 180, so xy = 15. The coprime factor pairs are (1, 15) → (12, 180) and (3, 5) → (36, 60); since both exceed 15 minutes, the durations are 36 and 60 minutes, summing to 96 minutes.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q14",
+      "question": "A civil engineer designs a bridge brace of length L = 4 + 3√2 metres. To prove by contradiction that L is irrational (given √2 is irrational), she assumes L = p/q where p and q are integers (q ≠ 0). Which rearranged equation and closure property establish the contradiction?",
+      "options": [
+        "√2 = (p − 4q)/(3q); rational numbers are closed under subtraction and non-zero division.",
+        "√2 = (p + 4q)/(3q); rational numbers are always positive.",
+        "4 = (p/q) − 3√2; the difference of two irrational numbers is always irrational.",
+        "3√2 = (p − 4)/q; subtracting an integer from a fraction changes only the numerator."
+      ],
+      "correctIndex": 0,
+      "explanation": "Assuming 4 + 3√2 = p/q (p, q integers, q ≠ 0) rearranges to √2 = (p − 4q)/(3q). Because rational numbers are closed under subtraction and non-zero division, (p − 4q)/(3q) is rational, contradicting the irrationality of √2.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q15",
+      "question": "In an optics experiment, two laser path differences (in mm) are d₁ = 5 + √7 and d₂ = 5 − √7. A student asserts: 'Because d₁ and d₂ are both irrational, their sum d₁ + d₂ and product d₁ × d₂ must also be irrational.' Which statement is correct?",
+      "options": [
+        "Only d₁ + d₂ = 10 is rational, while d₁ × d₂ = 25 − 7√7 is irrational.",
+        "Both d₁ + d₂ = 10 and d₁ × d₂ = 18 are rational, disproving the student's claim.",
+        "d₁ + d₂ = 10 is rational, while d₁ × d₂ = 18 is irrational because it originated from √7.",
+        "Both d₁ + d₂ and d₁ × d₂ are irrational because operating on two irrational numbers always yields an irrational result."
+      ],
+      "correctIndex": 1,
+      "explanation": "Both d₁ + d₂ = (5 + √7) + (5 − √7) = 10 and d₁ × d₂ = 5² − (√7)² = 25 − 7 = 18 are integers, hence rational. This shows that the sum or product of two irrational numbers can be rational.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q16",
+      "question": "A student mimics the proof of √2's irrationality to 'prove' √4 is irrational:\nStep 1: Assume √4 = a/b in lowest terms (HCF(a, b) = 1, b ≠ 0).\nStep 2: Squaring gives 4b² = a², so 4 divides a².\nStep 3: Hence 4 divides a, so a = 4k.\nStep 4: Substituting gives 4b² = 16k², so b² = 4k², meaning 4 divides b and contradicting HCF(a, b) = 1.\nWhere does this false proof break down?",
+      "options": [
+        "Step 1, because √4 cannot be written as a fraction in lowest terms.",
+        "Step 2, because squaring a/b gives a²/b rather than a²/b².",
+        "Step 3, because 4 is composite, so 4 dividing a² does not guarantee 4 divides a (for example, 4 divides 2² but not 2).",
+        "Step 4, because 4b² = 16k² simplifies to b² = 8k²."
+      ],
+      "correctIndex": 2,
+      "explanation": "The lemma 'if p divides a², then p divides a' holds only when p is prime (or square-free). Because 4 is composite (2²), 4 dividing a² does not imply 4 divides a—for instance, 4 divides 2² = 4 even though 4 does not divide 2.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q17",
+      "question": "Consider the following statements for a rational number k and an irrational number x:\nAssertion (A): The product k × x is always an irrational number.\nReason (R): If k × x = r (a rational number) and k ≠ 0, then x = r/k would be rational, contradicting that x is irrational.",
+      "options": [
+        "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+        "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+        "Assertion (A) is true, but Reason (R) is false.",
+        "Assertion (A) is false, but Reason (R) is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "Assertion (A) is false because k = 0 is a rational number and 0 × x = 0, which is rational. Reason (R) is true because when k ≠ 0, k × x = r implies x = r/k would be rational, contradicting the irrationality of x.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q18",
+      "question": "A banking application tests four fractional interest multipliers to see which ones can be stored as exact terminating decimals:\nI. 21/120   II. 77/210   III. 39/150   IV. 91/280\nWhich multipliers have terminating decimal expansions?",
+      "options": [
+        "II only",
+        "I and III only",
+        "I, III, and IV only",
+        "None of them, as all four denominators contain 3 or 7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reducing each fraction to lowest terms gives I: 7/40 (40 = 2³ × 5), II: 11/30 (30 = 2 × 3 × 5), III: 13/50 (50 = 2 × 5²), and IV: 13/40 (40 = 2³ × 5). Only I, III, and IV have denominators with prime factors restricted to 2 and 5, so they terminate.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q19",
+      "question": "A precision laboratory scale logs a mass ratio M = 63 / (2⁵ × 5² × 3²). After how many decimal places does the decimal expansion of M terminate?",
+      "options": [
+        "Does not terminate",
+        "2 decimal places",
+        "7 decimal places",
+        "5 decimal places"
+      ],
+      "correctIndex": 3,
+      "explanation": "First cancel the common factor 3² = 9 with 63 = 9 × 7 to get M = 7/(2⁵ × 5²). In lowest terms, the denominator has prime factors only of 2 and 5, so M terminates after max(5, 2) = 5 decimal places (0.00875).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q20",
+      "question": "A digital signal processor records a repeating duty-cycle ratio x = 0.1636363... (where the digits 63 repeat indefinitely). When x is written as a fraction p/q in lowest terms, what is the prime factorisation of q?",
+      "options": [
+        "5 × 11",
+        "2 × 3² × 5 × 11",
+        "3³ × 37",
+        "2 × 5 × 11"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let x = 0.163636...; then 1000x − 10x = 163 − 1 gives 990x = 162, so x = 162/990. Dividing numerator and denominator by HCF(162, 990) = 18 reduces the fraction to 9/55, whose denominator 55 has prime factorisation 5 × 11.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q21",
+      "question": "Four calibration sensors output the following constants:\n• C₁ = 0.125\n• C₂ = 0.41411411141111...\n• C₃ = 0.142857142857... (block 142857 repeats)\n• C₄ = 3.10100100010000...\nWhich statement accurately classifies these constants?",
+      "options": [
+        "Only C₁ is rational; C₃ is irrational because its decimal digits continue indefinitely.",
+        "C₁ and C₃ are rational; in lowest terms, the denominator q of C₃ has at least one prime factor other than 2 and 5.",
+        "All four constants are rational because each follows a predictable rule.",
+        "C₁ and C₃ are rational; in lowest terms, the denominator q of C₃ must be of the form 2ᵐ × 5ⁿ."
+      ],
+      "correctIndex": 1,
+      "explanation": "C₁ terminates (1/8) and C₃ has a repeating block (1/7), so both are rational; because C₃ is non-terminating recurring, its reduced denominator q must have at least one prime factor other than 2 and 5. C₂ and C₄ neither terminate nor repeat a fixed block, making them irrational.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q22",
+      "question": "A gardener has two rainwater tanks holding 504 litres and 396 litres. She finds the maximum integer bucket capacity V (in litres) that can empty both tanks in an exact whole number of scoops, and fills a third cistern equal to LCM(504, 396) litres. What fraction of the cistern does one V-litre bucket represent, and what type of decimal expansion does it have?",
+      "options": [
+        "1/154; terminating decimal",
+        "1/77; non-terminating recurring decimal",
+        "1/154; non-terminating recurring decimal",
+        "1/154; non-terminating non-recurring decimal"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prime factorising 504 = 2³ × 3² × 7 and 396 = 2² × 3² × 11 gives V = HCF = 2² × 3² = 36 L and LCM = 2³ × 3² × 7 × 11 = 5,544 L. Thus V/LCM = 36/5544 = 1/154, and since 154 = 2 × 7 × 11 has prime factors other than 2 and 5, its decimal expansion is non-terminating recurring.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q23",
+      "question": "An engineer lays out a rectangular solar panel array of width √18 m and length √50 m, alongside a walkway of length √18 + √50 m. Which statement correctly evaluates and classifies both the area (width × length) and the walkway length?",
+      "options": [
+        "Area is 30 m² (rational); walkway is √68 m (irrational).",
+        "Area is 30 m² (irrational); walkway is 8√2 m (irrational).",
+        "Area is 15√2 m² (irrational); walkway is 8√2 m (irrational).",
+        "Area is 30 m² (rational); walkway is 8√2 m (irrational)."
+      ],
+      "correctIndex": 3,
+      "explanation": "Simplifying gives √18 = 3√2 and √50 = 5√2. The area is (3√2)(5√2) = 15 × 2 = 30 m² (rational), whereas the walkway length is 3√2 + 5√2 = 8√2 m (irrational, as the product of a non-zero rational and an irrational number).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q24",
+      "question": "A programmer tests E(n) = n³ − n for n = 3, 4, 5, 6 and obtains the table values 24, 60, 120, and 210. After also checking n = 2 and factoring E(n) = (n − 1)n(n + 1), what is the largest positive integer guaranteed to divide E(n) for every integer n ≥ 2?",
+      "options": [
+        "3",
+        "6",
+        "12",
+        "30"
+      ],
+      "correctIndex": 1,
+      "explanation": "Factoring gives E(n) = (n − 1)n(n + 1), a product of three consecutive integers, so at least one factor is divisible by 2 and one by 3, guaranteeing 6 always divides E(n). Higher divisors like 12 fail for E(2) = 6 and E(6) = 210, so HCF(6, 24, 60, 120, 210) = 6 is the largest guaranteed divisor.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q25",
+      "question": "A bakery packs cookies in batches of 18, 24, or 32 cookies. Regardless of which batch size it chooses, 5 cookies are always left over. What is the smallest total number of cookies C (greater than 5) the bakery could have, and is C prime or composite?",
+      "options": [
+        "283; prime",
+        "149; prime",
+        "293; composite",
+        "293; prime"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using 18 = 2 × 3², 24 = 2³ × 3, and 32 = 2⁵, the least common multiple is LCM(18, 24, 32) = 2⁵ × 3² = 288. Adding the constant remainder gives C = 288 + 5 = 293, which has no prime factors ≤ √293 ≈ 17.1 and is therefore prime.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q26",
+      "question": "A deep-space satellite controller applies Euclid's Division Algorithm to two memory buffer capacities, 612 MB and 252 MB, to find their highest common factor d. By reversing the division steps, d is written as d = 612x + 252y for the smallest-magnitude integers x and y. What is the value of x + y?",
+      "options": [
+        "3",
+        "−3",
+        "7",
+        "−7"
+      ],
+      "correctIndex": 0,
+      "explanation": "By Euclid's Division Algorithm: 612 = 252 × 2 + 108, 252 = 108 × 2 + 36, and 108 = 36 × 3 + 0, so d = 36. Reversing the steps gives 36 = 252 − 2(612 − 2 × 252) = 612(−2) + 252(5), so x = −2, y = 5, and x + y = 3.",
+      "difficulty": "Intermediate",
+      "topicTag": "Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q27",
+      "question": "A logistics dispatcher packs N parcels into containers of 18, leaving 16 parcels over. A second batch of M parcels packed into containers of 12 leaves 11 parcels over. If both batches are combined and repacked into smaller containers of 6 parcels each, how many parcels remain?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "9"
+      ],
+      "correctIndex": 2,
+      "explanation": "By Euclid's Division Lemma, N = 18a + 16 = 6(3a + 2) + 4 and M = 12b + 11 = 6(2b + 1) + 5. Adding them gives N + M = 6(3a + 2b + 3) + 9 = 6(3a + 2b + 4) + 3, leaving a remainder of 3.",
+      "difficulty": "Intermediate",
+      "topicTag": "Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q28",
+      "question": "In a 6-cylinder engine timing test, a cycle counter n (a positive integer) leaves a remainder of 5 when divided by 6. Using Euclid's Division Lemma, what remainder does n² + 4n + 2 leave when divided by 6?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Writing n = 6q + 5 gives n² + 4n + 2 = (6q + 5)² + 4(6q + 5) + 2 = 36q² + 84q + 47 = 6(6q² + 14q + 7) + 5. Therefore, the remainder when divided by 6 is 5.",
+      "difficulty": "Intermediate",
+      "topicTag": "Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q29",
+      "question": "A chemistry technician calibrates a measuring scoop of integer capacity d mL using two chemical reservoirs containing 398 mL and 436 mL. After removing as many full scoops as possible from each reservoir, 7 mL remains in the first and 11 mL remains in the second. What is the maximum possible capacity d of the scoop?",
+      "options": [
+        "13 mL",
+        "17 mL",
+        "23 mL",
+        "34 mL"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since 7 mL and 11 mL remain, d must divide both 398 − 7 = 391 and 436 − 11 = 425, and d > 11. Using Euclid's algorithm: 425 = 391 × 1 + 34, 391 = 34 × 11 + 17, and 34 = 17 × 2 + 0, so the maximum capacity is HCF(391, 425) = 17 mL.",
+      "difficulty": "Intermediate",
+      "topicTag": "Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q30",
+      "question": "A cybersecurity engineer stores a composite session key K = 2ᵃ × 3ᵇ × 5ᶜ. When K is multiplied by 18, the prime factorisation of 18K becomes 2⁵ × 3⁴ × 5². What is the value of the product a × b × c?",
+      "options": [
+        "12",
+        "16",
+        "18",
+        "40"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since 18 = 2¹ × 3², multiplying K by 18 gives 2ᵃ⁺¹ × 3ᵇ⁺² × 5ᶜ = 2⁵ × 3⁴ × 5². By the uniqueness of prime factorisation, a = 4, b = 2, and c = 2, so a × b × c = 16.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q31",
+      "question": "In a semiconductor factory, a batch produces N = 6ⁿ × 15⁴ × 10² microchips, where n is a positive integer. If N ends in exactly 5 consecutive zeros, what is the value of n?",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Expanding into prime factors gives N = (2 × 3)ⁿ × (3 × 5)⁴ × (2 × 5)² = 2ⁿ⁺² × 3ⁿ⁺⁴ × 5⁶. The number of trailing zeros equals min(n + 2, 6) = 5, which forces n + 2 = 5, so n = 3.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q32",
+      "question": "In an acoustics lab, a standing-wave frequency ratio is F = 2⁵ × 3⁴ × 5² Hz. A technician multiplies F by the smallest positive integer k so that kF becomes a perfect cube. What is the value of k?",
+      "options": [
+        "30",
+        "45",
+        "90",
+        "180"
+      ],
+      "correctIndex": 2,
+      "explanation": "For kF to be a perfect cube, each prime exponent in 2⁵ × 3⁴ × 5² must be raised to the next multiple of 3 (6, 6, and 3). Thus k = 2¹ × 3² × 5¹ = 90.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q33",
+      "question": "A microchip fabricator produces N = 2⁴ × 3² × 7² transistors per wafer. Before shipping, all N transistors on a wafer must be split equally into test trays holding either 48, 54, or 98 transistors with no leftovers. Based on prime factorisation, which tray sizes divide N exactly?",
+      "options": [
+        "48 and 54 only",
+        "54 and 98 only",
+        "All three: 48, 54, and 98",
+        "48 and 98 only"
+      ],
+      "correctIndex": 3,
+      "explanation": "Comparing prime fingerprints against N = 2⁴ × 3² × 7²: 48 = 2⁴ × 3 and 98 = 2 × 7² have prime exponents not exceeding those of N, so both divide N. However, 54 = 2 × 3³ requires 3³, which exceeds 3² in N.",
+      "difficulty": "Intermediate",
+      "topicTag": "Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q34",
+      "question": "Two express trains leave a central terminal together at 06:00 AM on independent circular loops. Train A takes 42 minutes per loop plus a 3-minute station turnaround pause before departing again; Train B takes 50 minutes per loop plus a 10-minute turnaround pause. At what time will both trains next depart from the terminal together?",
+      "options": [
+        "07:45 AM",
+        "08:00 AM",
+        "09:00 AM",
+        "11:30 PM"
+      ],
+      "correctIndex": 2,
+      "explanation": "Including the turnaround pauses, Train A departs every 42 + 3 = 45 minutes (3² × 5) and Train B departs every 50 + 10 = 60 minutes (2² × 3 × 5). Their LCM is 2² × 3² × 5 = 180 minutes (3 hours), so they next depart together at 09:00 AM.",
+      "difficulty": "Intermediate",
+      "topicTag": "HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q35",
+      "question": "Two power-grid substations have transformer capacities A and B (in kVA), with A > B. Their HCF is 15 and their LCM is 420. If A + B = 165 kVA, what is the difference A − B between the two capacities?",
+      "options": [
+        "15 kVA",
+        "45 kVA",
+        "30 kVA",
+        "60 kVA"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let A = 15x and B = 15y with HCF(x, y) = 1 and x > y. Then LCM = 15xy = 420 gives xy = 28, and A + B = 15(x + y) = 165 gives x + y = 11, yielding x = 7 and y = 4; thus A − B = 15(7 − 4) = 45 kVA.",
+      "difficulty": "Intermediate",
+      "topicTag": "HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q36",
+      "question": "A lab technician tests whether the identity HCF × LCM = product of numbers holds for three irrigation valve intervals: 15 min, 20 min, and 25 min. By how much does the product P = 15 × 20 × 25 exceed HCF(15, 20, 25) × LCM(15, 20, 25)?",
+      "options": [
+        "6,000",
+        "0",
+        "1,500",
+        "6,750"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using 15 = 3 × 5, 20 = 2² × 5, and 25 = 5², we get HCF = 5 and LCM = 2² × 3 × 5² = 300, so HCF × LCM = 1,500. Since P = 15 × 20 × 25 = 7,500, P exceeds HCF × LCM by 7,500 − 1,500 = 6,000.",
+      "difficulty": "Intermediate",
+      "topicTag": "HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q37",
+      "question": "An event coordinator arranges folding chairs in a hall. Whether she arranges them in rows of 15, 25, or 30, there are always 4 chairs short of completing the last row. If the hall holds between 400 and 500 chairs, how many chairs are in the hall?",
+      "options": [
+        "442",
+        "450",
+        "454",
+        "446"
+      ],
+      "correctIndex": 3,
+      "explanation": "The number of chairs is 4 less than a common multiple of 15, 25, and 30. Since LCM(15, 25, 30) = 150 and the multiple between 400 and 500 is 450, the hall contains 450 − 4 = 446 chairs.",
+      "difficulty": "Intermediate",
+      "topicTag": "HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q38",
+      "question": "A carpenter has three timber beams of lengths 4.20 m, 5.40 m, and 6.60 m. She cuts all three beams into equal pieces of the maximum possible length with zero waste. How many total pieces does she get?",
+      "options": [
+        "27",
+        "54",
+        "60",
+        "81"
+      ],
+      "correctIndex": 0,
+      "explanation": "Converting to centimetres (420, 540, 660), the maximum piece length is HCF(420, 540, 660) = 2² × 3 × 5 = 60 cm. This yields 420/60 + 540/60 + 660/60 = 7 + 9 + 11 = 27 pieces.",
+      "difficulty": "Intermediate",
+      "topicTag": "HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q39",
+      "question": "A structural engineer joins two diagonal bracing rods of lengths (3√5 + 2√3) m and (7√5 − 2√3) m end-to-end. To prove that the combined length L is irrational by contradiction, she assumes L = p/q for integers p and q (q ≠ 0). Which valid contradiction statement does this directly yield?",
+      "options": [
+        "√5 + √3 = p/(10q), implying √5 + √3 is rational",
+        "√5 = p/(10q), implying √5 is rational",
+        "√3 = (p − 10q√5)/(4q), implying √3 is rational",
+        "10√5 = p/q, implying 10 is irrational"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adding the two lengths cancels +2√3 and −2√3, giving L = 10√5. Setting 10√5 = p/q gives √5 = p/(10q), which implies √5 is rational—a direct contradiction.",
+      "difficulty": "Intermediate",
+      "topicTag": "Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q40",
+      "question": "In a physics lab, a pendulum parameter is S = √3 + √7. Assuming for contradiction that S = r (where r is a positive rational number), a student rewrites this as √7 = r − √3 and squares both sides to isolate √3. Which expression equals √3?",
+      "options": [
+        "(r² − 10) / 2",
+        "(r² − 10) / (2r)",
+        "(r² + 4) / (2r)",
+        "(r² − 4) / (2r)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Squaring √7 = r − √3 gives 7 = r² − 2r√3 + 3. Rearranging gives 2r√3 = r² − 4, so √3 = (r² − 4) / (2r).",
+      "difficulty": "Intermediate",
+      "topicTag": "Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q41",
+      "question": "An audio engineer tests four voltage-gain ratios in an amplifier circuit:\n• G₁ = √12 ÷ √27\n• G₂ = (√8 + √18) ÷ √2\n• G₃ = (√45 − √5) ÷ √15\n• G₄ = √(0.09) × √(1.44)\nWhich gain ratio is irrational?",
+      "options": [
+        "G₁",
+        "G₂",
+        "G₃",
+        "G₄"
+      ],
+      "correctIndex": 2,
+      "explanation": "Simplifying each expression gives G₁ = 2√3 / (3√3) = 2/3, G₂ = 5√2 / √2 = 5, and G₄ = 0.3 × 1.2 = 0.36 (all rational). However, G₃ = 2√5 / (√3 × √5) = 2/√3 = (2√3)/3, which is irrational.",
+      "difficulty": "Intermediate",
+      "topicTag": "Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q42",
+      "question": "In the proof by contradiction that √5 is irrational, writing √5 = a/b (a, b coprime) yields 5b² = a², from which we deduce 5 divides a. Which principle justifies this deduction, and why does the same step fail if 5 is replaced by 9?",
+      "options": [
+        "Euclid's Division Lemma; 9 fails because 9 > 5",
+        "Fundamental Theorem of Arithmetic; 9 fails because 9 is composite, so 9 dividing a² does not guarantee 9 divides a (e.g., 9 divides 6² = 36, yet 9 does not divide 6)",
+        "Fundamental Theorem of Arithmetic; 9 fails because 9 is odd, so 9b² = a² cannot have coprime solutions",
+        "Terminating decimal theorem; 9 fails because √9 has a non-terminating decimal"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the Fundamental Theorem of Arithmetic, if a prime p divides a², then p divides a. This property fails for composite numbers like 9: for example, 9 divides 6² = 36, yet 9 does not divide 6.",
+      "difficulty": "Intermediate",
+      "topicTag": "Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q43",
+      "question": "A CNC milling controller converts reduced fractional inch settings p/q (with HCF(p, q) = 1 and q > 0) into decimals. A particular setting has a terminating decimal expansion that ends after exactly 4 decimal places. Which of the following CANNOT be the denominator q?",
+      "options": [
+        "250",
+        "16",
+        "400",
+        "1,250"
+      ],
+      "correctIndex": 0,
+      "explanation": "For a reduced fraction p/q to terminate in exactly 4 decimal places, q must equal 2ᵐ × 5ⁿ with max(m, n) = 4. Since 250 = 2¹ × 5³ has max(1, 3) = 3, any reduced fraction with denominator 250 terminates in 3 decimal places, never 4.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q44",
+      "question": "In a titration experiment, an acid-to-solution ratio is recorded as R = 77 / (2³ × 5 × k), where k is a single-digit prime number. For which values of k does R have a terminating decimal expansion?",
+      "options": [
+        "2 and 5 only",
+        "5 and 7 only",
+        "2, 5, and 7 only",
+        "2, 3, 5, and 7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Factoring the numerator gives 77 = 7 × 11. Single-digit primes are 2, 3, 5, and 7: k = 2 or 5 leaves only 2 and 5 in the denominator, k = 7 cancels the 7 in 77 leaving 11/(2³ × 5), while k = 3 leaves an uncancelled 3 (non-terminating).",
+      "difficulty": "Intermediate",
+      "topicTag": "The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q45",
+      "question": "In an electronics circuit, two branch currents are measured as I₁ = 0.1666... (digit 6 repeating) and I₂ = 0.2333... (digit 3 repeating) amperes. When the two currents combine in a single wire, what is the exact total current I₁ + I₂ as a reduced fraction, and what kind of decimal expansion does it have?",
+      "options": [
+        "2/5 A, which has a terminating decimal expansion",
+        "2/5 A, which has a non-terminating repeating decimal expansion",
+        "19/45 A, which has a non-terminating repeating decimal expansion",
+        "4/9 A, which has a non-terminating repeating decimal expansion"
+      ],
+      "correctIndex": 0,
+      "explanation": "Converting both repeating decimals gives I₁ = 15/90 = 1/6 and I₂ = 21/90 = 7/30. Adding them yields I₁ + I₂ = 12/30 = 2/5 A, whose denominator 5 has only prime factor 5, giving a terminating decimal (0.4 A).",
+      "difficulty": "Intermediate",
+      "topicTag": "The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q46",
+      "question": "A satellite navigation unit evaluates the exact coordinate ratio 17 / (2⁴ × 5⁷). Without performing long division, how many digits appear after the decimal point before it terminates, and what is the final non-zero digit?",
+      "options": [
+        "4 decimal places, ending in 6",
+        "7 decimal places, ending in 7",
+        "7 decimal places, ending in 6",
+        "11 decimal places, ending in 6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiplying numerator and denominator by 2³ gives (17 × 8) / (2⁷ × 5⁷) = 136 / 10⁷ = 0.0000136. Thus, the decimal terminates after max(4, 7) = 7 decimal places and its final non-zero digit is 6.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q47",
+      "question": "A delivery drone flies Route 1: 4 km east, 8 km north, and straight back to base. Next, it flies Route 2: 5 km east, 12 km north, and straight back to base. What is the difference (Route 2 − Route 1) between the total distances, and is this difference rational or irrational?",
+      "options": [
+        "(18 + 4√5) km, which is irrational",
+        "(18 − 4√5) km, which is irrational",
+        "(18 − 2√10) km, which is irrational",
+        "6 km, which is rational"
+      ],
+      "correctIndex": 1,
+      "explanation": "Route 1 has total distance 4 + 8 + √(4² + 8²) = 12 + √80 = 12 + 4√5 km, while Route 2 has total distance 5 + 12 + √(5² + 12²) = 17 + 13 = 30 km. Thus Route 2 − Route 1 = 30 − (12 + 4√5) = (18 − 4√5) km, which is irrational.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q48",
+      "question": "A calibration ratio is given as 133 / 280. Applying Euclid's Division Algorithm to 280 and 133 yields:\n• 280 = 133 × 2 + 14\n• 133 = 14 × 9 + 7\n• 14 = 7 × 2 + 0\nUsing this result to reduce 133 / 280 to lowest terms, what is the nature of its decimal expansion?",
+      "options": [
+        "Non-terminating repeating, because 280 = 2³ × 5 × 7 contains the prime factor 7",
+        "Non-terminating non-repeating, because 7 divides both numerator and denominator",
+        "Terminating after 4 decimal places, because dividing by HCF = 7 gives 19 / (2⁴ × 5)",
+        "Terminating after 3 decimal places, because dividing by HCF = 7 gives 19 / (2³ × 5)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Euclid's algorithm gives HCF(280, 133) = 7. Dividing numerator and denominator by 7 reduces 133 / 280 to 19 / 40 = 19 / (2³ × 5), which terminates after max(3, 1) = 3 decimal places.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q49",
+      "question": "In a water-treatment plant, two dosing pumps cycle every x minutes and y minutes (with x < y), where HCF(x, y) = 15 and LCM(x, y) = 210. Consider the two statements:\nAssertion (A): Knowing HCF(x, y) = 15 and LCM(x, y) = 210 uniquely determines the cycle times x and y.\nReason (R): For any two positive integers x and y, HCF(x, y) × LCM(x, y) = x × y.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 3,
+      "explanation": "Assertion (A) is false because both (15, 210) and (30, 105) have HCF 15 and LCM 210 (corresponding to coprime factor pairs 1 × 14 and 2 × 7 of 210/15 = 14). Reason (R) is a true identity for any two positive integers.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s5-q50",
+      "question": "An environmental scientist records four sensor calibration values from a water-quality probe:\n• Sensor P: 117 / (2² × 3² × 5³)\n• Sensor Q: √20 × √45\n• Sensor R: 0.27277277727777...\n• Sensor S: 13 / (2 × 5² × 7)\nWhich sensor readings have a terminating decimal expansion?",
+      "options": [
+        "P and Q only",
+        "Q only",
+        "P, Q, and S",
+        "P, Q, and R"
+      ],
+      "correctIndex": 0,
+      "explanation": "In P, 117 = 3² × 13 cancels 3², leaving 13 / (2² × 5³) = 0.026 (terminating), and Q = √900 = 30 (terminating). R is non-terminating non-repeating (irrational), while S has an uncancelled 7 in the denominator (non-terminating repeating).",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-polynomials",
+  "chapterTitle": "Polynomials",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 5,
+  "difficulty": "Intermediate",
+  "durationMinutes": 50,
+  "questions": [
+    {
+      "id": "class-10-polynomials-s5-q1",
+      "question": "In a wind-tunnel test, a quartic polynomial p(x) models lift force (in newtons) versus wing angle x (in degrees). The recorded curve crosses the x-axis upwards at x = −3, reaches a peak at x = 0, touches the x-axis from above at x = 2 without crossing, and crosses downwards at x = 6. How many distinct real zeros does p(x) have, and what is the sign of its leading coefficient?",
+      "options": [
+        "3 distinct real zeros; negative leading coefficient",
+        "4 distinct real zeros; positive leading coefficient",
+        "3 distinct real zeros; positive leading coefficient",
+        "2 distinct real zeros; negative leading coefficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "The zeros are x = −3, x = 2 (multiplicity 2 since it touches without crossing), and x = 6, giving 3 distinct real zeros. Because the curve crosses downwards at x = 6 with no further zeros, p(x) → −∞ as x → ∞, so the quartic's leading coefficient must be negative.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s5-q2",
+      "question": "An architect models a parabolic bridge arch with y = ax² + bx + c, where y is the height above the road deck (in metres) and x is the horizontal distance from the west tower (in metres). The vertex of the arch is at (15, 18), and the arch meets the road deck (y = 0) at x = 3 m. At what other horizontal distance x does the arch meet the road deck, and what is the sign of b² − 4ac?",
+      "options": [
+        "x = 30 m; b² − 4ac = 0",
+        "x = 27 m; b² − 4ac > 0",
+        "x = 24 m; b² − 4ac > 0",
+        "x = 27 m; b² − 4ac < 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "A parabola is symmetric about its vertex x = 15 m, so the distance from x = 3 m to the axis of symmetry (12 m) mirrors on the right to x = 15 + 12 = 27 m. Because the graph meets the road deck at two distinct points, the discriminant b² − 4ac is strictly positive (> 0).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s5-q3",
+      "question": "During a chemical reaction, a cubic polynomial T(t) models the temperature offset (°C) at time t (minutes). Recorded sensor values are: T(0) = −8, T(1) = 3, T(2) = 0, T(3) = −5, T(4) = 0, and T(5) = 27. Which statement correctly identifies all the zeros of T(t)?",
+      "options": [
+        "Zeros at t = 2 and t = 4, plus one zero strictly between t = 1 and t = 2",
+        "Only two zeros at t = 2 and t = 4, because no other integer gives zero",
+        "Zeros at t = 2 and t = 4, plus one zero strictly between t = 0 and t = 1",
+        "Zeros at t = 2 and t = 4, plus two more zeros in (0, 1) and (4, 5)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since T(0) = −8 and T(1) = 3 have opposite signs, the continuous polynomial curve must cross the t-axis at least once in (0, 1). Combined with the known zeros at t = 2 and t = 4, that accounts for 3 zeros, which is the maximum a cubic polynomial can have.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s5-q4",
+      "question": "A rocket's test trajectory is modelled by p(x) = x² − 6x + 11, where x is horizontal distance (km) and p(x) is altitude (km) above sea level. If mission control raises the reference datum by k km so that the new relative altitude is q(x) = p(x) − k, what is the value of k for which the graph of q(x) touches the horizontal axis at exactly one point?",
+      "options": [
+        "k = 11",
+        "k = 9",
+        "k = 3",
+        "k = 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Completing the square gives p(x) = (x − 3)² + 2, so its minimum value is 2 at x = 3. Subtracting k shifts the parabola vertically to q(x) = (x − 3)² + (2 − k), which touches the horizontal axis at one point precisely when 2 − k = 0, giving k = 2.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s5-q5",
+      "question": "A café's daily profit P(x) (in hundreds of dollars) for a price adjustment x (in dollars) is modelled by P(x) = −2x² + (k + 4)x − 6. Market analysis shows the polynomial has two positive break-even price adjustments (zeros), with one being three times the other. What is the value of k?",
+      "options": [
+        "k = 4",
+        "k = −12",
+        "k = 0",
+        "k = 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "The product of the zeros is αβ = (−6)/(−2) = 3; with β = 3α and α > 0, we get 3α² = 3, so α = 1 and β = 3. The sum of the zeros is α + β = 4 = −(k + 4)/(−2) = (k + 4)/2, which yields k = 4.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s5-q6",
+      "question": "An engineer models the efficiency deviation of a smart water heater by Q(t) = 3t² − 12t + 5, where t₁ and t₂ are its two threshold time-constants (zeros of Q). Without solving for t₁ and t₂ individually, what is the value of (t₁/t₂) + (t₂/t₁)?",
+      "options": [
+        "48/5",
+        "38/5",
+        "58/5",
+        "28/5"
+      ],
+      "correctIndex": 1,
+      "explanation": "From Q(t) = 3t² − 12t + 5, we have t₁ + t₂ = 12/3 = 4 and t₁t₂ = 5/3. Rewriting (t₁/t₂) + (t₂/t₁) as [(t₁ + t₂)² − 2t₁t₂] ÷ (t₁t₂) gives (16 − 10/3) ÷ (5/3) = (38/3) ÷ (5/3) = 38/5.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s5-q7",
+      "question": "During regenerative braking, an electric scooter's net current I(v) = 2v² − 7v + k (in amperes, where v is speed in m/s) becomes zero at two threshold speeds v₁ and v₂. If |v₁ − v₂| = 2.5 m/s, what is the value of k?",
+      "options": [
+        "k = 6",
+        "k = 1.5",
+        "k = 3",
+        "k = −3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Here v₁ + v₂ = 7/2 = 3.5 and v₁v₂ = k/2. Using (v₁ − v₂)² = (v₁ + v₂)² − 4v₁v₂ gives 2.5² = 3.5² − 4(k/2), so 6.25 = 12.25 − 2k, giving 2k = 6 and k = 3.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s5-q8",
+      "question": "A marine biologist models coral growth rate by G(x) = 4x² − (k² − 9)x − 12, where x is water-temperature deviation (°C). Experimental data shows the two equilibrium deviations (zeros of G) are equal in magnitude and opposite in sign. What are the possible values of k?",
+      "options": [
+        "k = 3 only",
+        "k = 9 or k = −9",
+        "k = 0",
+        "k = 3 or k = −3"
+      ],
+      "correctIndex": 3,
+      "explanation": "If the zeros are equal in magnitude and opposite in sign (α and −α), their sum is 0, so (k² − 9)/4 = 0 ⇒ k² = 9 ⇒ k = 3 or k = −3. The product is −12/4 = −3 < 0, confirming real zeros exist for both values of k.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s5-q9",
+      "question": "An archer's trajectory model h(x) = 2x² − 5x + 1 has zeros α and β. A calibration engineer needs a new monic quadratic polynomial (leading coefficient 1) whose zeros are (2α + 1) and (2β + 1). Which polynomial should the engineer use?",
+      "options": [
+        "x² − 7x + 8",
+        "x² + 7x + 8",
+        "x² − 7x + 3",
+        "x² − 6x + 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "From 2x² − 5x + 1, we have α + β = 5/2 and αβ = 1/2. For the new zeros (2α + 1) and (2β + 1), the sum is S = 2(α + β) + 2 = 7 and the product is P = 4αβ + 2(α + β) + 1 = 2 + 5 + 1 = 8, giving x² − 7x + 8.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s5-q10",
+      "question": "A landscape designer plans a rectangular solar-panel array whose length L and width W (in metres) are the zeros of a quadratic polynomial. The array must have a total perimeter of 26 m and a diagonal of √89 m. Which quadratic polynomial (with leading coefficient 1) has L and W as its zeros?",
+      "options": [
+        "x² − 26x + 89",
+        "x² − 13x + 40",
+        "x² − 13x + 80",
+        "x² + 13x + 40"
+      ],
+      "correctIndex": 1,
+      "explanation": "From the perimeter, 2(L + W) = 26 ⇒ L + W = 13; from the diagonal, L² + W² = 89. Using (L + W)² = L² + W² + 2LW gives 169 = 89 + 2LW ⇒ LW = 40, so the monic quadratic is x² − 13x + 40.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s5-q11",
+      "question": "In an optics experiment, the focal offsets α and β (in cm) are the zeros of p(x) = 3x² − 7x − 6. A researcher constructs a quadratic polynomial q(x) with integer coefficients and no common factor greater than 1 whose zeros are 1/α² and 1/β². Which polynomial is q(x)?",
+      "options": [
+        "36x² − 13x + 9",
+        "36x² + 85x + 9",
+        "36x² − 85x + 9",
+        "9x² − 85x + 36"
+      ],
+      "correctIndex": 2,
+      "explanation": "From p(x), α + β = 7/3 and αβ = −2. For zeros 1/α² and 1/β², the sum is [(α + β)² − 2αβ] ÷ (αβ)² = (49/9 + 4) ÷ 4 = 85/36 and the product is 1/(αβ)² = 1/4 = 9/36; multiplying x² − (85/36)x + 9/36 by 36 gives 36x² − 85x + 9.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s5-q12",
+      "question": "An autonomous rover climbs out of a crater, with its elevation E(t) (in metres relative to the crater rim) modelled by a quadratic polynomial in time t (minutes). It crosses rim level (E = 0) at two times whose sum is 5 min and whose product is 4 min². At t = 0, the rover is 12 m below the rim (E(0) = −12 m). What is its elevation at t = 3 min?",
+      "options": [
+        "−2 m",
+        "−6 m",
+        "24 m",
+        "6 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "With sum of zeros 5 and product 4, the polynomial has the form E(t) = k(t² − 5t + 4). Using E(0) = −12 gives 4k = −12 ⇒ k = −3, so E(3) = −3(3² − 5(3) + 4) = −3(−2) = 6 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s5-q13",
+      "question": "A shipping engineer designs a cuboid crate whose length, width, and height (in metres) are the three zeros of V(x) = x³ − 12x² + 44x − k. If the three dimensions form an arithmetic progression (equally spaced values), what is the value of k (representing the crate's volume in m³)?",
+      "options": [
+        "48",
+        "−48",
+        "64",
+        "60"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let the dimensions be a − d, a, and a + d; their sum is 3a = 12 ⇒ a = 4. The pairwise product sum is (a − d)a + a(a + d) + (a − d)(a + d) = 3a² − d² = 44 ⇒ 48 − d² = 44 ⇒ d = ±2, so the dimensions are 2 m, 4 m, 6 m and their product is k = 2 × 4 × 6 = 48.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s5-q14",
+      "question": "A satellite's thruster oscillation polynomial is p(t) = 3t³ − 13t² + 10t − 2, with three characteristic frequencies α, β, and γ (the zeros of p). What is the value of (1/α) + (1/β) + (1/γ)?",
+      "options": [
+        "−5",
+        "5",
+        "13/2",
+        "10/3"
+      ],
+      "correctIndex": 1,
+      "explanation": "For p(t) = 3t³ − 13t² + 10t − 2, we have αβ + βγ + γα = 10/3 and αβγ = −(−2)/3 = 2/3. Combining the fractions gives (1/α) + (1/β) + (1/γ) = (αβ + βγ + γα) ÷ (αβγ) = (10/3) ÷ (2/3) = 5.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s5-q15",
+      "question": "In a resonance test, the natural frequencies (in kHz) of a circuit are the three zeros α, β, and γ of f(x) = x³ − 7x² + 14x − 6. Without solving for the individual frequencies, what is the value of α² + β² + γ²?",
+      "options": [
+        "35",
+        "77",
+        "21",
+        "49"
+      ],
+      "correctIndex": 2,
+      "explanation": "From f(x) = x³ − 7x² + 14x − 6, we have α + β + γ = 7 and αβ + βγ + γα = 14. Using α² + β² + γ² = (α + β + γ)² − 2(αβ + βγ + γα) gives 7² − 2(14) = 49 − 28 = 21.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s5-q16",
+      "question": "A logistics company models container cost variance by C(x) = 2x³ + px² − 14x + 8. If two of its zeros α and β satisfy αβ = 2, what is the value of p?",
+      "options": [
+        "p = 5",
+        "p = −13",
+        "p = −9",
+        "p = −5"
+      ],
+      "correctIndex": 3,
+      "explanation": "First, αβγ = −8/2 = −4; since αβ = 2, we get γ = −2. Next, αβ + γ(α + β) = −14/2 = −7 gives 2 − 2(α + β) = −7 ⇒ α + β = 9/2. Finally, α + β + γ = −p/2 gives 9/2 − 2 = −p/2 ⇒ 5/2 = −p/2 ⇒ p = −5.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s5-q17",
+      "question": "A train's distance polynomial D(t) = 2t³ − 3t² + kt − 4 is divided by the timing factor (t² − 2t + 3), leaving a remainder of (4t − 7). What is the value of k?",
+      "options": [
+        "k = 8",
+        "k = 12",
+        "k = 4",
+        "k = −4"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the division algorithm, D(t) = (t² − 2t + 3)(2t + q) + (4t − 7); matching the t² term (−3 = −4 + q) gives q = 1. Expanding (t² − 2t + 3)(2t + 1) + (4t − 7) yields 2t³ − 3t² + 8t − 4, so k = 8.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s5-q18",
+      "question": "In an automated billing system, a polynomial checksum P(x) leaves a remainder of 5 when divided by (x − 2) and a remainder of −1 when divided by (x + 1). What is the remainder when P(x) is divided by (x − 2)(x + 1)?",
+      "options": [
+        "2x − 1",
+        "2x + 1",
+        "−2x + 3",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since the divisor (x − 2)(x + 1) has degree 2, the remainder has the form R(x) = ax + b. Using P(2) = 5 and P(−1) = −1 gives 2a + b = 5 and −a + b = −1; subtracting yields 3a = 6 ⇒ a = 2 and b = 1, so R(x) = 2x + 1.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s5-q19",
+      "question": "A spacecraft's guidance polynomial G(x) = 2x⁴ − 5x³ − 10x² + 15x + 18 has two known calibration zeros at x = 3 and x = −1. What are the other two zeros of G(x)?",
+      "options": [
+        "−2 and 3/2",
+        "3 and −2",
+        "2 and −3/2",
+        "1 and −3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since 3 and −1 are zeros, (x − 3)(x + 1) = x² − 2x − 3 is a factor of G(x). Dividing G(x) by x² − 2x − 3 gives the quotient 2x² − x − 6 = (2x + 3)(x − 2), whose zeros are 2 and −3/2.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s5-q20",
+      "question": "A packaging machine divides sheet area A(x) = x⁴ − 6x³ + 16x² − 25x + 10 into modules of size D(x) = x² − 2x + k, leaving a scrap remainder R(x) = x + a. What are the values of k and a?",
+      "options": [
+        "k = 5, a = 5",
+        "k = 4, a = −6",
+        "k = −5, a = 75",
+        "k = 5, a = −5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Long division of x⁴ − 6x³ + 16x² − 25x + 10 by x² − 2x + k gives quotient x² − 4x + (8 − k) and remainder (2k − 9)x + (k² − 8k + 10). Matching with x + a gives 2k − 9 = 1 ⇒ k = 5, and a = 5² − 8(5) + 10 = −5.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s5-q21",
+      "question": "When a cubic revenue polynomial P(x) is divided by (x − 3), the quotient is 2x² + x − 4 and the remainder is 7. What is the remainder when P(x) is divided by (x + 1)?",
+      "options": [
+        "19",
+        "5",
+        "9",
+        "−5"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the division algorithm, P(x) = (x − 3)(2x² + x − 4) + 7. By the Remainder Theorem, the remainder on dividing by (x + 1) is P(−1) = (−1 − 3)(2(1) − 1 − 4) + 7 = (−4)(−3) + 7 = 19.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s5-q22",
+      "question": "Consider the following two statements for a quadratic polynomial p(x) = ax² + bx + c (a ≠ 0) modelling a projectile's height:\nAssertion (A): If a and c have opposite signs, then p(x) always has two distinct real zeros of opposite signs.\nReason (R): For any quadratic polynomial with a ≠ 0, the product of its zeros is c/a and the discriminant is b² − 4ac.\nWhich option is correct?",
+      "options": [
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "Both A and R are true, and R is the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 1,
+      "explanation": "When a and c have opposite signs, ac < 0, so the discriminant b² − 4ac > 0 guarantees two distinct real zeros, and their product c/a < 0 ensures those zeros have opposite signs. Thus both statements are true and R explains A.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s5-q23",
+      "question": "A water tank's volume discrepancy V(t) = t³ − 6t² + kt − 6 (in litres, t in hours) becomes zero at t = 1 h and leaves no remainder when divided by (t − 2). What is the third time t at which V(t) = 0, and what is the value of k?",
+      "options": [
+        "t = −3 h, k = 11",
+        "t = 3 h, k = −11",
+        "t = 3 h, k = 11",
+        "t = 2 h, k = 11"
+      ],
+      "correctIndex": 2,
+      "explanation": "Setting V(1) = 0 gives 1 − 6 + k − 6 = 0 ⇒ k = 11. Because (t − 2) divides V(t) with zero remainder, t = 2 is the second zero; using the sum of zeros 1 + 2 + γ = 6 gives the third zero γ = 3 h.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s5-q24",
+      "question": "An electrical filter's response is modelled by H(x) = x³ + ax² + bx + 12. When H(x) is divided by (x − 2), the remainder is 0, and the remaining two zeros of H(x) are equal in magnitude but opposite in sign. What are the values of a and b?",
+      "options": [
+        "a = 2, b = −6",
+        "a = −2, b = 6",
+        "a = 2, b = 6",
+        "a = −2, b = −6"
+      ],
+      "correctIndex": 3,
+      "explanation": "The zeros are 2, α, and −α; their product is 2(α)(−α) = −2α² = −12 ⇒ α = ±√6. Then the sum of zeros 2 + √6 − √6 = 2 = −a gives a = −2, and the pairwise product sum 2√6 − 6 − 2√6 = −6 gives b = −6.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s5-q25",
+      "question": "A long-jumper's height y (in metres) above the sandpit at horizontal distance x (in metres) is modelled by a quadratic polynomial y = p(x). Experimental measurements show p(1) = 0, p(7) = 0, and the maximum height reached during the jump is 1.8 m. What is the jumper's height at x = 2 m?",
+      "options": [
+        "1.0 m",
+        "0.6 m",
+        "1.4 m",
+        "1.6 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since p(1) = p(7) = 0, p(x) = k(x − 1)(x − 7), with its maximum halfway at x = 4 m. Using p(4) = k(3)(−3) = 1.8 gives k = −0.2, so at x = 2 m the height is p(2) = −0.2(2 − 1)(2 − 7) = 1.0 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s5-q26",
+      "question": "A drone's altitude deviation h(t) (in metres) relative to a target flight path is modelled by a polynomial for 0 ≤ t ≤ 10. Its graph crosses the t-axis cleanly at t = 2 and t = 8, touches the t-axis without crossing at t = 5, and has no other t-intercepts. If h(0) > 0, which expression could represent h(t) with the lowest possible degree?",
+      "options": [
+        "h(t) = k(t − 2)(t − 5)(t − 8), with k > 0",
+        "h(t) = k(t − 2)(t − 5)²(t − 8), with k > 0",
+        "h(t) = −k(t − 2)(t − 5)²(t − 8), with k > 0",
+        "h(t) = k(t − 2)²(t − 5)(t − 8)², with k > 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Crossings at t = 2 and t = 8 require odd multiplicities (at least 1 each), while touching the t-axis without crossing at t = 5 requires an even multiplicity (at least 2), giving minimum degree 4. Testing t = 0 in k(t − 2)(t − 5)²(t − 8) gives 400k, so h(0) > 0 requires k > 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s5-q27",
+      "question": "In a greenhouse experiment, the net CO₂ uptake rate U(T) = aT² + bT + c (in μmol/m²·s) at temperature T (°C) has a downward-opening parabolic graph whose vertex is at (24, −3). How many real zeros does U(T) have, and what are the signs of a and c?",
+      "options": [
+        "0 real zeros; a < 0 and c < 0",
+        "2 real zeros; a < 0 and c > 0",
+        "0 real zeros; a < 0 and c > 0",
+        "1 real zero; a > 0 and c < 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "A downward-opening parabola has a < 0, and its vertex (24, −3) gives the maximum value U(24) = −3 < 0, so the entire curve lies strictly below the T-axis and has 0 real zeros. Consequently, its T = 0 intercept U(0) = c must also satisfy c ≤ −3 < 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s5-q28",
+      "question": "During a braking test on wet asphalt, a car's tyre-grip residual G(v) (a quadratic polynomial in speed v, in m/s) is recorded at five speeds: G(5) = 12, G(10) = 0, G(15) = −6, G(20) = −6, and G(25) = 0. Using the symmetry of the parabolic graph, at what speed v does G(v) reach its minimum value, and what is that minimum value?",
+      "options": [
+        "v = 15 m/s, minimum = −6",
+        "v = 17.5 m/s, minimum = −6",
+        "v = 17.5 m/s, minimum = −6.75",
+        "v = 20 m/s, minimum = −6.75"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since G(10) = G(25) = 0, the axis of symmetry lies midway at v = (10 + 25) ÷ 2 = 17.5 m/s. Writing G(v) = a(v − 10)(v − 25) and substituting G(5) = 100a = 12 gives a = 0.12, so the minimum value is G(17.5) = 0.12(7.5)(−7.5) = −6.75.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s5-q29",
+      "question": "An acoustic engineer plots a speaker's amplitude bias B(f) = af² + bf + c (a ≠ 0) against frequency offset f (in Hz). The parabola opens upward, crosses the B-axis below the origin, and has its vertex strictly in the fourth quadrant (f > 0, B < 0). Which of the following must be true about the signs of a, b, and c?",
+      "options": [
+        "a > 0, b > 0, c < 0",
+        "a > 0, b < 0, c > 0",
+        "a < 0, b > 0, c < 0",
+        "a > 0, b < 0, c < 0"
+      ],
+      "correctIndex": 3,
+      "explanation": "Opening upward gives a > 0, and crossing the B-axis below the origin gives B(0) = c < 0. Since the vertex f-coordinate −b/(2a) is positive and a > 0, we must have −b > 0, meaning b < 0.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s5-q30",
+      "question": "In a DC motor load test, the voltage-drop polynomial V(x) = 2x² − (4k + 2)x + (k + 5) has two real zeros α and β representing critical current settings (in A). If the sum of these critical currents equals twice their product (α + β = 2αβ), what is the value of k?",
+      "options": [
+        "−2",
+        "1",
+        "4",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Here α + β = (4k + 2)/2 = 2k + 1 and αβ = (k + 5)/2. Setting α + β = 2αβ gives 2k + 1 = k + 5, so k = 4 (which yields 2x² − 18x + 9 with discriminant 252 > 0, confirming real zeros).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s5-q31",
+      "question": "A structural beam's bending-moment polynomial M(x) = 4x² − 12x + p (x in metres) has real zeros α and β where the bending moment vanishes. If measurements show that α² + β² = 13/2, what is the value of p?",
+      "options": [
+        "−5",
+        "5",
+        "1.25",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "For M(x) = 4x² − 12x + p, α + β = 12/4 = 3 and αβ = p/4. Using α² + β² = (α + β)² − 2αβ gives 9 − p/2 = 13/2, so p/2 = 5/2 and p = 5.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s5-q32",
+      "question": "During a battery discharge test, the residual voltage polynomial is U(t) = t² − 7t + m (t in hours). If its zero-crossing times α and β (α > β) satisfy α − β = 3, what is the value of m, and how does increasing m (keeping the −7t term fixed) affect the gap (α − β)?",
+      "options": [
+        "m = 10; increasing m increases the gap (α − β)",
+        "m = 10; increasing m decreases the gap (α − β)",
+        "m = 12; increasing m decreases the gap (α − β)",
+        "m = 4; increasing m increases the gap (α − β)"
+      ],
+      "correctIndex": 1,
+      "explanation": "From α + β = 7 and α − β = 3, solving gives α = 5 and β = 2, so m = αβ = 10. Using (α − β) = √(49 − 4m), increasing m makes (49 − 4m) smaller, which decreases the gap (α − β).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s5-q33",
+      "question": "In a micro-spring stiffness test, the deflection polynomial D(x) = (k² + 3)x² − 10x + 4k (in mm) has two real zeros that are reciprocals of each other (β = 1/α). What is the valid value of k?",
+      "options": [
+        "k = 1 only",
+        "k = 3 only",
+        "k = 1 or k = 3",
+        "k = −1 or k = −3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since the zeros are reciprocals, αβ = 4k/(k² + 3) = 1, which gives k² − 4k + 3 = 0, so k = 1 or k = 3. Checking the discriminant Δ = 100 − 16k(k² + 3) shows Δ = 36 > 0 at k = 1, whereas Δ = −476 < 0 at k = 3 (no real zeros), leaving k = 1 as the only valid value.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s5-q34",
+      "question": "A fintech app models monthly transaction-fee variance by V(x) = mx² − 14x + 8 (m ≠ 0). If one zero of V(x) is six times the other (α = 6β), what is the value of m?",
+      "options": [
+        "1",
+        "2",
+        "6",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Setting α = 6β gives α + β = 7β = 14/m, so β = 2/m. Substituting into αβ = 6β² = 8/m yields 24/m² = 8/m, which simplifies (since m ≠ 0) to m = 3.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s5-q35",
+      "question": "In a factory conveyor calibration, the original speed-error polynomial P(x) = x² − 3x + 1 has zeros α and β. An engineer recalibrates the sensor so the new monic quadratic polynomial Q(x) has zeros (2α + 1) and (2β + 1). What is Q(x)?",
+      "options": [
+        "x² − 7x + 5",
+        "x² + 8x + 11",
+        "x² − 8x + 11",
+        "x² − 8x + 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "From P(x) = x² − 3x + 1, we have α + β = 3 and αβ = 1. For the new zeros (2α + 1) and (2β + 1), the sum is 2(α + β) + 2 = 8 and the product is 4αβ + 2(α + β) + 1 = 4 + 6 + 1 = 11, giving x² − 8x + 11.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s5-q36",
+      "question": "In a pharmacokinetics study, two drug-clearance rates α and β (in h⁻¹) are the zeros of p(t) = 2t² − 6t + 3. A redesigned dosing model requires a quadratic polynomial f(t) whose zeros are 1/α² and 1/β², with initial value f(0) = 4. What is f(t)?",
+      "options": [
+        "9t² − 24t + 4",
+        "9t² − 12t + 4",
+        "9t² + 24t + 4",
+        "4t² − 24t + 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "From p(t) = 2t² − 6t + 3, α + β = 3 and αβ = 3/2, so α² + β² = 3² − 2(3/2) = 6. For zeros 1/α² and 1/β², the sum is (α² + β²)/(αβ)² = 6 ÷ (9/4) = 8/3 and the product is 1/(αβ)² = 4/9; scaling k(t² − 8t/3 + 4/9) so f(0) = 4 gives k = 9 and f(t) = 9t² − 24t + 4.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s5-q37",
+      "question": "In an electronics lab, two resistors R₁ and R₂ (in Ω) have a series equivalent resistance R₁ + R₂ = 12 Ω and a parallel equivalent resistance R₁R₂/(R₁ + R₂) = 8/3 Ω. Which quadratic polynomial p(R) has R₁ and R₂ as its zeros and satisfies p(1) = 42?",
+      "options": [
+        "R² − 12R + 32",
+        "3R² − 36R + 8",
+        "2R² + 24R + 64",
+        "2R² − 24R + 64"
+      ],
+      "correctIndex": 3,
+      "explanation": "From R₁ + R₂ = 12 and R₁R₂/(R₁ + R₂) = 8/3, the product is R₁R₂ = 12 × (8/3) = 32, so p(R) = k(R² − 12R + 32). Using p(1) = k(1 − 12 + 32) = 21k = 42 gives k = 2, yielding 2R² − 24R + 64.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s5-q38",
+      "question": "A hydrologist models river-level deviation h(t) (in cm) as a quadratic polynomial with rational coefficients. One zero of h(t) is t = 3 − √5, and the graph crosses the h-axis at h(0) = 8. What is h(t)?",
+      "options": [
+        "t² − 6t + 4",
+        "2t² − 12t + 8",
+        "2t² + 12t + 8",
+        "2t² − 6t + 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because h(t) has rational coefficients, the conjugate 3 + √5 must also be a zero, giving sum 6 and product (3 − √5)(3 + √5) = 4. Writing h(t) = k(t² − 6t + 4) and applying h(0) = 4k = 8 gives k = 2, so h(t) = 2t² − 12t + 8.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s5-q39",
+      "question": "Three gear ratios α, β, and γ in a bicycle transmission are the zeros of p(x) = x³ − 9x² + 23x − k. If α, β, and γ form an arithmetic progression (AP), what is the value of k?",
+      "options": [
+        "12",
+        "18",
+        "15",
+        "27"
+      ],
+      "correctIndex": 2,
+      "explanation": "Representing the zeros in AP as a − d, a, and a + d gives their sum 3a = 9, so a = 3 is a zero of p(x). Substituting x = 3 into p(3) = 0 yields 27 − 81 + 69 − k = 0, so k = 15 (giving zeros 1, 3, and 5).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s5-q40",
+      "question": "In a manufacturing process, three batch weights α, β, and γ (in kg) are the zeros of W(x) = 2x³ − 12x² + 18x − 6. If each batch weight is increased by 1 kg, what is the product of the three new weights, (α + 1)(β + 1)(γ + 1)?",
+      "options": [
+        "13",
+        "18",
+        "19",
+        "38"
+      ],
+      "correctIndex": 2,
+      "explanation": "From W(x) = 2x³ − 12x² + 18x − 6, α + β + γ = 6, αβ + βγ + γα = 9, and αβγ = 3. Expanding (α + 1)(β + 1)(γ + 1) = αβγ + (αβ + βγ + γα) + (α + β + γ) + 1 gives 3 + 9 + 6 + 1 = 19.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s5-q41",
+      "question": "A hydro-turbine's torque polynomial τ(x) = 3x³ − 6x² − 12x + k has two zeros that are equal in magnitude and opposite in sign (α + β = 0). What must be the value of k, and what is the third zero γ?",
+      "options": [
+        "k = 24, third zero = 2",
+        "k = −24, third zero = −2",
+        "k = 24, third zero = −2",
+        "k = 12, third zero = 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since α + β + γ = −(−6)/3 = 2 and α + β = 0, the third zero must be γ = 2. Substituting γ = 2 into τ(2) = 0 gives 24 − 24 − 24 + k = 0, so k = 24.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s5-q42",
+      "question": "In an audio equalizer, three cutoff frequencies (in kHz) are α = 1, β = 2, and γ = 4. A designer builds a cubic response polynomial P(f) with these zeros such that P(3) = −8. What is the coefficient of f² in P(f)?",
+      "options": [
+        "−7",
+        "28",
+        "−14",
+        "−28"
+      ],
+      "correctIndex": 3,
+      "explanation": "Writing P(f) = a(f − 1)(f − 2)(f − 4) and substituting f = 3 gives P(3) = a(2)(1)(−1) = −2a = −8, so a = 4. The coefficient of f² is −a(1 + 2 + 4) = −4(7) = −28.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s5-q43",
+      "question": "A 3D-printer's extrusion-volume polynomial V(x) = 3x⁴ + 5x³ − 7x² + 5x − 1 needs to be cleanly divisible by the nozzle-profile polynomial D(x) = x² + 3x + 1. What linear expression must be subtracted from V(x) so that the resulting polynomial is exactly divisible by D(x)?",
+      "options": [
+        "3x + 3",
+        "3x − 3",
+        "−3x + 3",
+        "9x − 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dividing 3x⁴ + 5x³ − 7x² + 5x − 1 by x² + 3x + 1 yields quotient 3x² − 4x + 2 and remainder 3x − 3. By the Division Algorithm, subtracting the remainder (3x − 3) from V(x) leaves a polynomial divisible by D(x).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s5-q44",
+      "question": "A robotic arm's motion polynomial M(t) = t³ + pt² + qt + 8 yields a quotient of (t − 3) and a remainder of (2t − 1) when divided by (t² + 4t + r). What are the values of r and q?",
+      "options": [
+        "r = −3, q = −17",
+        "r = 3, q = −7",
+        "r = −3, q = −11",
+        "r = −3, q = −13"
+      ],
+      "correctIndex": 3,
+      "explanation": "Expanding M(t) = (t² + 4t + r)(t − 3) + (2t − 1) gives t³ + t² + (r − 10)t + (−3r − 1). Equating the constant term −3r − 1 = 8 gives r = −3, and equating the t-coefficient gives q = r − 10 = −13.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s5-q45",
+      "question": "A bridge-cable tension model T(x) = x⁴ − 3x³ + 2x² + 5x − 1 is divided by (x² − 2x + 3) to isolate a quadratic mode Q(x) and a linear error E(x). What are Q(x) and E(x)?",
+      "options": [
+        "Q(x) = x² − x − 3, E(x) = 2x + 8",
+        "Q(x) = x² − x + 3, E(x) = 2x − 10",
+        "Q(x) = x² − x − 3, E(x) = −2x − 8",
+        "Q(x) = x² + x − 3, E(x) = 8x + 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Polynomial long division of x⁴ − 3x³ + 2x² + 5x − 1 by x² − 2x + 3 proceeds term by term to give quotient Q(x) = x² − x − 3 and remainder E(x) = 2x + 8, verified by (x² − 2x + 3)(x² − x − 3) + (2x + 8) = T(x).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s5-q46",
+      "question": "In a textile-dyeing process, a concentration-error polynomial C(x) = 2x³ + mx² − 5x + 6 leaves the same remainder when divided by (x − 2) as when divided by (x + 1). What is the value of m, and what is this common remainder?",
+      "options": [
+        "m = 1, remainder = 4",
+        "m = −1, remainder = 8",
+        "m = −3, remainder = 0",
+        "m = −1, remainder = 16"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the Remainder Theorem, dividing C(x) by (x − 2) and (x + 1) leaves remainders C(2) = 4m + 12 and C(−1) = m + 9. Setting 4m + 12 = m + 9 gives 3m = −3, so m = −1, and the common remainder is −1 + 9 = 8.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s5-q47",
+      "question": "A springboard diver's trajectory is modelled by a polynomial p(x) whose graph is a downward-opening parabola. When p(x) is divided by (x − 2) and by (x − 6), the remainders are both 0, and the maximum height attained is 8 units. What is the y-intercept p(0) of the trajectory?",
+      "options": [
+        "−24",
+        "24",
+        "−12",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zero remainders at (x − 2) and (x − 6) give p(x) = a(x − 2)(x − 6) with a < 0. By symmetry, the maximum occurs at x = (2 + 6)/2 = 4, so p(4) = −4a = 8 gives a = −2, and the y-intercept is p(0) = −2(−2)(−6) = −24.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s5-q48",
+      "question": "In a solar-grid battery storage model, the net charge balance (in kWh) is given by B(t) = t³ − 7t + 6 (t in hours, t ≥ 0). Knowing that B(1) = 0, what are the other two zeros of B(t), and for which non-negative time intervals is B(t) > 0?",
+      "options": [
+        "Other zeros: t = 2, t = −3; B(t) > 0 for 1 < t < 2",
+        "Other zeros: t = −2, t = 3; B(t) > 0 for 0 ≤ t < 3",
+        "Other zeros: t = 2, t = 3; B(t) > 0 for 0 ≤ t < 1 and 2 < t < 3",
+        "Other zeros: t = 2, t = −3; B(t) > 0 for 0 ≤ t < 1 and t > 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dividing B(t) = t³ − 7t + 6 by (t − 1) gives t² + t − 6 = (t − 2)(t + 3), so the other two zeros are t = 2 and t = −3. Testing signs in (t − 1)(t − 2)(t + 3) for t ≥ 0 shows B(t) > 0 when 0 ≤ t < 1 and when t > 2.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s5-q49",
+      "question": "In a mechanical oscillator, the damping polynomial is D(x) = x² − 2(k − 1)x + (k + 5), where x is the damping ratio. If physical constraints require x > 0, what value of k gives D(x) two equal positive zeros, and what is that zero?",
+      "options": [
+        "k = −1, zero x = 2",
+        "k = 4, zero x = 3",
+        "k = 4, zero x = 6",
+        "k = −4, zero x = 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equal zeros require discriminant Δ = 4(k − 1)² − 4(k + 5) = 4(k² − 3k − 4) = 0, which gives k = 4 or k = −1. The repeated zero is x = k − 1, so k = 4 yields x = 3 > 0 while k = −1 yields x = −2 < 0, making k = 4 and x = 3 the valid pair.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s5-q50",
+      "question": "In a braking-energy experiment, a vehicle's kinetic-energy loss polynomial is E(v) = v² − sv + p (v in m/s). When cargo is added, each zero of E(v) increases by 2 m/s, producing the new polynomial E_new(v) = v² − 14v + 45. What were the original coefficients s and p?",
+      "options": [
+        "s = 12, p = 43",
+        "s = 10, p = 41",
+        "s = 10, p = 21",
+        "s = 18, p = 77"
+      ],
+      "correctIndex": 2,
+      "explanation": "Factoring E_new(v) = v² − 14v + 45 = (v − 5)(v − 9) shows the new threshold speeds are 5 m/s and 9 m/s. Subtracting 2 m/s from each gives the original zeros 3 m/s and 7 m/s, so s = 3 + 7 = 10 and p = 3 × 7 = 21.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-arithmetic-progressions",
+  "chapterTitle": "Arithmetic Progressions (AP)",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 3,
+  "difficulty": "Basic",
+  "durationMinutes": 45,
+  "questions": [
+    {
+      "id": "class-10-arithmetic-progressions-s3-q1",
+      "question": "Odd-one-out: Four real-world logs record consecutive readings. Which sequence is NOT an Arithmetic Progression (AP)?",
+      "options": [
+        "Taxi meter fare (in USD): 3, 5.5, 8, 10.5",
+        "Water tank draining steadily (in litres): 500, 460, 420, 380",
+        "Compound interest balance growing 10% yearly (in USD): 100, 110, 121, 133.1",
+        "Auditorium seats per row from front to back: 24, 28, 32, 36"
+      ],
+      "correctIndex": 2,
+      "explanation": "In an AP, consecutive terms have a constant difference: the taxi (+2.5), tank (−40), and auditorium (+4) all have constant differences, whereas compound interest increases by +10, +11, and +12.1 each year.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q2",
+      "question": "A smart thermostat holds a laboratory incubator steady at 37 °C and logs the temperature every 15 minutes: 37, 37, 37, 37, ... Does this list form an AP?",
+      "options": [
+        "Yes, with common difference d = 0 °C",
+        "Yes, with common difference d = 37 °C",
+        "No, because the terms do not increase or decrease",
+        "No, because an AP must have at least two different numbers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each term equals the previous term plus 0 °C (37 − 37 = 0), so a constant list is a valid AP with common difference d = 0 °C.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q3",
+      "question": "A hot-air balloon descends at a steady rate, recording its altitude (in metres) every minute as 850, 815, 780, 745, ... What is the common difference d of this AP?",
+      "options": [
+        "35 m",
+        "−70 m",
+        "850 m",
+        "−35 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "The common difference is found by subtracting a term from the next term: d = a₂ − a₁ = 815 − 850 = −35 m.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q4",
+      "question": "A runner logs her weekly target distance across four weeks as: 2 km, 2500 m, 3 km, 3500 m. Which statement about this sequence is true?",
+      "options": [
+        "It is not an AP because the numbers alternate between small and large values",
+        "It is an AP with common difference d = 2498 m",
+        "It is an AP with common difference d = 500 m",
+        "It is an AP with common difference d = 1 km"
+      ],
+      "correctIndex": 2,
+      "explanation": "Converting kilometres to metres (1 km = 1000 m) gives 2000 m, 2500 m, 3000 m, 3500 m, which increases by a constant step d = 500 m.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q5",
+      "question": "Match each daily-life sequence to its common difference d:\nP) Phone battery dropping hourly (%): 100, 92, 84, ...\nQ) Weekly savings jar balance (USD): 20, 35, 50, ...\nR) Cruise-control train speed (km/h): 90, 90, 90, ...",
+      "options": [
+        "P → 8, Q → 15, R → 90",
+        "P → −8, Q → 15, R → 0",
+        "P → −8, Q → −15, R → 0",
+        "P → 8, Q → −15, R → 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Subtracting consecutive terms gives d = 92 − 100 = −8 for P, d = 35 − 20 = 15 for Q, and d = 90 − 90 = 0 for R.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q6",
+      "question": "In a concert hall, Row 1 has 22 seats, Row 2 has 26 seats, Row 3 has 30 seats, and each subsequent row adds 4 seats. Using aₙ = a + (n − 1)d, how many seats are in Row 10?",
+      "options": [
+        "58",
+        "54",
+        "62",
+        "66"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using aₙ = a + (n − 1)d with a = 22, d = 4, and n = 10 gives a₁₀ = 22 + (10 − 1) × 4 = 22 + 36 = 58 seats.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q7",
+      "question": "When calculating the 5th monthly instalment of an AP payment plan using aₙ = a + (n − 1)d, why do we add the common difference d only 4 times instead of 5 times?",
+      "options": [
+        "Because the 5th instalment is always smaller than the 4th instalment",
+        "Because the common difference d is divided by n in every formula",
+        "Because the 1st term a₁ is already given before any step d is added",
+        "Because the first step from a₁ to a₂ uses 2d instead of d"
+      ],
+      "correctIndex": 2,
+      "explanation": "Starting from the 1st term a₁, you take 1 step to reach a₂, 2 steps to reach a₃, and only (n − 1) = 4 steps of d to reach the 5th term.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q8",
+      "question": "A blast freezer cools a sample down in equal steps, with minute-by-minute readings (in °C) of 18, 15, 12, ... starting at the 1st reading. What is the 9th reading?",
+      "options": [
+        "−9 °C",
+        "6 °C",
+        "42 °C",
+        "−6 °C"
+      ],
+      "correctIndex": 3,
+      "explanation": "Here a = 18 °C, d = 15 − 18 = −3 °C, and n = 9, so a₉ = 18 + (9 − 1)(−3) = 18 − 24 = −6 °C.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q9",
+      "question": "A carpenter cuts wooden slats whose lengths (in cm) form the AP 25, 31, 37, 43, ... To check whether a 100 cm slat belongs to this sequence, she solves 100 = 25 + (n − 1) × 6 and gets n = 13.5. What does this result mean?",
+      "options": [
+        "100 cm is the 13.5th term and belongs in the sequence",
+        "100 cm is NOT a term of this AP because n must be a positive integer",
+        "100 cm is the 14th term after rounding 13.5 up",
+        "The common difference must be changed to 6.5 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "In an AP, the term number n counts position (1st, 2nd, 3rd, ...) and must be a positive integer; a non-integer value like n = 13.5 proves 100 cm does not appear in the sequence.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q10",
+      "question": "A solar panel's daily energy output increases by a fixed amount each month (forming an AP). In Month 3 it averages 42 kWh/day, and in Month 7 it averages 62 kWh/day. What is the monthly increase d?",
+      "options": [
+        "5 kWh",
+        "4 kWh",
+        "10 kWh",
+        "20 kWh"
+      ],
+      "correctIndex": 0,
+      "explanation": "Subtracting the two terms gives a₇ − a₃ = (a + 6d) − (a + 2d) = 4d = 62 − 42 = 20 kWh, so d = 20 ÷ 4 = 5 kWh.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q11",
+      "question": "In a suspension bridge, the vertical cables form an AP in length. If the 12th cable is 24 m longer than the 8th cable (a₁₂ − a₈ = 24 m), what is the common difference d without knowing the first term a?",
+      "options": [
+        "4 m",
+        "8 m",
+        "Cannot be found without knowing the first term a",
+        "6 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using aₙ = a + (n − 1)d, a₁₂ − a₈ = (a + 11d) − (a + 7d) = 4d = 24 m, so a cancels out and d = 24 ÷ 4 = 6 m.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q12",
+      "question": "Odd-one-out: Three engineers describe the same staircase AP of step heights (120, 130, 140, 150, ... mm), while one engineer gives a mismatched clue. Which clue does NOT describe this AP?",
+      "options": [
+        "a₃ = 140 mm and d = 10 mm",
+        "a₂ = 130 mm and a₅ = 160 mm",
+        "a₂ = 130 mm and a₄ = 160 mm",
+        "a₁ = 120 mm and a₄ = 150 mm"
+      ],
+      "correctIndex": 2,
+      "explanation": "For the AP 120, 130, 140, 150, ..., a₂ = 130 mm and a₄ = 150 mm; the clue a₂ = 130 mm and a₄ = 160 mm gives 2d = 30, so d = 15 mm instead of 10 mm.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q13",
+      "question": "Match each pair of AP clues to its common difference d:\nP) a₁ = 10, a₄ = 25\nQ) a₃ = 30, a₅ = 22\nR) a₂ = 18, a₆ = 18",
+      "options": [
+        "P → 5, Q → 4, R → 0",
+        "P → 5, Q → −4, R → 0",
+        "P → 15, Q → −8, R → 0",
+        "P → 3, Q → −4, R → 18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using aₚ − a_q = (p − q)d: for P, 3d = 25 − 10 = 15 so d = 5; for Q, 2d = 22 − 30 = −8 so d = −4; for R, 4d = 18 − 18 = 0 so d = 0.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q14",
+      "question": "A cinema hall section has 20 rows of seats forming an AP. The front row has 15 seats and the 20th row has 53 seats. Using Sₙ = (n ÷ 2)(a + l), how many seats are in this section in total?",
+      "options": [
+        "380",
+        "760",
+        "680",
+        "1360"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using Sₙ = (n ÷ 2)(a + l) with n = 20, a = 15, and l = 53 gives S₂₀ = (20 ÷ 2)(15 + 53) = 10 × 68 = 680 seats.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q15",
+      "question": "To sum daily savings (in USD) over 10 days forming the AP 5, 10, 15, ..., 50, a student pairs terms from both ends: (5 + 50), (10 + 45), (15 + 40), and so on. Which statement is true about these pairs?",
+      "options": [
+        "Each pair has the same sum of 55, and there are 5 pairs",
+        "Each pair has the same sum of 50, and there are 10 pairs",
+        "Each pair's sum increases by 5 from one pair to the next",
+        "Each pair has the same sum of 55, and there are 10 pairs"
+      ],
+      "correctIndex": 0,
+      "explanation": "By Gauss's trick, pairing terms from opposite ends of a 10-term AP forms 10 ÷ 2 = 5 pairs, and every pair has the constant sum a + l = 5 + 50 = 55.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q16",
+      "question": "A fitness app records your cumulative push-ups in an AP training plan: after 4 days the total is S₄ = 70, and after 5 days the total is S₅ = 95. How many push-ups did you complete on Day 5 (a₅)?",
+      "options": [
+        "19",
+        "70",
+        "165",
+        "25"
+      ],
+      "correctIndex": 3,
+      "explanation": "The nth term is the difference between the cumulative sum of n terms and (n − 1) terms: a₅ = S₅ − S₄ = 95 − 70 = 25 push-ups.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q17",
+      "question": "A library displays 144 books across several shelves, where the number of books per shelf forms an AP starting with 8 books on the top shelf and 28 books on the bottom shelf. How many shelves are used?",
+      "options": [
+        "4",
+        "8",
+        "9",
+        "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Substituting Sₙ = 144, a = 8, and l = 28 into Sₙ = (n ÷ 2)(a + l) gives 144 = (n ÷ 2)(36) = 18n, so n = 144 ÷ 18 = 8 shelves.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q18",
+      "question": "A small business owner deposits 200 USD into a savings fund in January and increases each monthly deposit by 50 USD (200, 250, 300, ...). How much does she deposit in December (the 12th month)?",
+      "options": [
+        "700 USD",
+        "750 USD",
+        "800 USD",
+        "5700 USD"
+      ],
+      "correctIndex": 1,
+      "explanation": "With a = 200, d = 50, and n = 12, the December deposit is the 12th term: a₁₂ = 200 + (12 − 1) × 50 = 200 + 550 = 750 USD.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q19",
+      "question": "A cyclist rides 10 km on Day 1 and increases her daily ride by 2 km each day. Her coach asks: \"How far will you have cycled in total across the first 7 days?\" Which expression directly answers the question?",
+      "options": [
+        "a₇ = 10 + (7 − 1) × 2",
+        "d = (10 − 2) ÷ 7",
+        "S₇ = (7 ÷ 2)[2(10) + (7 − 1) × 2]",
+        "S₇ = 7 × (10 + 2)"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"In total across the first 7 days\" asks for the sum S₇ of all 7 daily distances, which is given by Sₙ = (n ÷ 2)[2a + (n − 1)d] with a = 10, d = 2, and n = 7.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q20",
+      "question": "Assertion (A): A train braking uniformly reduces its speed from 72 km/h by 8 km/h each second, so the sequence 72, 64, 56, ..., 0 forms a finite AP.\nReason (R): In an AP, every pair of consecutive terms has a constant difference d = aₙ₊₁ − aₙ.\nChoose the correct option.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because the speed drops by a fixed −8 km/h each second (64 − 72 = −8, 56 − 64 = −8), the difference between consecutive readings is constant until the train stops, matching the definition of a finite AP.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q21",
+      "question": "A botanist logs a bamboo shoot's height in a table:\nDay 1: 14 cm | Day 2: 21 cm | Day 3: 28 cm | Day 4: 35 cm\nIf this AP growth continues at the same rate, on which day will the shoot reach 63 cm?",
+      "options": [
+        "Day 7",
+        "Day 9",
+        "Day 10",
+        "Day 8"
+      ],
+      "correctIndex": 3,
+      "explanation": "From the table, a = 14 cm and d = 21 − 14 = 7 cm; solving 63 = 14 + (n − 1) × 7 gives 49 = 7(n − 1), so n − 1 = 7 and n = 8 (Day 8).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q22",
+      "question": "Five laboratory samples have masses (in g) that form an AP with common difference d = 4 g. If an identical 10 g tray is placed under every sample and their combined masses are recorded, what happens to the common difference?",
+      "options": [
+        "It increases to 14 g",
+        "It stays 4 g",
+        "It becomes 40 g",
+        "The new masses no longer form an AP"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adding the same 10 g tray to every mass shifts each term by +10 g, so the difference between consecutive terms stays unchanged: (aₙ₊₁ + 10) − (aₙ + 10) = aₙ₊₁ − aₙ = 4 g.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q23",
+      "question": "An engineer plots term position n on the horizontal axis against the AP term aₙ on the vertical axis for a water pump's steady output. What shape do the plotted points lie along?",
+      "options": [
+        "A circle centred at the origin",
+        "A U-shaped parabola",
+        "A straight line with slope d",
+        "A zig-zag curve with slope a"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since aₙ = a + (n − 1)d = dn + (a − d) has a constant rate of change d with respect to n, plotting (n, aₙ) produces points lying on a straight line of slope d.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q24",
+      "question": "Odd-one-out: Which of the following AP formulas (with first term a, common difference d, nth term aₙ, and sum of n terms Sₙ) is INCORRECT?",
+      "options": [
+        "d = a₂ − a₁",
+        "aₙ = a + (n − 1)d",
+        "Sₙ = (n ÷ 2)(a + aₙ)",
+        "Sₙ = (n ÷ 2)[a + (n − 1)d]"
+      ],
+      "correctIndex": 3,
+      "explanation": "The sum formula requires 2a inside the brackets: Sₙ = (n ÷ 2)[2a + (n − 1)d], not a + (n − 1)d.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q25",
+      "question": "Match each AP problem goal to the most direct formula:\nP) Find the 15th term given a and d\nQ) Find the sum of 15 terms given the first and last terms\nR) Find the 15th term given the cumulative sums S₁₅ and S₁₄",
+      "options": [
+        "P → aₙ = a + (n − 1)d, Q → Sₙ = (n ÷ 2)(a + l), R → aₙ = Sₙ − Sₙ₋₁",
+        "P → Sₙ = (n ÷ 2)(a + l), Q → aₙ = a + (n − 1)d, R → aₙ = Sₙ − Sₙ₋₁",
+        "P → aₙ = a + (n − 1)d, Q → aₙ = Sₙ − Sₙ₋₁, R → Sₙ = (n ÷ 2)(a + l)",
+        "P → aₙ = Sₙ − Sₙ₋₁, Q → Sₙ = (n ÷ 2)(a + l), R → aₙ = a + (n − 1)d"
+      ],
+      "correctIndex": 0,
+      "explanation": "Use aₙ = a + (n − 1)d to find a specific term from a and d, Sₙ = (n ÷ 2)(a + l) to sum terms using first and last terms, and aₙ = Sₙ − Sₙ₋₁ to extract a single term from two consecutive cumulative sums.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q26",
+      "question": "In a cold-storage chain, three consecutive sensor readings (in °C) form an Arithmetic Progression: −14, T, −2. What is the middle reading T?",
+      "options": [
+        "−6 °C",
+        "−8 °C",
+        "−12 °C",
+        "8 °C"
+      ],
+      "correctIndex": 1,
+      "explanation": "In an Arithmetic Progression, the middle term of three consecutive terms is the average of the outer two: T = (−14 + (−2)) ÷ 2 = −16 ÷ 2 = −8 °C (common difference d = +6 °C).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q27",
+      "question": "Match each daily-life pattern to the correct classification of its common difference d:\nP) An escalator rises 18 cm per step: 18, 36, 54, 72\nQ) A parked electric car's battery stays at 85%: 85, 85, 85, 85\nR) A drone descends steadily: 120 m, 105 m, 90 m, 75 m\nS) A bacteria colony doubles hourly: 100, 200, 400, 800",
+      "options": [
+        "P → positive d, Q → not an AP, R → negative d, S → zero d",
+        "P → negative d, Q → zero d, R → positive d, S → not an AP",
+        "P → positive d, Q → zero d, R → negative d, S → not an AP",
+        "P → positive d, Q → zero d, R → not an AP, S → positive d"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sequence P increases by +18 (positive d), Q stays constant (d = 0), R decreases by −15 (negative d), and S multiplies by 2 rather than adding a fixed step (not an AP).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q28",
+      "question": "A streetlamp dims in equal steps every hour after midnight, logging brightness levels (in lumens) as 800, 680, 560, 440, ... A student calculates the common difference d as 800 − 680 = 120. What mistake did the student make?",
+      "options": [
+        "Subtracted a₁ − a₂ instead of a₂ − a₁; the true value is d = −120.",
+        "Used the first two terms instead of the last two; d should be 560 − 440 = 120.",
+        "Forgot to divide by 4, the number of logged terms; d should be 30.",
+        "Treated a decreasing list as an AP, whereas an AP cannot have a negative d."
+      ],
+      "correctIndex": 0,
+      "explanation": "The common difference is always a term minus the previous term: d = a₂ − a₁ = 680 − 800 = −120. Subtracting in reverse (a₁ − a₂) flips the sign.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q29",
+      "question": "Odd-one-out: Four students each write a 4-term sequence starting at 12. Which sequence is NOT an Arithmetic Progression?",
+      "options": [
+        "12, 12, 12, 12",
+        "12, 7, 2, −3",
+        "12, 12.5, 13, 13.5",
+        "12, 14, 17, 21"
+      ],
+      "correctIndex": 3,
+      "explanation": "An AP requires a constant difference between consecutive terms. In 12, 14, 17, 21, the steps increase (+2, +3, +4), whereas the other three have constant steps (0, −5, and +0.5).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: From Patterns to Progressions: What Is an AP?"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q30",
+      "question": "A cinema projector bulb loses 15 lumens of brightness per 100-hour block of use. Starting at 2400 lumens in its 1st block (a₁ = 2400), what is its brightness in the 11th block (a₁₁)?",
+      "options": [
+        "2235 lumens",
+        "2250 lumens",
+        "2265 lumens",
+        "2550 lumens"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using aₙ = a + (n − 1)d with a = 2400, d = −15, and n = 11 gives a₁₁ = 2400 + (11 − 1)(−15) = 2400 − 150 = 2250 lumens.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q31",
+      "question": "An automated warehouse lift starts at ground level (0 m) on Stop 1 and ascends 3.5 m per stop (0, 3.5, 7.0, 10.5, ...). At which stop number n does the lift reach a height of 35 m?",
+      "options": [
+        "Stop 11",
+        "Stop 9",
+        "Stop 10",
+        "Stop 12"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using aₙ = a + (n − 1)d with a = 0, d = 3.5, and aₙ = 35 gives 0 + (n − 1)(3.5) = 35, so n − 1 = 10 and n = 11.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q32",
+      "question": "A stadium staircase has 30 steps whose heights above ground (in cm) form the AP 15, 30, 45, ..., 450. What is the height of the 4th step from the top (end)?",
+      "options": [
+        "60 cm",
+        "390 cm",
+        "405 cm",
+        "420 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Counting backward from the last term l = 450 with step −d = −15 gives the 4th term from the end as 450 − (4 − 1) × 15 = 450 − 45 = 405 cm.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q33",
+      "question": "Match each AP expression (with first term a and common difference d) to what it represents for a gym membership whose monthly fee starts at a and increases by d each month:\nP) a + 5d\nQ) a + (n − 1)d\nR) aₙ − aₙ₋₁\nS) (n − 1)d",
+      "options": [
+        "P → 5th month fee, Q → nth month fee, R → monthly increase, S → total increase from Month 1 to Month n",
+        "P → 6th month fee, Q → nth month fee, R → monthly increase, S → total increase from Month 1 to Month n",
+        "P → 6th month fee, Q → total increase from Month 1 to Month n, R → monthly increase, S → nth month fee",
+        "P → 5th month fee, Q → total increase from Month 1 to Month n, R → 6th month fee, S → monthly increase"
+      ],
+      "correctIndex": 1,
+      "explanation": "In aₙ = a + (n − 1)d, substituting n = 6 gives a₆ = a + 5d, aₙ − aₙ₋₁ equals the common difference d, and (n − 1)d is the total growth from Month 1 to Month n.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q34",
+      "question": "A power bank discharges uniformly while charging a laptop, logging remaining charge (%) at equal intervals as 95, 83, 71, 59, ... What is the smallest positive percentage reading before the sequence would drop below 0%?",
+      "options": [
+        "−1%",
+        "7%",
+        "11%",
+        "23%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Here a = 95 and d = −12. At n = 8, a₈ = 95 + 7(−12) = 11%; at n = 9, a₉ = 11 − 12 = −1%. Thus 11% is the smallest positive reading.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: The nth Term Formula: aₙ = a + (n − 1)d"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q35",
+      "question": "A geothermal borehole records a rock temperature of 25 °C at Level 3 and 45 °C at Level 7, increasing in an AP with each depth level. By how many °C does the temperature rise per level (what is d)?",
+      "options": [
+        "4 °C",
+        "5 °C",
+        "10 °C",
+        "20 °C"
+      ],
+      "correctIndex": 1,
+      "explanation": "From Level 3 to Level 7 there are 7 − 3 = 4 steps, so 4d = a₇ − a₃ = 45 − 25 = 20, giving d = 20 ÷ 4 = 5 °C.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q36",
+      "question": "A multi-storey car park has parking spaces per floor forming an AP. Floor 4 has 26 spaces and Floor 9 has 41 spaces. How many spaces are on Floor 1?",
+      "options": [
+        "14 spaces",
+        "15 spaces",
+        "17 spaces",
+        "20 spaces"
+      ],
+      "correctIndex": 2,
+      "explanation": "First find d from a₉ − a₄ = 5d = 41 − 26 = 15, so d = 3. Then a₁ = a₄ − 3d = 26 − 3(3) = 17 spaces.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q37",
+      "question": "A cross-country runner's lap times (in seconds) form an AP. Her 3rd lap takes 74 s and her 9th lap takes 98 s. Without finding a₁ or d, what is her 6th lap time?",
+      "options": [
+        "80 s",
+        "82 s",
+        "84 s",
+        "86 s"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since Lap 6 is halfway between Lap 3 and Lap 9, its time is the average of the two: a₆ = (74 + 98) ÷ 2 = 172 ÷ 2 = 86 s.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q38",
+      "question": "Odd-one-out: Four clue pairs describe daily coffee sales (in cups) as an AP. Three pairs describe the SAME AP (first term 20, common difference 5), while one describes a DIFFERENT AP. Which clue pair is the odd one out?",
+      "options": [
+        "a₃ = 30 and a₇ = 55",
+        "a₁ = 20 and a₅ = 40",
+        "a₂ = 25 and a₆ = 45",
+        "a₄ = 35 and a₈ = 55"
+      ],
+      "correctIndex": 0,
+      "explanation": "For the AP with a₁ = 20 and d = 5, a₃ = 30 and a₇ = 20 + 6(5) = 50, not 55. All three other clue pairs match a₁ = 20, d = 5.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: AP Detective Puzzles: Finding the Whole AP from Two Terms"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q39",
+      "question": "A music teacher buys 12 chime bars for a xylophone whose lengths form an AP, from 10.5 cm for the shortest bar to 27.0 cm for the longest bar. What is the total length of metal bar used for all 12 chimes?",
+      "options": [
+        "225.0 cm",
+        "99.0 cm",
+        "162.0 cm",
+        "450.0 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using Sₙ = (n/2)(a + l) with n = 12, a = 10.5 cm, and l = 27.0 cm gives S₁₂ = (12/2)(10.5 + 27.0) = 6 × 37.5 = 225.0 cm.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q40",
+      "question": "A charity tracker logs cumulative donations (in USD) forming an AP: after 6 days the total collected is S₆ = 450 USD, and after 7 days the total collected is S₇ = 560 USD. How much money was donated on Day 7 alone?",
+      "options": [
+        "75 USD",
+        "80 USD",
+        "105 USD",
+        "110 USD"
+      ],
+      "correctIndex": 3,
+      "explanation": "The nth term equals the difference between consecutive cumulative sums: a₇ = S₇ − S₆ = 560 − 450 = 110 USD.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q41",
+      "question": "A potter stacks ceramic bowls in layers forming an AP: the bottom layer has 20 bowls, and each layer above has 2 fewer bowls (d = −2). How many bowls are in a stack of 6 layers?",
+      "options": [
+        "30 bowls",
+        "84 bowls",
+        "90 bowls",
+        "150 bowls"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using Sₙ = (n/2)[2a + (n − 1)d] with n = 6, a = 20, and d = −2 gives S₆ = 3[40 + 5(−2)] = 3 × 30 = 90 bowls.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q42",
+      "question": "Match each set of AP values (first term a, last term l, common difference d, number of terms n) to its sum Sₙ:\nP) n = 10, a = 3, l = 17\nQ) n = 8, a = 5, d = 0\nR) n = 5, a = −4, d = 2\nS) n = 6, a = 12, l = 2",
+      "options": [
+        "P → 200, Q → 40, R → 0, S → 42",
+        "P → 100, Q → 40, R → 0, S → 42",
+        "P → 100, Q → 0, R → 40, S → 42",
+        "P → 100, Q → 40, R → 20, S → 84"
+      ],
+      "correctIndex": 1,
+      "explanation": "Applying Sₙ = (n/2)(a + l) or (n/2)[2a + (n − 1)d]: P gives 5(20) = 100, Q gives 8 × 5 = 40, R gives (5/2)(−8 + 8) = 0, and S gives 3(14) = 42.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum of n Terms: Gauss's Trick"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q43",
+      "question": "A city plants 120 trees in Year 1 and increases the number planted by 30 trees each year (120, 150, 180, ...). A student wants to know how many trees are planted in Year 5 alone (not the 5-year total). Which calculation is correct?",
+      "options": [
+        "a₅ = 120 + 4 × 30 = 240 trees",
+        "a₅ = 120 + 5 × 30 = 270 trees",
+        "S₅ = (5/2)[240 + 4 × 30] = 900 trees",
+        "a₅ = 5 × 120 = 600 trees"
+      ],
+      "correctIndex": 0,
+      "explanation": "Finding the count in Year 5 alone requires the 5th term formula a₅ = a + 4d = 120 + 4 × 30 = 240 trees, whereas S₅ gives the cumulative 5-year total.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q44",
+      "question": "A drip-irrigation line releases 1.2 L of water in Month 1 and increases its monthly delivery by 150 mL each month thereafter (forming an AP). How much water does it release in Month 9?",
+      "options": [
+        "1.32 L",
+        "2.40 L",
+        "2.55 L",
+        "13.20 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "Convert 150 mL to 0.15 L so units match. Then a₉ = 1.2 + (9 − 1)(0.15) = 1.2 + 1.2 = 2.40 L.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q45",
+      "question": "Assertion (A): A freelancer saves 50 USD in Week 1, 60 USD in Week 2, 70 USD in Week 3, and continues increasing her weekly deposit by 10 USD. Her total savings after 4 weeks is 320 USD.\nReason (R): The sum of the first n terms of an AP is given by Sₙ = (n/2)[2a + (n − 1)d].",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "Assertion A is false because S₄ = (4/2)[2(50) + 3(10)] = 2(130) = 260 USD (50 + 60 + 70 + 80), not 4 × 80 = 320 USD. Reason R correctly states the sum formula.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q46",
+      "question": "A classic grandfather clock chimes 1 time at 1 o'clock, 2 times at 2 o'clock, and so on up to 12 times at 12 o'clock. How many chimes does it strike in a full 12-hour cycle?",
+      "options": [
+        "66",
+        "72",
+        "78",
+        "156"
+      ],
+      "correctIndex": 2,
+      "explanation": "The chimes form the AP 1, 2, 3, ..., 12. Using Gauss's sum formula with n = 12, a = 1, and l = 12 gives S₁₂ = (12/2)(1 + 12) = 6 × 13 = 78.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Applications of AP: Progressions in Everyday Life"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q47",
+      "question": "A wind-turbine engineer logs power output (in kW) at evenly spaced wind speeds, expecting an AP:\nWind 1: 45 kW | Wind 2: 60 kW | Wind 3: 75 kW | Wind 4: 95 kW | Wind 5: 105 kW\nWhich single reading breaks the Arithmetic Progression?",
+      "options": [
+        "Wind 1 (45 kW)",
+        "Wind 2 (60 kW)",
+        "Wind 3 (75 kW)",
+        "Wind 4 (95 kW)"
+      ],
+      "correctIndex": 3,
+      "explanation": "The sequence 45, 60, 75, ..., 105 has common difference d = 15 kW, so Wind 4 should be 75 + 15 = 90 kW rather than 95 kW.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q48",
+      "question": "Two ride-share apps charge fares forming an AP by distance:\nApp X charges 4 USD for 1 km, 6 USD for 2 km, 8 USD for 3 km, ...\nApp Y charges 7 USD for 1 km, 8 USD for 2 km, 9 USD for 3 km, ...\nAt what distance n (in km) do both apps cost the exact same?",
+      "options": [
+        "3 km",
+        "4 km",
+        "5 km",
+        "6 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "App X's fare is 4 + 2(n − 1) = 2n + 2, and App Y's fare is 7 + 1(n − 1) = n + 6. Setting 2n + 2 = n + 6 gives n = 4 km (both cost 10 USD).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q49",
+      "question": "Odd-one-out: Which of the following statements about an Arithmetic Progression (a₁, a₂, a₃, ...) with common difference d is FALSE?",
+      "options": [
+        "Adding the same constant k to every term produces a new AP with common difference d.",
+        "Multiplying every term by 2 produces a new AP with common difference 2d.",
+        "Reversing a finite AP (l, ..., a₂, a₁) produces a new AP with common difference −d.",
+        "Squaring every term (a₁², a₂², a₃², ...) always produces a new AP with common difference d²."
+      ],
+      "correctIndex": 3,
+      "explanation": "Squaring every term does not preserve equal differences—for example, 1, 2, 3 (d = 1) squared gives 1, 4, 9, whose differences are 3 and 5. Adding a constant, scaling, or reversing all preserve the AP property.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-arithmetic-progressions-s3-q50",
+      "question": "Match each AP mini-problem to its answer:\nP) Given a₁ = 10 and d = −3, find a₄.\nQ) Given a₁ = 5, l = 25, and n = 6, find S₆.\nR) Given a₃ = 14 and a₅ = 20, find d.\nS) Given S₄ = 40 and S₃ = 27, find a₄.",
+      "options": [
+        "P → 1, Q → 90, R → 3, S → 13",
+        "P → −2, Q → 90, R → 3, S → 13",
+        "P → 1, Q → 180, R → 6, S → 13",
+        "P → 1, Q → 90, R → 6, S → 67"
+      ],
+      "correctIndex": 0,
+      "explanation": "P: a₄ = 10 + 3(−3) = 1. Q: S₆ = (6/2)(5 + 25) = 90. R: 2d = 20 − 14 = 6, so d = 3. S: a₄ = S₄ − S₃ = 40 − 27 = 13.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

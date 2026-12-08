@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-geometric-progressions",
+  "chapterTitle": "Geometric Progressions (GP)",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 5,
+  "difficulty": "Intermediate",
+  "durationMinutes": 50,
+  "questions": [
+    {
+      "id": "class-10-geometric-progressions-s5-q1",
+      "question": "In a biology lab, a student records the area covered by a bacterial colony every 30 minutes: 4 mm² at 0 min, 6 mm² at 30 min, 9 mm² at 60 min, and 0.135 cm² at 90 min. Which conclusion about this sequence of areas is correct?",
+      "options": [
+        "It is not a GP because the fourth measurement drops to 0.135.",
+        "It is a GP with common ratio 1.5, because 0.135 cm² equals 13.5 mm².",
+        "It is a GP with common ratio 0.15, because 0.135 cm² equals 1.35 mm².",
+        "It is an AP because the area increases by 2 mm², 3 mm², and then 4.5 mm²."
+      ],
+      "correctIndex": 1,
+      "explanation": "Converting 0.135 cm² using 1 cm² = 100 mm² gives 13.5 mm². Checking consecutive ratios: 6 ÷ 4 = 1.5, 9 ÷ 6 = 1.5, and 13.5 ÷ 9 = 1.5, so the areas form a GP with r = 1.5.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q2",
+      "question": "In a cooling experiment in a 25 °C room, a hot liquid's excess temperature above room temperature drops by 20% every 5 minutes. Starting at 125 °C (t = 0 min), the thermometer reads 105 °C, 89 °C, and 76.2 °C at 5, 10, and 15 minutes. Which statement is true?",
+      "options": [
+        "The raw thermometer readings (125, 105, 89, 76.2) form a GP with common ratio 0.8.",
+        "The raw thermometer readings form a GP with common ratio 0.84, since 105 ÷ 125 = 0.84.",
+        "Only the excess temperatures above 25 °C (100, 80, 64, 51.2) form a GP with common ratio 0.8; the raw readings do not.",
+        "Neither sequence forms a GP because cooling slows down as time passes."
+      ],
+      "correctIndex": 2,
+      "explanation": "At t = 0 min, excess temperature above 25 °C is 125 − 25 = 100 °C, followed by 80 °C, 64 °C, and 51.2 °C (constant ratio 0.8). Adding 25 °C shifts each term, so raw readings have changing ratios (105 ÷ 125 = 0.84, 89 ÷ 105 ≈ 0.848) and do not form a GP.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q3",
+      "question": "A damped pendulum swings past its centre, with successive peak displacements recorded as +20 cm, −16 cm, +12.8 cm, and −10.24 cm. Assertion (A): These displacements form a GP with common ratio r = −0.8. Reason (R): A GP can have a negative common ratio, which causes consecutive terms to alternate in sign.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "The consecutive ratios are (−16) ÷ 20 = −0.8, 12.8 ÷ (−16) = −0.8, and (−10.24) ÷ 12.8 = −0.8. A negative common ratio is valid in a GP and causes consecutive terms to alternate in sign.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q4",
+      "question": "An architect designs a skylight with nested squares, where each inner square is formed by joining the midpoints of the previous square's sides (reducing the side length by a factor of 1/√2). If the outermost square has side 12 m (area 144 m²), what are the areas of the next three inner squares and the common ratio of the area GP?",
+      "options": [
+        "72√2 m², 72 m², 36√2 m²; common ratio 1/√2",
+        "36 m², 9 m², 2.25 m²; common ratio 1/4",
+        "108 m², 72 m², 36 m²; not a GP (constant difference −36 m²)",
+        "72 m², 36 m², 18 m²; common ratio 1/2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Joining the midpoints of a square of side 12 m forms an inner square of side √(6² + 6²) = 6√2 m and area (6√2)² = 72 m². Because each side scales by 1/√2, each area scales by (1/√2)² = 1/2, giving 72 m², 36 m², and 18 m².",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q5",
+      "question": "Two friends each deposit ₹10,000 for 4 years. Scheme X pays a fixed ₹800 interest each year, while Scheme Y pays 8% annual interest compounded yearly. Which statement describes their year-end balances?",
+      "options": [
+        "Scheme X forms a GP with r = 800, and Scheme Y forms a GP with r = 0.08.",
+        "Scheme Y forms a GP with r = 1.08, whereas Scheme X forms an AP with d = 800.",
+        "Both schemes form GPs because both start from ₹10,000 and grow each year.",
+        "Scheme Y forms a GP with r = 0.08, whereas Scheme X forms an AP with d = 800."
+      ],
+      "correctIndex": 1,
+      "explanation": "Scheme X adds a fixed ₹800 yearly (10,800; 11,600; 12,400), which is an AP with d = 800. Scheme Y multiplies each year's balance by (1 + 0.08) = 1.08 (10,800; 11,664; 12,597.12), forming a GP with r = 1.08.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q6",
+      "question": "An electric scooter purchased for ₹1,60,000 depreciates by 25% of its current value each year. Taking the purchase price as a₁, what is its value after 4 full years, and why?",
+      "options": [
+        "₹67,500, because 4 years corresponds to a₄ = 1,60,000 × (0.75)³",
+        "₹37,968.75, because 4 years corresponds to a₆ = 1,60,000 × (0.75)⁵",
+        "₹50,625, because 4 years after a₁ corresponds to a₅ = 1,60,000 × (0.75)⁴",
+        "₹2,500, because a 25% drop gives r = 0.25 in a₄ = 1,60,000 × (0.25)³"
+      ],
+      "correctIndex": 2,
+      "explanation": "A 25% drop leaves 75% each year, so r = 0.75. Starting with purchase price a₁ = ₹1,60,000 (year 0), the value after 4 elapsed years is the 5th term: a₅ = 1,60,000 × (0.75)⁴ = ₹50,625.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q7",
+      "question": "A deep-space probe's power generator produces 400 W at launch, and its output halves every 88 years. After how many years will its power output first drop to 12.5 W?",
+      "options": [
+        "264 years",
+        "352 years",
+        "528 years",
+        "440 years"
+      ],
+      "correctIndex": 3,
+      "explanation": "After k half-lives, power is 400 × (1/2)ᵏ = 12.5, so (1/2)ᵏ = 12.5 ÷ 400 = 1/32 = (1/2)⁵, giving k = 5 half-lives. Thus the time elapsed is 5 × 88 = 440 years.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q8",
+      "question": "In a sports lab test, a basketball is dropped from a height of 2.43 m onto a wooden floor and rebounds to 2/3 of its previous height on every bounce. What height (in cm) does it reach after the 5th bounce?",
+      "options": [
+        "32 cm",
+        "48 cm",
+        "72 cm",
+        "21.3 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Converting 2.43 m to 243 cm, the first bounce reaches a₁ = 243 × (2/3) = 162 cm. By the nth term formula with r = 2/3, the 5th bounce reaches a₅ = 162 × (2/3)⁴ = 243 × (2/3)⁵ = 32 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q9",
+      "question": "A photographer stacks identical neutral-density filters, where k filters transmit light intensity Iₖ = I₀ rᵏ. Starting with I₀ = 640 lux, stacking 4 filters drops the measured intensity to 40 lux. What is r, and what intensity I₃ is measured if 1 filter is removed?",
+      "options": [
+        "r = 1/4, I₃ = 160 lux",
+        "r = 1/2, I₃ = 80 lux",
+        "r = 1/2, I₃ = 20 lux",
+        "r = 1/4, I₃ = 10 lux"
+      ],
+      "correctIndex": 1,
+      "explanation": "From I₄ = 640 × r⁴ = 40, we get r⁴ = 40 ÷ 640 = 1/16 = (1/2)⁴, so r = 1/2 (since r > 0). Removing 1 filter leaves 3 filters, giving I₃ = I₄ ÷ r = 40 ÷ (1/2) = 80 lux.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q10",
+      "question": "A sheet of origami foil is 0.05 mm thick, and each fold doubles its total thickness. What is the minimum number of folds needed for the folded foil to exceed the height of a 1.6 m desk?",
+      "options": [
+        "6 folds",
+        "14 folds",
+        "15 folds",
+        "16 folds"
+      ],
+      "correctIndex": 2,
+      "explanation": "Converting 1.6 m to 1600 mm, after n folds the thickness is 0.05 × 2ⁿ mm. Requiring 0.05 × 2ⁿ > 1600 gives 2ⁿ > 32,000; since 2¹⁴ = 16,384 and 2¹⁵ = 32,768, 15 folds are needed (1.6384 m).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q11",
+      "question": "In an electronics lab, a multi-stage amplifier scales positive voltage in a GP. The 3rd stage outputs 18 V and the 6th stage outputs 486 V. Find the 1st stage voltage a₁ and the 4th stage voltage a₄.",
+      "options": [
+        "a₁ = 6 V, a₄ = 54 V",
+        "a₁ = 2 V, a₄ = 162 V",
+        "a₁ = 2/9 V, a₄ = 162 V",
+        "a₁ = 2 V, a₄ = 54 V"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dividing a₆ = a₁ r⁵ = 486 by a₃ = a₁ r² = 18 gives r³ = 27, so r = 3. Then a₁ = 18 ÷ 3² = 2 V, and the 4th stage output is a₄ = 18 × 3 = 54 V.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q12",
+      "question": "Three consecutive gears in a precision watch have diameters (x − 1) mm, (x + 1) mm, and (x + 4) mm, forming a GP. What is the diameter of the 4th gear in this progression?",
+      "options": [
+        "13.5 mm",
+        "13 mm",
+        "12 mm",
+        "18 mm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using the GP property b² = ac gives (x + 1)² = (x − 1)(x + 4), so x² + 2x + 1 = x² + 3x − 4, yielding x = 5. The three diameters are 4 mm, 6 mm, and 9 mm (r = 1.5), so the 4th gear has diameter 9 × 1.5 = 13.5 mm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q13",
+      "question": "In a spring oscillation experiment, peak displacements at successive half-cycles form an alternating-sign GP. If the 2nd peak is −12 cm and the 4th peak is −3 cm, what was the 1st peak displacement?",
+      "options": [
+        "−24 cm, because both given displacements are negative",
+        "+24 cm, because alternating signs require r = −1/2",
+        "+48 cm, because alternating signs give r = −1/4",
+        "−6 cm, because r = 1/2 halves the displacement each step"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dividing a₄ = a₁ r³ = −3 by a₂ = a₁ r = −12 gives r² = 1/4, so r = 1/2 or r = −1/2. Because the signs alternate, r = −1/2, giving a₁ = (−12) ÷ (−1/2) = +24 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q14",
+      "question": "A solar microgrid's weekly energy outputs over 4 weeks form a GP with positive terms. The product of the outputs in Weeks 1, 2, and 3 is 8,000 (kWh)³, and the Week 4 output is 80 kWh. Find the Week 1 output and the common ratio.",
+      "options": [
+        "5 kWh, r = 4",
+        "20 kWh, r = √2",
+        "10 kWh, r = 2",
+        "40 kWh, r = 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Writing the first three weeks as m/r, m, mr, their product is m³ = 8,000, so Week 2 output is m = 20 kWh. Since Week 4 is mr² = 80 kWh, r² = 4 gives r = 2 (r > 0), and Week 1 output is 20 ÷ 2 = 10 kWh.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q15",
+      "question": "A landscaper designs three circular flower beds whose radii (in metres) form a GP. If the product of the three radii is 216 m³ and their sum is 21 m, what is the area of the largest flower bed?",
+      "options": [
+        "36π m²",
+        "24π m²",
+        "324π m²",
+        "144π m²"
+      ],
+      "correctIndex": 3,
+      "explanation": "Letting the radii be a/r, a, ar, their product is a³ = 216, so a = 6 m. The sum 6/r + 6 + 6r = 21 simplifies to 2r² − 5r + 2 = 0, giving r = 2 or 1/2, so the radii are 3 m, 6 m, and 12 m; the largest bed has area π × 12² = 144π m².",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q16",
+      "question": "In a community tree-planting drive, 2 trees are planted on Day 1, and each day the number planted triples (2, 6, 18, ...). How many trees are planted in total over the first 5 days?",
+      "options": [
+        "242 trees",
+        "162 trees",
+        "80 trees",
+        "62 trees"
+      ],
+      "correctIndex": 0,
+      "explanation": "Here a = 2, r = 3, and n = 5. Using Sₙ = a(rⁿ − 1)/(r − 1), the total is S₅ = 2(3⁵ − 1)/(3 − 1) = 2(243 − 1)/2 = 242 trees.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q17",
+      "question": "A patient receives a 160 mg dose of medicine every 12 hours, and the body clears 50% of the drug present during each 12-hour interval. What total mass of medicine is in the bloodstream immediately after the 5th dose?",
+      "options": [
+        "155 mg",
+        "310 mg",
+        "300 mg",
+        "170 mg"
+      ],
+      "correctIndex": 1,
+      "explanation": "Right after the 5th dose, the 5 doses remaining in the bloodstream form a GP with a = 160, r = 1/2, and n = 5 (160 + 80 + 40 + 20 + 10). Using S₅ = 160(1 − (1/2)⁵)/(1 − 1/2) = 320 × (31/32) = 310 mg.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q18",
+      "question": "Maya saves for a telescope by placing ₹100 in a jar in Month 1, ₹200 in Month 2, ₹400 in Month 3, doubling the deposit each month. After how many months will her total savings reach ₹6,300?",
+      "options": [
+        "5 months",
+        "7 months",
+        "6 months",
+        "8 months"
+      ],
+      "correctIndex": 2,
+      "explanation": "With a = 100 and r = 2, setting Sₙ = 100(2ⁿ − 1)/(2 − 1) = 6,300 gives 2ⁿ − 1 = 63, so 2ⁿ = 64 = 2⁶ and n = 6 months.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q19",
+      "question": "A water pump delivers a steady 25 L/min into a tank for 6 minutes (25, 25, 25, 25, 25, 25). A student tries to compute the total volume using Sₙ = a(rⁿ − 1)/(r − 1) with a = 25, r = 1, and n = 6. What happens, and what is the correct total?",
+      "options": [
+        "The formula gives 0 L because 1⁶ − 1 = 0 in the numerator.",
+        "A constant sequence is not a GP, so no GP method applies.",
+        "The formula simplifies to aⁿ = 25⁶ L when r = 1.",
+        "The formula gives 0/0 (undefined) at r = 1; adding the equal terms directly gives S₆ = 6 × 25 = 150 L."
+      ],
+      "correctIndex": 3,
+      "explanation": "Substituting r = 1 into a(rⁿ − 1)/(r − 1) yields 0/0, which is undefined because it divides by zero. A constant sequence is still a GP with r = 1, and its sum is simply Sₙ = n × a = 6 × 25 = 150 L.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q20",
+      "question": "A high-speed train travels positive distances each minute that form a GP. It covers a total of 6 km in the first 2 minutes and 30 km in the first 4 minutes. What distance does it cover during the 4th minute alone?",
+      "options": [
+        "16 km",
+        "24 km",
+        "8 km",
+        "32 km"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using S₄/S₂ = [a(r⁴ − 1)/(r − 1)] ÷ [a(r² − 1)/(r − 1)] = r² + 1 = 30 ÷ 6 = 5 gives r² = 4, so r = 2 (r > 0). Then S₂ = a(1 + 2) = 6 gives a = 2 km, so the 4th minute distance is a₄ = 2 × 2³ = 16 km.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q21",
+      "question": "A rubber ball is dropped from a height of 16 m onto a flat court and rebounds to 1/2 of its previous height after each bounce. What total vertical distance does it travel from release until it strikes the floor for the 4th time?",
+      "options": [
+        "30 m",
+        "44 m",
+        "60 m",
+        "46 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "The ball drops 16 m to hit the floor the 1st time, then bounces up and down 8 m (16 m total) before the 2nd hit, 4 m up and down (8 m total) before the 3rd hit, and 2 m up and down (4 m total) before the 4th hit: 16 + 16 + 8 + 4 = 44 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q22",
+      "question": "Two 4-year solar savings plans both start with ₹5,000 saved in Year 1. Plan A increases savings by ₹1,000 each year (AP), whereas Plan B increases savings by 20% each year (GP). How do their 4-year total savings compare?",
+      "options": [
+        "Both plans save the exact same total of ₹26,000.",
+        "Plan A exceeds Plan B by ₹840.",
+        "Plan B exceeds Plan A by ₹840.",
+        "Plan B exceeds Plan A by ₹640."
+      ],
+      "correctIndex": 2,
+      "explanation": "Plan A's 4-year savings form an AP (5,000 + 6,000 + 7,000 + 8,000 = ₹26,000). Plan B's savings form a GP with r = 1.2 (5,000 + 6,000 + 7,200 + 8,640 = ₹26,840), so Plan B exceeds Plan A by ₹840.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q23",
+      "question": "A decorative fractal window uses square glass panes whose positive areas form a GP. If the combined area of the first 3 panes equals 7 times the area of the 1st pane (S₃ = 7a₁), find r and the area of the 4th pane in terms of a₁.",
+      "options": [
+        "r = 3, and the 4th pane is 27 times a₁",
+        "r = 2, and the 4th pane is 16 times a₁",
+        "r = 3, and the 4th pane is 9 times a₁",
+        "r = 2, and the 4th pane is 8 times a₁"
+      ],
+      "correctIndex": 3,
+      "explanation": "From S₃ = a₁(1 + r + r²) = 7a₁, we get r² + r − 6 = 0, which factors as (r + 3)(r − 2) = 0, so r = 2 (since areas are positive). Therefore, the 4th pane has area a₄ = a₁ r³ = 8a₁.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q24",
+      "question": "In a fluid mechanics lab, water flows at a constant volume rate (Area × Speed = 480 cm³/s) through 4 nozzles whose cross-sectional areas form a GP. If the water speed is 15 cm/s in Nozzle 1 and 60 cm/s in Nozzle 3, find the speed in Nozzle 4 and the combined cross-sectional area of all 4 nozzles.",
+      "options": [
+        "Speed₄ = 120 cm/s, Total Area = 60 cm²",
+        "Speed₄ = 120 cm/s, Total Area = 62 cm²",
+        "Speed₄ = 240 cm/s, Total Area = 60 cm²",
+        "Speed₄ = 82.5 cm/s, Total Area = 56 cm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "From Area = Flow ÷ Speed, Area₁ = 480 ÷ 15 = 32 cm² and Area₃ = 480 ÷ 60 = 8 cm², so r² = 8/32 = 1/4 and r = 1/2. Thus Area₄ = 4 cm², Speed₄ = 480 ÷ 4 = 120 cm/s, and Total Area = 32 + 16 + 8 + 4 = 60 cm².",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q25",
+      "question": "In a capacitor experiment, the total charge (in μC) accumulated after n charging pulses follows Sₙ = 5(3ⁿ − 1). Assertion (A): The charge delivered by the 1st pulse is 5 μC. Reason (R): The charge delivered by the 1st pulse equals S₁, and in Sₙ = a(rⁿ − 1)/(r − 1), the factor multiplying (rⁿ − 1) equals a/(r − 1).",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "Setting n = 1 gives S₁ = 5(3¹ − 1) = 10 μC, so the 1st pulse delivers 10 μC, making A false. In Sₙ = a(rⁿ − 1)/(r − 1), the coefficient in front of (rⁿ − 1) is a/(r − 1) = 5 (giving a = 5(3 − 1) = 10), making R true.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q26",
+      "question": "In an acoustics lab, an engineer measures the transmitted sound intensity (in mW/m²) after passing through 1, 2, 3, and 4 identical foam panels: 640, 480, 360, and 280. Each panel is expected to transmit the same fraction of incident intensity so the readings form a GP, except one reading was distorted by background noise. Which reading is faulty, and what should its corrected value be?",
+      "options": [
+        "3rd panel reading; should be 320 mW/m²",
+        "4th panel reading; should be 240 mW/m²",
+        "4th panel reading; should be 270 mW/m²",
+        "2nd panel reading; should be 512 mW/m²"
+      ],
+      "correctIndex": 2,
+      "explanation": "The common ratio from the first three readings is r = 480 ÷ 640 = 360 ÷ 480 = 3/4. Therefore, the 4th panel reading should be 360 × (3/4) = 270 mW/m², making 280 mW/m² the faulty value.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q27",
+      "question": "In a water-purification test, dye concentration Cₙ (in mg/L) halves after each filter stage, starting at C₁ = 80 mg/L. A colorimeter outputs voltage Vₙ = 2Cₙ + 15 (in mV) at each stage n = 1, 2, 3, 4. Which sequence forms a GP?",
+      "options": [
+        "V₁, V₂, V₃, V₄ with common ratio 0.5",
+        "V₁, V₂, V₃, V₄ with common ratio 1.5",
+        "(V₁ + 15), (V₂ + 15), (V₃ + 15), (V₄ + 15) with common ratio 0.5",
+        "(V₁ − 15), (V₂ − 15), (V₃ − 15), (V₄ − 15) with common ratio 0.5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since Vₙ = 2Cₙ + 15, subtracting 15 gives Vₙ − 15 = 2Cₙ, so (Vₙ₊₁ − 15) ÷ (Vₙ − 15) = Cₙ₊₁ ÷ Cₙ = 0.5. Adding the constant +15 offset breaks the constant ratio for Vₙ itself.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q28",
+      "question": "In an electronics test, a 4 Ω resistor carries currents I₁, I₂, I₃, I₄ that form a GP starting at I₁ = 2 A, with each step increasing the current by 50% (ratio 1.5). Using the power law P = I²R, which statement describes the resulting power sequence P₁, P₂, P₃, P₄?",
+      "options": [
+        "It is a GP with first term 8 W and common ratio 1.5",
+        "It is a GP with first term 16 W and common ratio 2.25",
+        "It is a GP with first term 16 W and common ratio 1.5",
+        "It is an AP with first term 16 W and common difference 20 W"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using P = I²R, the initial power is P₁ = 2² × 4 = 16 W. Since current scales by r = 1.5 each step, power scales by r² = 1.5² = 2.25, giving Pₙ₊₁ ÷ Pₙ = 2.25.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q29",
+      "question": "During a calibration check, two sensors record four consecutive readings:\nSensor P: 1.5 V, 1.5 V, 1.5 V, 1.5 V\nSensor Q: 12 mA, −6 mA, 3 mA, −1.5 mA\nWhich statement correctly classifies both datasets?",
+      "options": [
+        "Both Sensor P (r = 1) and Sensor Q (r = −0.5) form GPs.",
+        "Sensor P is an AP only (d = 0); Sensor Q is a GP with r = −0.5.",
+        "Sensor P is a GP with r = 1; Sensor Q is not a GP because its terms alternate in sign.",
+        "Neither forms a GP because the readings do not strictly increase or decrease by a positive factor."
+      ],
+      "correctIndex": 0,
+      "explanation": "Every non-zero constant sequence has consecutive ratio aₙ₊₁ ÷ aₙ = 1, so Sensor P is a GP with r = 1 (as well as an AP with d = 0). Sensor Q has constant ratio (−6) ÷ 12 = 3 ÷ (−6) = (−1.5) ÷ 3 = −0.5, so it is a GP with negative common ratio.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q30",
+      "question": "In a chemistry lab, a technician prepares serial dilutions from an original 5.12 M stock solution. Each dilution step reduces the concentration by 75% of its current value. What is the molarity of the solution after 4 dilution steps?",
+      "options": [
+        "0.005 M",
+        "0.02 M",
+        "0.08 M",
+        "1.62 M"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reducing molarity by 75% leaves 25% each step, so the common ratio is r = 0.25 = 1/4. Starting with a₁ = 5.12 M, the concentration after 4 dilution steps is the 5th term: a₅ = 5.12 × (1/4)⁴ = 5.12 ÷ 256 = 0.02 M.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q31",
+      "question": "A marine sanctuary seeds an artificial reef with 250 coral polyps, and the colony triples every 4 months. Starting with a₁ = 250 at t = 0 months, after how many months will the colony reach 20,250 polyps?",
+      "options": [
+        "4 months",
+        "12 months",
+        "16 months",
+        "20 months"
+      ],
+      "correctIndex": 2,
+      "explanation": "After k four-month periods, the population is 250 × 3ᵏ = 20,250, which gives 3ᵏ = 81 = 3⁴, so k = 4 periods. Multiplying by 4 months per period gives 4 × 4 = 16 months.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q32",
+      "question": "Priya invests ₹12,500 in a fund that grows by 20% at the end of every year. At the end of Year 3, she pays a 10% tax solely on the profit earned above her ₹12,500 principal. What is her net amount after paying the tax?",
+      "options": [
+        "₹19,250",
+        "₹19,440",
+        "₹20,690",
+        "₹21,600"
+      ],
+      "correctIndex": 2,
+      "explanation": "With r = 1 + 0.20 = 1.2, the value after 3 years is V₄ = 12,500 × (1.2)³ = 12,500 × 1.728 = ₹21,600. The profit is ₹21,600 − ₹12,500 = ₹9,100, so the 10% tax is ₹910, leaving ₹21,600 − ₹910 = ₹20,690.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q33",
+      "question": "In an audio equalizer, 7 frequency bands (from Band 1 to Band 7) have centre frequencies in a GP starting at 60 Hz and ending at 3,840 Hz. What is the centre frequency of the 3rd band from the top (high-frequency) end?",
+      "options": [
+        "1,920 Hz",
+        "960 Hz",
+        "480 Hz",
+        "240 Hz"
+      ],
+      "correctIndex": 1,
+      "explanation": "From a₇ = a₁ r⁶, we get 3,840 = 60 r⁶ → r⁶ = 64 → r = 2 (positive frequencies). Counting backwards from the top end (Band 7), the 3rd band from the top is Band 5: 3,840 ÷ 2² = 960 Hz.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q34",
+      "question": "In a right-angled triangular roof truss ABC (∠B = 90°), a support beam BD is perpendicular to the horizontal base AC, dividing AC into segments AD = 1.8 m and DC = 3.2 m. Because triangles ADB and BDC are similar, the lengths AD, BD, and DC form a GP in that order. What are the length of BD and the common ratio of this GP?",
+      "options": [
+        "BD = 2.4 m, common ratio = 4/3",
+        "BD = 2.5 m, common ratio = 5/4",
+        "BD = 2.4 m, common ratio = 3/4",
+        "BD = 2.5 m, common ratio = 4/3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because AD, BD, and DC form a GP, BD² = AD × DC = 1.8 × 3.2 = 5.76, giving BD = √5.76 = 2.4 m. The common ratio is r = BD ÷ AD = 2.4 ÷ 1.8 = 4/3.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q35",
+      "question": "During calibration of a robotic arm, its angular overshoot (in degrees) past the target after each correction step forms a GP (positive = clockwise, negative = anticlockwise). On Step 2 the overshoot is −12°, and on Step 5 the overshoot is +1.5°. What was the initial overshoot on Step 1?",
+      "options": [
+        "−24°",
+        "−6°",
+        "+24°",
+        "+48°"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dividing a₅ = a₁ r⁴ = +1.5° by a₂ = a₁ r = −12° yields r³ = 1.5 ÷ (−12) = −1/8, so r = −1/2. Then a₁ = a₂ ÷ r = −12° ÷ (−1/2) = +24°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q36",
+      "question": "A wind turbine's monthly energy output (in MWh) increases in a GP over 4 consecutive months (Months 1 to 4). The increase from Month 1 to Month 2 was 10 MWh, and the increase from Month 3 to Month 4 was 90 MWh. What was the turbine's output in Month 1?",
+      "options": [
+        "5 MWh",
+        "3 MWh",
+        "10 MWh",
+        "15 MWh"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let the outputs be a, ar, ar², ar³. We have a(r − 1) = 10 and ar²(r − 1) = 90; dividing gives r² = 9, so r = 3 (positive increasing GP), and therefore a = 10 ÷ (3 − 1) = 5 MWh.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q37",
+      "question": "A telecom provider offers three strictly increasing monthly data plans (in GB) whose allowances form an AP with a total of 24 GB. When the highest plan is upgraded with 4 GB of bonus data, the three allowances form a GP. What is the allowance of the highest plan before the bonus?",
+      "options": [
+        "8 GB",
+        "10 GB",
+        "12 GB",
+        "16 GB"
+      ],
+      "correctIndex": 2,
+      "explanation": "An AP of 3 terms summing to 24 GB has middle term 24 ÷ 3 = 8 GB, so the plans are (8 − d), 8, and (8 + d) with d > 0. Adding 4 GB to the highest gives GP terms (8 − d), 8, (12 + d), so 8² = (8 − d)(12 + d) → d² + 4d − 32 = 0 → d = 4; thus the original highest plan is 8 + 4 = 12 GB.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q38",
+      "question": "In an acoustic lab, four tuning forks have frequencies f₁, f₂, f₃, f₄ (in Hz) forming an increasing GP. The product of the 1st and 4th frequencies is 86,400 Hz², and the 2nd frequency is 240 Hz. What is the frequency of the 4th tuning fork?",
+      "options": [
+        "240 Hz",
+        "360 Hz",
+        "480 Hz",
+        "540 Hz"
+      ],
+      "correctIndex": 3,
+      "explanation": "In a 4-term GP, f₁ × f₄ = f₂ × f₃, so 86,400 = 240 × f₃, giving f₃ = 360 Hz. The common ratio is r = 360 ÷ 240 = 1.5, so f₄ = 360 × 1.5 = 540 Hz.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q39",
+      "question": "A chemical catalyst loses activity across consecutive test runs in a GP. A lab technician's logbook has smeared entries:\nRun 1: ? g/min | Run 2: 162 g/min | Run 3: ? g/min | Run 4: ? g/min | Run 5: 48 g/min\nWhat are the catalyst activities in Run 1 and Run 4?",
+      "options": [
+        "Run 1 = 243 g/min, Run 4 = 72 g/min",
+        "Run 1 = 200 g/min, Run 4 = 86 g/min",
+        "Run 1 = 216 g/min, Run 4 = 81 g/min",
+        "Run 1 = 243 g/min, Run 4 = 108 g/min"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using a₅ ÷ a₂ = r³, we get r³ = 48 ÷ 162 = 8/27, so r = 2/3. Therefore Run 1 = 162 ÷ (2/3) = 243 g/min and Run 4 = 162 × (2/3)² = 72 g/min.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q40",
+      "question": "A smart irrigation dripper delivers 256 mL of water during Minute 1, and each subsequent minute its flow is reduced by 25% compared to the previous minute. What total volume of water does it deliver over the first 5 minutes?",
+      "options": [
+        "341 mL",
+        "640 mL",
+        "700 mL",
+        "781 mL"
+      ],
+      "correctIndex": 3,
+      "explanation": "A 25% reduction per minute gives r = 0.75 = 3/4. Using Sₙ = a(1 − rⁿ)/(1 − r) for n = 5 gives S₅ = 256 × (1 − (3/4)⁵) ÷ (1/4) = 1,024 × (1 − 243/1,024) = 1,024 − 243 = 781 mL.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q41",
+      "question": "In a distributed software update, 1 central server sends a patch to 4 regional nodes (Wave 1). Each server that receives the patch in Wave k forwards it to 4 new servers in Wave k + 1. If the total number of servers updated across Waves 1 through n (excluding the central server) is 1,364, what is n?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "The wave counts form a GP with a = 4 and r = 4, so Sₙ = 4(4ⁿ − 1)/(4 − 1) = 1,364. Multiplying by 3/4 gives 4ⁿ − 1 = 1,023 → 4ⁿ = 1,024 = 4⁵, so n = 5 waves.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q42",
+      "question": "A reversible heat-pump test transfers energy in alternating pulses (in kJ) forming a GP: +64 kJ, −32 kJ, +16 kJ, −8 kJ, ... What is the net cumulative energy change after 6 pulses?",
+      "options": [
+        "−42 kJ",
+        "+42 kJ",
+        "+44 kJ",
+        "+126 kJ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Here a = 64, r = −1/2, and n = 6, so S₆ = 64(1 − (−1/2)⁶) ÷ (1 − (−1/2)) = 64(1 − 1/64) ÷ (3/2) = 63 × 2/3 = +42 kJ.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q43",
+      "question": "In an electroplating experiment, the cumulative mass Mₙ (in mg) of copper deposited after n minutes is given by Mₙ = 12(3ⁿ − 1). How much copper is deposited during the 4th minute alone?",
+      "options": [
+        "216 mg",
+        "324 mg",
+        "648 mg",
+        "960 mg"
+      ],
+      "correctIndex": 2,
+      "explanation": "The mass deposited during the 4th minute alone is M₄ − M₃ = 12(3⁴ − 1) − 12(3³ − 1) = 12(80 − 26) = 12 × 54 = 648 mg (note that the 1st minute deposit is M₁ = 24 mg and r = 3).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q44",
+      "question": "An automated packaging line increases its daily box output in a GP with positive terms. The total number of boxes packed over the first 6 days is 9 times the total packed over the first 3 days (S₆ = 9S₃). What is the daily growth factor (common ratio r)?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since S₆ ÷ S₃ = 9, we have (r⁶ − 1) ÷ (r³ − 1) = 9 (with r ≠ 1). Factoring r⁶ − 1 = (r³ − 1)(r³ + 1) simplifies this to r³ + 1 = 9 → r³ = 8 → r = 2.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q45",
+      "question": "Two cloud-storage plans are compared over several months: Tier X charges a flat ₹1,500 every month, whereas Tier Y charges ₹100 in Month 1 and doubles the monthly fee each subsequent month (₹200, ₹400, ...). After how many months does the cumulative cost of Tier Y first exceed the cumulative cost of Tier X?",
+      "options": [
+        "4 months",
+        "5 months",
+        "6 months",
+        "7 months"
+      ],
+      "correctIndex": 3,
+      "explanation": "After n months, Tier X costs 1,500n while Tier Y costs 100(2ⁿ − 1). At n = 6, X = ₹9,000 and Y = ₹6,300 (Y < X); at n = 7, X = ₹10,500 and Y = ₹12,700, so Tier Y first exceeds Tier X in cumulative cost after 7 months.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q46",
+      "question": "A materials scientist fabricates 4 spherical micro-capsules whose diameters form a GP: 1 mm, 2 mm, 4 mm, and 8 mm. Using V = (4/3)πr³, what is the ratio of the combined volume of all 4 capsules to the volume of the smallest capsule?",
+      "options": [
+        "15",
+        "85",
+        "512",
+        "585"
+      ],
+      "correctIndex": 3,
+      "explanation": "Because volume V = (4/3)πr³ is proportional to r³, doubling the diameter multiplies the volume by 2³ = 8 at each step. The volumes form a GP with ratio 8, so the total-to-smallest ratio is (8⁴ − 1)/(8 − 1) = 4,095 ÷ 7 = 585 (or 1 + 8 + 64 + 512 = 585).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q47",
+      "question": "A town invests a ₹62,500 grant in local businesses (Round 1). Each round, recipients spend 60% of what they receive locally and save the remaining 40%. What is the total local spending generated across the first 5 rounds?",
+      "options": [
+        "₹81,600",
+        "₹1,03,100",
+        "₹1,36,000",
+        "₹1,44,100"
+      ],
+      "correctIndex": 3,
+      "explanation": "The spending amounts form a 5-term GP with a = ₹62,500 and r = 0.6 = 3/5. Using S₅ = 62,500 × (1 − (3/5)⁵) ÷ (1 − 3/5) = 62,500 × (5/2) × (2,882/3,125) = ₹1,44,100 (or 62,500 + 37,500 + 22,500 + 13,500 + 8,100).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q48",
+      "question": "A carpenter cuts a 105 cm wooden strip into 3 pieces whose lengths form an increasing GP. If the longest piece is 45 cm longer than the shortest piece, what is the length of the middle piece?",
+      "options": [
+        "15 cm",
+        "30 cm",
+        "35 cm",
+        "60 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let the pieces be a, ar, ar² (r > 1). Dividing a(1 + r + r²) = 105 by a(r² − 1) = 45 gives (1 + r + r²)/(r² − 1) = 7/3 → 4r² − 3r − 10 = 0 → r = 2; then 7a = 105 gives a = 15 cm, so the middle piece is 15 × 2 = 30 cm.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q49",
+      "question": "A portfolio grows by 25% in Year 1 and by 80% in Year 2. What constant annual compound growth rate over the 2 years produces the exact same final value?",
+      "options": [
+        "50%",
+        "52.5%",
+        "62.5%",
+        "125%"
+      ],
+      "correctIndex": 0,
+      "explanation": "The growth factors are 1.25 and 1.80, so the 2-year multiplier is 1.25 × 1.80 = 2.25. An equivalent constant annual factor 1 + g satisfies (1 + g)² = 2.25 → 1 + g = √2.25 = 1.50, giving g = 50% (the geometric mean of the growth factors, not the arithmetic mean 52.5%).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s5-q50",
+      "question": "In a wind-tunnel test, a prototype glider's horizontal distances travelled during successive 10-second intervals decrease in a GP due to drag. It travels 320 m during Interval 1 and 180 m during Interval 3. What is the total distance travelled across the first 4 intervals?",
+      "options": [
+        "740 m",
+        "860 m",
+        "875 m",
+        "1,280 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "From a₃ = a₁ r², we get r² = 180 ÷ 320 = 9/16, so r = 3/4 (positive distances). Summing the 4 intervals gives S₄ = 320(1 − (3/4)⁴) ÷ (1 − 3/4) = 1,280 × (175/256) = 875 m (320 + 240 + 180 + 135).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

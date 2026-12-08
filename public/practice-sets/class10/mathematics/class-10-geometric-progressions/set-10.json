@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-geometric-progressions",
+  "chapterTitle": "Geometric Progressions (GP)",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 10,
+  "difficulty": "Advanced",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": "class-10-geometric-progressions-s10-q1",
+      "question": "A lab technician records the number of bacteria in a dish every hour. Which set of readings forms a GP?",
+      "options": [
+        "2, 4, 6, 8",
+        "4, 12, 36, 108",
+        "1, 4, 9, 16",
+        "5, 10, 15, 20"
+      ],
+      "correctIndex": 1,
+      "explanation": "In a GP the ratio of consecutive terms is constant: 12÷4 = 36÷12 = 108÷36 = 3. The others have a constant difference or neither.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q2",
+      "question": "A ball rebounds to heights of 80 cm, 48 cm and 28.8 cm on successive bounces. If these heights form a GP, what is the common ratio?",
+      "options": [
+        "0.4",
+        "1.6",
+        "0.6",
+        "−32"
+      ],
+      "correctIndex": 2,
+      "explanation": "r = 48 ÷ 80 = 0.6, and 28.8 ÷ 48 = 0.6 confirms it. −32 is the common difference of the first two terms, not the ratio.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q3",
+      "question": "A signal's amplitude readings form the GP 12, −6, 3, −1.5, ... What is the next reading?",
+      "options": [
+        "−0.75",
+        "1.5",
+        "−3",
+        "0.75"
+      ],
+      "correctIndex": 3,
+      "explanation": "r = −6 ÷ 12 = −1/2, so the next term is −1.5 × (−1/2) = 0.75. The sign alternates because r is negative.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q4",
+      "question": "Three sensor readings x, x + 2 and x + 8 are in GP. What is x?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "−1"
+      ],
+      "correctIndex": 0,
+      "explanation": "For a GP, b² = ac: (x + 2)² = x(x + 8) → 4x + 4 = 8x → x = 1, giving 1, 3, 9 with r = 3.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q5",
+      "question": "A town of 20,000 people grows by 10% every year. What is its population after 4 years?",
+      "options": [
+        "28,000",
+        "26,620",
+        "29,282",
+        "32,210"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each year multiplies by r = 1.1, so population = 20,000 × 1.1⁴ = 20,000 × 1.4641 = 29,282. 28,000 wrongly uses simple growth.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q6",
+      "question": "A server's data usage follows the GP 5, 10, 20, ... (in GB). Which term equals 640 GB?",
+      "options": [
+        "7th",
+        "9th",
+        "128th",
+        "8th"
+      ],
+      "correctIndex": 3,
+      "explanation": "aₙ = 5 × 2ⁿ⁻¹ = 640 → 2ⁿ⁻¹ = 128 = 2⁷ → n − 1 = 7 → n = 8.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q7",
+      "question": "A radioactive sample has 729 mg at time 0 and its mass falls to one-third every hour. What is its mass after 6 hours?",
+      "options": [
+        "3 mg",
+        "1 mg",
+        "9 mg",
+        "1/3 mg"
+      ],
+      "correctIndex": 1,
+      "explanation": "Time 0 is the 1st term, so 6 hours later is the 7th term: 729 × (1/3)⁶ = 729 ÷ 729 = 1 mg. Using the 6th term (3 mg) is the common trap.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q8",
+      "question": "In a GP the 3rd term is 12 and the 6th term is 96. What is the 8th term?",
+      "options": [
+        "192",
+        "768",
+        "384",
+        "256"
+      ],
+      "correctIndex": 2,
+      "explanation": "a₆ ÷ a₃ = r³ = 8 → r = 2, a = 12 ÷ 4 = 3. Then a₈ = 3 × 2⁷ = 384.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q9",
+      "question": "In a GP, the 2nd term is 6 and the 5th term is −162. What is the first term?",
+      "options": [
+        "−2",
+        "2",
+        "−18",
+        "18"
+      ],
+      "correctIndex": 0,
+      "explanation": "r³ = −162 ÷ 6 = −27 → r = −3, so a = 6 ÷ (−3) = −2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q10",
+      "question": "Three resistances (in Ω) are in GP with sum 21 and product 216. What is the largest of them?",
+      "options": [
+        "9",
+        "15",
+        "18",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "Write them as 6/r, 6, 6r (product 216 gives middle term 6). Sum: 6/r + 6r = 15 → 2r² − 5r + 2 = 0 → r = 2 or 1/2, giving 3, 6, 12.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q11",
+      "question": "Three frequencies are in GP. The first is 4 Hz and the third is 25 Hz, all positive. What is the middle frequency?",
+      "options": [
+        "14.5 Hz",
+        "100 Hz",
+        "10 Hz",
+        "21 Hz"
+      ],
+      "correctIndex": 2,
+      "explanation": "b² = ac = 4 × 25 = 100 → b = 10 Hz. 14.5 is the arithmetic mean, a common mix-up.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q12",
+      "question": "Two geometric means are inserted between 3 and 81. What is their sum?",
+      "options": [
+        "30",
+        "36",
+        "54",
+        "90"
+      ],
+      "correctIndex": 1,
+      "explanation": "The GP has 4 terms: 81 = 3r³ → r = 3, so the means are 9 and 27, with sum 36.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q13",
+      "question": "A rumour is told to 2 people on day 1, and each day the number of new people who hear it triples. How many people have heard it in total after 6 days?",
+      "options": [
+        "728",
+        "1458",
+        "364",
+        "726"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sₙ = a(rⁿ − 1)/(r − 1) = 2(3⁶ − 1)/2 = 728. 1458 is only the 6th day's new hearers.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q14",
+      "question": "A tank is topped up with 1 L, then 1/2 L, 1/4 L, ... in a GP. What is the total after 8 additions?",
+      "options": [
+        "2 L",
+        "127/64 L",
+        "511/256 L",
+        "255/128 L"
+      ],
+      "correctIndex": 3,
+      "explanation": "S₈ = (1 − (1/2)⁸)/(1 − 1/2) = 2(255/256) = 255/128 L. 127/64 is 7 terms and 511/256 is 9 terms.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q15",
+      "question": "What is the sum of the first 5 terms of the GP 81, −27, 9, ... ?",
+      "options": [
+        "121",
+        "61",
+        "60",
+        "41"
+      ],
+      "correctIndex": 1,
+      "explanation": "r = −1/3, so the terms are 81, −27, 9, −3, 1 with sum 61. 121 results from wrongly ignoring the negative sign of r.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q16",
+      "question": "In a chain message, 1 person sends to 2, those send to 4 and so on. How many terms of 1 + 2 + 4 + ... are needed to reach a total of 1023?",
+      "options": [
+        "10",
+        "9",
+        "11",
+        "512"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sₙ = 2ⁿ − 1 = 1023 → 2ⁿ = 1024 = 2¹⁰ → n = 10.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q17",
+      "question": "A saver deposits ₹500 in month 1 and each later month deposits 20% more than the previous month. What is the total deposited in 4 months?",
+      "options": [
+        "₹2000",
+        "₹2684",
+        "₹2400",
+        "₹3721"
+      ],
+      "correctIndex": 1,
+      "explanation": "a = 500, r = 1.2: S₄ = 500(1.2⁴ − 1)/0.2 = 2684, matching 500 + 600 + 720 + 864.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q18",
+      "question": "A GP has first term 3 and common ratio 2. The sum of its first n terms is 381. What is n?",
+      "options": [
+        "6",
+        "8",
+        "127",
+        "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "3(2ⁿ − 1) = 381 → 2ⁿ − 1 = 127 → 2ⁿ = 128 → n = 7.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q19",
+      "question": "Assertion (A): The sequence 5, 5, 5, 5, ... is both an AP and a GP. Reason (R): It has common difference 0 and common ratio 1.",
+      "options": [
+        "Both A and R are true, and R explains A",
+        "Both A and R are true, but R does not explain A",
+        "A is true, R is false",
+        "A is false, R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adding 0 or multiplying by 1 leaves each term unchanged, so the sequence satisfies both definitions; R is exactly the reason.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q20",
+      "question": "A GP has first term −3 and common ratio −2. What is its 4th term?",
+      "options": [
+        "−24",
+        "36",
+        "24",
+        "48"
+      ],
+      "correctIndex": 2,
+      "explanation": "a₄ = ar³ = −3 × (−2)³ = −3 × (−8) = 24. The sign is positive because (−2)³ is negative and multiplies a negative a.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q21",
+      "question": "Three positive numbers are in AP with sum 15. Adding 1, 4 and 19 respectively gives a GP. What is the largest of the original numbers?",
+      "options": [
+        "10",
+        "8",
+        "26",
+        "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Take 5 − d, 5, 5 + d: (9)² = (6 − d)(24 + d) → d² + 18d − 63 = 0 → d = 3 (d = −21 gives a negative number). Numbers are 2, 5, 8 and 3, 9, 27 is the GP.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q22",
+      "question": "A laser beam of 1000 lux passes through filters, each letting 80% of the light through. What is the intensity after 3 filters?",
+      "options": [
+        "640 lux",
+        "800 lux",
+        "512 lux",
+        "400 lux"
+      ],
+      "correctIndex": 2,
+      "explanation": "Intensity = 1000 × 0.8³ = 1000 × 0.512 = 512 lux. 800 and 640 are the values after 1 and 2 filters.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q23",
+      "question": "A computer's memory blocks double in size: 2 KB, 4 KB, 8 KB, ... What is the first block size that exceeds 1000 KB?",
+      "options": [
+        "1024 KB",
+        "512 KB",
+        "2000 KB",
+        "1000 KB"
+      ],
+      "correctIndex": 0,
+      "explanation": "aₙ = 2ⁿ; 2⁹ = 512 < 1000 and 2¹⁰ = 1024 > 1000, so the 10th term, 1024 KB.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q24",
+      "question": "For which values of k are k − 1, k + 1 and 3k − 1 in GP?",
+      "options": [
+        "Only k = 3",
+        "Only k = 0",
+        "k = 1 and k = 3",
+        "k = 0 and k = 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "(k + 1)² = (k − 1)(3k − 1) → 2k² − 6k = 0 → k = 0 or 3. Check: k = 0 gives −1, 1, −1 (r = −1); k = 3 gives 2, 4, 8 (r = 2); both are valid GPs.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q25",
+      "question": "The sum of the first 3 terms of a GP with common ratio 3 is 39. What is the 6th term?",
+      "options": [
+        "243",
+        "486",
+        "2187",
+        "729"
+      ],
+      "correctIndex": 3,
+      "explanation": "S₃ = a(27 − 1)/2 = 13a = 39 → a = 3. Then a₆ = 3 × 3⁵ = 729.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q26",
+      "question": "Which of the following lists of daily sales figures (in units) forms a GP?",
+      "options": [
+        "4, 6, 8, 10",
+        "1, 3, 6, 10",
+        "4, 6, 9, 13.5",
+        "2, 4, 6, 8"
+      ],
+      "correctIndex": 2,
+      "explanation": "In a GP the ratio of consecutive terms is constant: 6/4 = 9/6 = 13.5/9 = 1.5. The others have constant differences or varying ratios.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q27",
+      "question": "A sheet of paper 0.1 mm thick is folded in half repeatedly, doubling the thickness each time. What is the thickness after 10 folds?",
+      "options": [
+        "20.0 mm",
+        "102.4 mm",
+        "204.8 mm",
+        "1024 mm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Thickness after 10 folds = 0.1 × 2¹⁰ = 0.1 × 1024 = 102.4 mm (this is the 11th term of the GP 0.1, 0.2, 0.4, ...).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q28",
+      "question": "A filter reduces a signal so that successive readings are 0.2, 0.06, 0.018, ... What is the common ratio?",
+      "options": [
+        "0.3",
+        "0.04",
+        "3",
+        "0.03"
+      ],
+      "correctIndex": 0,
+      "explanation": "r = 0.06 ÷ 0.2 = 0.3, and 0.018 ÷ 0.06 = 0.3 confirms it. The difference (−0.14) is not the ratio.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q29",
+      "question": "Three positive-and-negative voltage readings 2, b, 18 are in GP, and b is negative. What is b?",
+      "options": [
+        "6",
+        "10",
+        "±6",
+        "−6"
+      ],
+      "correctIndex": 3,
+      "explanation": "b² = 2 × 18 = 36, so b = ±6. Since b is negative, b = −6 (r = −3).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q30",
+      "question": "A car bought for ₹5,00,000 loses 20% of its previous year's value every year. What is its value after 3 years?",
+      "options": [
+        "₹2,56,000",
+        "₹2,00,000",
+        "₹3,00,000",
+        "₹3,20,000"
+      ],
+      "correctIndex": 0,
+      "explanation": "Value = 500000 × (0.8)³ = 500000 × 0.512 = ₹2,56,000. Subtracting 20% of the original each year (a wrong AP approach) would give ₹2,00,000.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q31",
+      "question": "In the GP 64, 32, 16, ..., which term equals 1/16?",
+      "options": [
+        "10th",
+        "11th",
+        "12th",
+        "9th"
+      ],
+      "correctIndex": 1,
+      "explanation": "64 × (1/2)ⁿ⁻¹ = 1/16 → 2⁶ × 2⁻⁽ⁿ⁻¹⁾ = 2⁻⁴ → 6 − (n − 1) = −4 → n = 11.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q32",
+      "question": "₹8,000 is invested at 5% compound interest per annum. What is the amount after 3 years?",
+      "options": [
+        "₹9,200",
+        "₹9,000",
+        "₹9,240",
+        "₹9,261"
+      ],
+      "correctIndex": 3,
+      "explanation": "Yearly amounts form a GP with r = 1.05: 8000 × 1.05³ = 8000 × 1.157625 = ₹9,261. Simple interest would give ₹9,200.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q33",
+      "question": "A culture has 500 bacteria initially and doubles every 20 minutes. How many bacteria are there after 2 hours?",
+      "options": [
+        "16,000",
+        "64,000",
+        "32,000",
+        "6,000"
+      ],
+      "correctIndex": 2,
+      "explanation": "2 hours = 6 doublings, so the count = 500 × 2⁶ = 500 × 64 = 32,000.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q34",
+      "question": "In a GP the 2nd term is 12 and the 5th term is 1.5. What is the common ratio?",
+      "options": [
+        "1/2",
+        "2",
+        "1/4",
+        "−1/2"
+      ],
+      "correctIndex": 0,
+      "explanation": "a₅/a₂ = r³ = 1.5/12 = 1/8, so r = 1/2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q35",
+      "question": "Two geometric means are inserted between 5 and 40. What is their product?",
+      "options": [
+        "150",
+        "200",
+        "300",
+        "400"
+      ],
+      "correctIndex": 1,
+      "explanation": "5, x, y, 40 has r³ = 40/5 = 8, so r = 2 and the means are 10 and 20. Product = 10 × 20 = 200.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q36",
+      "question": "Assertion (A): The sequence 1, −1, 1, −1, ... is a GP. Reason (R): Every pair of consecutive terms has the same ratio −1.\nChoose the correct option.",
+      "options": [
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true but R is false",
+        "Both A and R are true, and R is the correct explanation of A",
+        "A is false but R is true"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each term ÷ previous term = −1, a constant, so it is a GP with r = −1; R is exactly the definition that explains A.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q37",
+      "question": "The positive terms of a GP satisfy a₂ × a₄ = 36. What is a₃?",
+      "options": [
+        "18",
+        "72",
+        "−6",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "a₂ × a₄ = (a₃/r)(a₃r) = a₃² = 36, and the terms are positive, so a₃ = 6.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q38",
+      "question": "What is the sum of the first 5 terms of the GP 2, 1, 1/2, ... ?",
+      "options": [
+        "31/8",
+        "15/4",
+        "63/16",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sₙ = a(1 − rⁿ)/(1 − r) = 2(1 − 1/32)/(1/2) = 4 × 31/32 = 31/8.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q39",
+      "question": "A student saves ₹1,000 in month 1 and doubles the amount saved every month. What is the total saved in 10 months?",
+      "options": [
+        "₹10,24,000",
+        "₹10,23,000",
+        "₹20,46,000",
+        "₹10,000"
+      ],
+      "correctIndex": 1,
+      "explanation": "S₁₀ = 1000(2¹⁰ − 1)/(2 − 1) = 1000 × 1023 = ₹10,23,000 (not 1000 × 1024).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q40",
+      "question": "The sum of the first n terms of the GP 1, 3, 9, ... is 364. What is n?",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "(3ⁿ − 1)/2 = 364 → 3ⁿ = 729 = 3⁶, so n = 6.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q41",
+      "question": "In a knockout tournament with 64 teams, 32 matches are played in round 1, 16 in round 2, and so on until the final. How many matches are played in total?",
+      "options": [
+        "64",
+        "127",
+        "32",
+        "63"
+      ],
+      "correctIndex": 3,
+      "explanation": "32 + 16 + 8 + 4 + 2 + 1 is a GP with a = 32, r = 1/2, n = 6: S = 32(1 − 1/64)/(1/2) = 63.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q42",
+      "question": "A GP has common ratio 2 and the sum of its first 5 terms is 155. What is the first term?",
+      "options": [
+        "5",
+        "3",
+        "10",
+        "15"
+      ],
+      "correctIndex": 0,
+      "explanation": "S₅ = a(2⁵ − 1)/(2 − 1) = 31a = 155, so a = 5.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q43",
+      "question": "For a GP, the sum of the first 3 terms is 7 and the sum of the first 6 terms is 63. What is the common ratio?",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "The next 3 terms sum to 63 − 7 = 56 = r³ × 7, so r³ = 8 and r = 2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q44",
+      "question": "In the legend of the chessboard, 1 grain is placed on the first square and the number doubles on each of the next squares. How many grains are on the first 8 squares in total?",
+      "options": [
+        "256",
+        "127",
+        "255",
+        "128"
+      ],
+      "correctIndex": 2,
+      "explanation": "S₈ = 1(2⁸ − 1)/(2 − 1) = 255. The 8th square alone has 128 grains.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q45",
+      "question": "A GP has first term 1 and the sum of its first 3 terms is 13. What is the product of all possible values of the common ratio?",
+      "options": [
+        "12",
+        "−1",
+        "1",
+        "−12"
+      ],
+      "correctIndex": 3,
+      "explanation": "1 + r + r² = 13 → r² + r − 12 = 0, so r = 3 or −4. The product is −12 (constant term of the quadratic).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q46",
+      "question": "In the GP 3, −6, 12, −24, ..., which term equals −384?",
+      "options": [
+        "8th",
+        "7th",
+        "9th",
+        "It is not a term"
+      ],
+      "correctIndex": 0,
+      "explanation": "3(−2)ⁿ⁻¹ = −384 → (−2)ⁿ⁻¹ = −128 = (−2)⁷, so n = 8. An odd power gives a negative value.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q47",
+      "question": "The terms of a GP with common ratio 2/3 are each squared to form a new sequence. What is the common ratio of the new sequence?",
+      "options": [
+        "2/3",
+        "4/9",
+        "4/3",
+        "8/27"
+      ],
+      "correctIndex": 1,
+      "explanation": "The new ratio is (a r)²/a² for consecutive terms = r² = (2/3)² = 4/9.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q48",
+      "question": "A sum invested at 10% compound interest per annum grows to ₹14,641 in 4 years. What was the sum invested?",
+      "options": [
+        "₹9,000",
+        "₹10,500",
+        "₹10,000",
+        "₹9,500"
+      ],
+      "correctIndex": 2,
+      "explanation": "P × (1.1)⁴ = 14641, and 1.1⁴ = 1.4641, so P = 14641 ÷ 1.4641 = ₹10,000.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q49",
+      "question": "In a GP, a₇ ÷ a₄ = 27 and a₂ = 4. What is a₅?",
+      "options": [
+        "36",
+        "12",
+        "324",
+        "108"
+      ],
+      "correctIndex": 3,
+      "explanation": "a₇/a₄ = r³ = 27, so r = 3. Then a₅ = a₂ × r³ = 4 × 27 = 108.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s10-q50",
+      "question": "A positive GP has the sum of its first two terms equal to 12 and the sum of the next two terms equal to 108. What is its 5th term?",
+      "options": [
+        "81",
+        "729",
+        "243",
+        "324"
+      ],
+      "correctIndex": 2,
+      "explanation": "a(1 + r) = 12 and ar²(1 + r) = 108 give r² = 9, so r = 3 (positive) and a = 3. Then a₅ = 3 × 3⁴ = 243.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

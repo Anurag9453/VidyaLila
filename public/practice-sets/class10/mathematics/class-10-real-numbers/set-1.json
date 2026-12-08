@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-real-numbers",
+  "chapterTitle": "Real Numbers",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 1,
+  "difficulty": "Basic",
+  "durationMinutes": 45,
+  "questions": [
+    {
+      "id": "class-10-real-numbers-s1-q1",
+      "question": "A baker packs 85 freshly baked cookies into boxes holding 12 cookies each. According to Euclid's Division Lemma (a = bq + r, with 0 ≤ r < b), what are the quotient q (full boxes) and remainder r (leftover cookies)?",
+      "options": [
+        "q = 7, r = 1",
+        "q = 6, r = 13",
+        "q = 8, r = 11",
+        "q = 7, r = 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dividing 85 by 12 gives 85 = 12 × 7 + 1, where 0 ≤ 1 < 12; thus q = 7 full boxes and r = 1 leftover cookie.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q2",
+      "question": "A bus dispatcher groups passengers into coaches of capacity b = 45. Using Euclid's Division Lemma (a = 45q + r), which value can NEVER be the remainder r of unseated passengers?",
+      "options": [
+        "0",
+        "45",
+        "44",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Euclid's Division Lemma, the remainder satisfies 0 ≤ r < b; for divisor b = 45, the remainder must be strictly less than 45 and can never equal 45 (which would fill one more coach).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q3",
+      "question": "A carpenter has two wooden planks of lengths 96 cm and 36 cm and wants to cut both into equal-length pieces of maximum possible length with no waste. Using Euclid's Division Algorithm, what are the first remainder and the final HCF?",
+      "options": [
+        "First remainder 12 cm, HCF = 6 cm",
+        "First remainder 24 cm, HCF = 24 cm",
+        "First remainder 24 cm, HCF = 12 cm",
+        "First remainder 36 cm, HCF = 12 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Applying Euclid's algorithm gives 96 = 36 × 2 + 24 (first remainder 24 cm), followed by 36 = 24 × 1 + 12 and 24 = 12 × 2 + 0, so the final HCF is 12 cm.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q4",
+      "question": "A gardener pours 2 L 350 mL of liquid fertiliser into 500 mL measuring jugs until no more full jugs can be filled. Expressing the total volume in millilitres, how much fertiliser remains left over?",
+      "options": [
+        "50 mL",
+        "150 mL",
+        "250 mL",
+        "350 mL"
+      ],
+      "correctIndex": 3,
+      "explanation": "Converting 2 L 350 mL to 2350 mL and applying Euclid's Division Lemma gives 2350 = 500 × 4 + 350, leaving 350 mL of fertiliser.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q5",
+      "question": "A cinema hall has 180 seats arranged in rows. According to the Fundamental Theorem of Arithmetic, what is the unique prime factorisation of 180?",
+      "options": [
+        "2² × 3² × 5",
+        "2³ × 3 × 5",
+        "2 × 3² × 5²",
+        "4 × 9 × 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dividing 180 successively by prime numbers gives 180 = 2 × 2 × 3 × 3 × 5 = 2² × 3² × 5; an expression such as 4 × 9 × 5 uses composite factors rather than primes.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q6",
+      "question": "A warehouse labels carton quantities using the Fundamental Theorem of Arithmetic. Which statement accurately describes this theorem for any composite number?",
+      "options": [
+        "Every composite number can be written as a sum of primes in a unique way.",
+        "Every composite number has a unique factorisation into primes, apart from the order of the factors.",
+        "A composite number can yield different prime factors depending on which divisor is chosen first.",
+        "The number 1 is the smallest prime factor included in every composite number's prime factorisation."
+      ],
+      "correctIndex": 1,
+      "explanation": "The Fundamental Theorem of Arithmetic states that every composite number expresses uniquely as a product of primes (apart from the order of factors), and 1 is neither prime nor composite.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q7",
+      "question": "A packaging machine prints batch codes of the form 6ⁿ (where n is a natural number: 6, 36, 216, ...). Can any batch code of the form 6ⁿ end with the digit 0?",
+      "options": [
+        "Yes, whenever n is a multiple of 5.",
+        "Yes, for n = 10, because 6 × 10 = 60.",
+        "No, because its prime factorisation 2ⁿ × 3ⁿ lacks the prime factor 5.",
+        "No, because powers of even numbers can never end in 0."
+      ],
+      "correctIndex": 2,
+      "explanation": "A number ends in 0 only if it is divisible by 10 = 2 × 5, requiring both 2 and 5 in its prime factorisation; since 6ⁿ = (2 × 3)ⁿ = 2ⁿ × 3ⁿ contains no factor of 5, it can never end in 0.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q8",
+      "question": "In a laboratory log, a sample count is recorded as (7 × 11 × 13 + 13). Why is this number guaranteed to be composite without multiplying it out completely?",
+      "options": [
+        "Because every sum of odd integers is composite.",
+        "Because 7, 11, and 13 are all prime numbers.",
+        "Because the expression ends in the digit 2.",
+        "Because factoring out 13 gives 13 × (7 × 11 + 1) = 13 × 78, showing more than two factors."
+      ],
+      "correctIndex": 3,
+      "explanation": "Factoring out 13 gives 13 × (7 × 11 + 1) = 13 × 78, which proves the number has factors other than 1 and itself (such as 13 and 78) and is therefore composite.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q9",
+      "question": "Two traffic lights at adjacent junctions flash green every 12 seconds and 18 seconds respectively. If both flash green together at 8:00:00 AM, after how many seconds will they next flash green together?",
+      "options": [
+        "36 seconds",
+        "6 seconds",
+        "72 seconds",
+        "216 seconds"
+      ],
+      "correctIndex": 0,
+      "explanation": "They flash together after LCM(12, 18) seconds; since 12 = 2² × 3 and 18 = 2 × 3², taking the highest power of each prime gives LCM = 2² × 3² = 36 seconds.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q10",
+      "question": "An appliance store tracks two maintenance cycles whose HCF is 6 days and LCM is 180 days. If one cycle is 30 days, what is the length of the other cycle?",
+      "options": [
+        "24 days",
+        "36 days",
+        "45 days",
+        "60 days"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using the identity HCF(a, b) × LCM(a, b) = a × b, the second cycle is (6 × 180) ÷ 30 = 1080 ÷ 30 = 36 days.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q11",
+      "question": "In a logistics depot, Crate A weighs 2³ × 3² kg and Crate B weighs 2² × 3³ × 5 kg. What is the HCF of the two weights?",
+      "options": [
+        "2³ × 3³ × 5 kg",
+        "2³ × 3³ kg",
+        "2² × 3² kg",
+        "2² × 3² × 5 kg"
+      ],
+      "correctIndex": 2,
+      "explanation": "The HCF is the product of the smallest powers of only the common prime factors, giving 2² × 3² kg (excluding 5 because it does not appear in Crate A's factorisation).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q12",
+      "question": "A rectangular kitchen floor measures 3 m 60 cm by 2 m 40 cm. What is the side length of the largest square tile that can pave the entire floor without cutting any tile?",
+      "options": [
+        "40 cm",
+        "60 cm",
+        "80 cm",
+        "120 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "Converting to centimetres gives 360 cm (= 2³ × 3² × 5) and 240 cm (= 2⁴ × 3 × 5); their HCF is 2³ × 3 × 5 = 120 cm, the largest square tile side dividing both dimensions exactly.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q13",
+      "question": "Three joggers start together at the starting line of a circular park track. Their lap times are shown in the table below:\n\n| Jogger | Time per lap |\n|---|---|\n| Maya | 8 min |\n| Liam | 12 min |\n| Noah | 15 min |\n\nAfter how many minutes will all three joggers meet again at the starting point?",
+      "options": [
+        "120 minutes",
+        "60 minutes",
+        "240 minutes",
+        "1 minute"
+      ],
+      "correctIndex": 0,
+      "explanation": "They meet again at the start after LCM(8, 12, 15) minutes; using 8 = 2³, 12 = 2² × 3, and 15 = 3 × 5, the LCM is 2³ × 3 × 5 = 120 minutes.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q14",
+      "question": "An architect inspects a square floor tile of side 1 m. By Pythagoras' theorem, its diagonal measures √2 m. Which statement correctly classifies √2?",
+      "options": [
+        "Rational, because it equals 1.414 = 1414/1000.",
+        "Irrational, because it cannot be expressed as p/q for integers p and q (q ≠ 0).",
+        "Rational, because it represents the length of a physical tile.",
+        "Irrational, because the square root of every positive integer is irrational."
+      ],
+      "correctIndex": 1,
+      "explanation": "√2 cannot be written in the form p/q for integers p and q with q ≠ 0 (1.414 is only a rounded approximation), so it is irrational; square roots of perfect squares such as √4 = 2 are rational.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q15",
+      "question": "While proving that √5 is irrational by contradiction, we obtain 5b² = a², where a and b are coprime positive integers. What key logical step follows directly from this equation?",
+      "options": [
+        "5 divides b² directly, so a must equal 1.",
+        "a² must be odd, so b must be even.",
+        "Since 5 is prime and divides a², 5 must also divide a.",
+        "a and b must both equal 5."
+      ],
+      "correctIndex": 2,
+      "explanation": "By the prime divisibility property from the Fundamental Theorem of Arithmetic, if a prime p divides a², then p must also divide a; hence 5 divides a.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q16",
+      "question": "A carpenter cuts one trim piece of length (3 + √2) metres and another of length (3 − √2) metres. Which statement is true about (3 + √2) and the total length of the two pieces?",
+      "options": [
+        "(3 + √2) is rational, and their sum is irrational.",
+        "Both (3 + √2) and their sum are irrational.",
+        "Both (3 + √2) and their sum are rational.",
+        "(3 + √2) is irrational, while their sum (6) is rational."
+      ],
+      "correctIndex": 3,
+      "explanation": "The sum of a rational number (3) and an irrational number (√2) is always irrational, whereas adding (3 + √2) + (3 − √2) cancels √2 to yield the rational integer 6.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q17",
+      "question": "In a physics experiment, four pendulums have periods proportional to √7, √11, √16, and √19 seconds. Which value represents a rational number?",
+      "options": [
+        "√16",
+        "√7",
+        "√11",
+        "√19"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since 16 = 4² is a perfect square, √16 = 4 = 4/1 is a rational number, whereas 7, 11, and 19 are primes whose square roots are irrational.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q18",
+      "question": "A bank expresses an interest share as a simplified fraction p/q (with HCF(p, q) = 1). When is this fraction guaranteed to have a terminating decimal expansion?",
+      "options": [
+        "Whenever q is an even integer.",
+        "Whenever the prime factorisation of q is of the form 2ⁿ × 5ᵐ, where n and m are non-negative integers.",
+        "Whenever p is divisible by 2 or 5.",
+        "Whenever q is any prime number."
+      ],
+      "correctIndex": 1,
+      "explanation": "A simplified rational number p/q has a terminating decimal expansion if and only if the prime factorisation of q contains only 2s and/or 5s (q = 2ⁿ × 5ᵐ).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q19",
+      "question": "A digital kitchen scale displays measurements as decimals. Which of the following simplified recipe fractions will produce a non-terminating repeating decimal?",
+      "options": [
+        "7/8",
+        "13/25",
+        "5/12",
+        "9/20"
+      ],
+      "correctIndex": 2,
+      "explanation": "In lowest terms, 5/12 has denominator 12 = 2² × 3; because it contains the prime factor 3 besides 2 and 5, its decimal expansion is non-terminating repeating (0.41666...).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q20",
+      "question": "A student inspects the fraction 6/15 and concludes its decimal expansion is non-terminating repeating because 15 = 3 × 5 includes the prime factor 3. Why is the student's reasoning flawed?",
+      "options": [
+        "Because any fraction with 5 in the denominator terminates regardless of other prime factors.",
+        "Because 6 is an even numerator, which cancels odd denominators.",
+        "Because 5 is larger than 3 in the factorisation 15 = 3 × 5.",
+        "Because 6/15 is not in lowest terms; simplifying gives 2/5 = 0.4, which terminates."
+      ],
+      "correctIndex": 3,
+      "explanation": "The 2ⁿ × 5ᵐ criterion applies only after reducing p/q to lowest terms: 6/15 simplifies to 2/5, whose denominator is 5¹ and produces the terminating decimal 0.4.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q21",
+      "question": "In a chemistry lab, a pipette dispenses 17/40 mL of reagent. After how many decimal places will the decimal expansion of 17/40 terminate?",
+      "options": [
+        "3 decimal places",
+        "1 decimal place",
+        "2 decimal places",
+        "4 decimal places"
+      ],
+      "correctIndex": 0,
+      "explanation": "Factoring the denominator gives 40 = 2³ × 5¹; the number of decimal places equals the greater exponent of 2 or 5, which is 3 (since 17/40 = 425/1000 = 0.425).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q22",
+      "question": "Consider the following two statements about numbers encountered in daily financial and engineering measurements:\nAssertion (A): Every terminating or non-terminating repeating decimal represents a rational number.\nReason (R): Any decimal that neither terminates nor repeats, such as 0.1010010001..., is an irrational number.\nWhich option is correct?",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 1,
+      "explanation": "Both statements are mathematically true about decimal expansions of real numbers, but R describes irrational decimals rather than explaining why terminating or repeating decimals are rational.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q23",
+      "question": "Four measurements recorded during a home renovation are listed below:\n\n| Item | Measurement |\n|---|---|\n| Tile edge | 0.75 m |\n| Pipe length | 1/3 m |\n| Brace diagonal | √3 m |\n| Bolt diameter | 5/8 cm |\n\nHow many of these four measurements are rational numbers?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Terminating decimals (0.75 = 3/4) and integer ratios (1/3 and 5/8) are rational numbers, whereas √3 is irrational, giving 3 rational measurements.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q24",
+      "question": "Two automatic garden sprinklers run on regular cycles of x minutes and y minutes. A technician notes that their HCF is 15 minutes and their LCM is 200 minutes. Why must this note contain an error?",
+      "options": [
+        "Because the HCF of two numbers must always be greater than their LCM.",
+        "Because 15 and 200 are both multiples of 5.",
+        "Because the product 15 × 200 is not a perfect square.",
+        "Because the HCF of two numbers must always divide their LCM, and 15 does not divide 200."
+      ],
+      "correctIndex": 3,
+      "explanation": "Since HCF(x, y) divides both x and y, and both x and y divide LCM(x, y), the HCF must always divide the LCM; because 200 ÷ 15 leaves a remainder of 5, these values cannot occur together.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q25",
+      "question": "A bakery packs 48 vanilla muffins and 60 chocolate muffins into identical gift boxes, each containing the same number of vanilla muffins and the same number of chocolate muffins, with none left over. What is the maximum number of gift boxes, and how many muffins are in each box?",
+      "options": [
+        "12 boxes, with 9 muffins per box",
+        "12 boxes, with 12 muffins per box",
+        "6 boxes, with 18 muffins per box",
+        "240 boxes, with 9 muffins per box"
+      ],
+      "correctIndex": 0,
+      "explanation": "The maximum number of identical boxes is HCF(48, 60) = 12; each box then holds 48 ÷ 12 = 4 vanilla and 60 ÷ 12 = 5 chocolate muffins, giving 9 muffins per box.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q26",
+      "question": "A marathon organiser divides a 5 km 200 m running route into equal stretches of 600 m each from the start line. How many metres of the route remain after the last complete 600 m stretch?",
+      "options": [
+        "200 m",
+        "400 m",
+        "600 m",
+        "800 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Convert 5 km 200 m to 5200 m and apply Euclid's Division Lemma: 5200 = 600 × 8 + 400. Since 0 ≤ 400 < 600, 400 m remain after the 8th complete stretch.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q27",
+      "question": "A fruit seller packs loose oranges into crates that hold 24 oranges each. After packing as many full crates as possible, r oranges are left over. Which inequality must r always satisfy?",
+      "options": [
+        "0 ≤ r < 24",
+        "0 < r ≤ 24",
+        "1 ≤ r < 24",
+        "0 ≤ r ≤ 24"
+      ],
+      "correctIndex": 0,
+      "explanation": "By Euclid's Division Lemma (a = bq + r) with divisor b = 24, the remainder r can be 0 (when evenly divisible) and must always be strictly less than 24, so 0 ≤ r < 24.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q28",
+      "question": "A farmer uses Euclid's Division Algorithm to find the HCF of two rectangular plot widths, 135 m and 225 m. Which pair of numbers (dividend and divisor) is used in the second division step?",
+      "options": [
+        "225 and 90",
+        "90 and 45",
+        "135 and 90",
+        "135 and 45"
+      ],
+      "correctIndex": 2,
+      "explanation": "The first division step gives 225 = 135 × 1 + 90. In the second step of Euclid's Division Algorithm, the previous divisor (135) becomes the dividend and the remainder (90) becomes the divisor: 135 = 90 × 1 + 45.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q29",
+      "question": "A train conductor issues tickets from booklets of 35 tickets each. After issuing 14 full booklets, 19 tickets remain in the open booklet. How many tickets were there originally?",
+      "options": [
+        "471",
+        "490",
+        "524",
+        "509"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using Euclid's Division Lemma, total tickets a = bq + r = 35 × 14 + 19 = 490 + 19 = 509.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Euclid's Division Lemma: Making Sense of What's Left Over"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q30",
+      "question": "A school auditorium arranges 210 solar roof panels using the Fundamental Theorem of Arithmetic. What is the prime factorisation of 210?",
+      "options": [
+        "2 × 5 × 21",
+        "2 × 3 × 5 × 7",
+        "2² × 3 × 5 × 7",
+        "1 × 2 × 3 × 5 × 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dividing 210 successively by primes gives 210 = 2 × 105 = 2 × 3 × 35 = 2 × 3 × 5 × 7. The number 1 is not prime and 21 is composite, so only 2 × 3 × 5 × 7 contains exclusively prime factors.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q31",
+      "question": "A data centre assigns a server rack the ID number 144. When 144 is written in its unique prime-factorised form 2ᵃ × 3ᵇ, what is the value of a + b?",
+      "options": [
+        "5",
+        "8",
+        "6",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Factorising 144 gives 144 = 16 × 9 = 2⁴ × 3², so a = 4 and b = 2. Therefore, a + b = 4 + 2 = 6.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q32",
+      "question": "A gardener finds the prime factorisation of a bulb count N using the three factor-tree steps below:\n\n• Step 1: N = 2 × A\n• Step 2: A = 3 × B\n• Step 3: B = 5 × 11\n\nWhat is the value of N?",
+      "options": [
+        "330",
+        "165",
+        "110",
+        "21"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working backwards from Step 3: B = 5 × 11 = 55, A = 3 × 55 = 165, and N = 2 × 165 = 330.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q33",
+      "question": "A board game awards a bonus equal to the LCM of the smallest prime number and the smallest composite number. What is the bonus value?",
+      "options": [
+        "2",
+        "6",
+        "8",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "The smallest prime number is 2 and the smallest composite number is 4 (since 1 is neither prime nor composite, and 3 is prime). Their LCM is LCM(2, 4) = 4.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Fundamental Theorem of Arithmetic: Every Number's Unique Prime Fingerprint"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q34",
+      "question": "Two solar garden lights have battery capacities of 24 Wh and 36 Wh, and their LCM is 72 Wh. Using the relationship between HCF and LCM, what is their HCF?",
+      "options": [
+        "6 Wh",
+        "12 Wh",
+        "18 Wh",
+        "24 Wh"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using HCF(a, b) × LCM(a, b) = a × b, we get HCF = (24 × 36) ÷ 72 = 864 ÷ 72 = 12 Wh.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q35",
+      "question": "At a coastal pier, Ferry A departs every 15 minutes and Ferry B departs every 20 minutes. If both ferries depart together at 8:00 AM, at what time will they next depart together?",
+      "options": [
+        "9:00 AM",
+        "8:05 AM",
+        "8:35 AM",
+        "1:00 PM"
+      ],
+      "correctIndex": 0,
+      "explanation": "They next depart together after LCM(15, 20) minutes. Since 15 = 3 × 5 and 20 = 2² × 5, LCM(15, 20) = 2² × 3 × 5 = 60 minutes (1 hour), so 8:00 AM + 1 hour = 9:00 AM.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q36",
+      "question": "A school librarian has 84 science books and 108 history books. She wants to arrange them on shelves so that every shelf has the same number of books and holds only one subject. What is the greatest number of books she can place on each shelf?",
+      "options": [
+        "6",
+        "24",
+        "12",
+        "756"
+      ],
+      "correctIndex": 2,
+      "explanation": "The greatest number of books per shelf is HCF(84, 108). Since 84 = 2² × 3 × 7 and 108 = 2² × 3³, HCF(84, 108) = 2² × 3 = 12 books per shelf.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q37",
+      "question": "Two adjacent house numbers on a street are 37 and 38. Because consecutive integers are always coprime, what are their HCF and LCM respectively?",
+      "options": [
+        "HCF = 0, LCM = 1406",
+        "HCF = 1, LCM = 38",
+        "HCF = 37, LCM = 38",
+        "HCF = 1, LCM = 1406"
+      ],
+      "correctIndex": 3,
+      "explanation": "Consecutive positive integers share no common prime factor, so HCF(37, 38) = 1. For coprime numbers, LCM(37, 38) = 37 × 38 = 1406.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q38",
+      "question": "In a clockmaker's workshop, three interlocking gears have 12, 16, and 18 teeth respectively. Starting from an aligned mark on all three gears, how many teeth must pass the contact point before all three marks align again?",
+      "options": [
+        "72",
+        "144",
+        "2",
+        "288"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prime factorising gives 12 = 2² × 3, 16 = 2⁴, and 18 = 2 × 3². Taking the highest power of each prime gives LCM(12, 16, 18) = 2⁴ × 3² = 16 × 9 = 144 teeth.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: HCF and LCM by Prime Factorisation: Two Bells, One Path"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q39",
+      "question": "While checking the side length of a square garden bed, a student notes that a prime number p divides the square of a positive integer a (that is, p divides a²). Which statement must always be true?",
+      "options": [
+        "p must divide a",
+        "a must be equal to p",
+        "p must be 2",
+        "a² must be prime"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the Fundamental Theorem of Arithmetic, the prime factors of a² are the same as those of a (each appearing twice as often), so if a prime p divides a², then p must divide a.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q40",
+      "question": "During a wheel-alignment check, a mechanic records four numerical values: 22/7, π, √49, and 0.333... (repeating). Which of these values is an irrational number?",
+      "options": [
+        "22/7",
+        "√49",
+        "π",
+        "0.333..."
+      ],
+      "correctIndex": 2,
+      "explanation": "Here 22/7 is a ratio of two integers (rational), √49 = 7 (rational), and 0.333... = 1/3 (rational), whereas π has a non-terminating, non-repeating decimal expansion and is irrational.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q41",
+      "question": "In an electronics lab, a resistor network gives a voltage reading of (6 − √5) V. Given that 6 is rational and √5 is irrational, why is (6 − √5) guaranteed to be irrational?",
+      "options": [
+        "The difference between a rational number and an irrational number is always irrational",
+        "Any expression containing a square root symbol is always irrational",
+        "Subtracting √5 from 6 produces a negative irrational number",
+        "Its decimal expansion terminates after two decimal places"
+      ],
+      "correctIndex": 0,
+      "explanation": "Assuming 6 − √5 = r (rational) gives √5 = 6 − r, which would force √5 to be rational—a contradiction. Thus the difference between a rational number and an irrational number is always irrational.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q42",
+      "question": "A gardener designs a square patio whose side length is √10 m. What is the area of the patio, and what type of number is it?",
+      "options": [
+        "10 m², which is irrational",
+        "√20 m², which is irrational",
+        "100 m², which is rational",
+        "10 m², which is rational"
+      ],
+      "correctIndex": 3,
+      "explanation": "The area of a square of side √10 m is (√10)² = 10 m². Since 10 is an integer (10/1), the area is a rational number, showing that the product of two irrational numbers can be rational.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Proofs of Irrational Numbers: Why √p Is Never Exact"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q43",
+      "question": "A tailor records a fabric width adjustment as 13/30 m. Without performing long division, what kind of decimal expansion does 13/30 have?",
+      "options": [
+        "Terminating",
+        "Non-terminating repeating",
+        "Non-terminating non-repeating",
+        "Terminating after 3 decimal places"
+      ],
+      "correctIndex": 1,
+      "explanation": "In lowest terms, 13/30 has denominator 30 = 2 × 3 × 5. Because 30 contains a prime factor (3) other than 2 and 5, the decimal expansion of 13/30 is non-terminating repeating.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q44",
+      "question": "A digital fuel gauge reads 7/8 of a tank and displays 0.875. How does the prime factorisation of the denominator 8 explain why the decimal terminates after 3 places?",
+      "options": [
+        "8 is an even number, and all even denominators stop after 3 places",
+        "The numerator 7 is prime, so it stops after 3 places",
+        "8 = 2³, and the highest exponent of 2 or 5 is 3",
+        "8 = 2 × 4, so it stops after 4 − 1 = 3 places"
+      ],
+      "correctIndex": 2,
+      "explanation": "In the prime factorisation 8 = 2³ × 5⁰, the only prime factor is 2 and the highest exponent of 2 or 5 is 3, which means the fraction can be written over 10³ = 1000 and terminates after 3 decimal places.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q45",
+      "question": "A weather station logs four sensor readings as decimals:\n\n| Sensor | Reading |\n|---|---|\n| Temperature offset | 0.625 °C |\n| Humidity drift | 0.141414... |\n| Wind factor | 0.1010010001... |\n| Pressure trim | 2.75 hPa |\n\nWhich sensor reading represents an irrational number?",
+      "options": [
+        "Temperature offset (0.625 °C)",
+        "Humidity drift (0.141414...)",
+        "Pressure trim (2.75 hPa)",
+        "Wind factor (0.1010010001...)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Terminating decimals (0.625 and 2.75) and repeating decimals (0.141414...) are rational. The wind factor 0.1010010001... neither terminates nor repeats a fixed block, so it is irrational.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q46",
+      "question": "A carpenter measures a drill bit diameter as 0.375 cm. When 0.375 is expressed in its simplest fraction form p/q (with p and q coprime), what is the denominator q?",
+      "options": [
+        "8",
+        "1000",
+        "40",
+        "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Writing 0.375 as a fraction gives 375/1000. Dividing numerator and denominator by their HCF (125) yields the simplest form 3/8, so the denominator q is 8.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: The Secret of Decimal Expansions: Why Terminating or Recurring?"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q47",
+      "question": "Read the Assertion (A) and Reason (R) below about a financial ratio:\n\nAssertion (A): The decimal expansion of 11/250 terminates after 3 decimal places.\nReason (R): In lowest terms, the denominator 250 equals 2¹ × 5³, whose highest exponent of 2 or 5 is 3.\n\nWhich option is correct?",
+      "options": [
+        "Both A and R are true, but R is not the correct explanation of A",
+        "Both A and R are true, and R is the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since HCF(11, 250) = 1 and 250 = 2¹ × 5³, the highest power of 2 or 5 in the denominator is 3, so 11/250 = 44/1000 = 0.044 terminates after 3 decimal places. Both A and R are true, and R correctly explains A.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q48",
+      "question": "A hardware store sells bolts in packs of 42 and nuts in packs of 56. A technician wants to buy the smallest equal total number of bolts and nuts. How many packs of bolts and packs of nuts should she buy respectively?",
+      "options": [
+        "3 packs of bolts and 4 packs of nuts",
+        "14 packs of bolts and 14 packs of nuts",
+        "4 packs of bolts and 3 packs of nuts",
+        "168 packs of bolts and 168 packs of nuts"
+      ],
+      "correctIndex": 2,
+      "explanation": "First find LCM(42, 56) using 42 = 2 × 3 × 7 and 56 = 2³ × 7, which gives LCM = 2³ × 3 × 7 = 168 items each. Dividing by pack sizes gives 168 ÷ 42 = 4 packs of bolts and 168 ÷ 56 = 3 packs of nuts.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q49",
+      "question": "Which of the following statements about real numbers is FALSE?",
+      "options": [
+        "Every rational number has either a terminating or a non-terminating repeating decimal expansion",
+        "The product of two positive integers equals the product of their HCF and LCM",
+        "For any two positive integers, Euclid's Division Algorithm stops when the remainder becomes 0",
+        "A composite number can have two different sets of prime factors depending on which factor is divided first"
+      ],
+      "correctIndex": 3,
+      "explanation": "By the Fundamental Theorem of Arithmetic, every composite number has a unique prime factorisation apart from the order of the factors—it cannot yield two different sets of prime factors.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-real-numbers-s1-q50",
+      "question": "A carpenter builds a rectangular picture frame measuring 1.2 m by 1.6 m and calculates its diagonal using Pythagoras' theorem: √(1.2² + 1.6²) m. What is the length of the diagonal, and what type of number is it?",
+      "options": [
+        "2 m, which is rational",
+        "2 m, which is irrational",
+        "√2.8 m, which is irrational",
+        "√4.0 m, which is irrational"
+      ],
+      "correctIndex": 0,
+      "explanation": "Evaluating √(1.2² + 1.6²) gives √(1.44 + 2.56) = √4 = 2 m. Because 2 = 2/1 is an integer, the diagonal length is a rational number.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

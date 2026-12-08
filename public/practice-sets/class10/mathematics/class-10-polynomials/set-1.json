@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-polynomials",
+  "chapterTitle": "Polynomials",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 1,
+  "difficulty": "Basic",
+  "durationMinutes": 45,
+  "questions": [
+    {
+      "id": "class-10-polynomials-s1-q1",
+      "question": "While modelling fuel use and battery drain in a delivery trial, a student tests four algebraic expressions. Which one is a valid polynomial in x?",
+      "options": [
+        "2x² − 7x + 4",
+        "3x + 5/x",
+        "√x + 9",
+        "1/(x² + 1)"
+      ],
+      "correctIndex": 0,
+      "explanation": "A polynomial contains only non-negative integer powers of the variable: 2x² − 7x + 4 has powers 2, 1, and 0, whereas 5/x has power −1, √x has power 1/2, and 1/(x² + 1) places the variable in the denominator.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s1-q2",
+      "question": "A basketball's height h (in metres) above the court floor at horizontal distance x (in metres) follows a parabola y = p(x). If the ball starts from floor level at x = 0 and lands on the floor at x = 6, how many times does the graph intersect the x-axis, and how many real zeros does p(x) have?",
+      "options": [
+        "1 intersection, 1 real zero",
+        "2 intersections, 2 real zeros",
+        "2 intersections, 1 real zero",
+        "0 intersections, 2 real zeros"
+      ],
+      "correctIndex": 1,
+      "explanation": "The real zeros of p(x) correspond to the points where its graph y = p(x) meets the x-axis; since h = 0 at x = 0 and x = 6, there are 2 x-intercepts and 2 real zeros.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s1-q3",
+      "question": "A suspension bridge cable hangs in a parabola y = p(x) whose lowest point just touches the horizontal roadway (the x-axis) at x = 50 m without dipping below it. How many distinct real zeros does p(x) have?",
+      "options": [
+        "0 real zeros, because the cable never goes below the roadway",
+        "2 distinct real zeros, because every quadratic has two different zeros",
+        "1 real zero (two equal zeros at x = 50)",
+        "Infinitely many real zeros along the horizontal roadway"
+      ],
+      "correctIndex": 2,
+      "explanation": "The number of distinct real zeros equals the number of points where the graph touches or crosses the x-axis; touching at (50, 0) alone gives 1 distinct real zero (two equal zeros).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s1-q4",
+      "question": "A home water tank fills at a constant rate, so its volume above a reserve level after x minutes is V(x) = 12x − 36 litres. What shape is the graph of y = 12x − 36, and where does it cross the x-axis?",
+      "options": [
+        "A straight line crossing the x-axis at (−3, 0)",
+        "A parabola crossing the x-axis at (3, 0)",
+        "A straight line crossing the x-axis at (0, −36)",
+        "A straight line crossing the x-axis at (3, 0)"
+      ],
+      "correctIndex": 3,
+      "explanation": "A linear polynomial ax + b graphs as a straight line and crosses the x-axis where y = 0; solving 12x − 36 = 0 gives x = 3, so the x-intercept is (3, 0).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s1-q5",
+      "question": "A smart thermostat logs the temperature error E(t) (in °C from a 22 °C target) at time t minutes: at t = 0, 5, 10, 15, the values of E(t) are −6, −3, 0, and 3 respectively. Assuming E(t) is a linear polynomial, what is the zero of E(t)?",
+      "options": [
+        "22",
+        "−6",
+        "10",
+        "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "A zero of E(t) is the input value t where the output E(t) equals 0; from the table, E(10) = 0, so the zero is t = 10 (not the output 0).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s1-q6",
+      "question": "An architect models the arch of a garden gate with the quadratic polynomial p(x) = 2x² + 10x − 12, where x is horizontal position in metres. What is the sum of the zeros of p(x)?",
+      "options": [
+        "5",
+        "−5",
+        "−6",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "For a quadratic ax² + bx + c, the sum of its zeros is α + β = −b/a; here a = 2 and b = 10, so α + β = −10/2 = −5.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s1-q7",
+      "question": "A bakery models its daily profit P(n) (in hundreds of USD) from selling n boxes of pastries as P(n) = −n² + 14n − 40. What is the product of the break-even zeros of P(n)?",
+      "options": [
+        "−40",
+        "14",
+        "−14",
+        "40"
+      ],
+      "correctIndex": 3,
+      "explanation": "For ax² + bx + c, the product of zeros is αβ = c/a; with a = −1 and c = −40, αβ = (−40)/(−1) = 40.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s1-q8",
+      "question": "A stone is dropped from a 45 m balcony, and its height after t seconds is modelled by p(t) = 45 − 5t². What are the sum and product of the zeros of p(t)?",
+      "options": [
+        "Sum = 0, Product = −9",
+        "Sum = 9, Product = 0",
+        "Sum = −9, Product = 0",
+        "Sum = 0, Product = 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Writing p(t) in standard form −5t² + 0t + 45 gives a = −5, b = 0, and c = 45, so α + β = −0/(−5) = 0 and αβ = 45/(−5) = −9.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s1-q9",
+      "question": "A cycling track ramp has an elevation profile modelled by E(x) = kx² − 12x + 9 (in metres). If the product of the zeros of E(x) is 3, what is the value of k?",
+      "options": [
+        "27",
+        "3",
+        "4",
+        "−3"
+      ],
+      "correctIndex": 1,
+      "explanation": "The product of zeros of kx² − 12x + 9 is c/a = 9/k; setting 9/k = 3 yields k = 9 ÷ 3 = 3.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s1-q10",
+      "question": "While analysing a solar panel tilt curve p(x) = 3x² − 6x + 2, a technician considers two statements:\nAssertion (A): The sum of the zeros of p(x) is 2.\nReason (R): For any quadratic polynomial ax² + bx + c (a ≠ 0), the sum of its zeros is −b/a.\nWhich option is correct?",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "Applying α + β = −b/a to p(x) = 3x² − 6x + 2 gives −(−6)/3 = 2, so both Assertion (A) and Reason (R) are true, and R directly explains A.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s1-q11",
+      "question": "A decorative garden fountain sprays water along an arc that leaves the nozzle at x = 1 m and lands in the basin at x = 5 m. Which quadratic polynomial has zeros 1 and 5?",
+      "options": [
+        "x² + 6x + 5",
+        "x² − 5x + 6",
+        "x² + 5x − 6",
+        "x² − 6x + 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "A quadratic polynomial with zeros α and β is x² − (α + β)x + αβ; with α = 1 and β = 5, α + β = 6 and αβ = 5, giving x² − 6x + 5.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s1-q12",
+      "question": "An engineer needs a parabolic reflector polynomial whose zeros have a sum of −3 and a product of 2. Which quadratic polynomial fits this requirement?",
+      "options": [
+        "x² − 3x + 2",
+        "x² + x − 6",
+        "x² + 2x − 3",
+        "x² + 3x + 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Substituting S = −3 and P = 2 into x² − Sx + P gives x² − (−3)x + 2 = x² + 3x + 2 (remembering that −3 and 2 are the sum and product, not the zeros themselves).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s1-q13",
+      "question": "A roof truss curve is designed so the sum of its zeros is 1/4 and the product of its zeros is −1. Which quadratic polynomial with integer coefficients represents this design?",
+      "options": [
+        "4x² + x − 4",
+        "4x² − x − 1",
+        "4x² − x − 4",
+        "x² − 4x − 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using k[x² − (α + β)x + αβ] = k(x² − x/4 − 1) and choosing k = 4 to clear the fraction gives 4x² − x − 4.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s1-q14",
+      "question": "Two skatepark ramps are shaped using p(x) = x² − 4x + 3 and q(x) = 2x² − 8x + 6. How do their zeros compare, and how many quadratic polynomials share the zeros 1 and 3?",
+      "options": [
+        "They have the same zeros (1 and 3), and infinitely many quadratic polynomials share them",
+        "They have different zeros, and only 1 quadratic polynomial has zeros 1 and 3",
+        "q(x) has double the zeros of p(x) (2 and 6)",
+        "They have the same zeros, and exactly 2 quadratic polynomials share them"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because q(x) = 2p(x), scaling by any non-zero constant k changes vertical height without moving the x-intercepts, so infinitely many quadratic polynomials k(x² − 4x + 3) share the zeros 1 and 3.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s1-q15",
+      "question": "A roller-coaster designer models a wave section of track using a cubic polynomial h(x) = ax³ + bx² + cx + d (a ≠ 0), where h(x) is height above the platform. What is the maximum number of times the track can meet platform level (h = 0)?",
+      "options": [
+        "At most 2 times",
+        "Exactly 3 times in every case",
+        "At most 3 times",
+        "At most 4 times"
+      ],
+      "correctIndex": 2,
+      "explanation": "A polynomial of degree n can have at most n real zeros; since a cubic polynomial has degree 3, its graph can meet the x-axis (h = 0) at most 3 times.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s1-q16",
+      "question": "The volume V(x) (in cm³) of a moulded shipping insert is modelled by V(x) = 2x³ − 10x² + 12x − 8. What is the sum of the three zeros (α + β + γ) of V(x)?",
+      "options": [
+        "−5",
+        "6",
+        "4",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "For a cubic polynomial ax³ + bx² + cx + d, the sum of zeros is α + β + γ = −b/a; here a = 2 and b = −10, so −(−10)/2 = 5.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s1-q17",
+      "question": "A robotic arm's displacement polynomial is p(t) = t³ − 6t² + 11t − 6. Using the cubic coefficient relations, what are the values of (αβ + βγ + γα) and (αβγ), respectively?",
+      "options": [
+        "11 and 6",
+        "11 and −6",
+        "−11 and 6",
+        "−6 and 11"
+      ],
+      "correctIndex": 0,
+      "explanation": "In ax³ + bx² + cx + d, αβ + βγ + γα = c/a = 11/1 = 11 and αβγ = −d/a = −(−6)/1 = 6 (note the negative sign in −d/a).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s1-q18",
+      "question": "A water pipe pressure fluctuation is modelled by p(t) = t³ − 4t, where t is time in seconds. What is the sum of the zeros of p(t)?",
+      "options": [
+        "4",
+        "0",
+        "−4",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Writing p(t) as t³ + 0t² − 4t + 0 shows that the t² coefficient b is 0 (not −4), so α + β + γ = −b/a = −0/1 = 0.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s1-q19",
+      "question": "A packaging machine splits a total volume polynomial p(x) of degree 4 into equal batches of size g(x) = x² + 3x + 2, leaving a remainder polynomial r(x). Which expression CANNOT be the remainder r(x)?",
+      "options": [
+        "0",
+        "5",
+        "4x − 7",
+        "2x² − 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "By the division algorithm p(x) = g(x)q(x) + r(x), either r(x) = 0 or the degree of r(x) is strictly less than the degree of g(x); since g(x) has degree 2, 2x² − 1 cannot be a final remainder.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s1-q20",
+      "question": "An automated warehouse models total rack capacity by a degree-5 polynomial p(x) and each pallet by a degree-2 polynomial g(x). When p(x) is divided by g(x), what is the degree of the quotient polynomial q(x)?",
+      "options": [
+        "3",
+        "2",
+        "7",
+        "2.5"
+      ],
+      "correctIndex": 0,
+      "explanation": "In p(x) = g(x)q(x) + r(x) with deg r(x) < deg g(x), the degree of p(x) equals deg g(x) + deg q(x), so deg q(x) = 5 − 2 = 3.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s1-q21",
+      "question": "A baker packs (x² + 5x + 8) cookies evenly onto trays that each hold (x + 2) cookies (for integer x > 0). How many cookies remain unpacked as the constant remainder?",
+      "options": [
+        "8",
+        "3",
+        "2",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since (x + 2)(x + 3) = x² + 5x + 6, dividing x² + 5x + 8 by (x + 2) gives quotient (x + 3) and leaves a constant remainder of 8 − 6 = 2 cookies.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s1-q22",
+      "question": "When a signal-filter polynomial p(x) = x³ − 3x² + 4x − 12 is divided by g(x) = x − 3, the quotient is x² + 4 and the remainder is 0. What does this tell us about x = 3?",
+      "options": [
+        "x = −3 is a zero of p(x)",
+        "x² + 4 is the remainder of the filter",
+        "p(x) has no real zeros",
+        "x = 3 is a zero of p(x) and (x − 3) is a factor of p(x)"
+      ],
+      "correctIndex": 3,
+      "explanation": "When division of p(x) by (x − 3) gives remainder 0, p(x) = (x − 3)q(x), which means (x − 3) is a factor of p(x) and p(3) = 0, so x = 3 is a zero.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s1-q23",
+      "question": "A museum charges a flat entry fee of 15 USD regardless of how many exhibits x a visitor tours, represented by p(x) = 15. What are the degree and number of zeros of p(x)?",
+      "options": [
+        "Degree 1, 1 zero",
+        "Degree 0, infinitely many zeros",
+        "Degree 0, no zeros",
+        "Degree undefined, 15 zeros"
+      ],
+      "correctIndex": 2,
+      "explanation": "A non-zero constant polynomial p(x) = 15 = 15x⁰ has degree 0; its graph is the horizontal line y = 15, which never meets the x-axis and therefore has no zeros.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s1-q24",
+      "question": "A drone's altitude change over time is modelled by p(t) = t² − 9t + 18. If one zero of p(t) is t = 3 seconds, what is the other zero?",
+      "options": [
+        "−6",
+        "6",
+        "15",
+        "−3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using α + β = −b/a = 9 with α = 3 gives 3 + β = 9, so the other zero is β = 6 (which also satisfies αβ = 3 × 6 = 18).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s1-q25",
+      "question": "An electric car's net battery power curve is P(x) = x² + 3x − 10, where x is a controller setting. Which tested setting is a zero of P(x)?",
+      "options": [
+        "x = −2",
+        "x = −5",
+        "x = 0",
+        "x = 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Substituting x = −5 gives P(−5) = (−5)² + 3(−5) − 10 = 25 − 15 − 10 = 0, confirming that x = −5 is a zero (whereas x = 5 gives 30 ≠ 0).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s1-q26",
+      "question": "A homeowner writes four expressions to estimate monthly utility bills and room dimensions (for x > 0):\nI. 3x² − 5x + 120\nII. 4x + 9/x\nIII. (√2)x − 7\nIV. √x + 4x\nWhich of these expressions are polynomials in x?",
+      "options": [
+        "I only",
+        "I and III only",
+        "I, II, and III",
+        "I, III, and IV"
+      ],
+      "correctIndex": 1,
+      "explanation": "A polynomial in x can only have whole-number (non-negative integer) exponents on x. Expression I (exponents 2, 1, 0) and Expression III ((√2)x − 7, where x has exponent 1 and √2 is a real coefficient) are polynomials, whereas 9/x = 9x⁻¹ and √x = x^(1/2) are not.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s1-q27",
+      "question": "A harbour tide gauge plots water height h(t) (in metres) against time t (in hours from midnight). The smooth polynomial curve crosses the horizontal t-axis at t = 2, t = 8, and t = 15, touches the t-axis and turns back at t = 21, and crosses the vertical h-axis at h = 1.8. How many distinct real zeros does h(t) have on this graph?",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "A real zero of h(t) occurs wherever the graph meets the horizontal t-axis (where h(t) = 0), whether by crossing or touching it. Counting t = 2, 8, 15, and 21 gives 4 real zeros; the vertical-axis intercept (0, 1.8) gives h(0), not a zero.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s1-q28",
+      "question": "A rooftop solar water heater keeps its tank temperature T(x) (in °C) warm through a winter night. Its temperature graph y = T(x) is an upward-opening parabola whose lowest point is at (4, 12). How many real zeros does the polynomial T(x) have?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "Infinitely many"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since the parabola opens upward with its minimum at (4, 12), T(x) ≥ 12 > 0 for every real x. Thus the graph never meets the x-axis, and T(x) has 0 real zeros.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s1-q29",
+      "question": "A seismograph plots a smooth polynomial ground-vibration curve y = p(x) during a tremor. The curve meets the x-axis at x = −3, x = 0, x = 2, and x = 5, and does not touch or cross the x-axis anywhere else. Which statement MUST be true about p(x)?",
+      "options": [
+        "Its degree is exactly 3.",
+        "Its constant term is 5.",
+        "Its degree is at most 4.",
+        "Its degree is at least 4."
+      ],
+      "correctIndex": 3,
+      "explanation": "A non-zero polynomial of degree n can have at most n distinct real zeros, so having 4 distinct real zeros means the degree must be at least 4. Also, since x = 0 is a zero, p(0) = 0, so the constant term is 0.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: The Graph of a Polynomial: Where Do We Find Its Zeros?"
+    },
+    {
+      "id": "class-10-polynomials-s1-q30",
+      "question": "A gardener designs a curved flowerbed border whose height h(x) (in cm) relative to a garden path is given by h(x) = 4x² − 25. What are the sum and product of the zeros of h(x)?",
+      "options": [
+        "Sum = 0, Product = −25/4",
+        "Sum = 25/4, Product = 0",
+        "Sum = −25/4, Product = 0",
+        "Sum = 0, Product = 25/4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Writing h(x) = 4x² + 0x − 25 gives a = 4, b = 0, and c = −25. Therefore, the sum of zeros is −b/a = 0/4 = 0 and the product of zeros is c/a = −25/4.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s1-q31",
+      "question": "A model train leaves a station sensor so its position s(t) (in metres) after t seconds is s(t) = 3t² − 15t. What is the product of the zeros of s(t), and at what non-zero time does the train return to s(t) = 0?",
+      "options": [
+        "Product = −5; non-zero time = 5 s",
+        "Product = 0; non-zero time = 5 s",
+        "Product = 0; non-zero time = −5 s",
+        "Product = 5; non-zero time = 15 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "In s(t) = 3t² − 15t + 0, we have a = 3, b = −15, and c = 0. The product of zeros is c/a = 0/3 = 0, and factoring s(t) = 3t(t − 5) = 0 gives the non-zero return time t = 5 s.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s1-q32",
+      "question": "A carpenter models the stress index of a wooden brace using p(x) = 5x² − 17x + (k − 2). If one zero of p(x) is the reciprocal of the other, what is the value of k?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "19"
+      ],
+      "correctIndex": 2,
+      "explanation": "If one zero is α and the other is 1/α, their product is α × (1/α) = 1. Using c/a = 1 gives (k − 2)/5 = 1, so k − 2 = 5 and k = 7.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s1-q33",
+      "question": "A household battery discharges according to the voltage-drop polynomial V(t) = 2t² − 7t + 3, where t is time in hours. If α and β are the zeros of V(t), what is the value of (1/α) + (1/β)?",
+      "options": [
+        "3/7",
+        "−7/3",
+        "7/2",
+        "7/3"
+      ],
+      "correctIndex": 3,
+      "explanation": "For V(t) = 2t² − 7t + 3, α + β = −(−7)/2 = 7/2 and αβ = 3/2. Thus (1/α) + (1/β) = (α + β)/(αβ) = (7/2) ÷ (3/2) = 7/3.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s1-q34",
+      "question": "A homeowner tosses a tennis ball upward from a patio, and its height H(t) (in metres) after t seconds is given by H(t) = 12 + 4t − 5t². What is the sum of the zeros of H(t)?",
+      "options": [
+        "−4/5",
+        "4/5",
+        "−1/3",
+        "−3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rewriting in standard form gives H(t) = −5t² + 4t + 12, so a = −5 and b = 4. The sum of the zeros is −b/a = −4/(−5) = 4/5.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Zeros and Coefficients of a Quadratic: A Remarkable Relationship"
+    },
+    {
+      "id": "class-10-polynomials-s1-q35",
+      "question": "A miniature golf hole has a curved barrier whose boundary meets the ground line at x = −2 m and x = 6 m. Which quadratic polynomial p(x) has these exact zeros?",
+      "options": [
+        "x² − 4x − 12",
+        "x² + 4x − 12",
+        "x² − 4x + 12",
+        "x² + 8x − 12"
+      ],
+      "correctIndex": 0,
+      "explanation": "For α = −2 and β = 6, α + β = 4 and αβ = −12. Substituting into x² − (α + β)x + αβ gives x² − 4x − 12.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s1-q36",
+      "question": "In a physics optics bench, the two focal adjustment values for a lens problem are 3 + √2 and 3 − √2. Which quadratic polynomial has these two numbers as its zeros?",
+      "options": [
+        "x² − 6x + 11",
+        "x² + 6x + 7",
+        "x² − 6x + 7",
+        "x² − 6x − 7"
+      ],
+      "correctIndex": 2,
+      "explanation": "The sum of the zeros is (3 + √2) + (3 − √2) = 6, and the product is (3 + √2)(3 − √2) = 3² − (√2)² = 9 − 2 = 7. Using x² − (sum)x + (product) gives x² − 6x + 7.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s1-q37",
+      "question": "A soccer ball is kicked from ground level at x = 0 m, lands at x = 10 m, and reaches a height of 5 m halfway at x = 5 m. Which quadratic polynomial models the ball's height h(x) (in metres)?",
+      "options": [
+        "h(x) = x² − 10x",
+        "h(x) = −(1/5)x² + 2x",
+        "h(x) = (1/5)x² − 2x",
+        "h(x) = −x² + 10x"
+      ],
+      "correctIndex": 1,
+      "explanation": "With zeros 0 and 10, h(x) = k·x(x − 10). Using h(5) = 5 gives k(5)(−5) = 5, so −25k = 5 and k = −1/5; expanding gives h(x) = −(1/5)x² + 2x.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s1-q38",
+      "question": "A kitchen shelf bracket curve is designed so that the sum of its zeros is −5/6 and the product of its zeros is 1/6. Which quadratic polynomial with integer coefficients satisfies these conditions?",
+      "options": [
+        "6x² − 5x + 1",
+        "6x² + 5x − 1",
+        "6x² + 5x + 1",
+        "x² − 5x + 6"
+      ],
+      "correctIndex": 2,
+      "explanation": "A quadratic with sum −5/6 and product 1/6 has the form k(x² − (−5/6)x + 1/6) = k(x² + (5/6)x + 1/6). Setting k = 6 yields the integer-coefficient polynomial 6x² + 5x + 1.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Building Polynomials from Zeros: Working in Reverse"
+    },
+    {
+      "id": "class-10-polynomials-s1-q39",
+      "question": "A 3-year savings-growth model is represented by the cubic polynomial P(x) = 2x³ + 6x² − 5x − 10. If α, β, and γ are its three zeros, what are α + β + γ, αβ + βγ + γα, and αβγ respectively?",
+      "options": [
+        "−3, 5/2, −5",
+        "3, −5/2, 5",
+        "−3, −5/2, −5",
+        "−3, −5/2, 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "For ax³ + bx² + cx + d with a = 2, b = 6, c = −5, and d = −10: α + β + γ = −b/a = −6/2 = −3, αβ + βγ + γα = c/a = −5/2, and αβγ = −d/a = −(−10)/2 = 5.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s1-q40",
+      "question": "A tuning fork's vibration curve is modelled by f(t) = 4t³ − 12t + 7. If α, β, and γ are its three zeros, what is the sum of the zeros α + β + γ?",
+      "options": [
+        "0",
+        "3",
+        "−3",
+        "−7/4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Writing f(t) = 4t³ + 0t² − 12t + 7 shows that the coefficient of t² is b = 0 while a = 4. Thus, α + β + γ = −b/a = −0/4 = 0.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s1-q41",
+      "question": "The water depth D(x) (in cm) in a decorative aquarium wave channel is modelled by D(x) = x³ − 9x² + 26x − 24. If two of its zeros are 2 and 3, what is the third zero?",
+      "options": [
+        "−4",
+        "4",
+        "6",
+        "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "For D(x) = x³ − 9x² + 26x − 24, the sum of the three zeros is −b/a = −(−9)/1 = 9. With two zeros equal to 2 and 3, the third zero is 9 − (2 + 3) = 4.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s1-q42",
+      "question": "A craftsman bends a metal rod into a wave bracket that crosses the reference line at x = −1 cm, x = 2 cm, and x = 5 cm. Which cubic polynomial with leading coefficient 1 has these three zeros?",
+      "options": [
+        "x³ + 6x² + 3x − 10",
+        "x³ − 6x² − 3x + 10",
+        "x³ − 6x² + 3x − 10",
+        "x³ − 6x² + 3x + 10"
+      ],
+      "correctIndex": 3,
+      "explanation": "With zeros −1, 2, and 5: sum = 6, pairwise product sum = (−1)(2) + (2)(5) + (5)(−1) = 3, and product = −10. Substituting into x³ − (sum)x² + (pairwise sum)x − (product) gives x³ − 6x² + 3x + 10.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Zeros and Coefficients of a Cubic: Three Zeros, Three Relations"
+    },
+    {
+      "id": "class-10-polynomials-s1-q43",
+      "question": "A carpenter divides a plank-length polynomial p(x) by a cutting-unit polynomial g(x) = 2x² − 3x + 5, obtaining quotient q(x) and a non-zero remainder r(x). What can be concluded with certainty about r(x)?",
+      "options": [
+        "Its degree is at most 1.",
+        "Its degree is exactly 1.",
+        "Its degree is at most 2.",
+        "Its degree equals the degree of q(x)."
+      ],
+      "correctIndex": 0,
+      "explanation": "By the division algorithm, either r(x) = 0 or deg(r(x)) < deg(g(x)). Since r(x) is non-zero and deg(2x² − 3x + 5) = 2, r(x) must have degree 0 or 1, i.e., at most 1.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s1-q44",
+      "question": "A grocer packs p(x) grams of trail mix evenly into (x − 4) jars, placing (2x + 3) grams in each jar with 5 grams left over (for integer x > 4). What is the total mass polynomial p(x)?",
+      "options": [
+        "2x² − 5x − 17",
+        "2x² − 5x − 7",
+        "2x² + 5x − 7",
+        "2x² − 11x − 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using Dividend = Divisor × Quotient + Remainder, p(x) = (x − 4)(2x + 3) + 5 = (2x² − 5x − 12) + 5 = 2x² − 5x − 7.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s1-q45",
+      "question": "A printing shop calculates ink cost using C(x) = 3x² − 7x + 10, where x is a batch factor. When C(x) is divided by (x − 2), what is the remainder?",
+      "options": [
+        "−8",
+        "36",
+        "8",
+        "3x − 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dividing 3x² − 7x + 10 by (x − 2) gives 3x² − 7x + 10 = (x − 2)(3x − 1) + 8, or equivalently C(2) = 3(2)² − 7(2) + 10 = 8, so the remainder is 8.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s1-q46",
+      "question": "A tile installer cuts a floor section of area A(x) = x³ + 2x² − 5x + k into exact strips of width (x − 2) with zero leftover (remainder 0). What must be the value of k?",
+      "options": [
+        "6",
+        "10",
+        "−10",
+        "−6"
+      ],
+      "correctIndex": 3,
+      "explanation": "For (x − 2) to divide A(x) with remainder 0, A(2) must equal 0: 2³ + 2(2²) − 5(2) + k = 8 + 8 − 10 + k = 0, which gives 6 + k = 0, so k = −6.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Deeper Problems on the Division Algorithm: Dividend, Divisor, Quotient, and Remainder"
+    },
+    {
+      "id": "class-10-polynomials-s1-q47",
+      "question": "While analysing a parabolic bridge arch y = p(x), a student considers two statements:\nStatement I: If p(x) has degree 2 and touches the x-axis at only one point (3, 0), then its two zeros are equal (α = β = 3).\nStatement II: In that case, p(x) must equal x² − 6x + 9.\nWhich option is correct?",
+      "options": [
+        "Both Statement I and Statement II are true.",
+        "Statement I is true, but Statement II is false.",
+        "Statement I is false, but Statement II is true.",
+        "Both Statement I and Statement II are false."
+      ],
+      "correctIndex": 1,
+      "explanation": "Statement I is true: a quadratic touching the x-axis at (3, 0) has two equal zeros α = β = 3. Statement II is false because p(x) = k(x² − 6x + 9) for any non-zero constant k (for instance, k < 0 for a downward-opening bridge arch).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s1-q48",
+      "question": "A farmer models daily water-pump flow error using F(x) = x² − kx + 12, where x is the valve setting. If F(x) has two positive zeros that differ by 1, what is the value of k?",
+      "options": [
+        "7",
+        "−7",
+        "8",
+        "13"
+      ],
+      "correctIndex": 0,
+      "explanation": "For F(x) = x² − kx + 12, α + β = k and αβ = 12. With α, β > 0 and α − β = 1, (α + β)² = (α − β)² + 4αβ = 1 + 48 = 49, so k = α + β = 7 (zeros 4 and 3).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s1-q49",
+      "question": "A technician records values of a quadratic sensor polynomial p(x) at five settings:\nx = −1 → p(x) = 6\nx = 0 → p(x) = 0\nx = 1 → p(x) = −2\nx = 2 → p(x) = 0\nx = 3 → p(x) = 6\nWhat are the zeros of p(x) and the value of p(4)?",
+      "options": [
+        "Zeros: 0 and 2; p(4) = 8",
+        "Zeros: −1 and 3; p(4) = 12",
+        "Zeros: 0 and 2; p(4) = 16",
+        "Zeros: 0 and −2; p(4) = 24"
+      ],
+      "correctIndex": 2,
+      "explanation": "From the table, p(x) = 0 at x = 0 and x = 2, so the zeros are 0 and 2 and p(x) = k·x(x − 2). Using p(1) = −2 gives −k = −2, so k = 2 and p(4) = 2(4)(4 − 2) = 16.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-polynomials-s1-q50",
+      "question": "A rowing machine's resistance polynomial is p(x) = x³ − 6x² + 5x + 12. Given that dividing p(x) by (x − 3) leaves a remainder of 0, what is the complete set of zeros of p(x)?",
+      "options": [
+        "1, 3, −4",
+        "−1, −3, 4",
+        "1, −3, −4",
+        "−1, 3, 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dividing p(x) = x³ − 6x² + 5x + 12 by (x − 3) gives the quotient x² − 3x − 4 = (x − 4)(x + 1), so the complete set of zeros is −1, 3, and 4.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

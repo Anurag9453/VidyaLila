@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-quadratic-equations",
+  "chapterTitle": "Quadratic Equations",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 1,
+  "difficulty": "Basic",
+  "durationMinutes": 45,
+  "questions": [
+    {
+      "id": "class-10-quadratic-equations-s1-q1",
+      "question": "A homeowner designs a rectangular patio whose area equation simplifies to (x + 2)² = x² + 3x + 5, where x is a width adjustment in metres. Is this a quadratic equation in x?",
+      "options": [
+        "Yes, because (x + 2)² expands to include an x² term",
+        "Yes, because the highest power written in the equation is 2",
+        "No, because the x² terms cancel out, leaving a linear equation x − 1 = 0",
+        "No, because quadratic equations cannot have constant terms on both sides"
+      ],
+      "correctIndex": 2,
+      "explanation": "Expanding (x + 2)² gives x² + 4x + 4 = x² + 3x + 5; subtracting x² from both sides leaves x − 1 = 0, which has degree 1 (a = 0), so it is linear rather than quadratic.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q2",
+      "question": "A carpenter cuts a square plywood board of side x cm and trims a 5 cm wide strip along one edge, leaving an area of 84 cm². When written in standard form ax² + bx + c = 0 with a = 1, what are the values of b and c?",
+      "options": [
+        "b = −5, c = −84",
+        "b = 5, c = −84",
+        "b = −5, c = 84",
+        "b = 5, c = 84"
+      ],
+      "correctIndex": 0,
+      "explanation": "The remaining rectangle has dimensions x cm by (x − 5) cm, so x(x − 5) = 84, which rearranges to x² − 5x − 84 = 0, giving b = −5 and c = −84.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q3",
+      "question": "A community garden bed is 3 m longer than it is wide, and its total area is 40 m². By factorising the quadratic equation w² + 3w − 40 = 0, what is the width w of the garden bed?",
+      "options": [
+        "4 m",
+        "5 m",
+        "8 m",
+        "−8 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Factorising w² + 3w − 40 = 0 gives (w + 8)(w − 5) = 0, so w = 5 or w = −8; since a physical width must be positive, w = 5 m.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q4",
+      "question": "A toy rocket's height h (in metres) above the ground t seconds after launch satisfies h = 15t − 5t² + k, where k is the launch-pad height. If the rocket hits the ground (h = 0) at t = 4 s, what is the value of k?",
+      "options": [
+        "−20",
+        "5",
+        "15",
+        "20"
+      ],
+      "correctIndex": 3,
+      "explanation": "Substituting t = 4 and h = 0 gives 0 = 15(4) − 5(4²) + k = 60 − 80 + k = −20 + k, so k = 20.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q5",
+      "question": "A baker packs biscuits into a box whose base has area 120 cm², modelled by (2x − 1)(x + 3) = 120. What is the standard quadratic form of this equation?",
+      "options": [
+        "2x² + 5x − 123 = 0",
+        "2x² + 7x − 123 = 0",
+        "2x² + 5x − 117 = 0",
+        "2x² − 5x − 123 = 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Expanding the brackets gives 2x² + 6x − x − 3 = 2x² + 5x − 3 = 120; subtracting 120 from both sides yields 2x² + 5x − 123 = 0.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q6",
+      "question": "A cyclist rides 12 km to a market at speed v km/h and returns at (v + 2) km/h, taking 1 hour less on the return trip: 12/v − 12/(v + 2) = 1. Which quadratic equation does this simplify to?",
+      "options": [
+        "v² + 2v + 24 = 0",
+        "v² − 2v − 24 = 0",
+        "v² + 2v − 24 = 0",
+        "v² + 24v − 2 = 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiplying both sides by v(v + 2) gives 12(v + 2) − 12v = v(v + 2), so 24 = v² + 2v, which rearranges to v² + 2v − 24 = 0.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q7",
+      "question": "Two kitchen taps fill a sink together, and their flow equation reduces to x + 6/x = 5 (where x ≠ 0). What are the solutions for x?",
+      "options": [
+        "x = −2 or x = −3",
+        "x = 1 or x = 6",
+        "x = 2 or x = 5",
+        "x = 2 or x = 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiplying by x (x ≠ 0) gives x² + 6 = 5x, or x² − 5x + 6 = 0; factorising yields (x − 2)(x − 3) = 0, so x = 2 or x = 3.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q8",
+      "question": "To tile a square terrace, a mason writes part of an area equation as x² + 8x = 20. What number must be added to both sides to complete the square on the left-hand side?",
+      "options": [
+        "4",
+        "8",
+        "16",
+        "64"
+      ],
+      "correctIndex": 2,
+      "explanation": "To complete the square for x² + bx, add (b/2)²; here b = 8, so (8 ÷ 2)² = 4² = 16, turning the left-hand side into (x + 4)².",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q9",
+      "question": "A student solves 2x² − 12x + 10 = 0 by completing the square. What is the correct first step before adding (b/2)²?",
+      "options": [
+        "Add (−6)² = 36 directly to both sides while keeping 2x²",
+        "Divide every term by 2 so the coefficient of x² becomes 1",
+        "Add (−12)² = 144 to both sides to cancel −12x",
+        "Move 2x² to the right-hand side so x appears only once"
+      ],
+      "correctIndex": 1,
+      "explanation": "When the leading coefficient a ≠ 1, first divide the entire equation by a (here 2) to get x² − 6x + 5 = 0 before adding (b/2)².",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q10",
+      "question": "While sizing a solar panel frame, an engineer rewrites a quadratic equation into completed square form: (x − 5)² = 9. What are the two algebraic solutions for x?",
+      "options": [
+        "x = 8 or x = −2",
+        "x = 14 or x = −4",
+        "x = 8 only",
+        "x = 8 or x = 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Taking the square root of both sides gives x − 5 = ±3, so x = 5 + 3 = 8 or x = 5 − 3 = 2.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q11",
+      "question": "A stone is tossed upward from a balcony, and its flight time t (in seconds) to reach a ledge satisfies t² − 7t + 10 = 0. Using the quadratic formula t = [−b ± √(b² − 4ac)] / (2a), which substitution is correct?",
+      "options": [
+        "t = [−7 ± √(49 − 40)] / 2",
+        "t = [7 ± √(−49 − 40)] / 2",
+        "t = [7 ± √(49 − 40)] / 2",
+        "t = [7 ± √(49 + 40)] / 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Here a = 1, b = −7, and c = 10, so −b = −(−7) = 7 and b² − 4ac = (−7)² − 4(1)(10) = 49 − 40, giving t = [7 ± √(49 − 40)] / 2.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q12",
+      "question": "A savings account bonus model leads to the equation 2x² + 3x − 5 = 0. What is the value of b² − 4ac inside the square root of the quadratic formula?",
+      "options": [
+        "−31",
+        "49",
+        "46",
+        "−49"
+      ],
+      "correctIndex": 1,
+      "explanation": "With a = 2, b = 3, and c = −5, we have b² − 4ac = 3² − 4(2)(−5) = 9 − (−40) = 49.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q13",
+      "question": "The width x (in metres) of a uniform gravel path around a 2 m × 2 m fountain satisfies x² + 2x − 1 = 0. Using the quadratic formula, what is the exact positive value of x?",
+      "options": [
+        "√2 − 1",
+        "√2 + 1",
+        "2√2 − 2",
+        "1 − √2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Applying the quadratic formula to x² + 2x − 1 = 0 gives x = [−2 ± √(4 + 4)] / 2 = (−2 ± 2√2) / 2 = −1 ± √2; the positive root is √2 − 1.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q14",
+      "question": "A student solves 3x² + 5x − 2 = 0 using the quadratic formula and gets x = (−5 ± √49) / 6. Which pair of roots does this evaluate to?",
+      "options": [
+        "x = −1/3 and x = 2",
+        "x = 1/3 and x = −2",
+        "x = 2 and x = −12",
+        "x = 1/3 and x = −7/6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since √49 = 7, the two roots are (−5 + 7) ÷ 6 = 2/6 = 1/3 and (−5 − 7) ÷ 6 = −12/6 = −2.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q15",
+      "question": "A basketball thrown upward follows the height equation h = −5t² + 10t + 2 (h in metres, t in seconds). To check if it reaches h = 8 m, a student writes 5t² − 10t + 6 = 0 and computes the discriminant D = b² − 4ac. What does D tell the student?",
+      "options": [
+        "D = 220 > 0, so the ball reaches 8 m twice",
+        "D = −20 < 0, so there are no real roots and the ball never reaches 8 m",
+        "D = 0, so the ball touches 8 m at one exact instant",
+        "D = −20 < 0, so the ball reaches 8 m at a negative time only"
+      ],
+      "correctIndex": 1,
+      "explanation": "For 5t² − 10t + 6 = 0, D = (−10)² − 4(5)(6) = 100 − 120 = −20 < 0; a negative discriminant means there are no real roots, so the ball never reaches 8 m.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q16",
+      "question": "A parabolic lamp reflector touches a flat table at exactly one point, modelled by x² − 6x + k = 0 having two equal real roots. What must be the value of k?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "36"
+      ],
+      "correctIndex": 2,
+      "explanation": "A quadratic equation has two equal real roots when D = b² − 4ac = 0; setting (−6)² − 4(1)(k) = 0 gives 36 − 4k = 0, so k = 9.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q17",
+      "question": "During a physics lab, three motion equations give the following discriminant values:\n• Equation P: D = 25\n• Equation Q: D = 0\n• Equation R: D = −16\nWhich statement correctly describes the real solutions of P, Q, and R?",
+      "options": [
+        "P has two distinct real roots, Q has no real roots, and R has two negative roots",
+        "P has five real roots, Q has zero real roots, and R has one real root",
+        "P and Q each have two distinct real roots, while R has equal real roots",
+        "P has two distinct real roots, Q has two equal real roots, and R has no real roots"
+      ],
+      "correctIndex": 3,
+      "explanation": "A positive discriminant (D = 25) gives two distinct real roots, D = 0 gives two equal real roots, and a negative discriminant (D = −16) gives no real roots.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q18",
+      "question": "Assertion (A): The quadratic equation 3x² + 4x + 2 = 0 has no real roots.\nReason (R): Its discriminant is b² − 4ac = 4² − 4(3)(2) = −8, which is negative.\nChoose the correct option.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "Computing b² − 4ac = 4² − 4(3)(2) = 16 − 24 = −8 < 0 shows why no real square root of D exists, so the equation has no real roots.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q19",
+      "question": "Two adjacent apartment doors have consecutive positive integer numbers whose product is 132. If the smaller door number is n, which equation models this and what is n?",
+      "options": [
+        "n² − n − 132 = 0; n = 12",
+        "n² + n − 132 = 0; n = 11",
+        "n² + n + 132 = 0; n = 11",
+        "2n + 1 = 132; n = 65"
+      ],
+      "correctIndex": 1,
+      "explanation": "Consecutive integers are n and n + 1, so n(n + 1) = 132 gives n² + n − 132 = 0, which factorises to (n + 12)(n − 11) = 0; taking the positive integer gives n = 11.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q20",
+      "question": "A 13 m wooden ladder leans against a vertical garden wall. The foot of the ladder is x m from the wall, and the top reaches (x + 7) m up the wall. What is the distance x from the wall?",
+      "options": [
+        "3 m",
+        "12 m",
+        "7 m",
+        "5 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "By Pythagoras' theorem, x² + (x + 7)² = 13², which simplifies to 2x² + 14x − 120 = 0, or x² + 7x − 60 = 0; factorising gives (x + 12)(x − 5) = 0, so x = 5 m.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q21",
+      "question": "A rectangular vegetable patch measures 8 m by 6 m. A farmer wants to surround it with a paved border of uniform width w metres so that the total area (patch plus border) becomes 80 m². Which equation correctly represents w?",
+      "options": [
+        "(8 + 2w)(6 + 2w) = 80",
+        "(8 + w)(6 + w) = 80",
+        "(8 − 2w)(6 − 2w) = 80",
+        "48 + 4w² = 80"
+      ],
+      "correctIndex": 0,
+      "explanation": "A uniform border of width w surrounds all four sides, adding 2w to both the 8 m length and the 6 m width, so the total area is (8 + 2w)(6 + 2w) = 80.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q22",
+      "question": "A group of friends plans to split a €600 taxi fare equally. At the last minute, 2 friends drop out, so each remaining friend pays €25 more. If n friends originally planned to go, which equation finds n?",
+      "options": [
+        "600/n − 600/(n − 2) = 25",
+        "600/(n + 2) − 600/n = 25",
+        "600/(n − 2) + 600/n = 25",
+        "600/(n − 2) − 600/n = 25"
+      ],
+      "correctIndex": 3,
+      "explanation": "With 2 fewer friends, the new share 600/(n − 2) is larger than the original share 600/n by €25, giving 600/(n − 2) − 600/n = 25.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q23",
+      "question": "When solving the area equation (x − 4)² − 25 = 0 for a square signboard, which approach gives the solutions most directly?",
+      "options": [
+        "Move 25 to the right side and take the square root of both sides",
+        "Expand (x − 4)², add 25, and apply the quadratic formula",
+        "Divide every term by 4 to isolate x",
+        "Set x − 4 = 0 and 25 = 0 separately"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rewriting (x − 4)² − 25 = 0 as (x − 4)² = 25 and taking square roots directly yields x − 4 = ±5, giving x = 9 or x = −1 in two quick steps.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q24",
+      "question": "A skate ramp's cross-section follows y = x² − 4x + 3 (in metres). Based on this equation, at how many points does the curve meet the ground (y = 0), and at what x-values?",
+      "options": [
+        "0 points, because the discriminant is negative",
+        "1 point, at x = 2",
+        "2 points, at x = 1 and x = 3",
+        "2 points, at x = −1 and x = −3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Setting x² − 4x + 3 = 0 factorises to (x − 1)(x − 3) = 0, so the parabola crosses the ground (y = 0) at 2 points: x = 1 and x = 3.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q25",
+      "question": "A delivery drone's trip equation yields two algebraic roots: t = 6 hours and t = −2 hours, where t is the flight duration after takeoff. How should these two roots be interpreted?",
+      "options": [
+        "Both t = 6 hours and t = −2 hours are valid flight durations",
+        "Only t = 6 hours is physically valid; t = −2 hours is rejected because duration cannot be negative",
+        "Only t = −2 hours is valid because negative roots indicate earlier arrival",
+        "The equation has no solution because one root is negative"
+      ],
+      "correctIndex": 1,
+      "explanation": "Although both t = 6 and t = −2 satisfy the quadratic equation algebraically, flight duration after takeoff cannot be negative, so t = −2 is rejected in context.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q26",
+      "question": "A tailor writes four equations while measuring fabric for a jacket pocket. Which of the following is a quadratic equation in x?",
+      "options": [
+        "x(x + 4) = x² − 3",
+        "(x − 3)² = x² + 2x",
+        "x(x − 2) = 15",
+        "x² + 3/x = 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Expanding x(x − 2) = 15 gives x² − 2x − 15 = 0, which has degree 2 and a = 1 ≠ 0. The first two options simplify to linear equations because their x² terms cancel, while x² + 3/x = 5 clears to the cubic equation x³ − 5x + 3 = 0.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q27",
+      "question": "A greenhouse builder models the area of a raised planter bed with the equation 5 − 3x = 2x². When written in the standard quadratic form ax² + bx + c = 0 with a > 0, what are the values of a, b, and c?",
+      "options": [
+        "a = 2, b = −3, c = 5",
+        "a = 5, b = −3, c = 2",
+        "a = 2, b = 3, c = 5",
+        "a = 2, b = 3, c = −5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Moving all terms of 5 − 3x = 2x² to the right-hand side gives 2x² + 3x − 5 = 0. Comparing with ax² + bx + c = 0 (with a > 0) gives a = 2, b = 3, and c = −5.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q28",
+      "question": "During a school science fair, the distance equation for a battery-powered toy car simplifies to t² = 6t, where t is time in seconds. What are all the algebraic roots of this equation?",
+      "options": [
+        "t = 6 only",
+        "t = 0 and t = 6",
+        "t = −6 and t = 6",
+        "t = 0 and t = −6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rewrite t² = 6t as t² − 6t = 0 and factorise to get t(t − 6) = 0, which gives t = 0 or t = 6. Dividing both sides by t would mistakenly discard the valid root t = 0.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q29",
+      "question": "A café's daily profit model leads to the equation x² − kx + 12 = 0, where x is a price adjustment in pounds. If x = 3 is one root of this equation, what is the value of k?",
+      "options": [
+        "7",
+        "−7",
+        "4",
+        "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Substituting x = 3 into x² − kx + 12 = 0 gives 3² − 3k + 12 = 0, so 21 − 3k = 0. Solving gives k = 7.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q30",
+      "question": "A picture framer designs a rectangular mat around a print, leading to the equation (x + 4)(x − 1) = 14. Which standard quadratic equation is equivalent to this?",
+      "options": [
+        "x² + 3x − 10 = 0",
+        "x² − 3x − 18 = 0",
+        "x² + 3x − 18 = 0",
+        "x² + 5x − 18 = 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "Expanding the left-hand side gives x² + 4x − x − 4 = 14, which simplifies to x² + 3x − 4 = 14. Subtracting 14 from both sides yields x² + 3x − 18 = 0.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q31",
+      "question": "Two garden hoses fill a water tank, and their combined flow rate gives 1/x + 1/(x + 2) = 5/12 (for x ≠ 0, −2). After clearing all fractions, what standard quadratic equation is obtained?",
+      "options": [
+        "5x² + 14x − 24 = 0",
+        "5x² − 34x − 24 = 0",
+        "5x² − 14x + 24 = 0",
+        "5x² − 14x − 24 = 0"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiplying both sides by 12x(x + 2) gives 12(x + 2) + 12x = 5x(x + 2), so 24x + 24 = 5x² + 10x. Rearranging all terms to one side gives 5x² − 14x − 24 = 0.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q32",
+      "question": "A cyclist's time-trial equation reduces to (x − 1)/(x + 2) = 2/x, where x ≠ 0 and x ≠ −2. What are the roots of this equation?",
+      "options": [
+        "x = 4 and x = −1",
+        "x = −4 and x = 1",
+        "x = 4 and x = 1",
+        "x = 2 and x = −1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cross-multiplying gives x(x − 1) = 2(x + 2), which simplifies to x² − 3x − 4 = 0. Factorising as (x − 4)(x + 1) = 0 yields x = 4 and x = −1, neither of which makes a denominator zero.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q33",
+      "question": "A homeowner calculates the area of an L-shaped kitchen floor and obtains x² − 10x + 16 = 0. Which equation shows the correct completed-square form of this equation?",
+      "options": [
+        "(x − 5)² = 41",
+        "(x − 5)² = 9",
+        "(x − 10)² = 84",
+        "(x − 5)² = −16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rewrite x² − 10x + 16 = 0 as x² − 10x = −16, then add (−10 ÷ 2)² = 25 to both sides. This produces x² − 10x + 25 = −16 + 25, or (x − 5)² = 9.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q34",
+      "question": "A tabletop dimension model simplifies to the completed-square equation (x + 3)² = 16. What are the two algebraic solutions for x?",
+      "options": [
+        "x = 1 only",
+        "x = 1 and x = −1",
+        "x = 13 and x = −19",
+        "x = 1 and x = −7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Taking the square root of both sides of (x + 3)² = 16 gives x + 3 = ±4. Solving both branches yields x = 4 − 3 = 1 and x = −4 − 3 = −7.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q35",
+      "question": "While calibrating a rectangular solar shade, an engineer solves 4x² + 12x − 7 = 0 by completing the square. First dividing by 4 gives x² + 3x = 7/4, and adding (3/2)² to both sides gives (x + 3/2)² = ___. What number fills the blank?",
+      "options": [
+        "13/4",
+        "4",
+        "5/2",
+        "7/4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adding (3/2)² = 9/4 to the right-hand side gives 7/4 + 9/4 = 16/4. Simplifying 16/4 gives 4.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q36",
+      "question": "A delivery van's fuel-cost equation is x² − 7x + 10 = 0. Substituting a = 1, b = −7, and c = 10 into the quadratic formula x = (−b ± √(b² − 4ac)) / (2a) gives which correct expression?",
+      "options": [
+        "x = (−7 ± √9) / 2",
+        "x = (7 ± √(−89)) / 2",
+        "x = (7 ± √9) / 2",
+        "x = (7 ± √89) / 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "With a = 1, b = −7, and c = 10, −b = −(−7) = 7 and b² − 4ac = (−7)² − 4(1)(10) = 49 − 40 = 9. Therefore, x = (7 ± √9) / 2.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q37",
+      "question": "A carpenter builds a rectangular shelf whose width x (in decimetres, x > 0) satisfies x² + 2x − 4 = 0. Using the quadratic formula, what is the exact value of x?",
+      "options": [
+        "−1 + √5",
+        "−1 + 2√5",
+        "1 + √5",
+        "−2 + 2√5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using the quadratic formula gives x = (−2 ± √(4 − 4(1)(−4))) / 2 = (−2 ± √20) / 2 = −1 ± √5. Since x > 0 and √5 > 1, the positive root is −1 + √5.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q38",
+      "question": "In a home electricity-bill formula, a tariff factor x satisfies 2x² − 3x − 2 = 0. Using the quadratic formula, what are the roots of this equation?",
+      "options": [
+        "x = 4 and x = −1",
+        "x = 2 and x = −1/2",
+        "x = −2 and x = 1/2",
+        "x = 2 and x = 1/2"
+      ],
+      "correctIndex": 1,
+      "explanation": "With a = 2, b = −3, and c = −2, the quadratic formula gives x = (3 ± √(9 − 4(2)(−2))) / (2 × 2) = (3 ± √25) / 4 = (3 ± 5) / 4. This yields x = 8/4 = 2 and x = −2/4 = −1/2.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q39",
+      "question": "A garden sprinkler sprays water so that a droplet's height h (in metres) after t seconds is h = −5t² + 12t. Using the quadratic formula, at what times is the droplet at a height of 4 m?",
+      "options": [
+        "0.4 s and 2 s",
+        "0.8 s and 4 s",
+        "2 s only",
+        "0.4 s and 1.6 s"
+      ],
+      "correctIndex": 0,
+      "explanation": "Setting −5t² + 12t = 4 gives 5t² − 12t + 4 = 0, so t = (12 ± √(144 − 80)) / 10 = (12 ± 8) / 10. This gives t = 4/10 = 0.4 s (going up) and t = 20/10 = 2 s (coming down).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q40",
+      "question": "A bakery models its daily profit margin with x² − 6x + 5 = 0. Without solving for x, what does the discriminant D = b² − 4ac reveal about the roots of this equation?",
+      "options": [
+        "Two equal real roots, because D = 16 is a perfect square",
+        "No real roots, because b = −6 is negative",
+        "Two distinct real roots, because D = 16 > 0",
+        "Two distinct real roots, because D = 56 > 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "For x² − 6x + 5 = 0, the discriminant is D = (−6)² − 4(1)(5) = 36 − 20 = 16. Because D > 0, the equation has two distinct real roots.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q41",
+      "question": "A skatepark steel arch touches a flat beam at exactly one point, modelled by 4x² + kx + 9 = 0 (with k > 0). What value of k gives two equal real roots?",
+      "options": [
+        "k = 6",
+        "k = 12",
+        "k = 36",
+        "k = 144"
+      ],
+      "correctIndex": 1,
+      "explanation": "For equal roots, the discriminant must be zero: D = k² − 4(4)(9) = k² − 144 = 0. Solving k² = 144 with k > 0 gives k = 12.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q42",
+      "question": "A gardener tries to enclose a rectangular flower bed of area 30 m² using 20 m of fencing, which leads to x² − 10x + 30 = 0 (where x is the length in metres). Can such a flower bed be built?",
+      "options": [
+        "No, because the discriminant is −20 < 0, giving no real roots",
+        "Yes, because x² − 10x + 30 = 0 has two distinct positive roots",
+        "Yes, because 20 m of fencing is enough for a 30 m² rectangle",
+        "No, because the discriminant is 220 > 0, giving a negative root"
+      ],
+      "correctIndex": 0,
+      "explanation": "The discriminant of x² − 10x + 30 = 0 is D = (−10)² − 4(1)(30) = 100 − 120 = −20 < 0. Since D < 0, the equation has no real roots, so such a flower bed cannot be built.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q43",
+      "question": "A ball's target-height equation in a gym drill is x² − 4x + k = 0. For which values of k does this equation have real roots (distinct or equal)?",
+      "options": [
+        "k < 4",
+        "k ≥ 4",
+        "k ≤ 16",
+        "k ≤ 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Real roots (either distinct or equal) exist when D ≥ 0. Here (−4)² − 4(1)(k) ≥ 0 gives 16 − 4k ≥ 0, so k ≤ 4.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q44",
+      "question": "Maya is 4 years older than her brother Aarav. Five years from now, the product of their ages in years will be 96. If Aarav's present age is x years, which standard quadratic equation models this?",
+      "options": [
+        "x² + 4x − 96 = 0",
+        "x² + 9x − 76 = 0",
+        "x² + 14x − 51 = 0",
+        "x² + 14x + 141 = 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "In 5 years, Aarav will be (x + 5) and Maya will be (x + 4 + 5) = (x + 9). Multiplying gives (x + 5)(x + 9) = 96, which simplifies to x² + 14x + 45 = 96, or x² + 14x − 51 = 0.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q45",
+      "question": "A stationery shop buys a batch of notebooks for £120. If each notebook had cost £1 less, the shop could have bought 6 more notebooks for the same £120. How many notebooks did the shop actually buy?",
+      "options": [
+        "24",
+        "30",
+        "20",
+        "18"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let x be the number of notebooks bought; then 120/x − 120/(x + 6) = 1, which clears to x² + 6x − 720 = 0. Factorising as (x + 30)(x − 24) = 0 and discarding x = −30 gives x = 24 notebooks.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q46",
+      "question": "A carpenter cuts a right-angled triangular shelf bracket whose hypotenuse is 10 cm. One perpendicular leg is 2 cm longer than the other leg. What is the length of the shorter leg?",
+      "options": [
+        "8 cm",
+        "4 cm",
+        "5 cm",
+        "6 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "By the Pythagorean theorem, x² + (x + 2)² = 10², which simplifies to 2x² + 4x − 96 = 0, or x² + 2x − 48 = 0. Factorising as (x + 8)(x − 6) = 0 gives the positive leg length x = 6 cm.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q47",
+      "question": "In a community hall, chairs are arranged in rows such that the number of chairs in each row is 5 more than the number of rows. If there are 150 chairs in total, how many rows of chairs are there?",
+      "options": [
+        "15",
+        "10",
+        "12",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let x be the number of rows; then x(x + 5) = 150, giving x² + 5x − 150 = 0. Factorising as (x + 15)(x − 10) = 0 gives x = 10 rows (with 15 chairs per row).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q48",
+      "question": "A student faces four quadratic equations on a quiz:\nI: x² − 9 = 0\nII: x² − 5x + 6 = 0\nIII: 2x² + 7x + 1 = 0\nIV: (x − 3)² = 11\nFor which equation is the quadratic formula the most practical method because integer factorisation does not work and it is not already in square-root form?",
+      "options": [
+        "Equation I (x² − 9 = 0)",
+        "Equation II (x² − 5x + 6 = 0)",
+        "Equation III (2x² + 7x + 1 = 0)",
+        "Equation IV ((x − 3)² = 11)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Equation I and Equation IV solve directly by taking square roots, and Equation II factors cleanly as (x − 2)(x − 3) = 0. Equation III has D = 7² − 4(2)(1) = 41 (not a perfect square), making the quadratic formula the most practical tool.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q49",
+      "question": "A stone archway above a garden gate follows the height curve y = −x² + 4x − 4 (in metres, where y = 0 is ground level). At how many points does this curve meet the ground (y = 0), and what does that indicate about −x² + 4x − 4 = 0?",
+      "options": [
+        "2 points; the equation has two distinct real roots (D > 0)",
+        "0 points; the equation has no real roots (D < 0)",
+        "4 points; the expression has value 4 at the intercept",
+        "1 point; the equation has two equal real roots (D = 0)"
+      ],
+      "correctIndex": 3,
+      "explanation": "For −x² + 4x − 4 = 0, the discriminant is D = 4² − 4(−1)(−4) = 16 − 16 = 0, and the equation rewrites as −(x − 2)² = 0. Thus the curve touches the ground at 1 point (x = 2), corresponding to two equal real roots.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-quadratic-equations-s1-q50",
+      "question": "A rectangular kitchen tile has length 2x cm and width (x − 5) cm, and its area is 0.03 m². Using 1 m² = 10 000 cm², what is the value of x?",
+      "options": [
+        "10",
+        "30",
+        "15",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Converting 0.03 m² gives 0.03 × 10 000 = 300 cm², so 2x(x − 5) = 300, which simplifies to x² − 5x − 150 = 0. Factorising as (x − 15)(x + 10) = 0 and requiring positive width (x − 5 > 0) gives x = 15.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-geometric-progressions",
+  "chapterTitle": "Geometric Progressions (GP)",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 2,
+  "difficulty": "Basic",
+  "durationMinutes": 45,
+  "questions": [
+    {
+      "id": "class-10-geometric-progressions-s2-q1",
+      "question": "In a biology lab, a bacterial culture starts with 200 cells and is counted every hour: 200, 600, 1800, 5400. Which statement correctly describes this sequence?",
+      "options": [
+        "It is an AP with common difference 400",
+        "It is a GP with common ratio 3",
+        "It is a GP with common ratio 1/3",
+        "It is neither an AP nor a GP because the difference increases"
+      ],
+      "correctIndex": 1,
+      "explanation": "Checking consecutive ratios gives 600 ÷ 200 = 3, 1800 ÷ 600 = 3, and 5400 ÷ 1800 = 3. Because each term is multiplied by the fixed number 3, it is a GP with common ratio r = 3.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q2",
+      "question": "A ceiling fan controller steps motor voltage percentages in a Geometric Progression. Which of the following sequences CANNOT be a GP?",
+      "options": [
+        "5, 5, 5, 5",
+        "80, −40, 20, −10",
+        "0, 5, 25, 125",
+        "100, 50, 25, 12.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "In a GP, every term is obtained by multiplying the previous term by a fixed non-zero constant r. Starting with 0 gives 0 × r = 0 for all following terms, so 0, 5, 25, 125 cannot be a GP (and 5 ÷ 0 is undefined).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q3",
+      "question": "During a mechanical damping test, a spring oscillates to positions +32 mm, −16 mm, +8 mm, −4 mm on successive half-cycles. What is the common ratio r of this GP?",
+      "options": [
+        "−1/2",
+        "1/2",
+        "−2",
+        "−48"
+      ],
+      "correctIndex": 0,
+      "explanation": "The common ratio r is found by dividing any term by its preceding term: r = (−16) ÷ 32 = −1/2. Checking the next ratios gives 8 ÷ (−16) = −1/2 and (−4) ÷ 8 = −1/2.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q4",
+      "question": "A car's braking distances (in metres) at speeds 20, 40, 60, and 80 km/h are recorded as 4, 16, 36, 64. Why is this sequence NOT a GP?",
+      "options": [
+        "The terms are increasing too slowly",
+        "The ratio between consecutive terms is not constant (16 ÷ 4 ≠ 36 ÷ 16)",
+        "The first term is an even number",
+        "Every term is a perfect square, and squares cannot form a GP"
+      ],
+      "correctIndex": 1,
+      "explanation": "For a sequence to be a GP, the ratio aₙ₊₁ ÷ aₙ must stay constant. Here 16 ÷ 4 = 4 whereas 36 ÷ 16 = 2.25, so there is no single common ratio.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q5",
+      "question": "Every month, Maya deposits money into a college fund in the pattern: 50 cents, 1.50 USD, 4.50 USD, 13.50 USD. After converting all amounts to the same unit, what is the common ratio r?",
+      "options": [
+        "0.03",
+        "1.5",
+        "30",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Converting all amounts to cents (1 USD = 100 cents) gives 50, 150, 450, 1350. Dividing consecutive terms in the same unit gives r = 150 ÷ 50 = 3.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q6",
+      "question": "In a knockout tennis tournament, 128 players start in Round 1 and half are eliminated after each round (128, 64, 32, ...). How many players remain at the start of Round 6?",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "64"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using aₙ = a rⁿ⁻¹ with a = 128, r = 1/2, and n = 6 gives a₆ = 128 × (1/2)⁶⁻¹ = 128 × (1/2)⁵ = 128 ÷ 32 = 4 players.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q7",
+      "question": "In an optics lab, light intensity starts at 100 units (1st reading) and drops by a constant factor r through each identical tinted filter sheet. If the 4th reading is 12.5 units, what is the transmission factor r per sheet?",
+      "options": [
+        "1/2",
+        "1/4",
+        "1/8",
+        "3/4"
+      ],
+      "correctIndex": 0,
+      "explanation": "From a₄ = a₁ r⁴⁻¹ = a₁ r³, we get 100 × r³ = 12.5, so r³ = 12.5 ÷ 100 = 1/8. Taking the cube root gives r = 1/2.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q8",
+      "question": "A space probe's solar power output is 2430 W at Checkpoint 1 and decreases by a factor of 1/3 at each subsequent checkpoint. At which checkpoint n does the power equal 10 W?",
+      "options": [
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Set aₙ = 2430 × (1/3)ⁿ⁻¹ = 10, which gives (1/3)ⁿ⁻¹ = 10 ÷ 2430 = 1/243 = (1/3)⁵. Equating exponents gives n − 1 = 5, so n = 6.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q9",
+      "question": "The widths of the tiers of a pagoda form a GP with common ratio r = 0.8. What is the ratio of the 7th tier's width to the 4th tier's width (a₇ ÷ a₄)?",
+      "options": [
+        "0.8⁴",
+        "3 × 0.8",
+        "0.8²",
+        "0.8³"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using aₙ = a rⁿ⁻¹, we have a₇ ÷ a₄ = (a r⁶) ÷ (a r³) = r⁶⁻³ = r³ = 0.8³.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q10",
+      "question": "Assertion (A): If 1,000 USD is invested at 10% annual compound interest, the amounts at the start of Year 1, Year 2, Year 3, ... form a GP with a = 1,000 and r = 1.1. Reason (R): The nth term of a GP is given by aₙ = a + (n − 1)r.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each year the amount multiplies by 1 + 0.10 = 1.1, so Assertion (A) is true. Reason (R) is false because a + (n − 1)r is the arithmetic progression formula; the GP formula is aₙ = a rⁿ⁻¹.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q11",
+      "question": "Three consecutive branch segments of a fern grow in a GP with positive lengths: 4 cm, x cm, and 36 cm. What is the length x of the middle segment?",
+      "options": [
+        "12 cm",
+        "20 cm",
+        "144 cm",
+        "16 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "For three consecutive GP terms a, b, c, the middle term satisfies b² = ac. Thus x² = 4 × 36 = 144, giving x = √144 = 12 cm (since length is positive).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q12",
+      "question": "A delivery van's resale value follows a GP over the years. Its value in Year 2 is 16,000 USD and in Year 4 is 4,000 USD. What was its Year 1 value?",
+      "options": [
+        "24,000 USD",
+        "32,000 USD",
+        "20,000 USD",
+        "64,000 USD"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dividing a₄ = ar³ = 4,000 by a₂ = ar = 16,000 gives r² = 4,000 ÷ 16,000 = 1/4, so r = 1/2 (positive value). Substituting back into ar = 16,000 gives a = 16,000 ÷ (1/2) = 32,000 USD.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q13",
+      "question": "In an electrical test, the 3rd voltage reading in a GP is 12 V and the 5th reading is 108 V. Which values are possible for the common ratio r?",
+      "options": [
+        "3 only",
+        "9 or −9",
+        "3 or −3",
+        "4 or −4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dividing a₅ = ar⁴ = 108 by a₃ = ar² = 12 gives r² = 108 ÷ 12 = 9. Since both positive and negative numbers square to 9, r can be either 3 or −3.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q14",
+      "question": "Three stone blocks in a stepped monument have weights in GP with a product of 1000 kg. Representing the weights as a/r, a, and ar, what is the weight of the middle block?",
+      "options": [
+        "100 kg",
+        "333.3 kg",
+        "50 kg",
+        "10 kg"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiplying the three terms gives (a/r) × a × (ar) = a³, where r cancels out. Since a³ = 1000, the middle block weighs a = 10 kg.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q15",
+      "question": "On a motion-sensor graph, a bouncing ball reaches 81 cm on bounce 1 and 1 cm on bounce 5, following a GP. What height does it reach on bounce 3?",
+      "options": [
+        "9 cm",
+        "27 cm",
+        "41 cm",
+        "3 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since a₁, a₃, and a₅ are equally spaced in index, a₃ is the geometric mean of a₁ and a₅: a₃ = √(81 × 1) = 9 cm (or find r⁴ = 1/81 → r = 1/3, so a₃ = 81 × (1/3)² = 9 cm).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q16",
+      "question": "A school principal sends an alert to 3 teachers in Hour 1, and each newly informed person notifies 3 new people in the next hour (3, 9, 27, 81). What is the total number of people notified in the first 4 hours?",
+      "options": [
+        "81",
+        "363",
+        "121",
+        "120"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using Sₙ = a(rⁿ − 1)/(r − 1) with a = 3, r = 3, and n = 4 gives S₄ = 3(3⁴ − 1)/(3 − 1) = 3(81 − 1)/2 = 3 × 40 = 120 people.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q17",
+      "question": "In a chemistry dilution test, a student pours 64 mL of dye in Step 1, 32 mL in Step 2, 16 mL in Step 3, and 8 mL in Step 4. Using the GP sum formula for r < 1, what is the total volume poured?",
+      "options": [
+        "112 mL",
+        "124 mL",
+        "120 mL",
+        "128 mL"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using Sₙ = a(1 − rⁿ)/(1 − r) with a = 64, r = 1/2, and n = 4 gives S₄ = 64(1 − 1/16)/(1 − 1/2) = 64(15/16) × 2 = 120 mL (64 + 32 + 16 + 8).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q18",
+      "question": "A solar battery stores a constant 250 Wh every hour for 6 hours (250, 250, 250, 250, 250, 250). Why can we NOT plug r = 1 directly into Sₙ = a(rⁿ − 1)/(r − 1), and what is S₆?",
+      "options": [
+        "Denominator becomes 0; S₆ = 250 Wh",
+        "Numerator becomes 1; S₆ = 1500 Wh",
+        "Denominator becomes 0; S₆ = 0 Wh",
+        "Denominator becomes 0 (division by zero); instead S₆ = n × a = 1500 Wh"
+      ],
+      "correctIndex": 3,
+      "explanation": "When r = 1, the denominator r − 1 equals 0, making the standard formula undefined. Instead, adding n identical terms of value a directly gives S₆ = 6 × 250 = 1500 Wh.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q19",
+      "question": "Ravi saves 5 USD in Week 1 and doubles the amount saved each week (5, 10, 20, ...). Which expression gives his total savings over the first 8 weeks?",
+      "options": [
+        "5(2⁸ − 1)",
+        "5(2⁷ − 1)",
+        "5 × 2⁷",
+        "5(2⁸ − 1) ÷ 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "With a = 5, r = 2, and n = 8, S₈ = 5(2⁸ − 1)/(2 − 1) = 5(2⁸ − 1). Remember that the sum formula uses rⁿ, not rⁿ⁻¹.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q20",
+      "question": "At 3 consecutive stations, a freight train adds cargo cars in a GP with common ratio r = 2. If 28 cars are added in total across the 3 stations, how many cars were added at the 1st station?",
+      "options": [
+        "2",
+        "4",
+        "7",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using S₃ = a(2³ − 1)/(2 − 1) = 7a gives 7a = 28, so a = 4 cars (4 + 8 + 16 = 28).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q21",
+      "question": "In a lab, Tank X loses 10 L every minute (100, 90, 80, ...), while Tank Y retains 90% of its water each minute (100, 90, 81, ...). Which statement is true at the 4th reading?",
+      "options": [
+        "Both tanks follow GPs and have the same water left",
+        "Tank X follows a GP (72.9 L) and Tank Y follows an AP (70 L)",
+        "Tank X follows an AP (70 L) and Tank Y follows a GP (72.9 L)",
+        "Both tanks have 70 L left because the first two readings are identical"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tank X subtracts a constant 10 L each minute, forming an AP with 4th reading 100 − 3(10) = 70 L. Tank Y multiplies by 0.9 each minute, forming a GP with 4th reading 100 × 0.9³ = 72.9 L.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q22",
+      "question": "In a quarterly investment payout following a GP, the total paid over the first 4 quarters is S₄ = 150 USD and over the first 3 quarters is S₃ = 70 USD. What was the payout a₄ in the 4th quarter?",
+      "options": [
+        "220",
+        "150 ÷ 70",
+        "40",
+        "80"
+      ],
+      "correctIndex": 3,
+      "explanation": "The sum S₄ includes the first 4 terms while S₃ includes the first 3 terms, so a₄ = S₄ − S₃ = 150 − 70 = 80.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q23",
+      "question": "A landscaper designs three square patios whose side lengths are x, x + 3, and x + 9 metres, forming a GP. What is the value of x?",
+      "options": [
+        "3 m",
+        "6 m",
+        "4.5 m",
+        "9 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Applying b² = ac gives (x + 3)² = x(x + 9), which simplifies to x² + 6x + 9 = x² + 9x, so 3x = 9 and x = 3 m (forming 3, 6, 12).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q24",
+      "question": "A robotic arm moves in alternating directions with displacements (in cm) of +16, −8, +4, −2. What is its net displacement S₄ after these 4 moves?",
+      "options": [
+        "30 cm",
+        "10 cm",
+        "12 cm",
+        "−10 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "With a = 16 and r = −1/2, S₄ = 16(1 − (−1/2)⁴)/(1 − (−1/2)) = 16(15/16)/(3/2) = 15 × 2/3 = 10 cm (checking directly: 16 − 8 + 4 − 2 = 10 cm).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q25",
+      "question": "A charity drive starts with a 2 USD donation on Day 1 and triples the daily donation each day (2, 6, 18, ...). On which day does the cumulative total donation reach 242 USD?",
+      "options": [
+        "Day 4",
+        "Day 6",
+        "Day 5",
+        "Day 7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Setting Sₙ = 2(3ⁿ − 1)/(3 − 1) = 242 simplifies to 3ⁿ − 1 = 242, so 3ⁿ = 243 = 3⁵, giving n = 5 (Day 5).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q26",
+      "question": "A seismograph records ground tremor amplitudes (in mm) over four consecutive seconds: 0.4, 1.2, 3.6, 10.8. What is the common ratio r, and why does this sequence form a Geometric Progression?",
+      "options": [
+        "r = 3, because each term divided by the preceding term equals 3",
+        "r = 0.8, because the second term is 0.8 mm larger than the first",
+        "r = 1/3, because the sequence increases from left to right",
+        "It is not a GP because the differences between terms are not constant"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dividing each term by its preceding term gives 1.2 ÷ 0.4 = 3, 3.6 ÷ 1.2 = 3, and 10.8 ÷ 3.6 = 3. Because this consecutive ratio is constant, the sequence is a GP with r = 3.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q27",
+      "question": "During an audio calibration test, a silent microphone logs signal levels (in mV) as 0, 0, 0, 0. Can this sequence be classified as a Geometric Progression with a unique common ratio?",
+      "options": [
+        "Yes, with first term a = 0 and unique common ratio r = 0",
+        "Yes, with first term a = 0 and unique common ratio r = 1",
+        "No, because a₁ = 0 makes the ratio a₂ ÷ a₁ = 0 ÷ 0 undefined",
+        "No, because a GP can only contain strictly positive numbers"
+      ],
+      "correctIndex": 2,
+      "explanation": "In a GP, the first term a must be non-zero because the ratio test a₂ ÷ a₁ = 0 ÷ 0 is undefined. Hence 0, 0, 0, 0 does not have a uniquely defined common ratio.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q28",
+      "question": "In a water-filtration check, suspended sediment concentration drops every hour as follows: 2 kg/m³, 500 g/m³, 125 g/m³, 31.25 g/m³. What is the common ratio r of this GP?",
+      "options": [
+        "250",
+        "0.25",
+        "4",
+        "0.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Convert 2 kg/m³ to 2,000 g/m³ so all terms share the same unit. Then r = 500 ÷ 2,000 = 0.25 (and 125 ÷ 500 = 0.25, 31.25 ÷ 125 = 0.25).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q29",
+      "question": "A lab technician tracks yeast mass (in g) in four flasks over 4 hours:\nFlask P: 2, 4, 6, 8\nFlask Q: 5, 10, 15, 25\nFlask R: 1, 4, 9, 16\nFlask S: 3, 9, 27, 81\nWhich flask shows growth in a Geometric Progression?",
+      "options": [
+        "Flask P",
+        "Flask Q",
+        "Flask R",
+        "Flask S"
+      ],
+      "correctIndex": 3,
+      "explanation": "For Flask S, 9 ÷ 3 = 3, 27 ÷ 9 = 3, and 81 ÷ 27 = 3, showing a constant multiplying factor of 3. Flask P increases by +2 (an AP), Flask R follows n², and Flask Q adds previous terms.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q30",
+      "question": "A deep-freeze chamber cools below zero, recording temperatures (in °C) every 10 minutes: −2, −6, −18, −54. What are the first term (a) and common ratio (r) of this GP?",
+      "options": [
+        "a = −2 and r = −3",
+        "a = 2 and r = −3",
+        "a = −2 and r = 1/3",
+        "a = −2 and r = 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "The first term is a = −2. Dividing any term by the preceding term gives r = (−6) ÷ (−2) = 3, because a negative divided by a negative is positive.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q31",
+      "question": "In a musical tuning scale, the 1st note has a frequency of 110 Hz, and each subsequent note has twice the frequency of the previous note. Which formula gives the frequency aₙ (in Hz) of the nth note?",
+      "options": [
+        "aₙ = 110 × 2ⁿ",
+        "aₙ = 110 × 2ⁿ⁻¹",
+        "aₙ = 220 × 2ⁿ⁻¹",
+        "aₙ = 110 + 2(n − 1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using aₙ = a rⁿ⁻¹ with first term a = 110 Hz and common ratio r = 2 gives aₙ = 110 × 2ⁿ⁻¹. Checking n = 1 yields 110 × 2⁰ = 110 Hz.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q32",
+      "question": "A glacier's annual meltwater pulse is 6,400 L in Year 1 and halves every year thereafter (r = 1/2). What is the meltwater pulse volume in Year 6?",
+      "options": [
+        "200 L",
+        "100 L",
+        "400 L",
+        "320 L"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using aₙ = a rⁿ⁻¹ with a = 6,400, r = 1/2, and n = 6 gives a₆ = 6,400 × (1/2)⁵ = 6,400 ÷ 32 = 200 L.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q33",
+      "question": "A high-resolution image is compressed repeatedly so its file size (in KB) forms a GP: 1,024, 512, 256, ... In which compression step does the file size reach 8 KB?",
+      "options": [
+        "6th step",
+        "7th step",
+        "8th step",
+        "9th step"
+      ],
+      "correctIndex": 2,
+      "explanation": "Set aₙ = 1,024 × (1/2)ⁿ⁻¹ = 8. Since 8 ÷ 1,024 = 1/128 = (1/2)⁷, we get n − 1 = 7, so n = 8.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q34",
+      "question": "A pendulum calibration test records signed swing angles (in degrees) as +40, −20, +10, −5, ... What is the 7th recorded angle?",
+      "options": [
+        "−0.625°",
+        "−1.25°",
+        "+1.25°",
+        "+0.625°"
+      ],
+      "correctIndex": 3,
+      "explanation": "Here a = +40 and r = −1/2. The 7th term is a₇ = 40 × (−1/2)⁶ = 40 × (1/64) = +0.625°, which is positive because (−1/2) is raised to an even power.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q35",
+      "question": "In a bridge stress test, the loads supported by successive truss sections form a GP with common ratio r = 1.5. What is the ratio a₈ ÷ a₅ of the 8th section's load to the 5th section's load?",
+      "options": [
+        "4.5",
+        "2.25",
+        "5.0625",
+        "3.375"
+      ],
+      "correctIndex": 3,
+      "explanation": "By the nth-term formula, a₈ ÷ a₅ = (a r⁷) ÷ (a r⁴) = r³. Substituting r = 1.5 gives 1.5³ = 3.375.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q36",
+      "question": "Three consecutive gear diameters in a clockwork mechanism form a GP. The smallest gear has a diameter of 6 mm and the largest has a diameter of 54 mm. What is the diameter of the middle gear?",
+      "options": [
+        "18 mm",
+        "30 mm",
+        "9 mm",
+        "12 mm"
+      ],
+      "correctIndex": 0,
+      "explanation": "When three positive numbers a, b, c are in GP, b² = ac. Thus b² = 6 × 54 = 324, giving b = √324 = 18 mm.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q37",
+      "question": "A cyclist's weekly training distance increases in a GP. The distance is 12 km in Week 2 and 96 km in Week 5. What was the training distance in Week 1?",
+      "options": [
+        "3 km",
+        "4 km",
+        "6 km",
+        "8 km"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dividing a₅ by a₂ gives r³ = 96 ÷ 12 = 8, so r = 2. Therefore, the Week 1 distance is a₁ = a₂ ÷ r = 12 ÷ 2 = 6 km.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q38",
+      "question": "In an alternating-current circuit simulation, three consecutive impedance readings are 5 Ω, k Ω, and 20 Ω, forming a GP. What are all possible real values of k?",
+      "options": [
+        "Only +10",
+        "Only 12.5",
+        "±25",
+        "±10"
+      ],
+      "correctIndex": 3,
+      "explanation": "For three terms in GP, k² = 5 × 20 = 100. Taking the square root gives two possible real values, k = +10 (when r = 2) or k = −10 (when r = −2).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q39",
+      "question": "Three camera shutter speeds (in ms) form a GP whose product is 1,000 and whose sum is 35. What is the middle shutter speed?",
+      "options": [
+        "5 ms",
+        "10 ms",
+        "20 ms",
+        "12 ms"
+      ],
+      "correctIndex": 1,
+      "explanation": "Representing the three terms as M/r, M, and Mr gives a product of (M/r) × M × (Mr) = M³ = 1,000. Taking the cube root yields the middle shutter speed M = 10 ms.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q40",
+      "question": "In a botanical study, a bamboo shoot's weekly growth increments (in cm) form a GP with positive terms. Its growth is 20 cm in Week 2 and 5 cm in Week 4. What are the growth increments in Week 1 and Week 3, respectively?",
+      "options": [
+        "40 cm and 10 cm",
+        "10 cm and 12.5 cm",
+        "40 cm and 12.5 cm",
+        "80 cm and 10 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since a₄ ÷ a₂ = r² = 5 ÷ 20 = 1/4 and terms are positive, r = 1/2. Thus Week 1 growth is 20 ÷ (1/2) = 40 cm and Week 3 growth is 20 × (1/2) = 10 cm.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q41",
+      "question": "A water tank holds 800 L and drains 25% of its remaining water each hour, so the amounts drained in Hours 1, 2, 3, ... are 200 L, 150 L, 112.5 L, ... Which expression correctly gives the total water drained Sₙ (in L) after n hours?",
+      "options": [
+        "200(1 − 0.75ⁿ) / (1 − 0.75)",
+        "200(1 − 0.25ⁿ) / (1 − 0.25)",
+        "200(0.75ⁿ − 1) / (1 − 0.75)",
+        "200 × 0.75ⁿ⁻¹"
+      ],
+      "correctIndex": 0,
+      "explanation": "Here a = 200 and r = 150 ÷ 200 = 0.75 < 1. Using Sₙ = a(1 − rⁿ)/(1 − r) gives 200(1 − 0.75ⁿ)/(1 − 0.75).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q42",
+      "question": "A solar heater uses a steady 5 kWh of backup electricity every day for 12 days (5, 5, 5, ..., 5). Why can Sₙ = a(rⁿ − 1)/(r − 1) NOT be applied directly, and what is the 12-day total?",
+      "options": [
+        "The formula gives 0 kWh because 1¹² − 1 = 0",
+        "Here r = 0, so the total equals only the first day's 5 kWh",
+        "r − 1 = 0 makes the formula undefined; the sum is 12 × 5 = 60 kWh",
+        "A constant sequence is not a GP, so no sum rule applies"
+      ],
+      "correctIndex": 2,
+      "explanation": "When r = 1, the denominator r − 1 equals 0, so a(rⁿ − 1)/(r − 1) cannot be used directly. Instead, the sum of n identical terms is simply n × a = 12 × 5 = 60 kWh.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q43",
+      "question": "A science demo video receives 10 views in Hour 1, and the number of views triples each hour (10, 30, 90, ...). What is the total number of views in the first 5 hours?",
+      "options": [
+        "810 views",
+        "1,210 views",
+        "2,420 views",
+        "400 views"
+      ],
+      "correctIndex": 1,
+      "explanation": "With a = 10, r = 3, and n = 5, S₅ = 10(3⁵ − 1)/(3 − 1) = 10(243 − 1)/2 = 5 × 242 = 1,210 views.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q44",
+      "question": "During a rehabilitation programme, a patient walks 320 m on Day 1, 160 m on Day 2, 80 m on Day 3, and continues halving the distance each day. What is the total distance walked over the first 6 days?",
+      "options": [
+        "640 m",
+        "315 m",
+        "620 m",
+        "630 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using Sₙ = a(1 − rⁿ)/(1 − r) with a = 320, r = 1/2, and n = 6 gives S₆ = 320(1 − 1/64)/(1 − 1/2) = 640 × (63/64) = 630 m.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q45",
+      "question": "A robotic welder moves back and forth along a track with consecutive displacements (in cm) of +27, −9, +3, −1, ... What is the net displacement S₄ after the first 4 steps?",
+      "options": [
+        "40 cm",
+        "19 cm",
+        "20 cm",
+        "−20 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Here a = 27 and r = −1/3. Using S₄ = 27(1 − (−1/3)⁴)/(1 − (−1/3)) = 27 × (80/81) ÷ (4/3) = 20 cm (which matches 27 − 9 + 3 − 1 = 20 cm).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q46",
+      "question": "In a reading challenge, the cumulative number of pages read after n days is given by Sₙ = 5(2ⁿ − 1). How many pages did the student read on Day 4 alone?",
+      "options": [
+        "75 pages",
+        "40 pages",
+        "80 pages",
+        "35 pages"
+      ],
+      "correctIndex": 1,
+      "explanation": "The pages read on Day 4 alone equal a₄ = S₄ − S₃. Since S₄ = 5(2⁴ − 1) = 75 and S₃ = 5(2³ − 1) = 35, we get a₄ = 75 − 35 = 40 pages.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q47",
+      "question": "Assertion (A): If every measurement in a GP (a, ar, ar², ...) is multiplied by a non-zero constant k, the new sequence (ka, kar, kar², ...) is also a GP with the same common ratio r.\nReason (R): Multiplying every term by k changes the first term to ka, while the consecutive ratio (k a rⁿ) ÷ (k a rⁿ⁻¹) simplifies to r.\nChoose the correct option.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is NOT the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "Scaling every term of a GP by a non-zero constant k multiplies the first term by k while the common factor k cancels out in (k a rⁿ) ÷ (k a rⁿ⁻¹) = r. Hence both A and R are true, and R explains A.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q48",
+      "question": "On a lab plot of measured value aₙ versus step number n (n = 1, 2, 3, 4), a student graphs an AP (a = 2, d = 2) alongside a GP (a = 2, r = 2). Which statement accurately describes the two graphs?",
+      "options": [
+        "Both sets of points form straight lines, with the GP having a steeper constant slope",
+        "The AP points lie on a straight line, whereas the GP points curve upward as each step doubles the previous value",
+        "The GP points lie on a straight line, whereas the AP points curve upward",
+        "Both graphs coincide at every step because both start at 2 and grow by 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "An AP adds a constant difference d = 2 at each step, producing points on a straight line (2, 4, 6, 8). A GP with r = 2 multiplies by 2 at each step (2, 4, 8, 16), so its plotted points curve steeply upward.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q49",
+      "question": "A camera's aperture diameters (in mm) follow a GP: 2, 4, 8, 16. A student records the reciprocals of these diameters: 1/2, 1/4, 1/8, 1/16. What kind of sequence do these reciprocals form?",
+      "options": [
+        "A GP with common ratio 2",
+        "An AP with common difference −1/4",
+        "Neither an AP nor a GP",
+        "A GP with common ratio 1/2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Taking reciprocals of 2, 4, 8, 16 gives 1/2, 1/4, 1/8, 1/16. Each term divided by the previous term equals 1/2 (1/r), so the reciprocals also form a GP.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s2-q50",
+      "question": "A warehouse loads boxes onto pallets in a GP: 3 boxes on Pallet 1, 6 on Pallet 2, 12 on Pallet 3, and so on. How many pallets are needed to pack a total of 93 boxes?",
+      "options": [
+        "4 pallets",
+        "6 pallets",
+        "5 pallets",
+        "15 pallets"
+      ],
+      "correctIndex": 2,
+      "explanation": "Here a = 3 and r = 2. Setting Sₙ = 3(2ⁿ − 1)/(2 − 1) = 93 gives 2ⁿ − 1 = 31, so 2ⁿ = 32 = 2⁵, meaning n = 5 pallets.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

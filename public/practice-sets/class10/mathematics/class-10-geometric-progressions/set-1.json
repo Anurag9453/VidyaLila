@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-geometric-progressions",
+  "chapterTitle": "Geometric Progressions (GP)",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 1,
+  "difficulty": "Basic",
+  "durationMinutes": 45,
+  "questions": [
+    {
+      "id": "class-10-geometric-progressions-s1-q1",
+      "question": "A baker cuts a rectangular sheet cake in half, then cuts each piece in half, and repeats this process. The number of cake pieces after 1, 2, 3, and 4 cuts is 2, 4, 8, 16. Why does this sequence form a Geometric Progression (GP)?",
+      "options": [
+        "Because the same number 2 is added at each step",
+        "Because each term is multiplied by a fixed non-zero number 2",
+        "Because the difference between consecutive terms stays constant",
+        "Because every term is a perfect square"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each term after the first is obtained by multiplying the previous term by the fixed common ratio r = 2 (4 ÷ 2 = 8 ÷ 4 = 16 ÷ 8 = 2), which defines a GP.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q2",
+      "question": "A freshly brewed cup of tea cools so that its temperature excess above room temperature drops by half every 10 minutes: 48 °C, 24 °C, 12 °C, 6 °C. What is the common ratio (r) of this GP?",
+      "options": [
+        "−2",
+        "2",
+        "1/2",
+        "−24"
+      ],
+      "correctIndex": 2,
+      "explanation": "The common ratio is found by dividing any term by its preceding term: r = a₂ ÷ a₁ = 24 ÷ 48 = 1/2.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q3",
+      "question": "Four students track their daily push-ups or pocket-money amounts over 4 days. Which of these lists does NOT form a Geometric Progression?",
+      "options": [
+        "5, 10, 20, 40",
+        "81, 27, 9, 3",
+        "6, −12, 24, −48",
+        "10, 20, 30, 40"
+      ],
+      "correctIndex": 3,
+      "explanation": "In 10, 20, 30, 40, the consecutive ratios 20 ÷ 10 = 2 and 30 ÷ 20 = 1.5 are not equal; it has a constant difference of 10 (an AP), not a constant ratio.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q4",
+      "question": "A paper strip starts with a length of 2 m. Each fold reduces the visible length to a fixed fraction of the previous length, giving: 2 m, 40 cm, 8 cm. What is the common ratio (r) of this GP?",
+      "options": [
+        "1/5",
+        "20",
+        "5",
+        "1/20"
+      ],
+      "correctIndex": 0,
+      "explanation": "Converting 2 m to 200 cm puts all terms in the same unit, so r = 40 ÷ 200 = 1/5 (matching 8 ÷ 40 = 1/5).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q5",
+      "question": "In a physics lab, a pendulum's swing displacement alternates direction on each half-swing: +16 cm, −8 cm, +4 cm, −2 cm. What is the common ratio (r), and can any term of this GP ever be 0?",
+      "options": [
+        "r = 1/2; the 5th term will be 0",
+        "r = −2; no term can be 0",
+        "r = −1/2; no term can be 0 because a ≠ 0 and r ≠ 0",
+        "r = −1/2; 0 appears when consecutive signs cancel"
+      ],
+      "correctIndex": 2,
+      "explanation": "Here r = −8 ÷ 16 = −1/2; because both the first term a and common ratio r are non-zero in a GP, no term a rⁿ⁻¹ can ever equal 0.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q6",
+      "question": "In a biology lab, a bacterial culture starts with 3 cells in Hour 1 and doubles every hour (r = 2). Using aₙ = a rⁿ⁻¹, how many cells are present in Hour 6 (a₆)?",
+      "options": [
+        "192",
+        "32",
+        "36",
+        "96"
+      ],
+      "correctIndex": 3,
+      "explanation": "Applying aₙ = a rⁿ⁻¹ with a = 3, r = 2, and n = 6 gives a₆ = 3 × 2⁶⁻¹ = 3 × 2⁵ = 3 × 32 = 96.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q7",
+      "question": "A basketball is dropped from 243 cm (a₁ = 243 cm) and rebounds to 2/3 of its previous height on each bounce. What is the 4th term (a₄) of this height sequence?",
+      "options": [
+        "108 cm",
+        "72 cm",
+        "48 cm",
+        "32 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "With a = 243 and r = 2/3, the 4th term is a₄ = 243 × (2/3)⁴⁻¹ = 243 × (8/27) = 72 cm.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q8",
+      "question": "A household water purifier reduces impurity concentration (in ppm) at each stage as shown: Stage 1 → 800 ppm, Stage 2 → 400 ppm, Stage 3 → 200 ppm. At which stage (n) does the impurity concentration reach 25 ppm?",
+      "options": [
+        "Stage 5",
+        "Stage 7",
+        "Stage 6",
+        "Stage 8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Here a = 800 and r = 400 ÷ 800 = 1/2, so 800 × (1/2)ⁿ⁻¹ = 25 gives (1/2)ⁿ⁻¹ = 1/32 = (1/2)⁵, hence n − 1 = 5 and n = 6.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q9",
+      "question": "A student starts a savings jar with ₹5 in Week 1 and multiplies the deposit by a fixed positive ratio r each week so that Week 4's deposit is ₹135. What value of r achieves this?",
+      "options": [
+        "3",
+        "9",
+        "27",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using a₄ = a r⁴⁻¹, we get 5 × r³ = 135, so r³ = 27 and taking the cube root gives r = 3.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q10",
+      "question": "A metro line dispatches exactly 10 trains every hour for 4 consecutive hours, forming the sequence 10, 10, 10, 10. Which statement about this sequence is true?",
+      "options": [
+        "It is an AP with d = 0, not a GP",
+        "It is a GP with a = 10 and r = 0",
+        "It is neither an AP nor a GP because the terms do not change",
+        "It is a GP with a = 10 and r = 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Every consecutive ratio is 10 ÷ 10 = 1, so 10, 10, 10, 10 is a valid constant GP with first term a = 10 and common ratio r = 1.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q11",
+      "question": "An architect designs three consecutive square courtyard tiles whose side lengths form a GP: 4 m, b m, and 9 m. Using the property b² = ac, what is the side length b of the middle tile?",
+      "options": [
+        "6.5 m",
+        "6 m",
+        "5 m",
+        "36 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "For three consecutive GP terms a, b, c, we have b² = ac = 4 × 9 = 36, so the positive side length is b = √36 = 6 m.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q12",
+      "question": "A space probe's solar power output decreases in a GP each year with r > 0. In Year 2 it produces 120 W, and in Year 4 it produces 30 W. What was its power output in Year 1?",
+      "options": [
+        "240 W",
+        "180 W",
+        "480 W",
+        "60 W"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dividing a₄ = ar³ by a₂ = ar gives r² = 30 ÷ 120 = 1/4, so r = 1/2 (since r > 0), and a₁ = a₂ ÷ r = 120 ÷ (1/2) = 240 W.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q13",
+      "question": "Three numbers form a GP where the 1st term is 3 and the 3rd term is 48. Which option gives ALL possible values for the 2nd term?",
+      "options": [
+        "12 only",
+        "25.5 or −25.5",
+        "12 or −12",
+        "16 or −16"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since b² = ac = 3 × 48 = 144, taking the square root yields two valid values for the 2nd term: b = 12 (with r = 4) and b = −12 (with r = −4).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q14",
+      "question": "Three consecutive gear tooth counts on a machine form a GP: (x − 2), x, and (x + 3). What is the value of x?",
+      "options": [
+        "4",
+        "9",
+        "12",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using b² = ac gives x² = (x − 2)(x + 3) = x² + x − 6, which simplifies to x − 6 = 0, so x = 6 (forming the GP 4, 6, 9).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q15",
+      "question": "A delivery scooter's resale value depreciates in a GP each year. Its value at the end of Year 2 is ₹64,000 and at the end of Year 5 is ₹27,000. What was its value at the end of Year 3?",
+      "options": [
+        "₹36,000",
+        "₹48,000",
+        "₹45,500",
+        "₹51,667"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dividing a₅ = ar⁴ by a₂ = ar gives r³ = 27,000 ÷ 64,000 = 27/64, so r = 3/4 and a₃ = a₂ × r = 64,000 × (3/4) = ₹48,000.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q16",
+      "question": "A school science fair poster reaches 2 students on Day 1, and each day the number of newly reached students triples (2, 6, 18, ...). Using Sₙ = a(rⁿ − 1)/(r − 1), how many students in total receive the poster over the first 4 days?",
+      "options": [
+        "54",
+        "81",
+        "80",
+        "242"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using Sₙ = a(rⁿ − 1)/(r − 1) with a = 2, r = 3, and n = 4 gives S₄ = 2(3⁴ − 1)/(3 − 1) = 2(80)/2 = 80 students.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q17",
+      "question": "A garden drip-irrigation nozzle releases 160 mL of water in Minute 1, and in each subsequent minute releases half as much as the previous minute (160, 80, 40, ...). What is the total water released in the first 5 minutes?",
+      "options": [
+        "310 mL",
+        "300 mL",
+        "320 mL",
+        "155 mL"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using Sₙ = a(1 − rⁿ)/(1 − r) with a = 160, r = 1/2, and n = 5 gives S₅ = 160(1 − 1/32)/(1 − 1/2) = 320 × (31/32) = 310 mL.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q18",
+      "question": "A ceiling fan consumes 75 Wh of electrical energy every hour for 6 hours, forming the GP 75, 75, 75, 75, 75, 75. Why can we NOT directly substitute r = 1 into Sₙ = a(rⁿ − 1)/(r − 1), and what is the correct total energy S₆?",
+      "options": [
+        "The formula gives 75 Wh because r⁶ = 1",
+        "A constant sequence has no sum formula; S₆ = 75 Wh",
+        "Dividing by (r − 1) gives infinity; S₆ = 75⁶ Wh",
+        "Dividing by (r − 1) gives 0/0; instead S₆ = n × a = 450 Wh"
+      ],
+      "correctIndex": 3,
+      "explanation": "Substituting r = 1 makes the denominator r − 1 = 0 (an undefined 0/0 form); when r = 1, all n terms equal a, so Sₙ = n × a = 6 × 75 = 450 Wh.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q19",
+      "question": "Over 3 months, a student's monthly deposits triple each month (r = 3). If the total saved over all 3 months is ₹2,600, how much was deposited in Month 1?",
+      "options": [
+        "₹300",
+        "₹200",
+        "₹260",
+        "₹650"
+      ],
+      "correctIndex": 1,
+      "explanation": "From S₃ = a(3³ − 1)/(3 − 1) = 13a = 2,600, dividing both sides by 13 gives Month 1's deposit a = ₹200.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q20",
+      "question": "A test circuit outputs alternating voltage pulses (in V): 4, −8, 16, −32. What is the sum S₄ of these first 4 pulses?",
+      "options": [
+        "−20 V",
+        "20 V",
+        "60 V",
+        "−36 V"
+      ],
+      "correctIndex": 0,
+      "explanation": "With a = 4, r = −2, and n = 4, S₄ = 4((−2)⁴ − 1)/(−2 − 1) = 4(16 − 1)/(−3) = −20 V.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q21",
+      "question": "A physics student models an oscillating spring whose displacements form a GP with first term a ≠ 0 and common ratio r ≠ 0.\nAssertion (A): If r is negative, consecutive displacements alternate between positive and negative directions.\nReason (R): Multiplying any non-zero number by a negative number r reverses its sign at every step.\nWhich option is correct?",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is NOT the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Since each term satisfies aₙ₊₁ = aₙ × r with r < 0 and aₙ ≠ 0, multiplying by negative r reverses the sign at every step; both A and R are true, and R explains A.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q22",
+      "question": "A school emergency phone tree notifies 2 parents in Round 1, 4 in Round 2, 8 in Round 3, and so on (doubling each round). How many rounds (n) are needed until a total of 126 parents have been notified?",
+      "options": [
+        "5 rounds",
+        "7 rounds",
+        "63 rounds",
+        "6 rounds"
+      ],
+      "correctIndex": 3,
+      "explanation": "Setting Sₙ = 2(2ⁿ − 1)/(2 − 1) = 126 gives 2ⁿ − 1 = 63, so 2ⁿ = 64 = 2⁶ and n = 6 rounds.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q23",
+      "question": "A ₹1,000 deposit earns 10% compound interest per year, giving this table of year-end balances:\nYear 0: ₹1,000 | Year 1: ₹1,100 | Year 2: ₹1,210 | Year 3: ₹1,331.\nWhat is the common ratio r of this GP, and what will the balance be at the end of Year 4?",
+      "options": [
+        "r = 0.1; ₹1,431.00",
+        "r = 1.1; ₹1,464.10",
+        "r = 1.1; ₹1,441.00",
+        "r = 10; ₹1,452.00"
+      ],
+      "correctIndex": 1,
+      "explanation": "Each year's amount is multiplied by r = 1,100 ÷ 1,000 = 1.1, so Year 4's amount is ₹1,331 × 1.1 = ₹1,464.10.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q24",
+      "question": "A runner increases her weekly distance in a GP starting with a₁ = 3 km in Week 1. Her total distance over the first 3 weeks is S₃ = 21 km, and over the first 4 weeks is S₄ = 45 km. What distance did she run in Week 4 (a₄), and what is the common ratio r?",
+      "options": [
+        "a₄ = 24 km, r = 3",
+        "a₄ = 45 km, r = 2",
+        "a₄ = 24 km, r = 2",
+        "a₄ = 15 km, r = 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Week 4 distance is a₄ = S₄ − S₃ = 45 − 21 = 24 km; with a₁ = 3, a₄ = 3r³ = 24 gives r³ = 8, so r = 2.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q25",
+      "question": "A sheet of paper is 0.1 mm thick before folding. Each fold doubles its thickness: 0.2 mm after 1 fold, 0.4 mm after 2 folds, 0.8 mm after 3 folds, and so on. Using aₙ = a rⁿ⁻¹ with a = 0.2 mm, what is the thickness after 10 folds (a₁₀)?",
+      "options": [
+        "51.2 mm",
+        "204.8 mm",
+        "2.0 mm",
+        "102.4 mm"
+      ],
+      "correctIndex": 3,
+      "explanation": "With a₁ = 0.2 mm (after 1 fold), r = 2, and n = 10 folds, a₁₀ = 0.2 × 2¹⁰⁻¹ = 0.2 × 2⁹ = 0.2 × 512 = 102.4 mm.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q26",
+      "question": "Four people record a quantity over 4 consecutive weeks:\n• Situation A: A kitchen jar starts with 500 g of sugar, and 40 g is used every week.\n• Situation B: A houseplant is 12 cm tall in Week 1, and its height increases by 20% each week compared to the previous week.\n• Situation C: A commuter spends ₹120 on bus tickets in Week 1, ₹150 in Week 2, ₹190 in Week 3, and ₹240 in Week 4.\n• Situation D: A piggy bank starts with ₹100, and ₹25 is added every week.\nWhich situation forms a geometric progression (GP)?",
+      "options": [
+        "Only Situation A",
+        "Only Situation B",
+        "Both Situations B and D",
+        "Only Situation C"
+      ],
+      "correctIndex": 1,
+      "explanation": "A GP multiplies each term by a constant ratio r. In Situation B, increasing by 20% each week multiplies the height by r = 1.2 every step, whereas A and D add/subtract a constant amount (APs) and C has neither a constant difference nor a constant ratio.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q27",
+      "question": "A student records daily step counts on 4 days as 2,000, 0, 0, 0 and claims it is a geometric progression with first term a₁ = 2,000 and common ratio r = 0. Why do standard definitions of a GP require a ≠ 0 and r ≠ 0?",
+      "options": [
+        "Because a GP must always be an increasing sequence of numbers.",
+        "Because multiplying by zero produces negative terms after the second term.",
+        "Because if r = 0, dividing a₂ by a₁ gives 0, while subsequent ratios like a₃ ÷ a₂ become 0 ÷ 0 (undefined), breaking the constant ratio test.",
+        "Because a GP can only have whole numbers greater than 1 as its common ratio."
+      ],
+      "correctIndex": 2,
+      "explanation": "In a GP, every consecutive pair must satisfy aₙ₊₁ ÷ aₙ = r. If r = 0, a₂ ÷ a₁ = 0 ÷ 2,000 = 0, but a₃ ÷ a₂ = 0 ÷ 0 is undefined, so the constant ratio test breaks down.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q28",
+      "question": "Each identical tinted glass pane in an office skylight transmits 80% of the light that hits it. If 1,000 lumens enter the first pane, the light intensity exiting after 1, 2, and 3 panes is 800, 640, and 512 lumens. What is the common ratio r of this GP?",
+      "options": [
+        "0.8",
+        "0.2",
+        "1.25",
+        "−160"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using the ratio test, r = a₂ ÷ a₁ = 640 ÷ 800 = 0.8 (and 512 ÷ 640 = 0.8). Transmitting 80% means multiplying by 0.8 each step, not 0.2 (the 20% absorbed).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q29",
+      "question": "A tailor cuts four pieces of ribbon to wrap gift boxes of increasing size: 25 cm, 0.5 m, 1 m, and 200 cm. Do these four lengths form a GP, and if so, what is the common ratio r?",
+      "options": [
+        "No, because 25, 0.5, 1, 200 do not have a constant ratio.",
+        "No, because a GP cannot be written using mixed units of centimetres and metres.",
+        "Yes, they form a GP with common ratio r = 0.5.",
+        "Yes, they form a GP with common ratio r = 2."
+      ],
+      "correctIndex": 3,
+      "explanation": "Converting all lengths to centimetres gives 25 cm, 50 cm, 100 cm, and 200 cm. Each term is twice the previous term (50 ÷ 25 = 100 ÷ 50 = 200 ÷ 100 = 2), so they form a GP with r = 2.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q30",
+      "question": "Read the following Assertion (A) and Reason (R) carefully:\nAssertion (A): The sequence of water volumes remaining in a rainwater barrel that loses half its remaining water each dry day (32 L, 16 L, 8 L, 4 L) is a geometric progression.\nReason (R): Each term after the first is obtained by multiplying the previous term by the fixed ratio r = 1/2.\nChoose the correct option:",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is NOT the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "Halving the remaining water each day is identical to multiplying by r = 1/2 (16 ÷ 32 = 8 ÷ 16 = 4 ÷ 8 = 1/2). Thus both A and R are true, and R correctly explains A.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 1: Keep Multiplying: What Is a GP?"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q31",
+      "question": "A decorative bonsai tree grows 2 main branches from its trunk at Stage 1. At each subsequent growth stage, every branch splits into 3 smaller branches. Using aₙ = a rⁿ⁻¹, how many new branches are formed at Stage 5?",
+      "options": [
+        "14",
+        "54",
+        "162",
+        "486"
+      ],
+      "correctIndex": 2,
+      "explanation": "Here a = 2, r = 3, and n = 5. Using aₙ = a rⁿ⁻¹, a₅ = 2 × 3⁵⁻¹ = 2 × 3⁴ = 2 × 81 = 162.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q32",
+      "question": "A community garden starts with 5 marigold plants in Week 1 and triples the total number of plants each week by propagation (5, 15, 45, ...). In which week will the garden have 405 marigold plants?",
+      "options": [
+        "Week 4",
+        "Week 5",
+        "Week 6",
+        "Week 9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Set aₙ = 5 × 3ⁿ⁻¹ = 405, which gives 3ⁿ⁻¹ = 81 = 3⁴. Therefore n − 1 = 4, so n = 5 (Week 5).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q33",
+      "question": "A bakery's daily sourdough loaf sales halve each day over a long weekend: it sells a₁ loaves on Friday (Day 1), a₂ loaves on Saturday (Day 2), and 18 loaves on Sunday (Day 3), forming a GP with r = 1/2. How many loaves did the bakery sell on Friday?",
+      "options": [
+        "36",
+        "54",
+        "144",
+        "72"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using a₃ = a₁ r² with r = 1/2 and a₃ = 18 gives a₁ × (1/2)² = 18, so a₁ ÷ 4 = 18 and a₁ = 72 loaves.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q34",
+      "question": "A new bicycle is valued at ₹20,000 in its 1st year (a₁ = ₹20,000). Its resale value decreases by 10% each year, meaning each year it retains 90% of the previous year's value. What is its resale value in the 3rd year (a₃)?",
+      "options": [
+        "₹16,200",
+        "₹16,000",
+        "₹14,580",
+        "₹200"
+      ],
+      "correctIndex": 0,
+      "explanation": "Retaining 90% each year means r = 0.90. Using a₃ = a₁ r², the 3rd-year value is 20,000 × (0.90)² = 20,000 × 0.81 = ₹16,200.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q35",
+      "question": "A robotic arm calibrates its horizontal position around a 0 mm centre mark. Its successive test offsets (in mm) form a GP: −3, +6, −12, +24, ... Which formula gives the offset aₙ (in mm) on the nth test?",
+      "options": [
+        "aₙ = −3 × (2)ⁿ⁻¹",
+        "aₙ = 3 × (−2)ⁿ⁻¹",
+        "aₙ = −3 × (−2)ⁿ",
+        "aₙ = −3 × (−2)ⁿ⁻¹"
+      ],
+      "correctIndex": 3,
+      "explanation": "The first term is a = −3 and the common ratio is r = 6 ÷ (−3) = −2. Substituting into aₙ = a rⁿ⁻¹ gives aₙ = −3 × (−2)ⁿ⁻¹.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 2: nth Term Of A GP: aₙ = a rⁿ⁻¹"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q36",
+      "question": "A carpenter builds a 3-tier wooden display shelf whose shelf widths (in cm) from bottom to top form a GP. If the bottom shelf is 108 cm wide and the top shelf is 12 cm wide, what is the width of the middle shelf?",
+      "options": [
+        "60 cm",
+        "48 cm",
+        "36 cm",
+        "24 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "For three consecutive GP terms a, b, c, the middle term satisfies b² = ac. Thus b² = 108 × 12 = 1,296, giving b = √1,296 = 36 cm (since width is positive).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q37",
+      "question": "A gym member increases her weekly skipping-rope jumps in a GP with r > 0. She completes 40 jumps in Week 2 and 320 jumps in Week 5. How many jumps did she complete in Week 1?",
+      "options": [
+        "10",
+        "20",
+        "30",
+        "80"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dividing a₅ = a r⁴ = 320 by a₂ = a r = 40 gives r³ = 8, so r = 2. Then a₁ = a₂ ÷ r = 40 ÷ 2 = 20 jumps.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q38",
+      "question": "During an acoustics test, the sound intensity inside a recording booth drops in a GP with each added foam layer (r > 0). After 2 layers, the intensity is 162 units; after 4 layers, it is 18 units. What will the intensity be after 5 layers?",
+      "options": [
+        "6 units",
+        "2 units",
+        "9 units",
+        "54 units"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dividing a₄ = a r³ = 18 by a₂ = a r = 162 gives r² = 18 ÷ 162 = 1/9, so r = 1/3 (as r > 0). Therefore a₅ = a₄ × r = 18 × (1/3) = 6 units.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q39",
+      "question": "A sound engineer sets three amplifier gain values (all positive numbers) in a GP: 2, (x + 1), and 18. What is the value of x?",
+      "options": [
+        "6",
+        "5",
+        "9",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using b² = ac gives (x + 1)² = 2 × 18 = 36. Since all gain values are positive, x + 1 = 6, so x = 5.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q40",
+      "question": "A student reconstructs a GP of sensor readings from two given terms. Knowing a₁ = 5 and a₄ = 40 determines only ONE real GP, whereas knowing a₁ = 5 and a₃ = 20 allows TWO possible real GPs. Why?",
+      "options": [
+        "Because a₄ is always positive while a₃ can be negative.",
+        "Because four consecutive terms are required to determine any common ratio.",
+        "Because r³ = 8 has only one real solution (r = 2), whereas r² = 4 has two real solutions (r = 2 and r = −2).",
+        "Because 20 is divisible by both 2 and 4, whereas 40 is only divisible by 8."
+      ],
+      "correctIndex": 2,
+      "explanation": "From a₁ and a₄, a₄ ÷ a₁ = r³ = 8 gives a unique real root r = 2. From a₁ and a₃, a₃ ÷ a₁ = r² = 4 gives two real roots, r = 2 and r = −2, creating two valid GPs.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 3: GP Puzzles: Finding the Whole GP from Two Terms"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q41",
+      "question": "A chef teaches 1 apprentice a spice blend on Day 1. On Day 2, that apprentice teaches 2 friends; on Day 3, each of them teaches 2 more friends, and so on, doubling the number of new learners each day (1, 2, 4, ...). What is the total number of people taught over the first 5 days?",
+      "options": [
+        "16",
+        "32",
+        "63",
+        "31"
+      ],
+      "correctIndex": 3,
+      "explanation": "Here a = 1, r = 2, and n = 5. Using Sₙ = a(rⁿ − 1)/(r − 1), S₅ = 1(2⁵ − 1)/(2 − 1) = 32 − 1 = 31.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q42",
+      "question": "A solar garden lamp's battery delivers 64 Wh of energy in Hour 1 after sunset. In eco-mode, it delivers half as much energy in each subsequent hour (32 Wh in Hour 2, 16 Wh in Hour 3, ...). What is the total energy delivered during the first 4 hours?",
+      "options": [
+        "8 Wh",
+        "112 Wh",
+        "120 Wh",
+        "128 Wh"
+      ],
+      "correctIndex": 2,
+      "explanation": "With a = 64, r = 1/2, and n = 4, S₄ = 64(1 − (1/2)⁴)/(1 − 1/2) = 128 × (15/16) = 120 Wh (64 + 32 + 16 + 8).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q43",
+      "question": "A school charity drive receives ₹100 on Day 1, ₹200 on Day 2, ₹400 on Day 3, doubling each day. In how many days will the cumulative total donations reach ₹1,500?",
+      "options": [
+        "4 days",
+        "3 days",
+        "5 days",
+        "8 days"
+      ],
+      "correctIndex": 0,
+      "explanation": "Substituting a = 100, r = 2, and Sₙ = 1,500 into Sₙ = a(rⁿ − 1)/(r − 1) gives 100(2ⁿ − 1) = 1,500, so 2ⁿ − 1 = 15 → 2ⁿ = 16 = 2⁴ → n = 4 days.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q44",
+      "question": "In a strategy board game, a player's round-by-round score adjustments form a GP with r = −3: Round 1 is +5, Round 2 is −15, Round 3 is +45, and Round 4 is −135. Using the GP sum formula, what is the net total score change S₄ after 4 rounds?",
+      "options": [
+        "−135",
+        "−100",
+        "+100",
+        "+200"
+      ],
+      "correctIndex": 1,
+      "explanation": "With a = 5, r = −3, and n = 4, S₄ = 5((−3)⁴ − 1)/(−3 − 1) = 5(81 − 1)/(−4) = 400 ÷ (−4) = −100.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q45",
+      "question": "A garden fountain pumps exactly 12 L of water every minute for 10 minutes, forming the sequence 12, 12, 12, ..., 12. A student tries to plug a = 12, r = 1, and n = 10 into Sₙ = a(rⁿ − 1)/(r − 1). What happens, and what is the correct total water pumped?",
+      "options": [
+        "The formula gives 12(1 − 1)/1 = 0 L, so the fountain pumps 0 L.",
+        "The formula gives 12(10 − 1)/(1 − 0) = 108 L.",
+        "A constant sequence has r = 0, so S₁₀ = 12(0 − 1)/(0 − 1) = 12 L.",
+        "The formula gives 0/0 (undefined) because r − 1 = 0; for r = 1, the correct sum is Sₙ = n × a = 120 L."
+      ],
+      "correctIndex": 3,
+      "explanation": "The formula Sₙ = a(rⁿ − 1)/(r − 1) only applies when r ≠ 1 because r = 1 makes the denominator zero (0/0). For a constant GP with r = 1, every term equals a, so S₁₀ = 10 × 12 = 120 L.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 4: Sum Of n Terms Of A GP: Sₙ = a(rⁿ − 1)/(r − 1)"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q46",
+      "question": "Two mobile phone plans offer monthly bonus data over 4 months as shown below:\nMonth 1: Plan A = 2 GB, Plan B = 2 GB\nMonth 2: Plan A = 5 GB, Plan B = 4 GB\nMonth 3: Plan A = 8 GB, Plan B = 8 GB\nMonth 4: Plan A = 11 GB, Plan B = 16 GB\nWhich statement accurately compares the two plans?",
+      "options": [
+        "Plan A forms a GP (r = 3) and Plan B forms an AP (d = 2).",
+        "Both plans form GPs, with Plan B having a larger common ratio.",
+        "Plan A forms an AP (d = 3 GB) while Plan B forms a GP (r = 2), and Plan B gives 4 GB more total data over the 4 months.",
+        "Plan A gives more total data over the 4 months because 5 GB > 4 GB in Month 2."
+      ],
+      "correctIndex": 2,
+      "explanation": "Plan A adds 3 GB each month (AP, total = 2 + 5 + 8 + 11 = 26 GB), whereas Plan B doubles each month (GP with r = 2, total = 2 + 4 + 8 + 16 = 30 GB), giving 4 GB more total data.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q47",
+      "question": "An online bookstore's daily e-book sales during a 5-day launch follow a GP. Cumulative sales reach S₄ = 150 e-books at the end of Day 4 and S₅ = 310 e-books at the end of Day 5. How many e-books were sold on Day 5 alone?",
+      "options": [
+        "160 e-books",
+        "62 e-books",
+        "310 e-books",
+        "460 e-books"
+      ],
+      "correctIndex": 0,
+      "explanation": "For any sequence, the nth term equals the difference between the sum of the first n terms and the sum of the first (n − 1) terms: a₅ = S₅ − S₄ = 310 − 150 = 160 e-books.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q48",
+      "question": "A baker pipes frosting onto a 4-tier wedding cake. The bottom tier uses 800 g of frosting, and each higher tier uses half as much frosting as the tier below it (r = 1/2). How many kilograms (kg) of frosting are used in total across all 4 tiers?",
+      "options": [
+        "0.1 kg",
+        "1.5 kg",
+        "1.6 kg",
+        "15 kg"
+      ],
+      "correctIndex": 1,
+      "explanation": "With a = 800 g, r = 1/2, and n = 4, S₄ = 800(1 − (1/2)⁴)/(1 − 1/2) = 1,600 × (15/16) = 1,500 g. Dividing by 1,000 converts grams to kilograms: 1,500 g = 1.5 kg.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q49",
+      "question": "A short science video receives 300 views in Hour 1, and the number of new views doubles every hour (600 in Hour 2, 1,200 in Hour 3, and so on). What is the ratio of the new views in Hour 6 (a₆) to the new views in Hour 3 (a₃)?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using aₙ = a rⁿ⁻¹, the ratio a₆ ÷ a₃ = (a r⁵) ÷ (a r²) = r³ = 2³ = 8 (which matches 9,600 ÷ 1,200 = 8).",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-geometric-progressions-s1-q50",
+      "question": "A science club models four different quantities using GPs with a positive first term (a > 0). Which pairing of common ratio r and long-term term behaviour is INCORRECT?",
+      "options": [
+        "r > 1 → all terms are positive and strictly increasing",
+        "0 < r < 1 → all terms are positive and strictly decreasing toward 0",
+        "r = 1 → all terms stay constant and equal to a",
+        "−1 < r < 0 → all terms are negative and strictly decreasing"
+      ],
+      "correctIndex": 3,
+      "explanation": "When −1 < r < 0 and a > 0, multiplying by a negative fraction makes the terms alternate in sign (+, −, +, −, ...) while their magnitudes shrink toward 0; they are neither all negative nor strictly decreasing.",
+      "difficulty": "Basic",
+      "topicTag": "Topic 5: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

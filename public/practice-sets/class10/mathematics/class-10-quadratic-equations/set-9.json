@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-quadratic-equations",
+  "chapterTitle": "Quadratic Equations",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 9,
+  "difficulty": "Advanced",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": "class-10-quadratic-equations-s9-q1",
+      "question": "An automated greenhouse adjusts a ventilation damper angle x (in degrees) using (k² − 9)x² + (k − 3)x + (k² + k − 6) = 0, where k is a calibration constant. For which value of k does this cease to be a quadratic equation and reduce to a linear equation with unique solution x = 0?",
+      "options": [
+        "k = 3",
+        "k = −3",
+        "k = 2",
+        "k = −2"
+      ],
+      "correctIndex": 1,
+      "explanation": "For the equation to reduce to a linear one, the coefficient of x² must vanish while the coefficient of x stays non-zero: k² − 9 = 0 gives k = 3 or k = −3. At k = 3, the equation becomes 0x² + 0x + 6 = 0 (impossible), whereas at k = −3 it becomes −6x + 0 = 0, giving the unique solution x = 0.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q2",
+      "question": "A warehouse robot completes a two-stage speed calibration. In Stage 1, its base speed u (in m/s, with u > 2) satisfies u² − 7u + 10 = 0. In Stage 2, its boosted speed v (in m/s, v > 0) satisfies v² − u·v − (2u + 4) = 0. What is the robot's Stage 2 speed v?",
+      "options": [
+        "4 m/s",
+        "5 m/s",
+        "7 m/s",
+        "10 m/s"
+      ],
+      "correctIndex": 2,
+      "explanation": "Factorising Stage 1 gives (u − 2)(u − 5) = 0, and since u > 2, we get u = 5 m/s. Substituting u = 5 into Stage 2 yields v² − 5v − 14 = 0, which factorises to (v − 7)(v + 2) = 0, so the positive speed is v = 7 m/s.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q3",
+      "question": "A water-tank valve opening duration t (in minutes) satisfies t(t − 6) = 3(t − 6). Read the Assertion (A) and Reason (R) carefully:\nAssertion (A): The equation has only one valid real-time solution, t = 3 minutes, obtained by dividing both sides by (t − 6).\nReason (R): Dividing both sides of an equation by an expression containing the variable eliminates any valid root for which that expression equals zero.\nWhich option is correct?",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "Rearranging gives t(t − 6) − 3(t − 6) = (t − 3)(t − 6) = 0, so both t = 3 minutes and t = 6 minutes are valid solutions, making Assertion (A) false. Reason (R) is true because cancelling (t − 6) implicitly assumes t ≠ 6 and drops the valid root t = 6.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q4",
+      "question": "A test flare launched from a coastal cliff has height h(t) = −5t² + bt + c (in metres above sea level) at time t seconds. Its parabolic graph crosses the t-axis at t = −1 s and t = 4 s, and passes through (0, 20). At what time t after launch is the flare 30 m above sea level on its way down?",
+      "options": [
+        "1 s",
+        "1.5 s",
+        "2 s",
+        "3 s"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using the t-axis intercepts t = −1 and t = 4, we write h(t) = a(t + 1)(t − 4); since h(0) = 20, −4a = 20 gives a = −5, so h(t) = −5t² + 15t + 20. Setting h(t) = 30 yields −5t² + 15t − 10 = 0, or (t − 1)(t − 2) = 0; the stone passes 30 m at t = 1 s going up and again at t = 2 s on its way down.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q5",
+      "question": "Two automated bottling nozzles together fill a 600 L tank in 24 minutes. Operating alone, Nozzle A takes 20 minutes less than Nozzle B to fill the same tank. What is the flow rate of Nozzle B in litres per hour?",
+      "options": [
+        "60 L/h",
+        "600 L/h",
+        "900 L/h",
+        "1500 L/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let Nozzle B take x minutes (x > 20), so 1/x + 1/(x − 20) = 1/24, which simplifies to x² − 68x + 480 = (x − 60)(x − 8) = 0. Since x > 20, x = 60 minutes = 1 hour, giving Nozzle B a flow rate of 600 L ÷ 1 h = 600 L/h.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q6",
+      "question": "In an electrical circuit calibration, an impedance ratio r (with r > 1) satisfies 4(r + 1/r)² − 16(r + 1/r) + 15 = 0. What is the exact value of r² + 1/r²?",
+      "options": [
+        "4.25",
+        "0.25",
+        "6.25",
+        "8.25"
+      ],
+      "correctIndex": 0,
+      "explanation": "Substituting u = r + 1/r gives 4u² − 16u + 15 = (2u − 5)(2u − 3) = 0, so u = 5/2 or u = 3/2. Since r > 1 requires r + 1/r > 2, only u = 5/2 is valid, and r² + 1/r² = (r + 1/r)² − 2 = (5/2)² − 2 = 17/4 = 4.25.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q7",
+      "question": "A technician calibrates a voltage offset x (in volts) using x/(x − 3) + 2/(x + 1) = 12/(x² − 2x − 3). What is the sum of all valid real solutions for x?",
+      "options": [
+        "−3",
+        "3",
+        "−6",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Noting that x² − 2x − 3 = (x − 3)(x + 1), clearing denominators (for x ≠ 3, −1) gives x(x + 1) + 2(x − 3) = 12, or x² + 3x − 18 = (x + 6)(x − 3) = 0. Since x = 3 makes denominators zero and is extraneous, the only valid solution is x = −6.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q8",
+      "question": "A structural engineer determines the overhang length L (in metres) of a cantilever beam using √(2L + 7) = L − 4. What is the valid length L?",
+      "options": [
+        "1 m",
+        "4 m",
+        "10 m",
+        "9 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "Squaring both sides gives 2L + 7 = L² − 8L + 16, or L² − 10L + 9 = (L − 9)(L − 1) = 0, giving L = 1 or L = 9. Because √(2L + 7) ≥ 0 requires L − 4 ≥ 0 (L ≥ 4), L = 1 is extraneous (3 ≠ −3), leaving L = 9 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q9",
+      "question": "A smart ventilation unit models power consumption P (in watts) at fan setting x by P(x) = 3x² − 24x + 580. By completing the square, find the minimum power consumption and the fan setting x at which it occurs.",
+      "options": [
+        "532 W at x = 4",
+        "564 W at x = 4",
+        "532 W at x = −4",
+        "628 W at x = 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Factoring out 3 and completing the square gives P(x) = 3(x² − 8x + 16 − 16) + 580 = 3(x − 4)² − 48 + 580 = 3(x − 4)² + 532. Since 3(x − 4)² ≥ 0, the minimum power is 532 W, achieved when x = 4.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q10",
+      "question": "To determine a terrace border width x (in metres), an architect solves 4x² − 12x − 7 = 0 by completing the square in the form (2x − p)² = q, where p > 0. What is the value of p + q?",
+      "options": [
+        "5",
+        "13",
+        "19",
+        "49"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rewriting 4x² − 12x = 7 and noting (2x − 3)² = 4x² − 12x + 9, we add 9 to both sides to get (2x − 3)² = 16. Thus p = 3 and q = 16, so p + q = 19.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q11",
+      "question": "A metal fabricator cuts two square plates of side lengths a cm and b cm satisfying a² + b² − 10a − 14b + 74 = 0. What is the total perimeter of both square plates combined?",
+      "options": [
+        "24 cm",
+        "48 cm",
+        "12 cm",
+        "74 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Grouping and completing the square gives (a² − 10a + 25) + (b² − 14b + 49) = 0, which simplifies to (a − 5)² + (b − 7)² = 0. Since squares of real numbers are non-negative, a = 5 cm and b = 7 cm, so the combined perimeter of both squares is 4(5) + 4(7) = 48 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q12",
+      "question": "In an acoustic panel design, the spacing ratio x (with x > 1) satisfies x + 1/(2x) = 3. Using the quadratic formula, what is the exact value of x?",
+      "options": [
+        "(3 + √7) / 2",
+        "(3 − √7) / 2",
+        "(3 + √11) / 2",
+        "(6 + √7) / 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiplying by 2x gives 2x² − 6x + 1 = 0; applying the quadratic formula yields x = (6 ± √(36 − 8)) / 4 = (6 ± 2√7) / 4 = (3 ± √7) / 2. Because (3 − √7)/2 < 1 while x > 1 is required, x = (3 + √7) / 2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q13",
+      "question": "A marine rescue flare is fired upward from a deck 15 m above the sea, with height h = 15 + 20t − 5t² (in metres) at time t seconds. After how many seconds does the flare hit the water (h = 0)?",
+      "options": [
+        "3 s",
+        "(−2 + √7) s",
+        "(2 + √7) s",
+        "(2 + 2√7) s"
+      ],
+      "correctIndex": 2,
+      "explanation": "Setting h = 0 and dividing by −5 gives t² − 4t − 3 = 0. By the quadratic formula, t = (4 ± √(16 + 12)) / 2 = 2 ± √7; since t > 0 and √7 > 2, the valid time is (2 + √7) s.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q14",
+      "question": "In an optics experiment, the magnification m and focal ratio f satisfy m² − 2fm − 3f² + 4 = 0, where m > f > 2. Which expression gives m in terms of f?",
+      "options": [
+        "f + 4√(f² − 1)",
+        "f + √(4 − 2f²)",
+        "−f + 2√(f² − 1)",
+        "f + 2√(f² − 1)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Applying the quadratic formula to m² − (2f)m + (4 − 3f²) = 0 gives Δ = 4f² − 4(4 − 3f²) = 16(f² − 1), so m = (2f ± 4√(f² − 1)) / 2 = f ± 2√(f² − 1). Since m > f > 2, we take the positive branch: m = f + 2√(f² − 1).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q15",
+      "question": "A drone's two power-flow roots r₁ and r₂ (in %/min) are the solutions of 2r² − 9r + 5 = 0. What is the exact value of |r₁ − r₂|?",
+      "options": [
+        "√41 / 2",
+        "√41 / 4",
+        "√41",
+        "9 / 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the quadratic formula, the roots are r = (9 ± √(81 − 40)) / 4 = (9 ± √41) / 4. Subtracting the smaller root from the larger root gives |r₁ − r₂| = 2√41 / 4 = √41 / 2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q16",
+      "question": "A curved skate-park ramp follows y = x² − 2x + 5, and a straight rail follows y = mx + 1 (where x is horizontal offset in metres, positive or negative). If the rail touches the ramp at exactly one point, what is the sum of all possible values of the slope m?",
+      "options": [
+        "2",
+        "−4",
+        "4",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equating y gives x² − (m + 2)x + 4 = 0; tangency (one intersection point) requires discriminant Δ = (m + 2)² − 16 = 0. Hence m + 2 = ±4, giving m = 2 or m = −6, whose sum is 2 + (−6) = −4.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q17",
+      "question": "A bridge cable's clearance above a roadway is modelled by C(x) = 2x² − kx + 8 (in metres), where x is horizontal offset. To guarantee the cable stays strictly above 0 m everywhere (so C(x) = 0 has no real roots), how many integer values of k satisfy this safety condition?",
+      "options": [
+        "7",
+        "8",
+        "17",
+        "15"
+      ],
+      "correctIndex": 3,
+      "explanation": "For C(x) = 2x² − kx + 8 = 0 to have no real roots, its discriminant must be strictly negative: Δ = k² − 64 < 0, which gives −8 < k < 8. The integers strictly between −8 and 8 are −7, −6, …, 7, giving 15 values.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q18",
+      "question": "A gear-ratio designer tests positive integer torque coefficients k in the resonance equation 2x² + kx + 6 = 0. For how many positive integers k will the equation have rational solutions for x?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "For rational roots, Δ = k² − 48 must be a non-negative perfect square m², so (k − m)(k + m) = 48. Since k − m and k + m share the same parity and k > 0, the positive even factor pairs of 48 are (2, 24), (4, 12), and (6, 8), yielding k = 13, 8, and 7—exactly 3 positive integers.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q19",
+      "question": "In a circuit stability test, the characteristic equation is (a − b)x² + (b − c)x + (c − a) = 0, where a, b, and c are distinct resistor values (in Ω). Which statement correctly describes the nature of the roots of this equation?",
+      "options": [
+        "Always real and equal for all distinct a, b, c",
+        "Always real; equal if and only if 2a = b + c",
+        "Always real and distinct because a, b, c are distinct",
+        "Non-real whenever a < b < c"
+      ],
+      "correctIndex": 1,
+      "explanation": "The discriminant simplifies to Δ = (b − c)² − 4(a − b)(c − a) = (2a − b − c)² ≥ 0, so the roots are always real for any distinct a, b, c. They are equal if and only if Δ = 0, i.e., 2a = b + c (otherwise the roots are 1 and (c − a)/(a − b), which are distinct).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q20",
+      "question": "A river ferry travels 36 km downstream and immediately returns 36 km upstream against a steady current of 3 km/h. If the total round-trip sailing time is 5 hours, how much longer does the upstream leg take than the downstream leg?",
+      "options": [
+        "1 h",
+        "1.5 h",
+        "2 h",
+        "3 h"
+      ],
+      "correctIndex": 0,
+      "explanation": "If the ferry's still-water speed is v km/h (v > 3), then 36/(v + 3) + 36/(v − 3) = 5 gives 5v² − 72v − 45 = (5v + 3)(v − 15) = 0, so v = 15 km/h. Thus the downstream leg takes 36/18 = 2 h and the upstream leg takes 36/12 = 3 h, which is 1 h longer.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q21",
+      "question": "An electronics store buys a smart speaker for 500 dollars, marks up its price by (x + 10)%, and then gives a clearance discount of x% on the marked price. If the final selling price is 520 dollars (with x > 0), what is the marked price?",
+      "options": [
+        "550 dollars",
+        "600 dollars",
+        "624 dollars",
+        "650 dollars"
+      ],
+      "correctIndex": 3,
+      "explanation": "From 500(1 + (x + 10)/100)(1 − x/100) = 520, we get (110 + x)(100 − x) = 10400, or x² + 10x − 600 = (x + 30)(x − 20) = 0, giving x = 20. Hence the markup is (20 + 10)% = 30%, so the marked price is 500 × 1.30 = 650 dollars.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q22",
+      "question": "An urban park designs a rectangular lawn measuring 24 m by 16 m surrounded on all four sides by a uniform gravel path of width w cm. If the area of the gravel path alone is 176 m², what is the width w in centimetres?",
+      "options": [
+        "2 cm",
+        "200 cm",
+        "400 cm",
+        "100 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let u = w/100 be the path width in metres; adding the path on both sides gives (24 + 2u)(16 + 2u) − 24 × 16 = 176, which simplifies to u² + 20u − 44 = (u + 22)(u − 2) = 0. Since u > 0, u = 2 m = 200 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q23",
+      "question": "In a chemistry lab, heating coils A and B together heat a water bath from 20 °C to 80 °C in 12 minutes, and working alone Coil B takes 10 minutes longer than Coil A. If Coil A operates alone for 8 minutes and is then switched off, how many minutes will Coil B take alone to finish heating the bath?",
+      "options": [
+        "18 minutes",
+        "12 minutes",
+        "20 minutes",
+        "30 minutes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let Coil A take t minutes alone; then 1/t + 1/(t + 10) = 1/12 gives t² − 14t − 120 = (t − 20)(t + 6) = 0, so Coil A takes 20 min and Coil B takes 30 min. In 8 minutes Coil A completes 8/20 = 2/5 of the heating, so Coil B takes (3/5) × 30 = 18 minutes to finish the remaining 3/5.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q24",
+      "question": "Two drone controllers are tuned using Equations P and Q. Equation P, t² − 6t + k = 0, has two distinct positive integer roots α and β (in seconds). Equation Q, t² − (α² + β²)t + m = 0, must have equal roots for critical damping. What is the minimum possible value of m?",
+      "options": [
+        "81",
+        "100",
+        "169",
+        "400"
+      ],
+      "correctIndex": 1,
+      "explanation": "From Equation P, α + β = 6 with α, β distinct positive integers, giving pairs {1, 5} (α² + β² = 26) or {2, 4} (α² + β² = 20). Since Equation Q has equal roots, Δ = (α² + β²)² − 4m = 0 gives m = (α² + β²)² / 4, minimized at 20² / 4 = 100.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q25",
+      "question": "Two acoustic filter equations, x² + px + 12 = 0 and x² + qx + 15 = 0 (with p, q > 0), both have integer roots and share a common root r ≠ −1. What is the value of p − q?",
+      "options": [
+        "3",
+        "−3",
+        "1",
+        "−1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since p, q > 0, all roots are negative, and the common integer root r must divide both 12 and 15 (so r ∈ {−1, −3}); because r ≠ −1, r = −3. Subtracting the two equations at x = −3 gives −3(p − q) + (12 − 15) = 0, so p − q = −1.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q26",
+      "question": "In an astrophysics sensor calibration, an integer gain setting x satisfies (x² − 5x + 5)^(x² − 7x + 12) = 1. What is the sum of all distinct integer values of x that satisfy this equation?",
+      "options": [
+        "7",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "For integer x, a^b = 1 holds when b = 0 with a ≠ 0 (x² − 7x + 12 = 0 gives x = 3, 4), when a = 1 (x² − 5x + 5 = 1 gives x = 1, 4), or when a = −1 and b is even (x² − 5x + 5 = −1 gives x = 2, 3, and at x = 2 the exponent is 2, which is even). The distinct valid integers are 1, 2, 3, and 4, whose sum is 1 + 2 + 3 + 4 = 10.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q27",
+      "question": "In a network security protocol, a positive integer key n is valid if (n² − 16n + 55) is a prime number. What is the sum of all valid keys n?",
+      "options": [
+        "2",
+        "7",
+        "12",
+        "16"
+      ],
+      "correctIndex": 3,
+      "explanation": "Factorising gives n² − 16n + 55 = (n − 5)(n − 11). For a product of two integers to be a positive prime, one factor must be ±1 and the other ±p: setting n − 11 = 1 gives n = 12 (product 7 × 1 = 7), and setting n − 5 = −1 gives n = 4 (product (−1) × (−7) = 7), so the sum of valid keys is 4 + 12 = 16.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q28",
+      "question": "In an audio equaliser, the crossover frequencies f₁ and f₂ (in kHz, with f₁ > f₂) are the roots of 2f² − 11f + 12 = 0. A second filter uses the monic quadratic equation t² + bt + c = 0 whose roots are (f₁ + 1/f₂) and (f₂ + 1/f₁). What is the value of c?",
+      "options": [
+        "25/6",
+        "37/6",
+        "77/12",
+        "49/6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Factorising 2f² − 11f + 12 = (2f − 3)(f − 4) = 0 gives f₁ = 4 and f₂ = 3/2 (or using f₁ + f₂ = 11/2 and f₁f₂ = 6). The new roots are 4 + 2/3 = 14/3 and 3/2 + 1/4 = 7/4, so the constant term c of the monic quadratic is their product (14/3) × (7/4) = 49/6.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: What Is a Quadratic Equation? Solving by Factorisation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q29",
+      "question": "In a hydraulic manifold, a dimensionless pressure parameter x (with x ∉ {0, −1, −2, −3}) satisfies 1/[x(x + 1)] + 1/[(x + 1)(x + 2)] + 1/[(x + 2)(x + 3)] = 3/10. What is the sum of all real values of x that satisfy this equation?",
+      "options": [
+        "−5",
+        "−3",
+        "2",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using partial fractions, each term telescopes: [1/x − 1/(x + 1)] + [1/(x + 1) − 1/(x + 2)] + [1/(x + 2) − 1/(x + 3)] = 1/x − 1/(x + 3) = 3/[x(x + 3)]. Setting this equal to 3/10 gives x² + 3x − 10 = 0, so (x + 5)(x − 2) = 0; the roots are 2 and −5, whose sum is −3.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q30",
+      "question": "A packaging engineer designs four square trays of side lengths x, x + 2, x + 4, and x + 6 (in cm, with x > 0) such that the product of all four side lengths is 1280. What is the exact side length x (in cm) of the smallest tray?",
+      "options": [
+        "√33 − 3",
+        "2√10 − 3",
+        "√41 − 3",
+        "√41 + 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pairing the outer and inner factors gives [x(x + 6)][(x + 2)(x + 4)] = (x² + 6x)(x² + 6x + 8) = 1280. Substituting u = x² + 6x yields u² + 8u − 1280 = (u − 32)(u + 40) = 0; u = −40 gives no real roots, while x² + 6x − 32 = 0 with x > 0 gives x = √41 − 3.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q31",
+      "question": "In an acoustics calibration, a phase offset x satisfies √(2x² − 3x + 11) − √(2x² − 3x + 2) = 1. What is the sum of all real solutions for x?",
+      "options": [
+        "−3/2",
+        "3/2",
+        "7/2",
+        "11/2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let A = 2x² − 3x + 11 and B = 2x² − 3x + 2, so A − B = 9. Since √A − √B = 1, multiplying by the conjugate gives √A + √B = 9, hence 2√B = 8 → B = 16, which gives 2x² − 3x − 14 = (2x − 7)(x + 2) = 0; both roots x = 7/2 and x = −2 satisfy the original equation, so their sum is 7/2 + (−2) = 3/2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Equations Reducible to Quadratic Form: Fractions and Brackets"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q32",
+      "question": "An aerospace engineer routes a cable from A(0, 0) to a movable junction P(x, y) on the line x + 2y = 10, and then to B(6, 2). What is the minimum possible value of AP² + PB²?",
+      "options": [
+        "30",
+        "40",
+        "70",
+        "120"
+      ],
+      "correctIndex": 0,
+      "explanation": "Substituting x = 10 − 2y into AP² + PB² = x² + y² + (x − 6)² + (y − 2)² gives (10 − 2y)² + y² + (4 − 2y)² + (y − 2)² = 10y² − 60y + 120. Completing the square yields 10(y − 3)² + 30, so the minimum possible value is 30 (achieved at P(4, 3)).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q33",
+      "question": "In a micro-machining alignment, the real horizontal offset p and vertical offset q (in μm) satisfy 2p² − 6pq + 5q² − 4q + 8 = 0. What is the value of p + q?",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rewriting the equation by completing the square gives 2(p − 3q/2)² + (1/2)(q² − 8q + 16) = 2(p − 3q/2)² + (1/2)(q − 4)² = 0. Since both squared terms are non-negative for real p and q, we must have q = 4 and p = 3(4)/2 = 6, giving p + q = 10.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q34",
+      "question": "A water-treatment plant monitors a turbidity index T(n) = n² − 19n + 99 for integer batch numbers n. What is the sum of all integer values of n for which √(T(n)) is an integer?",
+      "options": [
+        "19",
+        "28",
+        "38",
+        "40"
+      ],
+      "correctIndex": 2,
+      "explanation": "Setting n² − 19n + 99 = k² (k ≥ 0) and multiplying by 4 gives (2n − 19)² + 35 = (2k)², so (2k − 2n + 19)(2k + 2n − 19) = 35. Since the sum of the two factors is 4k ≥ 0, the valid factor pairs of 35 are (1, 35) and (5, 7), giving 2n − 19 = ±17 (n = 1, 18) and 2n − 19 = ±1 (n = 9, 10), whose sum is 1 + 9 + 10 + 18 = 38.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Completing the Square"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q35",
+      "question": "A suspension cable sag ratio s (with s > 3) satisfies s² − 6s + 2 = 0. What is the exact value of s³ − 6s² + 3s − 5?",
+      "options": [
+        "−2 − √7",
+        "√7 − 2",
+        "√7 + 2",
+        "√14 − 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the quadratic formula on s² − 6s + 2 = 0, s = [6 ± √(36 − 8)]/2 = 3 ± √7; since s > 3, we have s = 3 + √7. Rewriting s³ − 6s² + 3s − 5 as s(s² − 6s + 2) + (s − 5) = 0 + s − 5 gives (3 + √7) − 5 = √7 − 2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q36",
+      "question": "In a voltage regulator, the real error signal x satisfies x² + 4|x − 1| − 9 = 0. What is the sum of all real roots of this equation?",
+      "options": [
+        "−1",
+        "0",
+        "√17 − 3",
+        "√17 + 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "For x ≥ 1, x² + 4(x − 1) − 9 = x² + 4x − 13 = 0 gives x = −2 ± √17, of which only √17 − 2 satisfies x ≥ 1. For x < 1, x² + 4(1 − x) − 9 = x² − 4x − 5 = (x − 5)(x + 1) = 0 gives x = −1 (rejecting x = 5 since 5 ≥ 1), so the sum of all real roots is (√17 − 2) + (−1) = √17 − 3.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q37",
+      "question": "A robotic arm's equilibrium angle parameter t satisfies 3t² − 14t + 10 = 0, with roots t₁ > t₂. Which integer n satisfies n < t₁ − t₂ < n + 1?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the quadratic formula on 3t² − 14t + 10 = 0, the discriminant is D = (−14)² − 4(3)(10) = 76, so t₁ − t₂ = √D / a = √76 / 3. Since 6 < √76 < 9 (as 36 < 76 < 81), dividing by 3 gives 2 < t₁ − t₂ < 3, so n = 2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Quadratic Formula: One Formula, Every Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q38",
+      "question": "A power-grid simulator tests integer parameters k such that Equation P, x² + (k − 3)x + (k + 5) = 0, has real roots, while Equation Q, x² − kx + 9 = 0, has no real roots. What is the sum of all such integer values of k?",
+      "options": [
+        "−21",
+        "−15",
+        "−14",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equation P having real roots requires D_P = (k − 3)² − 4(k + 5) = k² − 10k − 11 = (k − 11)(k + 1) ≥ 0, so k ≤ −1 or k ≥ 11. Equation Q having no real roots requires D_Q = k² − 36 < 0, so −6 < k < 6; the intersection of integer values is {−5, −4, −3, −2, −1}, whose sum is −15.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q39",
+      "question": "In a robotic arm's torque-balance check, non-zero real constants a, b, c, and d appear in the equation (a² + b²)x² − 2(ac + bd)x + (c² + d²) = 0. Given that this equation has at least one real root x, which relationship must hold?",
+      "options": [
+        "ac = bd",
+        "ab = cd",
+        "a² + d² = b² + c²",
+        "ad = bc"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since a and b are non-zero real numbers, a² + b² > 0, and the discriminant is D = 4[(ac + bd)² − (a² + b²)(c² + d²)] = −4(ad − bc)². For the equation to have at least one real root, D ≥ 0 is required, which forces −4(ad − bc)² = 0, hence ad = bc.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q40",
+      "question": "In an integer-lattice antenna array, a designer chooses an integer spacing constant k so that both roots of x² − kx + (k + 3) = 0 are integers. What is the sum of all possible integer values of k?",
+      "options": [
+        "−5",
+        "4",
+        "5",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "For integer roots, D = k² − 4(k + 3) = (k − 2)² − 16 must be a square m² (m ≥ 0), giving (k − 2 − m)(k − 2 + m) = 16. Checking equal-parity factor pairs of 16 gives (2, 8) → k = 7, (4, 4) → k = 6, (−8, −2) → k = −3, and (−4, −4) → k = −2 (each yields integer roots), whose sum is −3 + (−2) + 6 + 7 = 8.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: The Discriminant: Knowing the Nature of Roots in Advance"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q41",
+      "question": "Two cyclists, Aarav and Maya, start at the same time from Town P to Town Q, 120 km apart. Aarav's steady speed is 12 km/h faster than Maya's; upon reaching Town Q, Aarav rests for 2 hours and then rides back toward Town P at his same speed, meeting Maya 24 km from Town Q. What is Maya's speed?",
+      "options": [
+        "12 km/h",
+        "16 km/h",
+        "18 km/h",
+        "24 km/h"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let Maya's speed be v km/h (so Aarav's is v + 12 km/h); by the time they meet 24 km from Q, Maya has ridden 96 km and Aarav has ridden 144 km plus rested 2 hours: 96/v = 144/(v + 12) + 2. Dividing by 2 and clearing denominators gives v² + 36v − 576 = (v + 48)(v − 12) = 0, so Maya's speed is v = 12 km/h.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q42",
+      "question": "A technology startup invests 25,000 USD in a server fund that grows by r% in Year 1. Immediately after Year 1, 6,000 USD is withdrawn, and the remaining balance grows by r% in Year 2 to reach 28,800 USD. What is the value of r?",
+      "options": [
+        "20%",
+        "22%",
+        "24%",
+        "25%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let x = 1 + r/100 (x > 1). The balance after Year 1 is 25,000x, after the withdrawal is (25,000x − 6,000), and after Year 2 is (25,000x − 6,000)x = 28,800, which simplifies to 125x² − 30x − 144 = (5x − 6)(25x + 24) = 0. Thus x = 6/5 = 1.2, giving r = 20%.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q43",
+      "question": "A 35 cm rigid metal rod leans against a vertical wall, touching the top outer edge of a 12 cm cubic block placed flush against the wall and floor. If the foot of the rod is farther from the wall than the height where its top meets the wall, how far is the foot of the rod from the wall?",
+      "options": [
+        "21 cm",
+        "24 cm",
+        "25 cm",
+        "28 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "Let x be the foot distance from the wall and y be the wall height (in cm), so x² + y² = 1225 and similar triangles over the 12 cm cube give (x − 12)(y − 12) = 144, or xy = 12(x + y). Setting s = x + y gives s² − 24s − 1225 = 0 → s = 12 + 37 = 49, so x and y are roots of t² − 49t + 588 = (t − 28)(t − 21) = 0; since x > y, x = 28 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q44",
+      "question": "To fill a reservoir, Pump A alone takes 6 hours less than Pump B alone. Pump A runs alone for 3 hours, after which Pump B joins it, and both together finish filling the reservoir in 2 more hours. How long does Pump B alone take to fill the entire reservoir?",
+      "options": [
+        "6 hours",
+        "9 hours",
+        "10 hours",
+        "12 hours"
+      ],
+      "correctIndex": 3,
+      "explanation": "Let Pump B take t hours alone (t > 6), so Pump A takes (t − 6) hours alone. Pump A runs for 5 hours total and Pump B for 2 hours, giving 5/(t − 6) + 2/t = 1 → t² − 13t + 12 = (t − 12)(t − 1) = 0; since t > 6, Pump B alone takes 12 hours.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q45",
+      "question": "A 300-seat boutique cinema sells out all seats at 12 dollars per ticket, and each 1-dollar price increase reduces ticket sales by 15 seats. To achieve an exact box-office revenue of 3,780 dollars while selling at least 220 seats, what ticket price should the cinema charge?",
+      "options": [
+        "14 dollars",
+        "16 dollars",
+        "18 dollars",
+        "20 dollars"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let x be the number of 1-dollar increases, so revenue is (12 + x)(300 − 15x) = 3,780, which reduces to x² − 8x + 12 = (x − 2)(x − 6) = 0. While x = 6 gives 210 seats (below the 220-seat quota), x = 2 gives 270 seats (≥ 220) at a ticket price of 14 dollars.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Quadratic Word Problems: From Story to Equation"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q46",
+      "question": "A parabolic suspension arch follows y = ax² + bx + c (with ground at y = 0) and passes through (−4, 0), (8, 0), and (0, 8), all in metres. If a rectangular 6 m-wide gate is centred on the arch's axis of symmetry, what is the maximum height of the gate so its top corners touch the arch?",
+      "options": [
+        "5.75 m",
+        "6.75 m",
+        "8.75 m",
+        "9.00 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using the ground intercepts (−4, 0) and (8, 0), write y = a(x + 4)(x − 8); substituting (0, 8) gives −32a = 8, so a = −1/4. The arch's axis of symmetry is x = (−4 + 8)/2 = 2, so a 6 m-wide gate centred on it spans from x = −1 to x = 5, giving height y(5) = (−1/4)(9)(−3) = 6.75 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q47",
+      "question": "Two acoustic resonators are governed by x² + px + 8 = 0 and x² + 8x + p = 0, where p ≠ 8. Given that they share a common real root, what is the product of their two non-common roots?",
+      "options": [
+        "−72",
+        "−9",
+        "−1",
+        "72"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let r be the common root: subtracting r² + 8r + p = 0 from r² + pr + 8 = 0 gives (p − 8)(r − 1) = 0, so r = 1 since p ≠ 8. Substituting r = 1 gives p = −9, so the equations are x² − 9x + 8 = 0 (other root 8) and x² + 8x − 9 = 0 (other root −9), whose product is 8 × (−9) = −72.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q48",
+      "question": "In a digital filter, α and β are the roots of x² − 4x + 2 = 0. What is the exact value of (α³ − 3α² + 2α − 1)(β³ − 3β² + 2β − 1)?",
+      "options": [
+        "−16",
+        "−7",
+        "7",
+        "89"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since α² − 4α + 2 = 0, polynomial division shows α³ − 3α² + 2α − 1 = (α + 1)(α² − 4α + 2) + (4α − 3) = 4α − 3, and likewise for β. Thus the product is (4α − 3)(4β − 3) = 16αβ − 12(α + β) + 9 = 16(2) − 12(4) + 9 = −7.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q49",
+      "question": "A structural frame's two strut lengths (in m) are distinct positive integers and are the roots of x² − sx + (4s − 10) = 0, where s is an integer. What is the sum of all possible values of s?",
+      "options": [
+        "15",
+        "28",
+        "31",
+        "32"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let the roots be a > b > 0, so a + b = s and ab = 4s − 10 = 4(a + b) − 10, which rearranges to (a − 4)(b − 4) = 6. The factor pairs of 6 giving positive integers a > b > 0 are (1, 6) → (5, 10) with s = 15, (2, 3) → (6, 7) with s = 13, and (−3, −2) → (1, 2) with s = 3; their sum is 3 + 13 + 15 = 31.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    },
+    {
+      "id": "class-10-quadratic-equations-s9-q50",
+      "question": "A circular radar zone of radius 10 km is centred at O(0, 0) so its boundary satisfies x² + y² = 100. A helicopter flies along the line 4y = 3x + k (with k > 0) and traces a chord of exact length 12 km inside the circular boundary. What is the value of k?",
+      "options": [
+        "16",
+        "24",
+        "30",
+        "40"
+      ],
+      "correctIndex": 3,
+      "explanation": "Substituting y = (3x + k)/4 into x² + y² = 100 yields 25x² + 6kx + (k² − 1600) = 0, whose roots satisfy (x₂ − x₁)² = (160000 − 64k²)/625. Because y₂ − y₁ = (3/4)(x₂ − x₁), the squared chord length is (25/16)(x₂ − x₁)² = 400 − (4/25)k² = 144, giving k² = 1600 and k = 40 (for k > 0).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 7: Putting It All Together: Practice and Chapter Summary"
+    }
+  ]
+}

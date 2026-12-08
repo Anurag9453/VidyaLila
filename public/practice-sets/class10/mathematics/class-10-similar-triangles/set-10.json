@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-similar-triangles",
+  "chapterTitle": "Similar Triangles",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 10,
+  "difficulty": "Advanced",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": "class-10-similar-triangles-s10-q1",
+      "question": "An architectural firm designs two quadrilateral glass skylights for a museum atrium. Skylight A is a square of side 1.5 m, while Skylight B is a rhombus of side 3.0 m with an acute angle of 60°. A junior engineer claims the two skylights are similar because every side of Skylight B is twice the corresponding side of Skylight A. Which evaluation is correct?",
+      "options": [
+        "The engineer is correct because a uniform scale factor of 2 guarantees similarity for all polygons.",
+        "The engineer is incorrect because similarity of polygons requires both proportional corresponding sides and equal corresponding angles.",
+        "The engineer is incorrect because a square and a rhombus cannot have proportional perimeters.",
+        "The engineer is correct only if the diagonals of both skylights intersect at 90°."
+      ],
+      "correctIndex": 1,
+      "explanation": "For two polygons to be similar, corresponding sides must be proportional AND corresponding angles must be equal. Although the sides of the square and rhombus are in the ratio 1 : 2, their interior angles (90° vs 60° and 120°) are unequal, so they are not similar.",
+      "difficulty": "Advanced",
+      "topicTag": "Same Shape, Different Size: Similar Figures"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q2",
+      "question": "On a precision mechanical blueprint drawn to a scale of 1 : 25, a triangular aluminium gusset plate has sides measuring 4.8 cm, 6.4 cm, and 8.0 cm. What is the actual perimeter of the gusset plate in metres?",
+      "options": [
+        "0.48 m",
+        "48 m",
+        "4.8 m",
+        "120 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "The perimeter on the blueprint is 4.8 + 6.4 + 8.0 = 19.2 cm. Multiplying by the linear scale factor 25 gives 19.2 × 25 = 480 cm, which converts to 4.8 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Same Shape, Different Size: Similar Figures"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q3",
+      "question": "Consider the following statements about two triangular carbon-fibre winglets produced for a drone fleet:\nAssertion (A): If Winglet P and Winglet Q are congruent, then they are necessarily similar with a scale factor of 1.\nReason (R): Two similar triangles that have the same area must also be congruent.\nWhich of the following is true?",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 1,
+      "explanation": "Congruent triangles have equal corresponding angles and equal corresponding sides (ratio 1 : 1), so A is true. For similar triangles with equal areas, k² = 1 gives k = 1 (making them congruent), so R is also true, but R states the reverse implication and does not explain A.",
+      "difficulty": "Advanced",
+      "topicTag": "Same Shape, Different Size: Similar Figures"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q4",
+      "question": "A graphic designer mounts a rectangular exhibition poster measuring 60 cm by 90 cm inside a uniform wooden border of width 5 cm on all four sides, forming an outer rectangle of 70 cm by 100 cm. Are the inner poster and the outer framed rectangle mathematically similar?",
+      "options": [
+        "Yes, because adding the same 5 cm border to every side preserves the original shape.",
+        "Yes, because both rectangles have all four interior angles equal to 90°.",
+        "No, because adding equal widths changes the side ratio from 2 : 3 to 7 : 10, so corresponding sides are not proportional.",
+        "No, because the outer rectangle has a larger perimeter than the inner poster."
+      ],
+      "correctIndex": 2,
+      "explanation": "The inner poster has a width-to-length ratio of 60 : 90 = 2 : 3, whereas the outer rectangle has a ratio of 70 : 100 = 7 : 10. Because 2/3 ≠ 7/10, corresponding sides are not proportional and the two rectangles are not similar.",
+      "difficulty": "Advanced",
+      "topicTag": "Same Shape, Different Size: Similar Figures"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q5",
+      "question": "In a triangular steel roof truss △ABC, a horizontal tie beam DE is welded parallel to the base BC, with D on AB and E on AC. Structural drawings specify AD = (x − 2) m, DB = (x + 1) m, AE = (x − 1) m, and EC = (x + 3) m. What is the total length of side AB?",
+      "options": [
+        "5 m",
+        "6 m",
+        "12 m",
+        "9 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "By the Basic Proportionality Theorem, AD/DB = AE/EC, so (x − 2)/(x + 1) = (x − 1)/(x + 3). Cross-multiplying gives x² + x − 6 = x² − 1, so x = 5, and therefore AB = AD + DB = 3 + 6 = 9 m.",
+      "difficulty": "Advanced",
+      "topicTag": "The Magic of a Parallel Line: Basic Proportionality Theorem"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q6",
+      "question": "A carpenter builds four triangular wooden A-frame supports (△PQR) and nails a crossbar XY across legs PQ and PR. Using the measurements below, in which frame is the crossbar XY guaranteed to be parallel to the base QR?\n• Frame 1: PX = 24 cm, XQ = 36 cm, PY = 30 cm, PR = 70 cm\n• Frame 2: PX = 18 cm, PQ = 45 cm, PY = 24 cm, PR = 60 cm\n• Frame 3: PX = 15 cm, XQ = 25 cm, PY = 20 cm, YR = 30 cm\n• Frame 4: PX = 0.4 m, XQ = 60 cm, PY = 0.5 m, YR = 80 cm",
+      "options": [
+        "Frame 1",
+        "Frame 2",
+        "Frame 3",
+        "Frame 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the converse of the Basic Proportionality Theorem, XY ∥ QR if and only if PX/PQ = PY/PR. In Frame 2, PX/PQ = 18/45 = 2/5 and PY/PR = 24/60 = 2/5, whereas the ratios do not match in the other frames.",
+      "difficulty": "Advanced",
+      "topicTag": "The Magic of a Parallel Line: Basic Proportionality Theorem"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q7",
+      "question": "A tapered storage rack has a trapezoidal cross-section ABCD with top shelf AB parallel to bottom shelf DC. A middle shelf EF is installed parallel to AB and DC, meeting slanted side AD at E and slanted side BC at F. If AE = 36 cm, ED = 24 cm, and the total slanted length BC = 75 cm, what is the length of segment BF?",
+      "options": [
+        "45 cm",
+        "30 cm",
+        "50 cm",
+        "36 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because EF ∥ AB ∥ DC, the Basic Proportionality Theorem gives BF/FC = AE/ED = 36/24 = 3/2. Hence BF = (3/5) × BC = (3/5) × 75 = 45 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "The Magic of a Parallel Line: Basic Proportionality Theorem"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q8",
+      "question": "In a triangular crane-boom frame △ABC, point D lies on AB, while points F and E lie on BC (with F between B and E). Internal steel struts are welded so that DE ∥ AC and DF ∥ AE. If BF = 12 cm and FE = 6 cm, what is the length of segment EC?",
+      "options": [
+        "3 cm",
+        "6 cm",
+        "12 cm",
+        "9 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "Applying the Basic Proportionality Theorem to △ABE (with DF ∥ AE) gives BD/DA = BF/FE, and applying it to △ABC (with DE ∥ AC) gives BD/DA = BE/EC. Thus BF/FE = BE/EC ⇒ 12/6 = (12 + 6)/EC ⇒ EC = 9 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "The Magic of a Parallel Line: Basic Proportionality Theorem"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q9",
+      "question": "A robotics team tests two triangular navigation beacons, △ABC and △PQR. In △ABC, AB = 6 cm, BC = 9 cm, and ∠A = 42°. In △PQR, PQ = 10 cm, QR = 15 cm, and ∠P = 42°. A student concludes △ABC ∼ △PQR by the SAS similarity criterion. Why is this conclusion invalid?",
+      "options": [
+        "The scale factor 3 : 5 is not a whole number, so SAS does not apply.",
+        "The given equal angles ∠A and ∠P are not the included angles between the proportional sides.",
+        "SAS similarity requires all three pairs of sides to be proportional.",
+        "The vertices must be matched as △ABC ∼ △QRP instead of △PQR."
+      ],
+      "correctIndex": 1,
+      "explanation": "Although AB/PQ = 6/10 = 3/5 and BC/QR = 9/15 = 3/5, the SAS similarity criterion requires the equal angles to be the included angles between those proportional sides (∠B and ∠Q), not ∠A and ∠P.",
+      "difficulty": "Advanced",
+      "topicTag": "When Are Two Triangles Similar? AA, SSS, and SAS"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q10",
+      "question": "On a triangular skateboard ramp frame △PQR, a support strut ST is bolted from point S on PQ to point T on PR such that ∠PST = ∠PRQ. If PS = 40 cm, SQ = 60 cm, and PT = 50 cm, what is the length of segment TR?",
+      "options": [
+        "30 cm",
+        "75 cm",
+        "80 cm",
+        "45 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "With common angle ∠P and ∠PST = ∠PRQ, AA similarity gives △PST ∼ △PRQ (S corresponds to R, T corresponds to Q). Thus PS/PR = PT/PQ ⇒ 40/PR = 50/(40 + 60) = 1/2 ⇒ PR = 80 cm, so TR = PR − PT = 80 − 50 = 30 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "When Are Two Triangles Similar? AA, SSS, and SAS"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q11",
+      "question": "A tapered steel security gate has the shape of a trapezium ABCD with top rail AB parallel to bottom rail DC, and diagonal tension cables AC and BD intersecting at O. If AB = 1.8 m, DC = 3.0 m, and segment OA = 1.2 m, what is the total length of diagonal cable AC?",
+      "options": [
+        "2.0 m",
+        "1.92 m",
+        "3.2 m",
+        "2.4 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since AB ∥ DC, alternate interior angles give △OAB ∼ △OCD by AA similarity, so OA/OC = AB/DC. Substituting 1.2/OC = 1.8/3.0 = 3/5 gives OC = 2.0 m, and total diagonal AC = 1.2 + 2.0 = 3.2 m.",
+      "difficulty": "Advanced",
+      "topicTag": "When Are Two Triangles Similar? AA, SSS, and SAS"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q12",
+      "question": "A radio-telescope dish uses two triangular aluminium frames, △ABC and △DEF. Frame △ABC has sides AB = 1.2 m, BC = 1.6 m, and CA = 2.0 m, with ∠A = 53° and ∠B = 90°. Frame △DEF has sides DE = 4.0 m, EF = 2.4 m, and FD = 3.2 m. What is the measure of ∠D?",
+      "options": [
+        "53°",
+        "74°",
+        "90°",
+        "37°"
+      ],
+      "correctIndex": 3,
+      "explanation": "Matching sides in ascending order gives AB/EF = BC/FD = CA/DE = 1/2, so △ABC ∼ △EFD by SSS similarity. Vertex D corresponds to vertex C, and since ∠C = 180° − (90° + 53°) = 37°, it follows that ∠D = 37°.",
+      "difficulty": "Advanced",
+      "topicTag": "When Are Two Triangles Similar? AA, SSS, and SAS"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q13",
+      "question": "A right-angled triangular roof truss △ABC has its 90° angle at the apex B, and a vertical steel king-post BD is dropped perpendicular to the horizontal span AC. If the king-post divides the span into segments AD = 3.6 m and DC = 6.4 m, what is the length of rafter AB?",
+      "options": [
+        "4.8 m",
+        "6.0 m",
+        "8.0 m",
+        "5.0 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because BD ⊥ AC in right △ABC, △ADB ∼ △ABC by AA similarity, giving AB² = AD × AC. Here AC = 3.6 + 6.4 = 10.0 m, so AB = √(3.6 × 10.0) = √36 = 6.0 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting Similar Triangles to Work: Height, Distance, and a New Proof of Pythagoras"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q14",
+      "question": "A 1.5 m tall technician walks away from the base of a 6.0 m tall floodlight pole in an airport hangar at a steady speed of 1.2 m/s. After 5 seconds, what is the length of the technician's shadow on the hangar floor?",
+      "options": [
+        "2.0 m",
+        "1.5 m",
+        "2.5 m",
+        "3.0 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "In 5 s the technician walks 1.2 × 5 = 6.0 m from the pole. By AA similarity, 6.0/1.5 = (6.0 + s)/s ⇒ 4s = 6.0 + s ⇒ 3s = 6.0, so shadow length s = 2.0 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting Similar Triangles to Work: Height, Distance, and a New Proof of Pythagoras"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q15",
+      "question": "To determine the height of a radio mast, a student places a flat mirror horizontally on level ground 18 m from the mast's base and steps 2.4 m further back along the same line. With eye level 1.6 m above the ground, the student sees the exact top of the mast centred in the mirror. Assuming the angle of incidence equals the angle of reflection, what is the height of the radio mast?",
+      "options": [
+        "13.6 m",
+        "10.4 m",
+        "12.0 m",
+        "27.0 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Equal angles of incidence and reflection create two AA-similar right triangles on either side of the mirror. Therefore h/1.6 = 18/2.4 = 7.5, which gives mast height h = 1.6 × 7.5 = 12.0 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting Similar Triangles to Work: Height, Distance, and a New Proof of Pythagoras"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q16",
+      "question": "In a physics lab, a pinhole camera of depth 15 cm is aimed at a vertical test tower standing 45 m away. If the inverted image formed on the screen inside the camera is 4.0 cm tall, what is the actual height of the tower?",
+      "options": [
+        "1.2 m",
+        "3.0 m",
+        "120 m",
+        "12 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "Light rays passing through the pinhole form two AA-similar triangles, so actual height/object distance = image height/camera depth. Thus H/45 m = 4.0 cm/15 cm, giving H = 45 × (4/15) = 12 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting Similar Triangles to Work: Height, Distance, and a New Proof of Pythagoras"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q17",
+      "question": "Two geometrically similar triangular racing sails are cut from carbon-laminate cloth. The smaller sail has an area of 18 m² and a perimeter of 21 m. If the larger sail has an area of 50 m², what is the perimeter of the larger sail?",
+      "options": [
+        "58.3 m",
+        "53 m",
+        "35 m",
+        "28 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "The ratio of areas of similar triangles equals the square of their linear scale factor: k² = 50/18 = 25/9, so k = 5/3. Since perimeter scales linearly by k, the larger sail's perimeter is 21 × (5/3) = 35 m.",
+      "difficulty": "Advanced",
+      "topicTag": "The Area Connection: Areas of Similar Triangles"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q18",
+      "question": "A triangular botanical garden △ABC has a straight stone pathway DE laid parallel to fence BC (D on AB, E on AC) such that AD : DB = 2 : 3. If the triangular flowerbed △ADE has an area of 36 m², what is the area of the remaining trapezoidal lawn DBCE?",
+      "options": [
+        "81 m²",
+        "54 m²",
+        "225 m²",
+        "189 m²"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since DE ∥ BC, △ADE ∼ △ABC with AD/AB = 2/(2 + 3) = 2/5, so Area(△ADE)/Area(△ABC) = (2/5)² = 4/25. Thus Area(△ABC) = 36 × (25/4) = 225 m², and Area(DBCE) = 225 − 36 = 189 m².",
+      "difficulty": "Advanced",
+      "topicTag": "The Area Connection: Areas of Similar Triangles"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q19",
+      "question": "A land surveyor must divide a triangular agricultural plot △PQR into two equal-area halves by installing an irrigation pipe XY parallel to side QR (with X on PQ and Y on PR). What is the ratio PX : XQ?",
+      "options": [
+        "1 : (√2 − 1)",
+        "1 : √2",
+        "1 : 1",
+        "(√2 − 1) : 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because △PXY ∼ △PQR and Area(△PXY)/Area(△PQR) = 1/2, the linear ratio is PX/PQ = 1/√2. Subtracting gives XQ = PQ − PX, so PX : XQ = 1 : (√2 − 1).",
+      "difficulty": "Advanced",
+      "topicTag": "The Area Connection: Areas of Similar Triangles"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q20",
+      "question": "Two similar triangular titanium heat shields are fabricated for a spacecraft. The median of the larger shield is 45 cm, and the corresponding median of the smaller shield is 30 cm. If the protective ceramic coating costs USD 160 for the smaller shield (proportional to surface area), how much will it cost to coat the larger shield?",
+      "options": [
+        "USD 240",
+        "USD 360",
+        "USD 540",
+        "USD 320"
+      ],
+      "correctIndex": 1,
+      "explanation": "For similar triangles, the ratio of areas equals the square of the ratio of corresponding medians: (45/30)² = (3/2)² = 9/4. Since coating cost is proportional to area, the larger shield costs USD 160 × (9/4) = USD 360.",
+      "difficulty": "Advanced",
+      "topicTag": "The Area Connection: Areas of Similar Triangles"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q21",
+      "question": "Two vertical transmission towers of heights 20 m and 30 m stand on level ground. A steel guy-wire runs from the top of the 20 m tower to the base of the 30 m tower, and a second wire runs from the top of the 30 m tower to the base of the 20 m tower. At what height above the ground do the two guy-wires cross?",
+      "options": [
+        "25 m",
+        "24 m",
+        "15 m",
+        "12 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using two pairs of similar right triangles formed by the crossing height h and base distance d gives h/20 + h/30 = 1. Solving gives h = (20 × 30)/(20 + 30) = 600/50 = 12 m, independent of the distance between the towers.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q22",
+      "question": "An architectural skylight has the shape of a trapezium ABCD with parallel edges AB and DC such that AB = 3 × DC. Two diagonal aluminium mullions AC and BD intersect at O. If the triangular pane △COD has an area of 12 m², what is the total area of the skylight ABCD?",
+      "options": [
+        "108 m²",
+        "192 m²",
+        "120 m²",
+        "144 m²"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since AB ∥ DC, △AOB ∼ △COD with scale factor 3, so Area(△AOB) = 3² × 12 = 108 m² and AO/OC = BO/OD = 3. Sharing altitudes with △COD gives Area(△AOD) = Area(△BOC) = 3 × 12 = 36 m², so total area = 12 + 108 + 36 + 36 = 192 m².",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q23",
+      "question": "In a triangular truss panel △PQR right-angled at Q, a perpendicular strut QS is drawn to the hypotenuse PR. If PQ = 15 cm and QR = 20 cm, what is the ratio of the area of △PSQ to the area of △QSR?",
+      "options": [
+        "9 : 16",
+        "9 : 25",
+        "3 : 4",
+        "16 : 25"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because QS ⊥ PR in right △PQR, △PSQ ∼ △QSR by AA similarity, with corresponding hypotenuses PQ = 15 cm and QR = 20 cm. Hence Area(△PSQ)/Area(△QSR) = (15/20)² = (3/4)² = 9/16.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q24",
+      "question": "A triangular glass panel △ABC of area 144 cm² is subdivided by joining the midpoints of its sides to form an inner triangle △DEF. Next, the midpoints of the sides of △DEF are joined to form a smaller triangle △PQR. What is the area of △PQR?",
+      "options": [
+        "36 cm²",
+        "18 cm²",
+        "9 cm²",
+        "12 cm²"
+      ],
+      "correctIndex": 2,
+      "explanation": "Joining the midpoints of a triangle creates an inner similar triangle with scale factor 1/2, which has (1/2)² = 1/4 of the area. Applying this twice gives Area(△PQR) = (1/4) × (1/4) × 144 = 9 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q25",
+      "question": "To measure the width of a river without crossing it, a civil engineer marks point A on the far bank directly opposite point B on the near bank (AB ⊥ BD). Walking 12 m along the straight near bank from B to C, the engineer places a marker, then walks a further 18 m along the bank to D. Walking perpendicular to BD away from the river, the engineer reaches point E (24 m from D) where marker C aligns with A. What is the width AB of the river?",
+      "options": [
+        "16 m",
+        "36 m",
+        "9.6 m",
+        "18 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because ∠ABC = ∠EDC = 90° and ∠ACB = ∠ECD (vertically opposite), △ABC ∼ △EDC by AA similarity. Therefore AB/ED = BC/DC ⇒ AB/24 = 12/18 = 2/3, giving river width AB = 16 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q26",
+      "question": "A digital cinema projector casts a sharp image of a triangular logo from a film slide onto a theatre screen. On the slide, the logo has sides 6 mm, 8 mm, and 10 mm. On the screen, the longest side of the projected logo measures 4.5 m. What is the perimeter of the projected logo on the screen?",
+      "options": [
+        "9.6 m",
+        "10.8 m",
+        "12.0 m",
+        "108 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Converting to common units, the scale factor is 4500 mm ÷ 10 mm = 450. Since the perimeter of the logo on the slide is 6 + 8 + 10 = 24 mm, the projected perimeter is 24 mm × 450 = 10,800 mm = 10.8 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Same Shape, Different Size: Similar Figures"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q27",
+      "question": "Consider the following Assertion (A) and Reason (R) regarding two stained-glass window panes cut as quadrilaterals:\nAssertion (A): A square pane of side 40 cm and a rhombus pane of side 60 cm with one angle measuring 60° are NOT similar figures.\nReason (R): Two polygons with the same number of sides are similar only if their corresponding sides are proportional AND their corresponding angles are equal.",
+      "options": [
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "Both A and R are true, and R is the correct explanation of A",
+        "A is false, because all sides of both panes are in the constant ratio 2 : 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Although all corresponding sides of the square and rhombus are in the constant ratio 40 : 60 = 2 : 3, their corresponding interior angles (90° vs 60° and 120°) are not equal. Both equal corresponding angles and proportional corresponding sides are required for polygon similarity, so R correctly explains A.",
+      "difficulty": "Advanced",
+      "topicTag": "Same Shape, Different Size: Similar Figures"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q28",
+      "question": "An aerospace lab inspects two similar quadrilateral titanium mounting plates such that PQRS ∼ WXYZ. The inspection table records PQ = 12 cm, QR = 18 cm, RS = 14 cm, ∠Q = 105°, and ∠R = 85°. On the larger plate, WX = 20 cm and WZ = 25 cm. What are the length of PS and the measure of ∠Y?",
+      "options": [
+        "PS = 15 cm, ∠Y = 85°",
+        "PS = 15 cm, ∠Y = 105°",
+        "PS = 41.7 cm, ∠Y = 85°",
+        "PS = 18 cm, ∠Y = 85°"
+      ],
+      "correctIndex": 0,
+      "explanation": "From the vertex correspondence PQRS ∼ WXYZ, the scale factor is WX ÷ PQ = 20 ÷ 12 = 5/3, and side WZ corresponds to PS while ∠Y corresponds to ∠R. Thus PS = 25 ÷ (5/3) = 15 cm and ∠Y = ∠R = 85°.",
+      "difficulty": "Advanced",
+      "topicTag": "Same Shape, Different Size: Similar Figures"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q29",
+      "question": "A wind-tunnel engineer tests cross-sectional profiles of aerodynamic fairings. Which of the following pairs of geometric profiles are ALWAYS similar to each other, regardless of their dimensions?",
+      "options": [
+        "Any two isosceles triangles",
+        "Any two right-angled triangles",
+        "Any two rectangles whose perimeters are in the ratio 1 : 2",
+        "Any two regular pentagons"
+      ],
+      "correctIndex": 3,
+      "explanation": "Every regular pentagon has five equal interior angles of 108° and five equal sides, so the ratio of corresponding sides between any two regular pentagons is always constant. Isosceles triangles, right-angled triangles, and rectangles with a given perimeter ratio can have different angles or aspect ratios.",
+      "difficulty": "Advanced",
+      "topicTag": "Same Shape, Different Size: Similar Figures"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q30",
+      "question": "On a triangular suspension-bridge pylon △PQR, a horizontal cross-beam XY is bolted parallel to base QR, with X on PQ and Y on PR. Measurements in metres give PX = x, XQ = x + 3, PY = x − 2, and YR = x − 1. What is the total length of side PQ?",
+      "options": [
+        "9 m",
+        "3 m",
+        "6 m",
+        "12 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "By the Basic Proportionality Theorem, PX/XQ = PY/YR, giving x/(x + 3) = (x − 2)/(x − 1). Cross-multiplying yields x² − x = x² + x − 6, so 2x = 6 and x = 3; hence total side PQ = PX + XQ = 3 + 6 = 9 m.",
+      "difficulty": "Advanced",
+      "topicTag": "The Magic of a Parallel Line: Basic Proportionality Theorem"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q31",
+      "question": "A coastguard radar station at vertex A monitors a triangular shipping zone △ABC with AB = 14 km, AC = 21 km, and BC = 25 km. A patrol boat travels from A along the internal angle bisector of ∠BAC until it reaches buoy D on side BC. How far is buoy D from point B?",
+      "options": [
+        "12.5 km",
+        "15 km",
+        "10 km",
+        "8.3 km"
+      ],
+      "correctIndex": 2,
+      "explanation": "By the Internal Angle Bisector Theorem (a consequence of BPT), BD/DC = AB/AC = 14/21 = 2/3. Dividing BC = 25 km in the ratio 2 : 3 gives BD = (2/5) × 25 = 10 km.",
+      "difficulty": "Advanced",
+      "topicTag": "The Magic of a Parallel Line: Basic Proportionality Theorem"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q32",
+      "question": "Three parallel horizontal girders l₁, l₂, and l₃ cross two inclined steel columns along a stadium roof. On the first column, the girders mark off consecutive segments of lengths 4.8 m and 7.2 m. On the second column, the total length between l₁ and l₃ is 18 m. What is the length of the shorter segment on the second column?",
+      "options": [
+        "6.0 m",
+        "7.2 m",
+        "10.8 m",
+        "12.0 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the intercept property of parallel lines (an extension of BPT), parallel girders divide both columns in the same ratio: 4.8 : 7.2 = 2 : 3. The shorter segment on the second column is therefore (2/5) × 18 = 7.2 m.",
+      "difficulty": "Advanced",
+      "topicTag": "The Magic of a Parallel Line: Basic Proportionality Theorem"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q33",
+      "question": "In a triangular satellite-dish frame △PQR, a central hub O lies inside the triangle and is joined to vertices P, Q, and R by struts OP, OQ, and OR. Points A, B, and C lie on OP, OQ, and OR respectively such that AB ∥ PQ and BC ∥ QR. If OA = 12 cm, AP = 8 cm, and OR = 35 cm, what is the length of OC?",
+      "options": [
+        "14 cm",
+        "17.5 cm",
+        "23.3 cm",
+        "21 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "Applying BPT to △OPQ (AB ∥ PQ) and △OQR (BC ∥ QR) gives OC/CR = OB/BQ = OA/AP = 12/8 = 3/2. Hence OC/OR = 3/(3 + 2) = 3/5, so OC = (3/5) × 35 = 21 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "The Magic of a Parallel Line: Basic Proportionality Theorem"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q34",
+      "question": "Two triangular optical prisms have cross-sections △ABC and △DEF. Lab measurements show AB = 4.5 cm, BC = 6.0 cm, ∠B = 50°, DE = 9.0 cm, DF = 12.0 cm, and ∠D = 50°. Which similarity statement is strictly correct?",
+      "options": [
+        "△ABC ∼ △DEF by SAS",
+        "△ABC ∼ △EDF by SAS",
+        "△ABC ∼ △FDE by SAS",
+        "The triangles are not similar because ∠B ≠ ∠E"
+      ],
+      "correctIndex": 1,
+      "explanation": "The proportional side pairs are AB/ED = 4.5/9.0 = 1/2 and BC/DF = 6.0/12.0 = 1/2, with equal included angles ∠B = ∠D = 50°. Matching vertices in order (A↔E, B↔D, C↔F) gives △ABC ∼ △EDF by SAS similarity.",
+      "difficulty": "Advanced",
+      "topicTag": "When Are Two Triangles Similar? AA, SSS, and SAS"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q35",
+      "question": "In a triangular steel bridge gusset △ABC, a reinforcing rib AD is welded from vertex A to point D on edge BC such that ∠ADC = ∠BAC. If CD = 4 cm and BC = 16 cm, what is the length of side AC?",
+      "options": [
+        "8 cm",
+        "10 cm",
+        "12 cm",
+        "6.4 cm"
+      ],
+      "correctIndex": 0,
+      "explanation": "In △DAC and △ABC, ∠ADC = ∠BAC and ∠C is common, so △DAC ∼ △ABC by AA similarity. Therefore AC/BC = CD/AC, giving AC² = BC × CD = 16 × 4 = 64 and AC = 8 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "When Are Two Triangles Similar? AA, SSS, and SAS"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q36",
+      "question": "Inside a circular telescope mirror cell, two straight tension wires AC and BD intersect at point P. By the inscribed-angle property of circles, ∠CAB = ∠CDB and ∠ABD = ∠ACD. If AP = 6 cm, PC = 10 cm, and BP = 5 cm, what is the length of PD?",
+      "options": [
+        "7.5 cm",
+        "8.3 cm",
+        "12 cm",
+        "9 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "In △APB and △DPC, ∠PAB = ∠PDC (given) and ∠APB = ∠DPC (vertically opposite), so △APB ∼ △DPC by AA similarity. Thus AP/DP = BP/CP, giving 6/DP = 5/10 and DP = 12 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "When Are Two Triangles Similar? AA, SSS, and SAS"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q37",
+      "question": "Two triangular drone wings, △ABC and △PQR, have central stiffening ribs AD and PM drawn as medians to sides BC and QR, respectively. Measurements show AB = 15 cm, BC = 24 cm, AD = 18 cm, PQ = 25 cm, QR = 40 cm, and PM = 30 cm. Which similarity criterion directly proves that △ABD ∼ △PQM first, and what is the resulting scale factor of △ABC to △PQR?",
+      "options": [
+        "SAS similarity; scale factor 3 : 5",
+        "AA similarity; scale factor 3 : 5",
+        "SSS similarity; scale factor 5 : 3",
+        "SSS similarity; scale factor 3 : 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since medians bisect the opposite sides, BD = 12 cm and QM = 20 cm. All three side ratios of △ABD and △PQM equal 3 : 5 (15/25 = 12/20 = 18/30), proving △ABD ∼ △PQM by SSS similarity and establishing a 3 : 5 scale factor for △ABC to △PQR.",
+      "difficulty": "Advanced",
+      "topicTag": "When Are Two Triangles Similar? AA, SSS, and SAS"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q38",
+      "question": "At 3:00 p.m., a vertical meteorological mast of height 12.6 m casts a shadow 8.4 m long on level ground. At the exact same instant, a nearby telecommunications tower casts a shadow 36 m long. How much taller is the telecommunications tower than the meteorological mast?",
+      "options": [
+        "54.0 m",
+        "41.4 m",
+        "24.0 m",
+        "39.6 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Parallel sun rays form similar right triangles, so height/shadow = 12.6/8.4 = 1.5. The tower's height is 1.5 × 36 = 54.0 m, which is 54.0 − 12.6 = 41.4 m taller than the meteorological mast.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting Similar Triangles to Work: Height, Distance, and a New Proof of Pythagoras"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q39",
+      "question": "In proving the Pythagorean theorem for a right-angled navigation triangle △XYZ (right-angled at Y) by dropping perpendicular YM to hypotenuse XZ, an engineer writes the two similarity relations △XMY ∼ △XYZ and △YMZ ∼ △XYZ. Which pair of equations follows directly from these two similarities before adding them together?",
+      "options": [
+        "XY² = XZ × XM and YZ² = XZ × MZ",
+        "XY² = XM × MZ and YZ² = XZ × XM",
+        "XY² = XZ × MZ and YZ² = XZ × XM",
+        "XY² = YM × XZ and YZ² = YM × MZ"
+      ],
+      "correctIndex": 0,
+      "explanation": "From △XMY ∼ △XYZ, corresponding sides give XM/XY = XY/XZ, so XY² = XZ × XM. Similarly, △YMZ ∼ △XYZ gives MZ/YZ = YZ/XZ, so YZ² = XZ × MZ; adding the two yields XY² + YZ² = XZ².",
+      "difficulty": "Advanced",
+      "topicTag": "Putting Similar Triangles to Work: Height, Distance, and a New Proof of Pythagoras"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q40",
+      "question": "A survey drone flying horizontally at an altitude of 120 m above a flat solar farm takes a photograph using a downward-facing camera whose lens sits 24 mm above the flat image sensor. If the sensor is 36 mm wide, what ground width on the solar farm is captured in a single frame?",
+      "options": [
+        "80 m",
+        "144 m",
+        "180 m",
+        "1800 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Light rays through the lens form two similar triangles, so Ground width ÷ Altitude = Sensor width ÷ Lens-to-sensor distance. Thus Ground width = 120 m × (36 mm ÷ 24 mm) = 180 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting Similar Triangles to Work: Height, Distance, and a New Proof of Pythagoras"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q41",
+      "question": "A geologist stands on level ground with her eye 1.5 m above the ground. She sights past the top of a 2.7 m tall vertical ranging pole placed 4.0 m ahead of her so that the top of the pole aligns exactly with the top of a vertical cliff 60 m ahead of her. What is the total height of the cliff above the ground?",
+      "options": [
+        "18.0 m",
+        "40.5 m",
+        "21.0 m",
+        "19.5 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "Above the 1.5 m eye level, the pole rises 2.7 − 1.5 = 1.2 m at a horizontal distance of 4.0 m. By AA similarity, the cliff rises (1.2/4.0) × 60 = 18.0 m above eye level, giving a total height of 18.0 + 1.5 = 19.5 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting Similar Triangles to Work: Height, Distance, and a New Proof of Pythagoras"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q42",
+      "question": "Two similar triangular photovoltaic panels, △ABC and △DEF, have areas 81 cm² and 196 cm² respectively. If the altitude of △ABC from vertex A is 13.5 cm, what is the corresponding altitude of △DEF from vertex D?",
+      "options": [
+        "18.0 cm",
+        "21.0 cm",
+        "32.7 cm",
+        "8.7 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "For similar triangles, the ratio of areas equals the square of the ratio of corresponding altitudes: 81/196 = (13.5/h)². Taking the square root gives 9/14 = 13.5/h, so h = 13.5 × 14 ÷ 9 = 21.0 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "The Area Connection: Areas of Similar Triangles"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q43",
+      "question": "A triangular copper circuit-board blank △PQR has a straight laser cut ST made parallel to base QR, with S on PQ and T on PR such that PS : SQ = 2 : 3. What is the ratio of the area of △PST to the area of trapezium SQRT?",
+      "options": [
+        "4 : 21",
+        "4 : 9",
+        "4 : 25",
+        "2 : 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since PS : SQ = 2 : 3, we have PS : PQ = 2 : 5, and △PST ∼ △PQR gives Area(△PST) : Area(△PQR) = 2² : 5² = 4 : 25. Subtracting gives Area(trapezium SQRT) proportional to 25 − 4 = 21, so the required ratio is 4 : 21.",
+      "difficulty": "Advanced",
+      "topicTag": "The Area Connection: Areas of Similar Triangles"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q44",
+      "question": "An architect designs a courtyard floor with a square marble tile of side length s. Two equilateral triangular brass inlays are then cut: one with its side equal to a side of the square tile, and the second with its side equal to a diagonal of the square tile. What is the ratio of the area of the smaller brass inlay to the area of the larger brass inlay?",
+      "options": [
+        "1 : √2",
+        "1 : 4",
+        "2 : 1",
+        "1 : 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "A square of side s has diagonal s√2, and all equilateral triangles are similar. Therefore, the ratio of their areas equals the square of the side ratio: s² : (s√2)² = 1 : 2.",
+      "difficulty": "Advanced",
+      "topicTag": "The Area Connection: Areas of Similar Triangles"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q45",
+      "question": "A sign-maker produces two similar triangular road signs whose perimeters are 120 cm and 180 cm. If coating the smaller sign requires 160 mL of reflective paint, how much of the same paint is required to coat the larger sign?",
+      "options": [
+        "240 mL",
+        "320 mL",
+        "360 mL",
+        "71 mL"
+      ],
+      "correctIndex": 2,
+      "explanation": "The ratio of perimeters of the similar signs is 120 : 180 = 2 : 3, so the ratio of their surface areas is (2/3)² = 4 : 9. Coating the larger sign therefore requires 160 mL × (9/4) = 360 mL of paint.",
+      "difficulty": "Advanced",
+      "topicTag": "The Area Connection: Areas of Similar Triangles"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q46",
+      "question": "Two triangular solar-sail panels, △ABC and △DBC, share a common central spar BC on opposite sides of it. A diagonal cable connects vertices A and D, crossing spar BC at point O such that AO = 14 cm and DO = 21 cm. If the area of △ABC is 48 cm², what is the area of △DBC?",
+      "options": [
+        "72 cm²",
+        "108 cm²",
+        "32 cm²",
+        "21.3 cm²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dropping perpendiculars from A and D to common base BC forms two AA-similar right triangles with height ratio AE/DF = AO/DO = 14/21 = 2/3. Because △ABC and △DBC share base BC, their areas are in the linear height ratio 2 : 3, so Area(△DBC) = 48 × (3/2) = 72 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q47",
+      "question": "In a laser-optics lab, a horizontal bench PQ is 150 cm long. A laser emitter stands 40 cm vertically above point P, and a target sensor stands 60 cm vertically above point Q. A flat mirror is placed at point M on bench PQ so that the reflected laser beam hits the sensor, making equal angles with the bench. How far from P must the mirror M be placed?",
+      "options": [
+        "75 cm",
+        "60 cm",
+        "90 cm",
+        "50 cm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Because the angle of incidence equals the angle of reflection and both vertical supports are perpendicular to PQ, the two right triangles are similar by AA. Thus PM/(150 − PM) = 40/60 = 2/3, giving 5 × PM = 300 and PM = 60 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q48",
+      "question": "A mechanical linkage forms a parallelogram ABCD with AB = 12 cm and BC = 10 cm. Arm AD is extended past D to point E such that DE = 5 cm, and a tie rod BE crosses arm CD at point F. What is the length of segment DF?",
+      "options": [
+        "6 cm",
+        "8 cm",
+        "4 cm",
+        "3 cm"
+      ],
+      "correctIndex": 2,
+      "explanation": "In parallelogram ABCD, AD = BC = 10 cm so AE = 10 + 5 = 15 cm, and DF ∥ AB. By AA similarity, △EDF ∼ △EAB, so DF/AB = ED/EA, giving DF = 12 × (5/15) = 4 cm.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q49",
+      "question": "A machinist cuts the largest possible square metal plate PQRS from a right-angled triangular sheet △ABC (right-angled at B), with vertex Q at B, P on AB, R on BC, and S on hypotenuse AC. If AB = 12 cm and BC = 24 cm, what is the area of the square plate PQRS?",
+      "options": [
+        "36 cm²",
+        "8 cm²",
+        "48 cm²",
+        "64 cm²"
+      ],
+      "correctIndex": 3,
+      "explanation": "Let the square have side x; then PS ∥ BC gives △APS ∼ △ABC, so (12 − x)/12 = x/24. Solving yields 24 − 2x = x, or x = 8 cm, so the area of the square plate is 8² = 64 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-similar-triangles-s10-q50",
+      "question": "During a structural load test on a triangular truss △ABC, a horizontal brace DE is welded parallel to base BC (with D on AB and E on AC), and diagonals BE and CD intersect at point O. If AD = 6 cm, DB = 4 cm, and the area of △ODE is 18 cm², what is the area of △OBC?",
+      "options": [
+        "30 cm²",
+        "40.5 cm²",
+        "50 cm²",
+        "32 cm²"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since DE ∥ BC, △ADE ∼ △ABC gives DE/BC = AD/AB = 6/(6 + 4) = 3/5. Also △ODE ∼ △OCB by AA similarity (alternate interior angles), so Area(△OBC) = 18 × (5/3)² = 18 × (25/9) = 50 cm².",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    }
+  ]
+}

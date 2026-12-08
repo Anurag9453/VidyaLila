@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-section-formula-and-reflection",
+  "chapterTitle": "Section Formula and Centroid",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 8,
+  "difficulty": "Advanced",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q1",
+      "question": "A railway signal pole P is placed along a straight track between Station A(−4, 7) and Station B(11, −8) such that the distance from A to P is 2/5 of the total distance from A to B. What are the coordinates of the signal pole P?",
+      "options": [
+        "(5, −2)",
+        "(2, 1)",
+        "(6, −6)",
+        "(2, −1)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since AP = (2/5)AB, the remaining segment is PB = (3/5)AB, giving the internal ratio AP : PB = 2 : 3. Applying the section formula: x = (2×11 + 3×(−4))/(2 + 3) = 10/5 = 2 and y = (2×(−8) + 3×7)/(2 + 3) = 5/5 = 1, so P is (2, 1).",
+      "difficulty": "Advanced",
+      "topicTag": "The Point in Between: Section Formula"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q2",
+      "question": "An architect installs two equally spaced decorative lamps dividing a straight garden walkway from gate A(−6, 10) to gate B(3, −8) into three equal segments. Which lamp lies on the y-axis, and what are its coordinates?",
+      "options": [
+        "The lamp closer to A, at (0, 4)",
+        "The lamp closer to B, at (0, 2)",
+        "The lamp closer to B, at (0, −2)",
+        "Neither lamp lies on the y-axis"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trisection points divide AB in the ratios 1 : 2 and 2 : 1. For 2 : 1 (the lamp closer to B), x = (2×3 + 1×(−6))/3 = 0 and y = (2×(−8) + 1×10)/3 = −2, so it lies on the y-axis at (0, −2).",
+      "difficulty": "Advanced",
+      "topicTag": "The Point in Between: Section Formula"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q3",
+      "question": "A delivery drone flies in a straight line from warehouse A(−1, 2) to hub B(11, 18) on a city grid where 1 coordinate unit represents 250 m. If the drone drops a sensor when it is 1.25 km from hub B, what are the coordinates of the drop point?",
+      "options": [
+        "(8, 14)",
+        "(2, 6)",
+        "(5, 10)",
+        "(8.5, 14)"
+      ],
+      "correctIndex": 0,
+      "explanation": "The distance AB = √((11 − (−1))² + (18 − 2)²) = √(144 + 256) = 20 units = 5 km, so 1.25 km from B is 1/4 of AB from B, meaning AP : PB = 3 : 1. By the section formula, P = ((3×11 + 1×(−1))/4, (3×18 + 1×2)/4) = (8, 14).",
+      "difficulty": "Advanced",
+      "topicTag": "The Point in Between: Section Formula"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q4",
+      "question": "Consider a straight solar-panel cable running between junction A(x₁, y₁) and junction B(x₂, y₂) on a rooftop grid.\nAssertion (A): If a point P divides the segment AB internally in the ratio 3 : 2, then P divides the segment BA internally in the ratio 2 : 3.\nReason (R): In the section formula, swapping the endpoints A and B while keeping the ratio m : n unchanged always yields the same point P.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "If AP : PB = 3 : 2, then reversing direction gives BP : PA = 2 : 3, so A is true. However, swapping endpoints while keeping m : n unchanged moves the point to the symmetric position on the segment (unless m = n), so R is false.",
+      "difficulty": "Advanced",
+      "topicTag": "The Point in Between: Section Formula"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q5",
+      "question": "A laser beam follows the straight line 2x + y − 4 = 0 across an optics bench. A glass rod lies along the segment joining A(2, −2) and B(3, 7). In what ratio does the laser beam divide the glass rod AB?",
+      "options": [
+        "9 : 2",
+        "2 : 7",
+        "4 : 9",
+        "2 : 9"
+      ],
+      "correctIndex": 3,
+      "explanation": "Let the laser divide AB in the ratio k : 1, giving P((3k + 2)/(k + 1), (7k − 2)/(k + 1)). Substituting into 2x + y − 4 = 0 yields 2(3k + 2) + (7k − 2) − 4(k + 1) = 0, so 9k − 2 = 0 and k = 2/9 (ratio 2 : 9).",
+      "difficulty": "Advanced",
+      "topicTag": "Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q6",
+      "question": "Four GPS beacons mark the corners of a parallelogram-shaped field in order: A(1, 2), B(4, y), C(x, 6), and D(3, 5). A technician mistakenly sets the midpoint of side AB equal to the midpoint of side CD instead of equating the midpoints of the diagonals. By how much does the technician's value of (x + y) differ from the true value of (x + y)?",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "True diagonals AC and BD share the same midpoint, giving (1 + x)/2 = (4 + 3)/2 ⇒ x = 6 and (2 + 6)/2 = (y + 5)/2 ⇒ y = 3, so x + y = 9. Equating midpoints of AB and CD instead gives x = 2 and y = 9 (sum = 11), which differs by |11 − 9| = 2.",
+      "difficulty": "Advanced",
+      "topicTag": "Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q7",
+      "question": "On a marine radar screen, a cargo ship travels in a straight line from buoy A(−3, 4) to buoy B(5, 8). A student uses the section formula with ratio k : 1 to find where the ship's path crosses the x-axis (y = 0) and obtains k = −1/2. What is the correct physical interpretation of this negative value of k?",
+      "options": [
+        "The segment AB does not cross the x-axis; only its extension meets the x-axis externally in the ratio 1 : 2.",
+        "The segment AB crosses the x-axis internally in the ratio 1 : 2, closer to B.",
+        "The ship is travelling parallel to the x-axis and can never meet it, even if extended.",
+        "The calculation is invalid because the x-axis cannot be reached from the second quadrant."
+      ],
+      "correctIndex": 0,
+      "explanation": "Both A(−3, 4) and B(5, 8) have positive y-coordinates, so the segment AB lies entirely above the x-axis. A negative ratio k = −1/2 indicates external division: only the extended line AB meets the x-axis, externally in the ratio 1 : 2.",
+      "difficulty": "Advanced",
+      "topicTag": "Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q8",
+      "question": "A circular helicopter landing pad has a diameter with one endpoint at A(−2, 5) and its centre at O(2, −1). A warning light is installed at the midpoint of radius OB, where B is the opposite end of the diameter. What are the coordinates of the warning light?",
+      "options": [
+        "(6, −7)",
+        "(0, 2)",
+        "(4, −3)",
+        "(4, −4)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since O(2, −1) is the midpoint of diameter AB, B = (2×2 − (−2), 2×(−1) − 5) = (6, −7). The warning light is the midpoint of OB, which is ((2 + 6)/2, (−1 + (−7))/2) = (4, −4).",
+      "difficulty": "Advanced",
+      "topicTag": "Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q9",
+      "question": "A structural engineer suspends a triangular glass canopy with vertices at A(−5, 4), B(7, −2), and C(4, 10). Three steel cables connect the midpoints D, E, and F of sides AB, BC, and CA to form an inner support triangle DEF. What is the distance between the centroid of the outer canopy ABC and the centroid of the inner triangle DEF?",
+      "options": [
+        "2 units",
+        "0 units",
+        "√5 units",
+        "3 units"
+      ],
+      "correctIndex": 1,
+      "explanation": "The centroid of the triangle formed by joining the midpoints of the sides of any triangle always coincides with the centroid of the original triangle (both are at (2, 4) here). Therefore, the distance between the two centroids is 0 units.",
+      "difficulty": "Advanced",
+      "topicTag": "The Balance Point of a Triangle: Centroid"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q10",
+      "question": "On an automated factory floor, three proximity sensors are mounted at the midpoints of the three sides of a triangular robotic work-zone: D(2, −1), E(5, 3), and F(−1, 4). What are the coordinates of the vertex opposite to the side whose midpoint is D?",
+      "options": [
+        "(2, 2)",
+        "(−4, 0)",
+        "(2, 8)",
+        "(8, −2)"
+      ],
+      "correctIndex": 2,
+      "explanation": "If D, E, and F are the midpoints of sides BC, CA, and AB respectively, then A + B = 2F, C + A = 2E, and B + C = 2D, giving A = E + F − D. Thus A = (5 + (−1) − 2, 3 + 4 − (−1)) = (2, 8).",
+      "difficulty": "Advanced",
+      "topicTag": "The Balance Point of a Triangle: Centroid"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q11",
+      "question": "A triangular kite frame has one vertex at A(−4, 11) and its balance point (centroid) at G(2, 3). A reinforcing spar runs along the median from A to the midpoint M of the opposite side BC. What is the total length of this reinforcing spar AM?",
+      "options": [
+        "10 units",
+        "20 units",
+        "30 units",
+        "15 units"
+      ],
+      "correctIndex": 3,
+      "explanation": "The distance AG = √((2 − (−4))² + (3 − 11)²) = √(36 + 64) = 10 units. Since the centroid G divides the median AM in the ratio AG : GM = 2 : 1, AG = (2/3)AM, so AM = (3/2) × 10 = 15 units.",
+      "difficulty": "Advanced",
+      "topicTag": "The Balance Point of a Triangle: Centroid"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q12",
+      "question": "Three weather stations form a triangle on a meteorological grid at A(k, −5), B(−3, 2k), and C(7, 8). If the centroid of the triangle lies on the line y = x, what is the value of k?",
+      "options": [
+        "k = 1",
+        "k = −1",
+        "k = 7/3",
+        "k = −7"
+      ],
+      "correctIndex": 0,
+      "explanation": "The centroid is G((k − 3 + 7)/3, (−5 + 2k + 8)/3) = ((k + 4)/3, (2k + 3)/3). Since G lies on y = x, we equate the coordinates: (k + 4)/3 = (2k + 3)/3 ⇒ k + 4 = 2k + 3 ⇒ k = 1.",
+      "difficulty": "Advanced",
+      "topicTag": "The Balance Point of a Triangle: Centroid"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q13",
+      "question": "Three distinct telecom towers are planned at A(k, 2 − 2k), B(1 − k, 2k), and C(−4 − k, 6 − 2k) along a straight highway. Setting the triangle area formula to zero yields k = −1 and k = 1/2. Why must k = 1/2 be rejected?",
+      "options": [
+        "Because k = 1/2 makes the triangle area negative instead of zero.",
+        "Because k = 1/2 causes towers A and B to occupy the exact same point (0.5, 1).",
+        "Because k = 1/2 places tower C outside the coordinate plane.",
+        "Because coordinates of collinear points must always be integers."
+      ],
+      "correctIndex": 1,
+      "explanation": "Substituting k = 1/2 gives A(0.5, 1) and B(0.5, 1), meaning A and B coincide at the same location instead of forming three distinct towers. Only k = −1 produces three distinct collinear points: (−1, 4), (2, −2), and (−3, 8).",
+      "difficulty": "Advanced",
+      "topicTag": "Area from Coordinates: Triangles and Quadrilaterals"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q14",
+      "question": "A triangular solar farm has two fixed corners at A(1, 2) and B(5, 2), and its third corner at C(3, k) on a 1 km coordinate grid. If the area of the solar farm must be exactly 10 km², what are all possible values of k?",
+      "options": [
+        "k = 7 only",
+        "k = 7 or k = −7",
+        "k = 7 or k = −3",
+        "k = 12 or k = −8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Base AB lies along y = 2 with length 5 − 1 = 4 km, and the perpendicular height from C(3, k) is |k − 2|. Setting Area = ½ × 4 × |k − 2| = 10 gives |k − 2| = 5, so k − 2 = 5 (k = 7) or k − 2 = −5 (k = −3).",
+      "difficulty": "Advanced",
+      "topicTag": "Area from Coordinates: Triangles and Quadrilaterals"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q15",
+      "question": "A land surveyor records the four corners of a quadrilateral park in counter-clockwise order as A(−2, −1), B(4, −1), C(6, 3), and D(0, 5) on a grid where 1 unit represents 10 m. What is the area of the park in square metres?",
+      "options": [
+        "320 m²",
+        "1600 m²",
+        "6400 m²",
+        "3200 m²"
+      ],
+      "correctIndex": 3,
+      "explanation": "Splitting along diagonal AC gives Area(ΔABC) = ½ × 6 × 4 = 12 sq. units and Area(ΔACD) = ½ |−2(3 − 5) + 6(5 − (−1)) + 0| = 20 sq. units, totalling 32 sq. units. Since 1 unit = 10 m, 1 sq. unit = 10² = 100 m², so the park's area is 32 × 100 = 3200 m².",
+      "difficulty": "Advanced",
+      "topicTag": "Area from Coordinates: Triangles and Quadrilaterals"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q16",
+      "question": "A triangular stained-glass window has vertices A(0, −1), B(2, 1), and C(0, 3) on a metre grid. A gold frame connects the midpoints of all three sides to create a smaller central triangle. What is the ratio of the area of the central triangle to the area of the remaining three corner triangles combined?",
+      "options": [
+        "1 : 3",
+        "1 : 4",
+        "1 : 2",
+        "3 : 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "The triangle formed by joining the midpoints of the sides has area equal to ¼ of the original triangle (1 m² out of 4 m²). The remaining three corner triangles together make up ¾ of the total area (3 m²), giving a ratio of 1 : 3.",
+      "difficulty": "Advanced",
+      "topicTag": "Area from Coordinates: Triangles and Quadrilaterals"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q17",
+      "question": "In a video game design grid, a castle tower stands at P(−3, 5). The designer reflects the tower across the vertical line x = 2 to place a twin tower P', and then reflects P' across the horizontal line y = −1 to place a moat beacon P''. What are the coordinates of P''?",
+      "options": [
+        "(3, −7)",
+        "(7, −7)",
+        "(7, −5)",
+        "(−1, −7)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reflecting P(−3, 5) across x = 2 gives P'(2×2 − (−3), 5) = (7, 5). Reflecting P'(7, 5) across y = −1 gives P''(7, 2×(−1) − 5) = (7, −7).",
+      "difficulty": "Advanced",
+      "topicTag": "The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q18",
+      "question": "A robotic arm calibrates its laser by reflecting a target point P(a, b) first in the x-axis to get Q, and then reflecting Q in the y-axis to get R. Under what condition do P and R coincide, and what single transformation maps P directly to R for any point?",
+      "options": [
+        "P lies anywhere on the x-axis; the single transformation is reflection in y = x.",
+        "P lies anywhere on either axis; the single transformation is reflection in the origin.",
+        "P is at the origin (0, 0) only; the single transformation is reflection in the origin.",
+        "P can be any point; reflecting in both axes always returns P to its starting position."
+      ],
+      "correctIndex": 2,
+      "explanation": "Reflecting P(a, b) in the x-axis gives Q(a, −b), and reflecting Q in the y-axis gives R(−a, −b), which is equivalent to a single reflection in the origin. For P and R to coincide, (a, b) = (−a, −b), which holds only when a = 0 and b = 0, i.e., at the origin (0, 0).",
+      "difficulty": "Advanced",
+      "topicTag": "The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q19",
+      "question": "A decorative fountain is placed at A(3, 4) in a courtyard. Three more fountains are created by reflecting A in the x-axis to get B, in the origin to get C, and in the y-axis to get D. What geometric shape is ABCD, and what is its area?",
+      "options": [
+        "Rectangle of area 12 sq. units",
+        "Rhombus of area 24 sq. units",
+        "Square of area 48 sq. units",
+        "Rectangle of area 48 sq. units"
+      ],
+      "correctIndex": 3,
+      "explanation": "The four fountains are at A(3, 4), B(3, −4), C(−3, −4), and D(−3, 4), forming a rectangle of height 4 − (−4) = 8 units and width 3 − (−3) = 6 units. Its area is 8 × 6 = 48 sq. units.",
+      "difficulty": "Advanced",
+      "topicTag": "The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q20",
+      "question": "On an optical alignment bench, a flat mirror lies parallel to one of the coordinate axes and reflects a light source at A(−4, 3) to an image at A'(−4, −9). Where will the same mirror form the image of a second light source at B(5, −2)?",
+      "options": [
+        "(5, −4)",
+        "(5, 2)",
+        "(5, −8)",
+        "(−5, −2)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because x remains −4 while y changes from 3 to −9, the mirror is the horizontal line through the midpoint of AA': y = (3 + (−9))/2 = −3. Reflecting B(5, −2) across y = −3 gives (5, 2×(−3) − (−2)) = (5, −4).",
+      "difficulty": "Advanced",
+      "topicTag": "The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q21",
+      "question": "A triangular metal plate has vertices A(2, 5), B(6, −1), and C(−2, 2). The entire plate is reflected across the vertical line x = 3. What are the coordinates of the centroid of the reflected plate A'B'C'?",
+      "options": [
+        "(−2, 2)",
+        "(4, 2)",
+        "(2, 4)",
+        "(1, 2)"
+      ],
+      "correctIndex": 1,
+      "explanation": "The centroid of ΔABC is G((2 + 6 − 2)/3, (5 − 1 + 2)/3) = (2, 2). Since reflection preserves the centroid, the centroid of the reflected plate is the reflection of G(2, 2) across x = 3, which is (2×3 − 2, 2) = (4, 2).",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q22",
+      "question": "A straight irrigation canal runs from pump A(−4, 6) to reservoir B(8, −3), crossing the x-axis at P and the y-axis at Q. What is the area of the triangular plot OPQ bounded by the canal and the coordinate axes (where O is the origin)?",
+      "options": [
+        "12 sq. units",
+        "3 sq. units",
+        "6 sq. units",
+        "8 sq. units"
+      ],
+      "correctIndex": 2,
+      "explanation": "At P(x, 0), (−3k + 6)/(k + 1) = 0 ⇒ k = 2, giving x = (2×8 + 1×(−4))/3 = 4, so P is (4, 0). At Q(0, y), (8m − 4)/(m + 1) = 0 ⇒ m = 1/2, giving y = (1×(−3) + 2×6)/3 = 3, so Q is (0, 3); hence Area(ΔOPQ) = ½ × 4 × 3 = 6 sq. units.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q23",
+      "question": "A triangular wildlife reserve has vertices A(−2, 1), B(6, 1), and C(2, 7) on a 1 km grid. A ranger station is built at the centroid G of the reserve, and straight patrol paths connect G to A, B, and C, dividing the reserve into three zones: GAB, GBC, and GCA. What is the area of zone GBC?",
+      "options": [
+        "6 km²",
+        "12 km²",
+        "24 km²",
+        "8 km²"
+      ],
+      "correctIndex": 3,
+      "explanation": "The total area of ΔABC is ½ × (6 − (−2)) × (7 − 1) = ½ × 8 × 6 = 24 km². Joining the centroid G to all three vertices always divides a triangle into three smaller triangles of equal area, so Area(ΔGBC) = 24 ÷ 3 = 8 km².",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q24",
+      "question": "Four survey stakes mark a courtyard at P(−1, 0), Q(2, 4), R(7, 4), and S(4, 0). A student verifies that diagonals PR and QS share the midpoint (3, 2) and concludes PQRS is a parallelogram. Using side and diagonal lengths, which more specific shape is PQRS?",
+      "options": [
+        "A rhombus that is not a square",
+        "A square",
+        "A rectangle that is not a square",
+        "A parallelogram whose adjacent sides are unequal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Every side has length 5 units (PQ = √(3² + 4²) = 5, QR = 5, RS = 5, SP = 5), so PQRS is a rhombus. However, the diagonals have unequal lengths (PR = √80 = 4√5 and QS = √20 = 2√5), so it is a rhombus that is not a square.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q25",
+      "question": "A drone base A(0, 0), relay tower B(6, 0), and weather station C(0, 8) form a triangular flight zone. A new charging pad D is placed at the midpoint of segment BC. Which statement about point D is true?",
+      "options": [
+        "D is the centroid of ΔABC.",
+        "D is equidistant from A, B, and C, at a distance of 5 units from each.",
+        "The area of ΔABD is half the area of ΔACD.",
+        "D is closer to A than to B or C."
+      ],
+      "correctIndex": 1,
+      "explanation": "The midpoint of hypotenuse BC is D((6 + 0)/2, (0 + 8)/2) = (3, 4). Computing distances gives DA = √(3² + 4²) = 5, DB = √(3² + (−4)²) = 5, and DC = √((−3)² + 4²) = 5, confirming that the midpoint of a right triangle's hypotenuse is equidistant from all three vertices.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q26",
+      "question": "A cable car runs along a straight mountain ridge from Base Station A(−6, 10) to Summit Station B(9, −5). An emergency support tower P is positioned on the ridge such that AP is 3/5 of the total length AB. A technician mistakenly swaps the endpoints A and B in the section formula, obtaining P' instead of P. What is the distance between the true position P and the mistaken position P'?",
+      "options": [
+        "3 units",
+        "3√2 units",
+        "5√2 units",
+        "6 units"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since AP = (3/5)AB, P divides AB in the ratio 3 : 2, giving P((3×9 + 2×(−6))/5, (3×(−5) + 2×10)/5) = (3, 1). Swapping A and B gives P'(0, 4), so PP' = √((3 − 0)² + (1 − 4)²) = √18 = 3√2 units.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: The Point in Between: Section Formula"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q27",
+      "question": "A straight high-speed rail track connects Depot A(−8, 2) to Terminal B(12, 12). Engineers divide AB into 5 equal intervals using four signal posts S₁, S₂, S₃, and S₄ in order from A to B. A maintenance shed M is built exactly halfway between S₁ and S₄. Which statement about M is TRUE?",
+      "options": [
+        "M coincides with S₂ at (0, 6)",
+        "M coincides with S₃ at (4, 8)",
+        "M is at (2, 7), which is the exact midpoint of AB",
+        "M is at (2, 6), closer to A than to B"
+      ],
+      "correctIndex": 2,
+      "explanation": "S₁ divides AB in the ratio 1 : 4 giving (−4, 4), and S₄ divides AB in the ratio 4 : 1 giving (8, 10). Their midpoint is ((−4 + 8)/2, (4 + 10)/2) = (2, 7), which is also the midpoint of AB because S₁ and S₄ are symmetrically placed along AB.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: The Point in Between: Section Formula"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q28",
+      "question": "A horizontal conveyor belt in a bottling plant connects Station A(−7, k) to Station B(13, k), where k is a non-zero constant. Two optical scanners P and Q divide segment AB internally in the ratios 1 : 3 and 3 : 1 respectively. What is the ratio of the distance PQ to the total length AB?",
+      "options": [
+        "1 : 2, independent of k",
+        "1 : 3, independent of k",
+        "2 : 3, independent of k",
+        "Depends on the value of k"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using the section formula, P is at ((1×13 + 3×(−7))/4, k) = (−2, k) and Q is at ((3×13 + 1×(−7))/4, k) = (8, k). Thus PQ = 8 − (−2) = 10 and AB = 13 − (−7) = 20, giving PQ : AB = 1 : 2 regardless of k.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: The Point in Between: Section Formula"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q29",
+      "question": "On a satellite tracking map, a straight path connects Checkpoint A(2, −3) and Checkpoint B(10, 5). A student claims that P(−2, −7) divides segment AB internally in the ratio 1 : 3 because AP = 4√2 and PB = 12√2, giving AP : PB = 1 : 3. Why is the student's claim INCORRECT?",
+      "options": [
+        "The three points A, B, and P are not collinear",
+        "The distance AP is 8√2, not 4√2",
+        "The ratio AP : PB should be 3 : 1 instead of 1 : 3",
+        "P lies on line AB extended beyond A, so it does not divide segment AB internally"
+      ],
+      "correctIndex": 3,
+      "explanation": "Here AB = 8√2, AP = 4√2, and PB = 12√2, so AP + PB = 16√2 ≠ AB; instead PB − AP = AB. Therefore P lies on the line AB extended beyond A and does not divide segment AB internally.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: The Point in Between: Section Formula"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q30",
+      "question": "A straight hiking trail runs from Camp A(−3, 4) to Lookout B(5, 8) on a park grid where the x-axis represents a river. A student applies the section formula with y = 0 to find the ratio k : 1 in which the river divides segment AB and obtains k = −1/2. What does this negative value of k signify?",
+      "options": [
+        "The river divides segment AB internally in the ratio 1 : 2 from B to A",
+        "Segment AB does not cross the river; only the line AB extended beyond A meets the x-axis",
+        "The trail is parallel to the river and never meets it even when extended",
+        "An arithmetic error occurred because ratios in coordinate geometry are always positive"
+      ],
+      "correctIndex": 1,
+      "explanation": "Setting y = (8k + 4)/(k + 1) = 0 yields k = −1/2. Because both A(−3, 4) and B(5, 8) have positive y-coordinates (same side of the x-axis), segment AB does not cross the river; only the extended line meets it beyond A.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q31",
+      "question": "Three corner pillars of a parallelogram-shaped pavilion are fixed on a blueprint at A(1, 2), B(5, 3), and C(3, 7), without specifying which pair forms a diagonal. How many distinct positions are possible for the fourth corner pillar D, and which coordinate pair is NOT one of them?",
+      "options": [
+        "3 positions; (3, 6) is not one of them",
+        "3 positions; (−1, 6) is not one of them",
+        "3 positions; (7, 8) is not one of them",
+        "Only 1 position; D must be at (−1, 6)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Depending on whether AC, AB, or BC is chosen as the diagonal, the fourth vertex D is A + C − B = (−1, 6), A + B − C = (3, −2), or B + C − A = (7, 8). Hence there are 3 valid positions, and (3, 6) is not one of them.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q32",
+      "question": "A straight fibre-optic cable connects Server A(−2, 3) to Server B(6, −5). A diagnostic laser along the line 3x − y + c = 0 intersects the cable at a point P such that AP : PB = 3 : 1. What is the value of c?",
+      "options": [
+        "c = −9",
+        "c = 1",
+        "c = −15",
+        "c = 15"
+      ],
+      "correctIndex": 2,
+      "explanation": "The point P dividing AB in the ratio 3 : 1 is ((3×6 + 1×(−2))/4, (3×(−5) + 1×3)/4) = (4, −3). Substituting (4, −3) into 3x − y + c = 0 gives 12 − (−3) + c = 0, so c = −15.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q33",
+      "question": "Four anchor bolts on a steel bridge plate are placed in order at A(0, 0), B(5, 0), C(8, 4), and D(3, 4). An inspector verifies that the midpoints of diagonals AC and BD both equal (4, 2) and concludes the plate is a rectangle. What additional check is required, and what is the true shape of ABCD?",
+      "options": [
+        "Check diagonal lengths; since AC = √80 ≠ BD = √20, ABCD is a rhombus, not a rectangle",
+        "No additional check is needed; coinciding diagonal midpoints always guarantee a rectangle",
+        "Check side lengths; since AB = 5 and BC = 5, ABCD must be a square",
+        "Check diagonal lengths; since AC = BD = √80, ABCD is indeed a rectangle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Coinciding diagonal midpoints only prove that ABCD is a parallelogram. Computing the diagonals gives AC = √(8² + 4²) = √80 and BD = √((−2)² + 4²) = √20; since AC ≠ BD and all four sides equal 5, ABCD is a rhombus, not a rectangle.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q34",
+      "question": "A triangular solar sail has vertices A, B, and C with its balance point (centroid) at G(4, −3). Engineers attach three secondary struts at points P, Q, and R that divide sides AB, BC, and CA respectively in the same ratio 1 : 3 (so AP : PB = BQ : QC = CR : RA = 1 : 3). What are the coordinates of the centroid of triangle PQR?",
+      "options": [
+        "(1, −3/4)",
+        "(3, −9/4)",
+        "(4, −3)",
+        "Cannot be determined without knowing the vertices A, B, and C"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using the section formula, P = (3A + B)/4, Q = (3B + C)/4, and R = (3C + A)/4. Averaging gives (P + Q + R)/3 = (4A + 4B + 4C)/12 = (A + B + C)/3, so the centroid of ΔPQR is identical to G(4, −3).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: The Balance Point of a Triangle: Centroid"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q35",
+      "question": "A triangular drone landing deck has vertices A(−1, 8), B(4, −1), and an unknown third vertex C. The midpoint of side BC is M(5, 2). What are the coordinates of the centroid G of the deck and the third vertex C?",
+      "options": [
+        "G(2, 5) and C(6, 5)",
+        "G(3, 4) and C(6, 5)",
+        "G(3, 4) and C(9, 1)",
+        "G(1, 6) and C(6, 5)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since M(5, 2) is the midpoint of B(4, −1) and C(x, y), we get x = 2(5) − 4 = 6 and y = 2(2) − (−1) = 5, so C = (6, 5). The centroid G divides median AM in the ratio 2 : 1, giving G((2×5 + 1×(−1))/3, (2×2 + 1×8)/3) = (3, 4).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: The Balance Point of a Triangle: Centroid"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q36",
+      "question": "In a physics lab, a triangular metal lamina has two fixed vertices at A(−4, 2) and B(10, −6), while the third vertex C(p, q) is adjusted so that the balance point (centroid) G lies on the y-axis at a distance of 2 units above the x-axis. What are the coordinates of C?",
+      "options": [
+        "(−6, −2)",
+        "(6, 10)",
+        "(−6, 6)",
+        "(−6, 10)"
+      ],
+      "correctIndex": 3,
+      "explanation": "The centroid lies on the y-axis at a distance of 2 units above the x-axis, so G = (0, 2). Setting (−4 + 10 + p)/3 = 0 and (2 − 6 + q)/3 = 2 gives p = −6 and q = 10.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: The Balance Point of a Triangle: Centroid"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q37",
+      "question": "Consider the following statements about three radar buoys placed on a coordinate grid:\nAssertion (A): If three points A(x₁, y₁), B(x₂, y₂), and C(x₃, y₃) are collinear, the point G((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3) still lies on the same straight line.\nReason (R): Any three collinear points form a valid triangle whose centroid is given by ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3).\nWhich option is correct?",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 2,
+      "explanation": "If A, B, and C satisfy ax + by + c = 0, averaging the three equations shows that ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3) also satisfies ax + by + c = 0, so Assertion (A) is true. However, three collinear points do not form a triangle, making Reason (R) false.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: The Balance Point of a Triangle: Centroid"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q38",
+      "question": "A triangular greenhouse plot has two fixed corners at A(1, 3) and B(5, 1), and a third corner C(k, 7) constrained to lie on the fence line y = 7. The plot must have an exact area of 10 m². How many valid positions for C exist, and what are the values of k?",
+      "options": [
+        "One position: k = 3",
+        "Two positions: k = 3 or k = −17",
+        "Two positions: k = 3 or k = −3",
+        "Two positions: k = 17 or k = −3"
+      ],
+      "correctIndex": 1,
+      "explanation": "The triangle area is (1/2)|1(1 − 7) + 5(7 − 3) + k(3 − 1)| = (1/2)|14 + 2k| = |7 + k|. Solving |7 + k| = 10 gives 7 + k = 10 or 7 + k = −10, yielding two valid values: k = 3 or k = −17.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Area from Coordinates: Triangles and Quadrilaterals"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q39",
+      "question": "A land surveyor maps four boundary stones of a plot in counter-clockwise order at P(0, 0), Q(6, 0), R(4, 5), and S(0, 4). A junior assistant mistakenly lists the vertices as P, R, Q, S and computes the area as Area(ΔPRQ) + Area(ΔPQS). How does the assistant's result compare to the true area of quadrilateral PQRS?",
+      "options": [
+        "The assistant gets the same area of 23 sq units because vertex order does not affect area",
+        "The assistant gets 3 sq units because the two triangles cancel out",
+        "The assistant gets 19 sq units, underestimating the true area of 23 sq units by 4 sq units",
+        "The assistant gets 27 sq units, overestimating the true area of 23 sq units by 4 sq units"
+      ],
+      "correctIndex": 3,
+      "explanation": "Splitting PQRS correctly along diagonal PR gives Area(ΔPQR) + Area(ΔPRS) = 15 + 8 = 23 sq units. Treating side PQ as a diagonal instead gives Area(ΔPRQ) + Area(ΔPQS) = 15 + 12 = 27 sq units, overestimating the true area by 4 sq units due to overlap.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Area from Coordinates: Triangles and Quadrilaterals"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q40",
+      "question": "In an optics lab, a straight laser beam from a source at (a, 0) on the x-axis to a detector at (0, b) on the y-axis (where a ≠ 0 and b ≠ 0) passes through a pinhole at (2, 3). Which equation MUST relate a and b?",
+      "options": [
+        "2/a + 3/b = 1",
+        "3/a + 2/b = 1",
+        "a/2 + b/3 = 1",
+        "2a + 3b = ab"
+      ],
+      "correctIndex": 0,
+      "explanation": "For (a, 0), (0, b), and (2, 3) to be collinear, the area is zero: a(b − 3) + 0(3 − 0) + 2(0 − b) = 0, which simplifies to ab = 3a + 2b. Dividing both sides by ab (since a ≠ 0, b ≠ 0) gives 2/a + 3/b = 1.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Area from Coordinates: Triangles and Quadrilaterals"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q41",
+      "question": "A triangular agricultural field has vertices A(−2, −1), B(6, 3), and C(2, 10) on a grid where 1 unit represents 10 m. A water tank is placed at the centroid G of the field, and fences connect G to A and G to B to enclose section GAB. What is the area of section GAB in square metres?",
+      "options": [
+        "120 m²",
+        "1,800 m²",
+        "3,600 m²",
+        "1,200 m²"
+      ],
+      "correctIndex": 3,
+      "explanation": "The area of ΔABC is (1/2)|−2(3 − 10) + 6(10 + 1) + 2(−1 − 3)| = 36 sq units, and the centroid divides a triangle into three equal-area triangles, so Area(ΔGAB) = 36/3 = 12 sq units. Since 1 grid unit = 10 m, 1 sq unit = 100 m², giving 12 × 100 = 1,200 m².",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Area from Coordinates: Triangles and Quadrilaterals"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q42",
+      "question": "On a computer graphics canvas, a sprite at P(2, 5) is first reflected across the vertical line x = 4 to obtain P₁, and then P₁ is reflected across the vertical line x = 1 to obtain P₂. If the order of the two reflections were reversed (first across x = 1, then across x = 4) to obtain Q₂, what is the distance between P₂ and Q₂?",
+      "options": [
+        "0 units, because reflections in parallel lines commute",
+        "6 units",
+        "12 units",
+        "8 units"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reflecting P(2, 5) across x = 4 gives P₁(6, 5), and then across x = 1 gives P₂(2(1) − 6, 5) = (−4, 5). Reversing the order maps P(2, 5) → Q₁(0, 5) → Q₂(8, 5), so the distance P₂Q₂ = |8 − (−4)| = 12 units.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q43",
+      "question": "A laser sensor at P(−3, 2) on a lab optical table is reflected across the line x = 1 to get P', and then P' is reflected across the line y = −2 to get P''. What is the midpoint of segment PP''?",
+      "options": [
+        "(0, 0)",
+        "(1, −2)",
+        "(−1, 2)",
+        "(2, −4)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reflecting P(−3, 2) across x = 1 gives P'(2(1) − (−3), 2) = (5, 2), and reflecting P'(5, 2) across y = −2 gives P''(5, 2(−2) − 2) = (5, −6). The midpoint of P(−3, 2) and P''(5, −6) is (1, −2), which is the intersection of the two mirror lines.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q44",
+      "question": "In an architectural CAD drawing, a point P(a − 3, 2b + 1) remains invariant when reflected in the line x = 5, and its reflection in the x-axis is (5, −7). What is the value of a + b?",
+      "options": [
+        "4",
+        "6",
+        "11",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Because P is invariant under reflection in x = 5, it must lie on x = 5, so a − 3 = 5 → a = 8. Its reflection in the x-axis is (5, −(2b + 1)) = (5, −7), giving 2b + 1 = 7 → b = 3, and hence a + b = 11.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q45",
+      "question": "A triangular traffic island has vertices A(2, 1), B(6, 1), and C(4, 5). Its mirror image across the line y = 1 is triangle A'B'C'. What is the shape and total area of the combined quadrilateral ACBC'?",
+      "options": [
+        "Rhombus with area 16 sq units",
+        "Square with area 16 sq units",
+        "Rhombus with area 32 sq units",
+        "Kite (not a rhombus) with area 16 sq units"
+      ],
+      "correctIndex": 0,
+      "explanation": "A(2, 1) and B(6, 1) lie on y = 1 and stay fixed, while C(4, 5) reflects to C'(4, −3). All four sides AC, BC, AC', and BC' equal √20 = 2√5, while the perpendicular diagonals have unequal lengths AB = 4 and CC' = 8, forming a rhombus of area (1/2) × 4 × 8 = 16 sq units.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q46",
+      "question": "A triangular brass wall plaque has vertices A(1, 4), B(5, −2), and C(3, 7). The plaque is reflected across the vertical line x = −1 to create a matching piece A'B'C'. What is the distance between the centroid G of ΔABC and the centroid G' of ΔA'B'C'?",
+      "options": [
+        "4 units",
+        "6 units",
+        "2 units",
+        "8 units"
+      ],
+      "correctIndex": 3,
+      "explanation": "The centroid of ΔABC is G((1 + 5 + 3)/3, (4 − 2 + 7)/3) = (3, 3). Since reflection preserves centroids, G' is the reflection of G(3, 3) across x = −1, which is (2(−1) − 3, 3) = (−5, 3), giving GG' = |3 − (−5)| = 8 units.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q47",
+      "question": "On a wildlife sanctuary map, a triangular reserve has vertices A(0, 0), B(10, 0), and C(4, 12). A straight service road runs from vertex A to a ranger post P on side BC such that BP : PC = 1 : 3. What is the area of the smaller triangular region ΔABP?",
+      "options": [
+        "15 sq units",
+        "20 sq units",
+        "30 sq units",
+        "45 sq units"
+      ],
+      "correctIndex": 0,
+      "explanation": "The area of ΔABC is (1/2) × 10 × 12 = 60 sq units. Because ΔABP and ΔAPC share the same altitude from A to BC, their areas are in the ratio BP : PC = 1 : 3, so Area(ΔABP) = (1/4) × 60 = 15 sq units.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q48",
+      "question": "A delivery courier at A(1, 3) must pick up a parcel from a drop-box P located on the x-axis (y = 0) and then deliver it to B(9, 5). Using reflection across the x-axis, what are the coordinates of the optimal drop-box point P that minimises the total travel distance AP + PB?",
+      "options": [
+        "(5, 0)",
+        "(4, 0)",
+        "(6, 0)",
+        "(3, 0)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reflecting B(9, 5) across the x-axis gives B'(9, −5); the shortest path AP + PB occurs where segment AB' crosses the x-axis. Setting y = 0 in the section formula gives ratio 3 : 5, so x = (3×9 + 5×1)/8 = 4, giving P(4, 0).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q49",
+      "question": "On a marine navigation chart, buoys A(−1, 1), B(3, −3), C(7, 5), and D(x, y) form a parallelogram ABCD in order. What are the coordinates of the centroid of triangle ACD?",
+      "options": [
+        "(3, 3)",
+        "(3, 1)",
+        "(4, 5)",
+        "(3, 5)"
+      ],
+      "correctIndex": 3,
+      "explanation": "In parallelogram ABCD, the midpoints of AC and BD coincide at (3, 3), giving D(2×3 − 3, 2×3 − (−3)) = (3, 9). The centroid of ΔACD is ((−1 + 7 + 3)/3, (1 + 5 + 9)/3) = (3, 5).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s8-q50",
+      "question": "A drone logs three waypoints at P(−2, 1), Q(2, 3), and R(6, 5). The operator reflects all three waypoints in the origin to obtain P', Q', and R', and instructs the navigation software to compute the area of triangle P'Q'R'. What value will the software output, and why?",
+      "options": [
+        "0 sq units, because P, Q, and R are collinear and reflection preserves collinearity",
+        "4 sq units, because reflecting in the origin reverses orientation and creates a non-zero area",
+        "−4 sq units, because all coordinates change sign under reflection in the origin",
+        "8 sq units, because the distances between waypoints double after reflection"
+      ],
+      "correctIndex": 0,
+      "explanation": "Since Q(2, 3) is the midpoint of P(−2, 1) and R(6, 5), the three waypoints are collinear with area 0. Reflection in the origin preserves distances and collinearity, so P', Q', and R' are also collinear and enclose an area of 0 sq units.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    }
+  ]
+}

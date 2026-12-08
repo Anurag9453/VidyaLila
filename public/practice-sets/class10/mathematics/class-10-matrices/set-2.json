@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-matrices",
+  "chapterTitle": "Matrices",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 2,
+  "difficulty": "Basic",
+  "durationMinutes": 45,
+  "questions": [
+    {
+      "id": "class-10-matrices-s2-q1",
+      "question": "A city bus depot records the number of morning and evening buses running on 3 different routes (North, Central, South) in a matrix with 2 rows (Morning, Evening) and 3 columns (North, Central, South). What is the order of this matrix?",
+      "options": [
+        "3 × 2",
+        "2 × 3",
+        "6 × 1",
+        "2 + 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "The order of a matrix is always written as (number of rows) × (number of columns). Since the table has 2 rows and 3 columns, its order is 2 × 3.",
+      "difficulty": "Basic",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s2-q2",
+      "question": "A sports club tracks goals scored by 2 players across 3 matches in the matrix G = [ 5  0  3 ; 1  4  2 ], where semicolons separate rows. What is the value of the element g₂₃?",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "In element notation gᵢⱼ, the first subscript i gives the row and the second subscript j gives the column. Reading Row 2, Column 3 of G gives 2.",
+      "difficulty": "Basic",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s2-q3",
+      "question": "An architect arranges exactly 12 solar panels in a rectangular grid represented by a matrix. Which of the following CANNOT be the order of this matrix?",
+      "options": [
+        "3 × 4",
+        "2 × 6",
+        "1 × 12",
+        "3 × 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "A matrix of order m × n contains exactly m × n elements. Since 3 × 5 = 15 ≠ 12, a 3 × 5 grid cannot hold exactly 12 solar panels.",
+      "difficulty": "Basic",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s2-q4",
+      "question": "A weather station logs daily noon temperatures (°C) for 4 consecutive days in a single vertical matrix T = [ 28 ; 30 ; 27 ; 29 ] of order 4 × 1. What type of matrix is T?",
+      "options": [
+        "Column matrix",
+        "Row matrix",
+        "Square matrix",
+        "Diagonal matrix"
+      ],
+      "correctIndex": 0,
+      "explanation": "A matrix with only one column (order m × 1) is called a column matrix. Because T has 4 rows and 1 column, it is a column matrix.",
+      "difficulty": "Basic",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s2-q5",
+      "question": "A nutritionist stores the protein and fibre (in grams) of two snacks in the 2 × 2 matrix N = [ 6  4 ; 9  2 ]. To switch rows and columns for a new chart, she forms the transpose matrix Nᵀ. What is Nᵀ?",
+      "options": [
+        "[ 4  6 ; 2  9 ]",
+        "[ 6  9 ; 4  2 ]",
+        "[ 9  2 ; 6  4 ]",
+        "[ 2  4 ; 9  6 ]"
+      ],
+      "correctIndex": 1,
+      "explanation": "The transpose Nᵀ is formed by interchanging the rows and columns of N. Row 1 [ 6  4 ] becomes Column 1, and Row 2 [ 9  2 ] becomes Column 2, giving [ 6  9 ; 4  2 ].",
+      "difficulty": "Basic",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s2-q6",
+      "question": "Two automated factory scales display identical weight readings in matching 2 × 1 matrices: [ x + 3 ; 10 ] = [ 8 ; 2y ]. What are the values of x and y?",
+      "options": [
+        "x = 5, y = 5",
+        "x = 11, y = 20",
+        "x = 5, y = 20",
+        "x = 11, y = 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Two matrices of the same order are equal if and only if their corresponding elements are equal. Solving x + 3 = 8 gives x = 5, and solving 2y = 10 gives y = 5.",
+      "difficulty": "Basic",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s2-q7",
+      "question": "A bakery records morning pastry sales in a 2 × 3 matrix M and afternoon pastry sales in a 3 × 2 matrix A. Can the bakery compute the combined sales matrix M + A?",
+      "options": [
+        "Yes, and the result has order 2 × 2",
+        "Yes, and the result has order 3 × 3",
+        "No, because M and A do not have the same order",
+        "Yes, because both matrices contain 6 elements"
+      ],
+      "correctIndex": 2,
+      "explanation": "Two matrices can be added or subtracted only if they have the exact same order. Since M is 2 × 3 and A is 3 × 2, their orders differ and M + A is undefined.",
+      "difficulty": "Basic",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s2-q8",
+      "question": "A cinema records ticket sales (Adult, Child) for two screens on Saturday as S = [ 45  30 ; 25  40 ] and on Sunday as U = [ 55  20 ; 35  15 ]. What is the weekend total matrix S + U?",
+      "options": [
+        "[ 100  50 ; 60  55 ]",
+        "[ 100  50 ; 55  60 ]",
+        "[ 90  50 ; 60  55 ]",
+        "[ 10  10 ; 10  25 ]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Matrix addition adds corresponding elements in the same positions: [ 45+55  30+20 ; 25+35  40+15 ] = [ 100  50 ; 60  55 ].",
+      "difficulty": "Basic",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s2-q9",
+      "question": "A chemistry lab logs initial solution temperatures (°C) in A = [ 20  15 ; 18  22 ] and final temperatures after cooling in B = [ 12  19 ; 18  14 ]. What is the temperature change matrix B − A?",
+      "options": [
+        "[ 8  −4 ; 0  8 ]",
+        "[ 8  4 ; 0  8 ]",
+        "[ −8  −4 ; 0  −8 ]",
+        "[ −8  4 ; 0  −8 ]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Subtract each element of A from the corresponding element of B: [ 12−20  19−15 ; 18−18  14−22 ] = [ −8  4 ; 0  −8 ].",
+      "difficulty": "Basic",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s2-q10",
+      "question": "A delivery company's net fuel cost (in dollars) across two routes is F = [ 12  −3 ; 8  5 ], where a negative entry represents a fuel rebate. If all costs and rebates triple during a peak week, what is the new matrix 3F?",
+      "options": [
+        "[ 36  −3 ; 8  5 ]",
+        "[ 15  0 ; 11  8 ]",
+        "[ 36  −9 ; 24  15 ]",
+        "[ 36  9 ; 24  15 ]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiplying a matrix by a scalar multiplies every element in the matrix by that scalar: 3 × [ 12  −3 ; 8  5 ] = [ 36  −9 ; 24  15 ].",
+      "difficulty": "Basic",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s2-q11",
+      "question": "A logistics planner has a matrix P of order 2 × 3 (warehouses × products) and a matrix Q of order 3 × 4 (products × stores). Is the matrix product PQ defined, and if so, what is its order?",
+      "options": [
+        "Yes, with order 3 × 3",
+        "Yes, with order 2 × 4",
+        "Yes, with order 4 × 2",
+        "No, because P and Q do not have the same order"
+      ],
+      "correctIndex": 1,
+      "explanation": "The product PQ is defined when the number of columns in P equals the number of rows in Q (both are 3), and the resulting order is (rows of P) × (columns of Q) = 2 × 4.",
+      "difficulty": "Basic",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s2-q12",
+      "question": "An electronics shop stores item quantities in a 2 × 3 matrix A and prices in a 2 × 2 matrix B. Why can the shop NOT calculate the matrix product AB?",
+      "options": [
+        "Matrix A is not a square matrix",
+        "Matrix B has fewer rows than columns",
+        "The number of rows of A (2) equals the number of rows of B (2)",
+        "The number of columns of A (3) does not equal the number of rows of B (2)"
+      ],
+      "correctIndex": 3,
+      "explanation": "For AB to be defined, the number of columns in A must equal the number of rows in B. Here A has 3 columns while B has 2 rows, so they cannot be paired.",
+      "difficulty": "Basic",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s2-q13",
+      "question": "A commuter buys 3 bus tickets and 2 train tickets, represented by Q = [ 3  2 ]. The ticket prices (in dollars) are stored in P = [ 4 ; 7 ]. What is the total cost matrix QP?",
+      "options": [
+        "[ 12  14 ]",
+        "[ 29 ]",
+        "[ 26 ]",
+        "[ 16 ]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply matching entries of the row in Q and the column in P and sum them: QP = [ 3×4 + 2×7 ] = [ 12 + 14 ] = [ 26 ].",
+      "difficulty": "Basic",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s2-q14",
+      "question": "A café sells coffee at 3 dollars and tea at 2 dollars, written as price matrix P = [ 3 ; 2 ]. Morning and afternoon cup counts are C = [ 4  5 ; 2  6 ]. What is the revenue matrix CP?",
+      "options": [
+        "[ 22 ; 18 ]",
+        "[ 23 ; 22 ]",
+        "[ 12  10 ; 6  12 ]",
+        "[ 22  18 ]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiplying a 2 × 2 matrix by a 2 × 1 matrix produces a 2 × 1 matrix: Row 1 gives 4×3 + 5×2 = 22 and Row 2 gives 2×3 + 6×2 = 18, so CP = [ 22 ; 18 ].",
+      "difficulty": "Basic",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s2-q15",
+      "question": "A robot's two-step coordinate transformation uses matrices A = [ 1  2 ; 0  3 ] and B = [ 2  1 ; 4  0 ]. What is the product matrix AB?",
+      "options": [
+        "[ 2  2 ; 0  0 ]",
+        "[ 10  12 ; 1  0 ]",
+        "[ 2  7 ; 4  8 ]",
+        "[ 10  1 ; 12  0 ]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pair each row of A with each column of B: AB = [ 1×2+2×4  1×1+2×0 ; 0×2+3×4  0×1+3×0 ] = [ 10  1 ; 12  0 ].",
+      "difficulty": "Basic",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s2-q16",
+      "question": "A drone flight planner works with a 2 × 3 waypoint matrix A and a 3 × 1 velocity matrix B. Which statement about the products AB and BA is correct?",
+      "options": [
+        "Both AB and BA are defined and equal",
+        "Both AB and BA are defined, but have different orders",
+        "AB is defined (order 2 × 1), while BA is not defined",
+        "BA is defined (order 3 × 3), while AB is not defined"
+      ],
+      "correctIndex": 2,
+      "explanation": "For AB, the columns of A (3) match the rows of B (3), giving a 2 × 1 matrix. For BA, B has 1 column while A has 2 rows (1 ≠ 2), so BA is not defined.",
+      "difficulty": "Basic",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s2-q17",
+      "question": "Two digital audio filters are represented by A = [ 1  0 ; 2  1 ] and B = [ 0  1 ; 1  0 ]. Which statement about AB and BA is true?",
+      "options": [
+        "AB = BA = [ 0  1 ; 1  2 ]",
+        "AB = [ 0  1 ; 1  2 ] and BA = [ 2  1 ; 1  0 ], so AB ≠ BA",
+        "AB = [ 2  1 ; 1  0 ] and BA = [ 0  1 ; 1  2 ], so AB ≠ BA",
+        "AB = BA = [ 2  1 ; 1  0 ]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Direct multiplication gives AB = [ 0  1 ; 1  2 ] and BA = [ 2  1 ; 1  0 ]. Because matrix multiplication is generally not commutative, reversing the order changes the result.",
+      "difficulty": "Basic",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s2-q18",
+      "question": "In computer graphics, multiplying any 2 × 2 image transformation matrix M by the 2 × 2 identity matrix I leaves M completely unchanged. Which matrix is I?",
+      "options": [
+        "[ 1  1 ; 1  1 ]",
+        "[ 0  1 ; 1  0 ]",
+        "[ 1  0 ; 0  0 ]",
+        "[ 1  0 ; 0  1 ]"
+      ],
+      "correctIndex": 3,
+      "explanation": "The 2 × 2 identity matrix I has 1s on the main diagonal (top-left to bottom-right) and 0s elsewhere: [ 1  0 ; 0  1 ], so MI = IM = M.",
+      "difficulty": "Basic",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s2-q19",
+      "question": "A bank's software tests a 2 × 2 fee matrix A = [ 5  −2 ; 3  4 ] with the 2 × 2 zero (null) matrix O = [ 0  0 ; 0  0 ]. Which statement is true for any 2 × 2 matrix A?",
+      "options": [
+        "A + O = O and AO = A",
+        "A + O = A and AO = O",
+        "A + O = I and AO = O",
+        "A + O = A and AO = I"
+      ],
+      "correctIndex": 1,
+      "explanation": "The zero matrix O acts like 0 in ordinary arithmetic: adding O leaves A unchanged (A + O = A), whereas multiplying by O wipes out every entry (AO = O).",
+      "difficulty": "Basic",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s2-q20",
+      "question": "A physics student applies the same transformation matrix A = [ 1  2 ; 0  3 ] twice in a row by computing A². What is the correct value of A²?",
+      "options": [
+        "[ 1  4 ; 0  9 ]",
+        "[ 2  4 ; 0  6 ]",
+        "[ 1  8 ; 0  9 ]",
+        "[ 1  6 ; 0  9 ]"
+      ],
+      "correctIndex": 2,
+      "explanation": "A² means matrix multiplication A × A, not squaring each entry separately. Computing [ 1  2 ; 0  3 ] × [ 1  2 ; 0  3 ] gives [ 1  1×2+2×3 ; 0  9 ] = [ 1  8 ; 0  9 ].",
+      "difficulty": "Basic",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s2-q21",
+      "question": "A phone store's current stock matrix is A = [ 10  6 ; 4  8 ]. After a new shipment X arrives, the updated stock is B = [ 15  9 ; 10  12 ]. What is the shipment matrix X if A + X = B?",
+      "options": [
+        "[ 5  3 ; 6  4 ]",
+        "[ 25  15 ; 14  20 ]",
+        "[ −5  −3 ; −6  −4 ]",
+        "[ 5  6 ; 3  4 ]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rearranging A + X = B gives X = B − A. Subtracting corresponding entries yields [ 15−10  9−6 ; 10−4  12−8 ] = [ 5  3 ; 6  4 ].",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s2-q22",
+      "question": "A solar microgrid's power output (in kW) from Array A is [ 2  3 ; 1  4 ] and from Array B is [ 1  0 ; 5  2 ]. If Array A's capacity is doubled, what is the combined output matrix 2A + B?",
+      "options": [
+        "[ 6  6 ; 12  12 ]",
+        "[ 5  6 ; 7  10 ]",
+        "[ 3  3 ; 6  6 ]",
+        "[ 5  3 ; 6  10 ]"
+      ],
+      "correctIndex": 1,
+      "explanation": "First multiply every entry of A by 2 to get 2A = [ 4  6 ; 2  8 ], then add B element by element to obtain [ 4+1  6+0 ; 2+5  8+2 ] = [ 5  6 ; 7  10 ].",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s2-q23",
+      "question": "A fruit vendor packs apples and oranges into two gift baskets using Q = [ 4  3 ; 2  5 ] (rows = Basket 1, Basket 2; columns = Apples, Oranges). Unit weights (in grams) are W = [ 150 ; 200 ] (rows = Apples, Oranges). What does the first entry of the product QW represent, and what is its value?",
+      "options": [
+        "Total number of fruits in Basket 1; 7",
+        "Total weight of Basket 2; 1300 g",
+        "Total weight of Basket 1; 1200 g",
+        "Total weight of apples across both baskets; 900 g"
+      ],
+      "correctIndex": 2,
+      "explanation": "Row 1 of Q (Basket 1's counts) paired with column W (unit weights) gives 4×150 + 3×200 = 600 + 600 = 1200 g, which is the total weight of Basket 1.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s2-q24",
+      "question": "In an architectural stress calculation, a 2 × 2 matrix A = [ 3  −1 ; 4  2 ] is adjusted by adding twice the identity matrix I = [ 1  0 ; 0  1 ]. What is the resulting matrix A + 2I?",
+      "options": [
+        "[ 5  1 ; 6  4 ]",
+        "[ 6  −2 ; 8  4 ]",
+        "[ 3  1 ; 4  4 ]",
+        "[ 5  −1 ; 4  4 ]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since 2I = [ 2  0 ; 0  2 ], adding 2I increases only the main diagonal entries of A by 2, giving [ 3+2  −1 ; 4  2+2 ] = [ 5  −1 ; 4  4 ].",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s2-q25",
+      "question": "A fitness app computes a user's total calorie burn using the matrix equation [ 2  k ] × [ 5 ; 3 ] = [ 22 ]. What is the value of k?",
+      "options": [
+        "4",
+        "3",
+        "6",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiplying the row by the column gives [ 2×5 + 3k ] = [ 22 ], so 10 + 3k = 22, which simplifies to 3k = 12 and k = 4.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s2-q26",
+      "question": "A smart home energy monitor logs the hourly electricity usage (in kWh) of an air conditioner over 5 consecutive hours in a single horizontal list: E = [ 1.2  1.5  1.8  1.4  1.1 ]. What type of matrix is E, and what is its order?",
+      "options": [
+        "Column matrix of order 5 × 1",
+        "Row matrix of order 1 × 5",
+        "Square matrix of order 5 × 5",
+        "Row matrix of order 5 × 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matrix E has 1 horizontal row and 5 vertical columns, so its order is 1 × 5. Any matrix with exactly one row is called a row matrix.",
+      "difficulty": "Basic",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s2-q27",
+      "question": "A botanical garden tracks the height of 4 plant species across 5 different soil types in a data matrix H of order 4 × 5. How many individual height measurements (elements) are stored in matrix H?",
+      "options": [
+        "9",
+        "16",
+        "20",
+        "25"
+      ],
+      "correctIndex": 2,
+      "explanation": "A matrix of order m × n contains m × n elements in total. Here, 4 × 5 = 20 individual height measurements.",
+      "difficulty": "Basic",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s2-q28",
+      "question": "An airline displays seat availability for 3 flights (rows 1 to 3) across 3 cabin classes (columns: Economy, Business, First) in the matrix S = [ 42  10  4 ; 35  8  2 ; 50  12  6 ]. What is the value of the element s₃₂, and what does it represent?",
+      "options": [
+        "8; Business-class seats on Flight 2",
+        "2; First-class seats on Flight 2",
+        "12; Business-class seats on Flight 3",
+        "10; Economy-class seats on Flight 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "In sᵢⱼ, the first subscript gives the row and the second gives the column. Element s₃₂ is in row 3 (Flight 3) and column 2 (Business class), which is 12.",
+      "difficulty": "Basic",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s2-q29",
+      "question": "In an optics lab, a 3 × 3 lens-calibration matrix C = [ 4  0  0 ; 0  −2  0 ; 0  0  7 ] has non-zero entries only along its main diagonal from top-left to bottom-right. Which standard matrix classification best describes C?",
+      "options": [
+        "Diagonal matrix",
+        "Identity matrix",
+        "Zero (null) matrix",
+        "Column matrix"
+      ],
+      "correctIndex": 0,
+      "explanation": "A square matrix whose non-diagonal elements are all zero is a diagonal matrix. Because its diagonal entries (4, −2, 7) are not all 1, it is not an identity matrix.",
+      "difficulty": "Basic",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s2-q30",
+      "question": "At the start of a new month, a water-treatment plant resets its sensor-fault counter across 2 filtration tanks and 3 pump stages to the matrix Z = [ 0  0  0 ; 0  0  0 ]. How is matrix Z classified?",
+      "options": [
+        "A 3 × 2 zero (null) matrix",
+        "A 2 × 3 identity matrix",
+        "A 2 × 3 scalar matrix",
+        "A 2 × 3 zero (null) matrix"
+      ],
+      "correctIndex": 3,
+      "explanation": "Matrix Z has 2 rows and 3 columns, so its order is 2 × 3. Since every entry is 0, it is a 2 × 3 zero (null) matrix.",
+      "difficulty": "Basic",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s2-q31",
+      "question": "Two weather balloons transmit identical 2 × 2 atmospheric-pressure matrices: [ a + 3  5 ; −2  b − 1 ] = [ 7  5 ; −2  4 ]. What are the values of a and b?",
+      "options": [
+        "a = 4, b = 5",
+        "a = 10, b = 3",
+        "a = 4, b = 3",
+        "a = 10, b = 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "For equal matrices, corresponding elements must be equal: a + 3 = 7 gives a = 4, and b − 1 = 4 gives b = 5.",
+      "difficulty": "Basic",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s2-q32",
+      "question": "A solar-panel manufacturer records the daily output (in kWh) of a single module across two seasons in M = [ 3  −1 ; 5  2 ], where negative values indicate net grid draw. If a rooftop array uses 4 identical modules, what is the total output matrix 4M?",
+      "options": [
+        "[ 12  −1 ; 5  2 ]",
+        "[ 12  −4 ; 20  8 ]",
+        "[ 7  3 ; 9  6 ]",
+        "[ 12  4 ; 20  8 ]"
+      ],
+      "correctIndex": 1,
+      "explanation": "To multiply a matrix by a scalar 4, multiply every single element by 4: 4(3) = 12, 4(−1) = −4, 4(5) = 20, and 4(2) = 8.",
+      "difficulty": "Basic",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s2-q33",
+      "question": "A bank logs daily account adjustments (in dollars) as D = [ −15  20 ; 8  −12 ]. To reverse every entry so that the net change becomes the zero matrix O, the system adds the additive inverse (−D). Which matrix equals −D?",
+      "options": [
+        "[ −15  −20 ; −8  −12 ]",
+        "[ 15  20 ; 8  12 ]",
+        "[ 15  −20 ; −8  12 ]",
+        "[ 0  0 ; 0  0 ]"
+      ],
+      "correctIndex": 2,
+      "explanation": "The additive inverse −D is obtained by changing the sign of every element in D so that D + (−D) = O. Negating each entry gives [ 15  −20 ; −8  12 ].",
+      "difficulty": "Basic",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s2-q34",
+      "question": "A rail operator tracks passenger counts on two metro lines using 2 × 2 matrices A and B, where A ≠ B. Which statement is ALWAYS true for any two matrices A and B of the same order?",
+      "options": [
+        "A − B = B − A",
+        "A − B = O",
+        "A + B has double the order of A",
+        "A + B = B + A"
+      ],
+      "correctIndex": 3,
+      "explanation": "Matrix addition is commutative (A + B = B + A) because corresponding entries add commutatively, whereas subtraction is not commutative when A ≠ B.",
+      "difficulty": "Basic",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s2-q35",
+      "question": "A greenhouse records morning water supply (in litres) in A = [ 5  2 ; 3  4 ] and afternoon evaporation loss in B = [ 4  1 ; 5  2 ]. What is the net reserve matrix 2A − B?",
+      "options": [
+        "[ 6  3 ; 1  6 ]",
+        "[ 6  3 ; −1  6 ]",
+        "[ 14  5 ; 11  10 ]",
+        "[ 2  2 ; −4  4 ]"
+      ],
+      "correctIndex": 0,
+      "explanation": "First compute 2A = [ 10  4 ; 6  8 ]. Then subtract B element by element: [ 10 − 4  4 − 1 ; 6 − 5  8 − 2 ] = [ 6  3 ; 1  6 ].",
+      "difficulty": "Basic",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s2-q36",
+      "question": "A space agency multiplies a 3 × 2 thruster-control matrix T by a 2 × 4 fuel-allocation matrix F to form the product TF. Is TF defined, and if so, what is its order?",
+      "options": [
+        "Defined; order 2 × 2",
+        "Defined; order 3 × 4",
+        "Defined; order 4 × 3",
+        "Not defined"
+      ],
+      "correctIndex": 1,
+      "explanation": "For (3 × 2) × (2 × 4), the inner dimensions match (2 = 2), so TF is defined and takes the outer dimensions, 3 × 4.",
+      "difficulty": "Basic",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s2-q37",
+      "question": "In an acoustics lab, a 4 × 3 signal matrix S is multiplied on the right by a filter matrix K so that the output matrix SK has order 4 × 1. What must be the order of matrix K?",
+      "options": [
+        "4 × 1",
+        "1 × 3",
+        "3 × 4",
+        "3 × 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "For (4 × 3) × (p × q) to equal a 4 × 1 matrix, the inner dimensions must match (p = 3) and the resulting columns must match (q = 1), giving order 3 × 1.",
+      "difficulty": "Basic",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s2-q38",
+      "question": "A clothing store lists unit discounts (in dollars) for two shirt styles in a column matrix D = [ 2 ; 5 ] and quantities sold in two sizes in a row matrix N = [ 3  4 ]. What is the product matrix DN?",
+      "options": [
+        "[ 6  8 ; 15  20 ]",
+        "[ 26 ]",
+        "[ 6  20 ]",
+        "[ 6  15 ; 8  20 ]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiplying a 2 × 1 matrix by a 1 × 2 matrix yields a 2 × 2 matrix: row 1 is [ 2×3  2×4 ] = [ 6  8 ] and row 2 is [ 5×3  5×4 ] = [ 15  20 ].",
+      "difficulty": "Basic",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s2-q39",
+      "question": "A sports nutritionist models the carbohydrate and fat content (in grams) of two energy bars in M = [ 4  1 ; 2  3 ]. An athlete eats 2 of the first bar and 1 of the second, represented by X = [ 2 ; 1 ]. What is the product MX?",
+      "options": [
+        "[ 9 ; 7 ]",
+        "[ 8  1 ; 4  3 ]",
+        "[ 9  7 ]",
+        "[ 10 ; 5 ]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiply each row of M by column X: row 1 gives 4(2) + 1(1) = 9 and row 2 gives 2(2) + 3(1) = 7, forming the 2 × 1 matrix [ 9 ; 7 ].",
+      "difficulty": "Basic",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s2-q40",
+      "question": "A robotics engineer combines two 2 × 2 motion matrices: P = [ 2  −1 ; 0  3 ] and Q = [ 1  4 ; −2  5 ]. What is the entry in the first row, second column of the product PQ?",
+      "options": [
+        "−4",
+        "3",
+        "13",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "The (1, 2) entry of PQ is the dot product of row 1 of P and column 2 of Q: 2(4) + (−1)(5) = 8 − 5 = 3.",
+      "difficulty": "Basic",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s2-q41",
+      "question": "In a satellite navigation system, a 2 × 2 \"no-change\" transformation leaves every coordinate vector untouched. Which matrix represents the 2 × 2 identity matrix I?",
+      "options": [
+        "[ 1  1 ; 1  1 ]",
+        "[ 0  1 ; 1  0 ]",
+        "[ 1  0 ; 0  1 ]",
+        "[ 0  0 ; 0  0 ]"
+      ],
+      "correctIndex": 2,
+      "explanation": "The 2 × 2 identity matrix I has 1s along the main diagonal (top-left to bottom-right) and 0s elsewhere: [ 1  0 ; 0  1 ].",
+      "difficulty": "Basic",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s2-q42",
+      "question": "A 3D printer's calibration routine applies the 2 × 2 identity matrix I = [ 1  0 ; 0  1 ] three times in a row, computing I³. What is the resulting matrix I³?",
+      "options": [
+        "[ 3  0 ; 0  3 ]",
+        "[ 0  0 ; 0  0 ]",
+        "[ 3  3 ; 3  3 ]",
+        "[ 1  0 ; 0  1 ]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Because multiplying I by itself leaves it unchanged (I × I = I), any positive integer power of the identity matrix equals I itself: I³ = [ 1  0 ; 0  1 ].",
+      "difficulty": "Basic",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s2-q43",
+      "question": "During a circuit simulation, an engineer multiplies two non-zero matrices A = [ 1  0 ; 0  0 ] and B = [ 0  0 ; 0  1 ]. What is the product AB, and what key rule of matrix algebra does this illustrate?",
+      "options": [
+        "AB = [ 1  0 ; 0  1 ]; two non-zero matrices always multiply to the identity matrix",
+        "AB = [ 0  0 ; 0  0 ]; AB = O can occur even when neither A nor B is the zero matrix",
+        "AB = [ 1  0 ; 0  1 ]; matrix multiplication is always commutative",
+        "AB = [ 0  0 ; 0  0 ]; at least one of A or B must be the zero matrix"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiplying each row of A by each column of B gives all zeros, so AB = O. Unlike ordinary real numbers, two non-zero matrices can multiply to give the zero matrix.",
+      "difficulty": "Basic",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s2-q44",
+      "question": "A graphics engine chains three 2 × 2 transformation matrices A, B, and C to rotate, scale, and shear an image. Which property guarantees that (AB)C gives the exact same matrix as A(BC)?",
+      "options": [
+        "Commutative property of multiplication",
+        "Zero-product property",
+        "Distributive property over addition",
+        "Associative property of multiplication"
+      ],
+      "correctIndex": 3,
+      "explanation": "Regrouping factors without changing their order—(AB)C = A(BC)—is the associative property of matrix multiplication.",
+      "difficulty": "Basic",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s2-q45",
+      "question": "A data analyst works with a 2 × 3 sensor matrix A and a 3 × 2 weight matrix B. Which statement about the products AB and BA is correct?",
+      "options": [
+        "Both AB and BA are defined, and both have order 2 × 2",
+        "Only AB is defined; BA is not defined",
+        "Both AB and BA are defined, with AB of order 2 × 2 and BA of order 3 × 3",
+        "Neither AB nor BA is defined"
+      ],
+      "correctIndex": 2,
+      "explanation": "AB has order (2 × 3)(3 × 2) → 2 × 2, while BA has order (3 × 2)(2 × 3) → 3 × 3. Both products exist, but they have different orders and cannot be equal.",
+      "difficulty": "Basic",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s2-q46",
+      "question": "Two automated warehouses have inventory matrices A = [ 6  4 ; 2  8 ] and B = [ 10  8 ; 6  12 ]. A manager finds the per-shift restock matrix X from the equation A + 2X = B. What is matrix X?",
+      "options": [
+        "[ 2  2 ; 2  2 ]",
+        "[ 4  4 ; 4  4 ]",
+        "[ 8  6 ; 4  10 ]",
+        "[ 1  1 ; 1  1 ]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rearrange to 2X = B − A = [ 10 − 6  8 − 4 ; 6 − 2  12 − 8 ] = [ 4  4 ; 4  4 ]. Dividing every entry by 2 gives X = [ 2  2 ; 2  2 ].",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s2-q47",
+      "question": "A cinema café sells popcorn at 5 dollars and soda at 3 dollars, written as price matrix P = [ 5 ; 3 ]. Quantities sold on Friday (row 1) and Saturday (row 2) are stored in Q = [ 20  30 ; 25  40 ]. What is the revenue matrix QP (in dollars)?",
+      "options": [
+        "[ 190  245 ]",
+        "[ 245 ; 190 ]",
+        "[ 160 ; 275 ]",
+        "[ 190 ; 245 ]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiply the 2 × 2 sales matrix Q by the 2 × 1 price matrix P: Friday revenue is 20(5) + 30(3) = 190 and Saturday revenue is 25(5) + 40(3) = 245, giving [ 190 ; 245 ].",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s2-q48",
+      "question": "In a structural vibration test, a damping model uses the matrix A = [ 2  0 ; 1  3 ] and requires evaluating A² − 2A. What is the resulting matrix?",
+      "options": [
+        "[ 0  0 ; −1  3 ]",
+        "[ 0  0 ; 3  3 ]",
+        "[ 4  0 ; 5  9 ]",
+        "[ 0  0 ; 1  3 ]"
+      ],
+      "correctIndex": 1,
+      "explanation": "First compute A² = A × A = [ 4  0 ; 5  9 ] (not element-by-element squaring) and 2A = [ 4  0 ; 2  6 ]. Subtracting gives A² − 2A = [ 0  0 ; 3  3 ].",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s2-q49",
+      "question": "A bakery's daily ingredient mix is modelled by the matrix equation [ 3  1 ; 2  k ] × [ 4 ; 2 ] = [ 14 ; 16 ]. What is the value of k?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiplying row 2 of the first matrix by the column matrix gives 2(4) + k(2) = 16, so 8 + 2k = 16, which yields 2k = 8 and k = 4.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s2-q50",
+      "question": "A logistics company merges morning and afternoon shipment matrices B and C (both of order 2 × 2) before multiplying on the left by a 2 × 2 transport-cost matrix A. By the distributive law, which expression is ALWAYS equal to A(B + C)?",
+      "options": [
+        "AB + CA",
+        "BA + CA",
+        "AB + C",
+        "AB + AC"
+      ],
+      "correctIndex": 3,
+      "explanation": "Matrix multiplication distributes over addition while preserving the left-to-right order of factors: A(B + C) = AB + AC. Writing CA instead of AC is invalid because matrix multiplication is not commutative.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    }
+  ]
+}

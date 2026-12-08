@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-section-formula-and-reflection",
+  "chapterTitle": "Section Formula and Centroid",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 3,
+  "difficulty": "Basic",
+  "durationMinutes": 45,
+  "questions": [
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q1",
+      "question": "A delivery drone flies in a straight line from a warehouse at A(2, 6) to a drop-off point at B(8, 10) on a city map grid. A battery-swap station is located exactly halfway between A and B. What are the coordinates of the battery-swap station?",
+      "options": [
+        "(5, 8)",
+        "(3, 2)",
+        "(6, 4)",
+        "(10, 16)"
+      ],
+      "correctIndex": 0,
+      "explanation": "The halfway point is the midpoint: ((x₁ + x₂) ÷ 2, (y₁ + y₂) ÷ 2) = ((2 + 8) ÷ 2, (6 + 10) ÷ 2) = (5, 8).",
+      "difficulty": "Basic",
+      "topicTag": "The Point in Between: Section Formula"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q2",
+      "question": "On a straight highway map, a rest stop P lies between Town A(0, 0) and Town B(9, 0) such that AP : PB = 1 : 2. A student computes the x-coordinate of P as (1 × 0 + 2 × 9) ÷ (1 + 2) = 6. What mistake did the student make?",
+      "options": [
+        "They forgot to include the y-coordinates in the ratio.",
+        "They multiplied m with x₁ and n with x₂ instead of m with x₂ and n with x₁.",
+        "They should have subtracted the terms in the numerator instead of adding.",
+        "They divided by (m + n) instead of (m × n)."
+      ],
+      "correctIndex": 1,
+      "explanation": "For AP : PB = m : n, the section formula is x = (m x₂ + n x₁) ÷ (m + n) = (1 × 9 + 2 × 0) ÷ 3 = 3. Swapping m and n multiplies m with x₁ and n with x₂, placing the point closer to B instead of A.",
+      "difficulty": "Basic",
+      "topicTag": "The Point in Between: Section Formula"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q3",
+      "question": "Four engineers place sensor markers on a straight bridge cable joining P(0, 0) and Q(12, 0). Each marker divides PQ internally in a stated ratio. Which marker's coordinate does NOT match its stated ratio?",
+      "options": [
+        "Marker A at (6, 0) for ratio 1 : 1",
+        "Marker B at (4, 0) for ratio 1 : 2",
+        "Marker C at (9, 0) for ratio 1 : 3",
+        "Marker D at (8, 0) for ratio 2 : 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "For a ratio of 1 : 3 from P(0, 0) to Q(12, 0), x = (1 × 12 + 3 × 0) ÷ (1 + 3) = 3, giving (3, 0). The point (9, 0) divides PQ in the ratio 3 : 1, not 1 : 3.",
+      "difficulty": "Basic",
+      "topicTag": "The Point in Between: Section Formula"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q4",
+      "question": "In an architectural blueprint, a support pillar divides the straight beam from A(−2, 4) to B(4, −2) internally in the ratio 1 : 2. What are the coordinates of the pillar?",
+      "options": [
+        "(2, 0)",
+        "(1, 1)",
+        "(−1, 3)",
+        "(0, 2)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using the section formula with m = 1 and n = 2: x = (1 × 4 + 2 × (−2)) ÷ 3 = 0 and y = (1 × (−2) + 2 × 4) ÷ 3 = 6 ÷ 3 = 2, giving (0, 2).",
+      "difficulty": "Basic",
+      "topicTag": "The Point in Between: Section Formula"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q5",
+      "question": "On a marine radar screen, a ship sails in a straight line from A(3, −4) to B(7, 8). In what ratio does the x-axis (the line y = 0) divide the path AB?",
+      "options": [
+        "1 : 2",
+        "2 : 1",
+        "3 : 7",
+        "4 : 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let the x-axis (y = 0) divide AB in the ratio k : 1. Setting (8k + 1 × (−4)) ÷ (k + 1) = 0 gives 8k = 4, so k = 1 ÷ 2, which is the ratio 1 : 2.",
+      "difficulty": "Basic",
+      "topicTag": "Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q6",
+      "question": "A solar-panel frame is shaped like a parallelogram ABCD on a rooftop coordinate grid, with known vertices A(1, 2), B(5, 2), and C(6, 5). Which geometric fact lets you find vertex D in one quick step without calculating side lengths?",
+      "options": [
+        "The area of triangle ABC equals zero.",
+        "The diagonals AC and BD share the exact same midpoint.",
+        "The sum of all four x-coordinates must equal zero.",
+        "Vertex D must always lie on the y-axis."
+      ],
+      "correctIndex": 1,
+      "explanation": "The diagonals of a parallelogram bisect each other, so the midpoint of AC equals the midpoint of BD, allowing you to solve for D directly without computing distances.",
+      "difficulty": "Basic",
+      "topicTag": "Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q7",
+      "question": "Four corner posts of a parking bay form a parallelogram PQRS in order, with P(2, 1), Q(6, 1), and R(8, 4). What are the coordinates of the fourth post S?",
+      "options": [
+        "(2, 4)",
+        "(4, 3)",
+        "(4, 4)",
+        "(10, 4)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since diagonals PR and QS share the same midpoint, (2 + 8) ÷ 2 = (6 + x) ÷ 2 gives x = 4, and (1 + 4) ÷ 2 = (1 + y) ÷ 2 gives y = 4, so S is at (4, 4).",
+      "difficulty": "Basic",
+      "topicTag": "Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q8",
+      "question": "On a financial trend graph, the midpoint of the straight line connecting Monday's point M(2, 5) and Friday's point F(x, y) is Wednesday's point W(6, 9). What are the coordinates of Friday's point F?",
+      "options": [
+        "(4, 7)",
+        "(8, 14)",
+        "(12, 18)",
+        "(10, 13)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using the midpoint formula: (2 + x) ÷ 2 = 6 gives x = 10, and (5 + y) ÷ 2 = 9 gives y = 13, so Friday's point is (10, 13).",
+      "difficulty": "Basic",
+      "topicTag": "Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q9",
+      "question": "A carpenter cuts a uniform triangular wooden shelf with corners at A(0, 0), B(6, 0), and C(3, 9) on a workshop grid. At which point should a single central support bracket be placed so the shelf balances?",
+      "options": [
+        "(3, 3)",
+        "(4.5, 4.5)",
+        "(3, 4.5)",
+        "(9, 9)"
+      ],
+      "correctIndex": 0,
+      "explanation": "The balance point is the centroid: ((x₁ + x₂ + x₃) ÷ 3, (y₁ + y₂ + y₃) ÷ 3) = ((0 + 6 + 3) ÷ 3, (0 + 0 + 9) ÷ 3) = (3, 3).",
+      "difficulty": "Basic",
+      "topicTag": "The Balance Point of a Triangle: Centroid"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q10",
+      "question": "In a suspension-bridge truss shaped like triangle ABC, a median runs from vertex A to the midpoint D of side BC, passing through the centroid G. What is the ratio AG : GD?",
+      "options": [
+        "1 : 1",
+        "2 : 1",
+        "1 : 2",
+        "3 : 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "The centroid of any triangle divides each median internally in the ratio 2 : 1, with the longer segment closer to the vertex (AG : GD = 2 : 1).",
+      "difficulty": "Basic",
+      "topicTag": "The Balance Point of a Triangle: Centroid"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q11",
+      "question": "Three weather balloons form a triangle whose balance point (centroid) is at G(4, 3). Two of the balloons are at (1, 2) and (5, 1). Where is the third balloon located?",
+      "options": [
+        "(2, 0)",
+        "(4, 3)",
+        "(6, 6)",
+        "(10, 6)"
+      ],
+      "correctIndex": 2,
+      "explanation": "From the centroid formula, (1 + 5 + x) ÷ 3 = 4 gives x = 6, and (2 + 1 + y) ÷ 3 = 3 gives y = 6, so the third balloon is at (6, 6).",
+      "difficulty": "Basic",
+      "topicTag": "The Balance Point of a Triangle: Centroid"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q12",
+      "question": "In a satellite-balancing simulation, a triangular antenna frame is balanced at the origin (0, 0) if its centroid is (0, 0). Which frame is NOT balanced at the origin?",
+      "options": [
+        "Vertices (3, 0), (−1, 4), (−2, −4)",
+        "Vertices (2, 5), (1, −2), (−3, −3)",
+        "Vertices (−4, 1), (4, 2), (0, −3)",
+        "Vertices (2, −1), (−2, 3), (3, −2)"
+      ],
+      "correctIndex": 3,
+      "explanation": "For a centroid at (0, 0), the sums of the x-coordinates and y-coordinates must both be 0. For (2, −1), (−2, 3), and (3, −2), the x-sum is 2 − 2 + 3 = 3, giving centroid (1, 0) instead of (0, 0).",
+      "difficulty": "Basic",
+      "topicTag": "The Balance Point of a Triangle: Centroid"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q13",
+      "question": "A triangular herb garden has corners at A(0, 0), B(6, 0), and C(2, 5), where 1 grid unit equals 1 metre. What is the area of the garden?",
+      "options": [
+        "15 m²",
+        "30 m²",
+        "12 m²",
+        "10 m²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using the coordinate area formula: Area = ½ |0(0 − 5) + 6(5 − 0) + 2(0 − 0)| = ½ × 30 = 15 m².",
+      "difficulty": "Basic",
+      "topicTag": "Area from Coordinates: Triangles and Quadrilaterals"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q14",
+      "question": "Three streetlights on a map are placed at A(1, 2), B(3, 6), and C(5, 10). When you apply the coordinate area formula to triangle ABC, you get 0. What does this tell you about the three streetlights?",
+      "options": [
+        "They form a right-angled triangle.",
+        "They lie on the same straight line (are collinear).",
+        "At least one streetlight must be at the origin (0, 0).",
+        "The coordinate formula cannot be used for positive coordinates."
+      ],
+      "correctIndex": 1,
+      "explanation": "Three points form a triangle of area 0 if and only if they lie on the same straight line, meaning they are collinear.",
+      "difficulty": "Basic",
+      "topicTag": "Area from Coordinates: Triangles and Quadrilaterals"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q15",
+      "question": "While calculating the area of a triangular wildlife reserve from its vertices listed in clockwise order, a surveyor obtains Area = ½ |−24|. What is the true area of the reserve?",
+      "options": [
+        "−12 square units",
+        "−24 square units",
+        "12 square units",
+        "24 square units"
+      ],
+      "correctIndex": 2,
+      "explanation": "Area is always non-negative, so taking the absolute value gives Area = ½ |−24| = ½ × 24 = 12 square units; the minus sign only reflects clockwise vertex ordering.",
+      "difficulty": "Basic",
+      "topicTag": "Area from Coordinates: Triangles and Quadrilaterals"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q16",
+      "question": "A rectangular solar farm on a coordinate map has corners A(0, 0), B(4, 0), C(4, 3), and D(0, 3) in order, where 1 unit equals 1 km. If you split it along diagonal AC into triangles ABC and ACD, what is the sum of their areas?",
+      "options": [
+        "6 km²",
+        "7 km²",
+        "14 km²",
+        "12 km²"
+      ],
+      "correctIndex": 3,
+      "explanation": "Diagonal AC splits the rectangle into two triangles of area ½ × 4 × 3 = 6 km² each, so the total area of the solar farm is 6 + 6 = 12 km².",
+      "difficulty": "Basic",
+      "topicTag": "Area from Coordinates: Triangles and Quadrilaterals"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q17",
+      "question": "In a CAD design program, a bolt hole at P(3, −5) is reflected across different mirrors. Match each mirror with the image of P: (I) x-axis, (II) y-axis, (III) origin; with A. (−3, 5), B. (3, 5), C. (−3, −5).",
+      "options": [
+        "(I) − B, (II) − C, (III) − A",
+        "(I) − C, (II) − B, (III) − A",
+        "(I) − B, (II) − A, (III) − C",
+        "(I) − A, (II) − C, (III) − B"
+      ],
+      "correctIndex": 0,
+      "explanation": "Reflection in the x-axis changes y's sign → (3, 5) [B]; reflection in the y-axis changes x's sign → (−3, −5) [C]; reflection in the origin changes both signs → (−3, 5) [A].",
+      "difficulty": "Basic",
+      "topicTag": "The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q18",
+      "question": "A laser-cut logo has a point Q(0, −7) on its coordinate blueprint. When the designer reflects the logo across the y-axis, what happens to point Q?",
+      "options": [
+        "It moves to (0, 7).",
+        "It stays unchanged at (0, −7) because it lies on the y-axis.",
+        "It moves to (−7, 0).",
+        "It moves to (7, 0)."
+      ],
+      "correctIndex": 1,
+      "explanation": "Reflecting (x, y) across the y-axis gives (−x, y); for Q(0, −7), (−0, −7) = (0, −7), so any point on the mirror line stays invariant.",
+      "difficulty": "Basic",
+      "topicTag": "The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q19",
+      "question": "In a symmetrical house floor plan, a skylight is at (2, 5) and the central ridge line runs along x = 4. Where is the mirror-image skylight located?",
+      "options": [
+        "(2, 3)",
+        "(−2, 5)",
+        "(6, 5)",
+        "(8, 5)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reflecting (x, y) across the vertical line x = a keeps y fixed and gives x' = 2a − x = 2(4) − 2 = 6, so the image is (6, 5).",
+      "difficulty": "Basic",
+      "topicTag": "The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q20",
+      "question": "On a lakefront map, a boat dock is at (5, 1) and the straight shoreline runs along the line y = 3. What are the coordinates of the reflection of the dock across the line y = 3?",
+      "options": [
+        "(1, 1)",
+        "(5, −1)",
+        "(5, 4)",
+        "(5, 5)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Reflecting (x, y) across the horizontal line y = b keeps x fixed and gives y' = 2b − y = 2(3) − 1 = 5, so the reflected dock is at (5, 5).",
+      "difficulty": "Basic",
+      "topicTag": "The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q21",
+      "question": "A robotic arm flips a microchip coordinate P(−4, 2) first across the x-axis and then reflects that result across the y-axis. Which single reflection produces the exact same final position?",
+      "options": [
+        "Reflection in the origin (0, 0)",
+        "Reflection in the line x = 4",
+        "Reflection in the line y = 2",
+        "No change (the point returns to (−4, 2))"
+      ],
+      "correctIndex": 0,
+      "explanation": "Reflecting (−4, 2) in the x-axis gives (−4, −2), and then reflecting in the y-axis gives (4, −2), which is the same as reflecting (−4, 2) directly in the origin (0, 0).",
+      "difficulty": "Basic",
+      "topicTag": "The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q22",
+      "question": "A city planner has three tasks on a coordinate map. Match each task with the best formula to use: (I) Find the exact halfway point between two subway stations, (II) Check if three radio towers lie on a single straight road, (III) Locate the balance point of a triangular park plaza; with A. Area of triangle = 0, B. Midpoint formula, C. Centroid formula.",
+      "options": [
+        "(I) − A, (II) − B, (III) − C",
+        "(I) − B, (II) − A, (III) − C",
+        "(I) − C, (II) − A, (III) − B",
+        "(I) − B, (II) − C, (III) − A"
+      ],
+      "correctIndex": 1,
+      "explanation": "A halfway point uses the midpoint formula (B), checking whether three points lie on one straight line uses Area = 0 (A), and the balance point of a triangle is its centroid (C).",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q23",
+      "question": "Consider two statements about a straight cable joining poles A(x₁, y₁) and B(x₂, y₂). Assertion (A): The midpoint formula ((x₁ + x₂) ÷ 2, (y₁ + y₂) ÷ 2) is a special case of the section formula. Reason (R): Setting m = 1 and n = 1 in ((m x₂ + n x₁) ÷ (m + n), (m y₂ + n y₁) ÷ (m + n)) gives ((x₁ + x₂) ÷ 2, (y₁ + y₂) ÷ 2). Which option is correct?",
+      "options": [
+        "Both A and R are true, but R does not explain A.",
+        "A is true, but R is false.",
+        "Both A and R are true, and R is the correct explanation of A.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 2,
+      "explanation": "The midpoint divides a segment in the equal ratio 1 : 1, so substituting m = 1 and n = 1 into the section formula directly produces the midpoint formula.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q24",
+      "question": "An architect reflects a triangular glass panel ABC across the y-axis to create a matching panel A'B'C' on the other side of a building's entrance. Which of the following changes after the reflection?",
+      "options": [
+        "The length of side AB",
+        "The area of triangle ABC",
+        "The perimeter of triangle ABC",
+        "The sign of each vertex's non-zero x-coordinate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Reflection is a rigid transformation that preserves side lengths, perimeter, and area; reflecting across the y-axis only reverses the sign of each non-zero x-coordinate.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q25",
+      "question": "On a sports field coordinate grid, Player A stands at (3, 4) and Player B stands at the reflection of Player A in the x-axis. Where is the midpoint between Player A and Player B?",
+      "options": [
+        "(0, 4)",
+        "(3, 0)",
+        "(0, 0)",
+        "(3, −4)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reflecting Player A(3, 4) in the x-axis places Player B at (3, −4). The midpoint of (3, 4) and (3, −4) is ((3 + 3) ÷ 2, (4 − 4) ÷ 2) = (3, 0), right on the mirror line.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q26",
+      "question": "On an athletic field coordinate grid, two water stations are placed at A(−4, 8) and B(6, −2). A first-aid tent is set up exactly halfway between them. What are the coordinates of the first-aid tent?",
+      "options": [
+        "(5, 5)",
+        "(2, 6)",
+        "(1, 3)",
+        "(−1, 3)"
+      ],
+      "correctIndex": 2,
+      "explanation": "By the midpoint formula, x = (−4 + 6) ÷ 2 = 1 and y = (8 + (−2)) ÷ 2 = 3, so the first-aid tent is at (1, 3).",
+      "difficulty": "Basic",
+      "topicTag": "The Point in Between: Section Formula"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q27",
+      "question": "A cable car travels along a straight line from Lower Station A(1, 2) to Upper Station B(7, 8). A support tower P divides segment AB in the ratio 1 : 2 (AP : PB = 1 : 2). A student mistakenly uses (1 × x₁ + 2 × x₂) ÷ (1 + 2) instead of (1 × x₂ + 2 × x₁) ÷ (1 + 2) for x (and similarly for y). Which point does the student actually find?",
+      "options": [
+        "The point dividing AB in the ratio 2 : 1, at (5, 6)",
+        "The midpoint of AB, at (4, 5)",
+        "The correct point P, at (3, 4), because addition is commutative",
+        "A point outside segment AB, at (9, 10)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Swapping x₁ and x₂ in the section formula reverses the ratio from 1 : 2 to 2 : 1, giving x = (1 × 1 + 2 × 7) ÷ 3 = 5 and y = (1 × 2 + 2 × 8) ÷ 3 = 6.",
+      "difficulty": "Basic",
+      "topicTag": "The Point in Between: Section Formula"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q28",
+      "question": "Along a straight garden path joining Gate A(0, 0) to Gazebo B(12, 6), four bench locations are proposed. Which of the following points does NOT lie on the line segment AB?",
+      "options": [
+        "(4, 2)",
+        "(6, 3)",
+        "(8, 4)",
+        "(4, 3)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Every point dividing AB internally satisfies y = x ÷ 2 with 0 ≤ x ≤ 12; (4, 2), (6, 3), and (8, 4) divide AB in ratios 1 : 2, 1 : 1, and 2 : 1 respectively, whereas (4, 3) does not lie on the line.",
+      "difficulty": "Basic",
+      "topicTag": "The Point in Between: Section Formula"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q29",
+      "question": "A Mars rover drives along a straight path from Base A(x₁, y₁) to Sample Site B(x₂, y₂). If a relay beacon divides segment AB internally in the ratio k : 1, what is the x-coordinate of the beacon?",
+      "options": [
+        "(k x₁ + x₂) ÷ (k + 1)",
+        "(k x₂ + x₁) ÷ (k + 1)",
+        "(k x₂ − x₁) ÷ (k + 1)",
+        "(k x₂ + x₁) ÷ k"
+      ],
+      "correctIndex": 1,
+      "explanation": "Substituting m = k and n = 1 into the section formula (m x₂ + n x₁) ÷ (m + n) gives x = (k x₂ + x₁) ÷ (k + 1).",
+      "difficulty": "Basic",
+      "topicTag": "The Point in Between: Section Formula"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q30",
+      "question": "On an air-traffic radar grid, a straight flight corridor connects Airport A(2, −3) to Airport B(5, 6). In what ratio does the x-axis divide segment AB?",
+      "options": [
+        "2 : 1",
+        "1 : 2",
+        "2 : 5",
+        "1 : 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "On the x-axis, y = 0, so (k × 6 + 1 × (−3)) ÷ (k + 1) = 0 gives 6k = 3, or k = 1 ÷ 2, meaning the ratio is 1 : 2.",
+      "difficulty": "Basic",
+      "topicTag": "Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q31",
+      "question": "In a physics optics lab, a lens placed at M(3, 4) is the exact midpoint between a light source at S(1, 2) and a screen at T(x, y). What are the coordinates of the screen T?",
+      "options": [
+        "(2, 3)",
+        "(4, 6)",
+        "(6, 5)",
+        "(5, 6)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using the midpoint formula, (1 + x) ÷ 2 = 3 gives x = 5, and (2 + y) ÷ 2 = 4 gives y = 6, so the screen is at T(5, 6).",
+      "difficulty": "Basic",
+      "topicTag": "Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q32",
+      "question": "On a quarterly profit-loss graph, a straight line joins Point A(−6, 5) to Point B(4, 2). In what ratio does the y-axis divide segment AB?",
+      "options": [
+        "3 : 2",
+        "2 : 3",
+        "5 : 2",
+        "2 : 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "On the y-axis, x = 0, so (k × 4 + 1 × (−6)) ÷ (k + 1) = 0 gives 4k = 6, or k = 3 ÷ 2, which is the ratio 3 : 2.",
+      "difficulty": "Basic",
+      "topicTag": "Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q33",
+      "question": "A surveyor plots four corner pegs P, Q, R, and S (in order) to check whether a building plot is a parallelogram. Which of the following statements is ALWAYS true for every parallelogram PQRS?",
+      "options": [
+        "The midpoint of side PQ equals the midpoint of side RS.",
+        "The sum of the x-coordinates of P and Q equals the sum of the x-coordinates of R and S.",
+        "The midpoint of diagonal PR equals the midpoint of diagonal QS.",
+        "The diagonals PR and QS always have equal lengths."
+      ],
+      "correctIndex": 2,
+      "explanation": "The diagonals of every parallelogram bisect each other, so diagonal PR and diagonal QS always share the exact same midpoint.",
+      "difficulty": "Basic",
+      "topicTag": "Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q34",
+      "question": "A decorative bracket at P(4, 3) divides a straight curtain rod joining A(2, 1) and B(k, 7) in the ratio 1 : 2. What is the value of k?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using the section formula for the x-coordinate, 4 = (1 × k + 2 × 2) ÷ (1 + 2), so k + 4 = 12 and k = 8.",
+      "difficulty": "Basic",
+      "topicTag": "Working with the Section Formula: Ratio, Unknowns, and Parallelograms"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q35",
+      "question": "Three ranger watchtowers in a national park are located at A(−3, 4), B(6, −1), and C(3, 6). A central supply depot is built at the centroid of triangle ABC. What are the coordinates of the supply depot?",
+      "options": [
+        "(3, 4.5)",
+        "(6, 9)",
+        "(4, 3)",
+        "(2, 3)"
+      ],
+      "correctIndex": 3,
+      "explanation": "By the centroid formula, x = (−3 + 6 + 3) ÷ 3 = 2 and y = (4 + (−1) + 6) ÷ 3 = 3, so the supply depot is at (2, 3).",
+      "difficulty": "Basic",
+      "topicTag": "The Balance Point of a Triangle: Centroid"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q36",
+      "question": "In a triangular steel roof truss ABC, a support rod runs along the median from vertex A to the midpoint D of side BC. If the centroid G lies on segment AD, what is the ratio AG : AD?",
+      "options": [
+        "2 : 3",
+        "2 : 1",
+        "1 : 2",
+        "1 : 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "The centroid G divides median AD in the ratio AG : GD = 2 : 1, so the total length AD is 2 + 1 = 3 parts, giving AG : AD = 2 : 3.",
+      "difficulty": "Basic",
+      "topicTag": "The Balance Point of a Triangle: Centroid"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q37",
+      "question": "Three drones hover at the vertices of triangle ABC, whose centroid is G(5, −2). Three smaller sensor pods are placed at the midpoints D, E, and F of sides AB, BC, and CA respectively. What is the centroid of triangle DEF?",
+      "options": [
+        "(2.5, −1)",
+        "(10, −4)",
+        "(5, −2)",
+        "(0, 0)"
+      ],
+      "correctIndex": 2,
+      "explanation": "The centroid of the triangle formed by the midpoints of the sides of ΔABC is always identical to the centroid of ΔABC, so it remains at (5, −2).",
+      "difficulty": "Basic",
+      "topicTag": "The Balance Point of a Triangle: Centroid"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q38",
+      "question": "A designer balances a uniform triangular metal plate on a pin at its centroid G. Which of the following statements about the centroid G of a triangle is FALSE?",
+      "options": [
+        "G is the point where all three medians of the triangle intersect.",
+        "G always lies outside an obtuse-angled triangle.",
+        "G divides each median in the ratio 2 : 1 from the vertex to the opposite side's midpoint.",
+        "The coordinates of G are the average of the coordinates of the three vertices."
+      ],
+      "correctIndex": 1,
+      "explanation": "The centroid is the balance point of a triangle and always lies strictly inside every triangle (acute, right, or obtuse).",
+      "difficulty": "Basic",
+      "topicTag": "The Balance Point of a Triangle: Centroid"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q39",
+      "question": "A triangular flowerbed in the corner of a courtyard has vertices at A(0, 0), B(8, 0), and C(0, 5), where 1 grid unit equals 1 m. What is the area of the flowerbed?",
+      "options": [
+        "20 m²",
+        "40 m²",
+        "13 m²",
+        "26 m²"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using the coordinate area formula, Area = (1 ÷ 2) × |0(0 − 5) + 8(5 − 0) + 0(0 − 0)| = (1 ÷ 2) × 40 = 20 m².",
+      "difficulty": "Basic",
+      "topicTag": "Area from Coordinates: Triangles and Quadrilaterals"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q40",
+      "question": "Three signal posts along a straight railway track are positioned at P(1, 3), Q(3, 7), and R(5, k). Since the three posts are collinear, what is the value of k?",
+      "options": [
+        "9",
+        "10",
+        "12",
+        "11"
+      ],
+      "correctIndex": 3,
+      "explanation": "For collinear points, the triangle area is 0: 1(7 − k) + 3(k − 3) + 5(3 − 7) = 0 simplifies to 2k − 22 = 0, so k = 11.",
+      "difficulty": "Basic",
+      "topicTag": "Area from Coordinates: Triangles and Quadrilaterals"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q41",
+      "question": "A surveyor measures the coordinates of a four-sided land plot ABCD in order and wants to find its total area using the triangle area formula. Which pair of triangles should the surveyor add together to get the exact area of quadrilateral ABCD?",
+      "options": [
+        "ΔABC and ΔABD",
+        "ΔABD and ΔACD",
+        "ΔABC and ΔACD",
+        "ΔABC and ΔBCD"
+      ],
+      "correctIndex": 2,
+      "explanation": "Drawing diagonal AC divides quadrilateral ABCD (in order) into two non-overlapping triangles, ΔABC and ΔACD, whose areas sum to the area of ABCD.",
+      "difficulty": "Basic",
+      "topicTag": "Area from Coordinates: Triangles and Quadrilaterals"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q42",
+      "question": "Three of the following sets of lamppost coordinates on a park map lie on a straight line (collinear). Which set does NOT lie on a straight line?",
+      "options": [
+        "(0, 0), (3, 0), and (3, 4)",
+        "(0, 0), (2, 4), and (4, 8)",
+        "(1, 1), (3, 3), and (5, 5)",
+        "(2, 1), (2, 5), and (2, 9)"
+      ],
+      "correctIndex": 0,
+      "explanation": "The points (0, 0), (3, 0), and (3, 4) form a right triangle of area (1 ÷ 2) × 3 × 4 = 6 ≠ 0, whereas each of the other three sets gives an area of 0 (collinear).",
+      "difficulty": "Basic",
+      "topicTag": "Area from Coordinates: Triangles and Quadrilaterals"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q43",
+      "question": "In a video-game level editor, a power-up gem is placed at P(−6, 4). To make the arena symmetrical, a second gem is placed at the reflection of P in the origin (0, 0). What are the coordinates of the second gem?",
+      "options": [
+        "(−6, −4)",
+        "(6, 4)",
+        "(6, −4)",
+        "(4, −6)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reflecting a point (x, y) in the origin changes the signs of both coordinates to (−x, −y), so (−6, 4) reflects to (6, −4).",
+      "difficulty": "Basic",
+      "topicTag": "The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q44",
+      "question": "On a digital room plan, a wall lamp stays at the exact same coordinates when reflected across the y-axis. Which of the following could be the coordinates of the wall lamp?",
+      "options": [
+        "(6, 0)",
+        "(0, 6)",
+        "(6, 6)",
+        "(−6, 6)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reflection in the y-axis maps (x, y) to (−x, y), which leaves a point unchanged only when x = 0, such as (0, 6).",
+      "difficulty": "Basic",
+      "topicTag": "The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q45",
+      "question": "On a symmetrical garden blueprint, a fountain at A(2, 3) is reflected across a straight vertical mirror line x = a to form an identical fountain at A'(8, 3). What is the equation of the mirror line?",
+      "options": [
+        "x = 3",
+        "y = 5",
+        "x = 6",
+        "x = 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "The mirror line passes through the midpoint of A(2, 3) and A'(8, 3), which is ((2 + 8) ÷ 2, 3) = (5, 3), so the vertical mirror line is x = 5.",
+      "difficulty": "Basic",
+      "topicTag": "The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q46",
+      "question": "A robotics engineer reflects a sensor at P(4, −3) using four different operations. Three of the operations move the image into a different quadrant, while one keeps the image in the SAME quadrant as P. Which operation keeps it in the same quadrant?",
+      "options": [
+        "Reflection across the x-axis",
+        "Reflection across the line x = 3",
+        "Reflection across the y-axis",
+        "Reflection across the origin"
+      ],
+      "correctIndex": 1,
+      "explanation": "P(4, −3) lies in Quadrant IV; reflecting across x = 3 gives (2 × 3 − 4, −3) = (2, −3), which remains in Quadrant IV, while reflections in the x-axis, y-axis, and origin move it to Quadrants I, III, and II respectively.",
+      "difficulty": "Basic",
+      "topicTag": "The Axis as a Mirror: Reflection in the Axes, Origin, and Lines"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q47",
+      "question": "Consider two statements about three GPS waypoints A(0, 0), B(3, 6), and C(6, 12) on a map. Assertion (A): The area of triangle ABC is 0 square units. Reason (R): Point B is the midpoint of segment AC, so A, B, and C lie on the same straight line. Which option is correct?",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, and R is NOT the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 0,
+      "explanation": "The midpoint of A(0, 0) and C(6, 12) is ((0 + 6) ÷ 2, (0 + 12) ÷ 2) = (3, 6) = B, proving that A, B, and C are collinear and therefore enclose an area of 0 square units.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q48",
+      "question": "On a campus coordinate grid, three buildings are located at A(0, 0), B(6, 0), and C(0, 6). Match each feature with its correct result: 1. Midpoint of AB — (i) (2, 2); 2. Centroid of ΔABC — (ii) 18 square units; 3. Area of ΔABC — (iii) (3, 0); 4. Reflection of C in the x-axis — (iv) (0, −6).",
+      "options": [
+        "1–(i), 2–(iii), 3–(ii), 4–(iv)",
+        "1–(iii), 2–(ii), 3–(i), 4–(iv)",
+        "1–(iii), 2–(i), 3–(iv), 4–(ii)",
+        "1–(iii), 2–(i), 3–(ii), 4–(iv)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Midpoint of AB is (3, 0); centroid is ((0 + 6 + 0) ÷ 3, (0 + 0 + 6) ÷ 3) = (2, 2); area is (1 ÷ 2) × 6 × 6 = 18 square units; reflection of (0, 6) in the x-axis is (0, −6).",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q49",
+      "question": "Three satellites form a triangular array whose centroid is at G(3, −4). If the entire triangular array is reflected across the y-axis, where is the centroid of the reflected triangle located?",
+      "options": [
+        "(3, 4)",
+        "(−3, 4)",
+        "(−3, −4)",
+        "(3, −4)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reflecting every vertex (x, y) across the y-axis changes each x-coordinate to −x while keeping y unchanged, so the centroid (3, −4) also reflects across the y-axis to (−3, −4).",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-section-formula-and-reflection-s3-q50",
+      "question": "A logistics manager solves four coordinate-geometry tasks on a city map. For which task is the section formula NOT the right primary tool?",
+      "options": [
+        "Finding the exact area of a triangular delivery zone from its three corner coordinates.",
+        "Finding the coordinates of a fuel stop located one-third of the way from Depot A to Depot B.",
+        "Finding the midpoint between two warehouses to place a shared charging hub.",
+        "Finding the ratio in which a straight highway crosses the x-axis between two towns."
+      ],
+      "correctIndex": 0,
+      "explanation": "Finding the area of a triangular zone from vertex coordinates uses the coordinate area formula, whereas dividing a segment in a ratio, finding a midpoint, or finding where a segment crosses an axis all use the section formula.",
+      "difficulty": "Basic",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    }
+  ]
+}

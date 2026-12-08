@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-matrices",
+  "chapterTitle": "Matrices",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 6,
+  "difficulty": "Intermediate",
+  "durationMinutes": 50,
+  "questions": [
+    {
+      "id": "class-10-matrices-s6-q1",
+      "question": "A football league records wins, draws, and losses for 4 teams in matrix M (rows = Eagles, Hawks, Lions, Tigers; columns = Win, Draw, Loss): M = [[8, 3, 1], [6, 4, 2], [5, 5, 2], [3, 5, 4]]. What is the order of M and the simplified ratio a₂₁ : a₄₃?",
+      "options": [
+        "Order 3 × 4; ratio 2 : 3",
+        "Order 4 × 3; ratio 3 : 2",
+        "Order 4 × 3; ratio 2 : 3",
+        "Order 3 × 4; ratio 3 : 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matrix M has 4 rows (teams) and 3 columns (outcomes), so its order is 4 × 3. Element a₂₁ (Row 2, Column 1) is 6 and a₄₃ (Row 4, Column 3) is 4, giving the ratio 6 : 4 = 3 : 2.",
+      "difficulty": "Intermediate",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s6-q2",
+      "question": "An architect designs a 2 × 3 grid of solar panels where the power output (in kW) of the panel in row i and column j is given by aᵢⱼ = 2i + 3j − 1. What is the total power output of all panels in the second row?",
+      "options": [
+        "21 kW",
+        "16 kW",
+        "27 kW",
+        "30 kW"
+      ],
+      "correctIndex": 2,
+      "explanation": "For Row 2 (i = 2), the three entries are a₂₁ = 2(2) + 3(1) − 1 = 6, a₂₂ = 2(2) + 3(2) − 1 = 9, and a₂₃ = 2(2) + 3(3) − 1 = 12. Their sum is 6 + 9 + 12 = 27 kW.",
+      "difficulty": "Intermediate",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s6-q3",
+      "question": "A logistics manager arranges 18 identical shipping crates into a rectangular matrix layout on a warehouse floor, requiring at least 2 rows and at least 2 columns. How many distinct matrix orders (m × n) are possible?",
+      "options": [
+        "2",
+        "3",
+        "6",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "The factor pairs of 18 with both m ≥ 2 and n ≥ 2 are (2, 9), (3, 6), (6, 3), and (9, 2). Since rows × columns order matters (2 × 9 differs from 9 × 2), there are 4 distinct matrix orders.",
+      "difficulty": "Intermediate",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s6-q4",
+      "question": "In a chemistry lab, a 3 × 3 dilution-factor matrix is D = [[4, 0, 0], [0, 4, 0], [0, 0, 4]]. Which statement about matrix D is FALSE?",
+      "options": [
+        "D is an identity matrix.",
+        "D is a scalar matrix of order 3 × 3.",
+        "D is a diagonal matrix.",
+        "The sum of the main diagonal elements of D is 12."
+      ],
+      "correctIndex": 0,
+      "explanation": "A 3 × 3 matrix with equal non-zero diagonal entries (4) and zeros elsewhere is both a diagonal matrix and a scalar matrix (diagonal sum = 4 + 4 + 4 = 12). However, it is not an identity matrix because an identity matrix must have 1 on the main diagonal.",
+      "difficulty": "Intermediate",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s6-q5",
+      "question": "A train schedule matrix T of order 3 × 2 lists morning (Column 1) and evening (Column 2) ticket sales in hundreds for North, Central, and South stations (Rows 1, 2, and 3): T = [[12, 15], [20, 18], [9, 14]]. What is the entry in Row 2, Column 3 of the transpose Tᵀ, and what does it represent?",
+      "options": [
+        "9 (hundred), representing South station's morning ticket sales",
+        "14 (hundred), representing South station's evening ticket sales",
+        "18 (hundred), representing Central station's evening ticket sales",
+        "15 (hundred), representing North station's evening ticket sales"
+      ],
+      "correctIndex": 1,
+      "explanation": "Taking the transpose swaps rows and columns, so entry (2, 3) of Tᵀ equals entry (3, 2) of T. In T, Row 3 is South station and Column 2 is evening sales, which is 14 (hundred).",
+      "difficulty": "Intermediate",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s6-q6",
+      "question": "Two quarterly budget matrices (in thousands of dollars) for a startup are equal: [[2x + y, 7], [11, 3x − y]] = [[13, 7], [11, 12]]. What is the ratio x : y?",
+      "options": [
+        "3 : 5",
+        "5 : 2",
+        "5 : 3",
+        "2 : 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Equating corresponding entries gives 2x + y = 13 and 3x − y = 12. Adding both equations gives 5x = 25, so x = 5 and y = 13 − 10 = 3; hence x : y = 5 : 3.",
+      "difficulty": "Intermediate",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s6-q7",
+      "question": "A household records peak and off-peak electricity use (in kWh) for two appliances in Month 1 as A = [[120, 80], [90, 60]] and Month 2 as B = [[105, 95], [75, 50]]. At a flat rate of 0.20 dollars per kWh, which matrix represents the change in cost (in dollars) from Month 1 to Month 2, given by 0.2(B − A)?",
+      "options": [
+        "[[3, −3], [3, 2]]",
+        "[[−30, 30], [−30, −20]]",
+        "[[−15, 15], [−15, −10]]",
+        "[[−3, 3], [−3, −2]]"
+      ],
+      "correctIndex": 3,
+      "explanation": "First compute B − A = [[105 − 120, 95 − 80], [75 − 90, 50 − 60]] = [[−15, 15], [−15, −10]]. Multiplying every entry by the scalar 0.2 gives [[−3, 3], [−3, −2]].",
+      "difficulty": "Intermediate",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s6-q8",
+      "question": "A botanical reserve's current tree counts are in matrix A = [[40, 25], [30, 55]], and target counts after two identical planting phases (matrix X each) are in B = [[64, 49], [50, 85]], satisfying A + 2X = B. How many total trees are planted in one phase X?",
+      "options": [
+        "49",
+        "98",
+        "39",
+        "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rearranging gives 2X = B − A = [[24, 24], [20, 30]], so X = [[12, 12], [10, 15]]. The total number of trees planted in one phase is 12 + 12 + 10 + 15 = 49.",
+      "difficulty": "Intermediate",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s6-q9",
+      "question": "Two delivery vans carry parcels whose weights are recorded in 2 × 2 matrices: Van 1's load in kilograms is P = [[2.5, 4.0], [1.5, 3.2]], while Van 2's load in grams is Q = [[1500, 2000], [2500, 800]]. What is the combined load matrix in kilograms?",
+      "options": [
+        "[[1502.5, 2004.0], [2501.5, 803.2]]",
+        "[[4.0, 6.0], [4.0, 4.0]]",
+        "[[17.5, 24.0], [26.5, 11.2]]",
+        "[[1.0, 2.0], [−1.0, 2.4]]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Convert Van 2's weights from grams to kilograms by dividing by 1,000: Q = [[1.5, 2.0], [2.5, 0.8]]. Adding corresponding entries gives P + Q = [[2.5 + 1.5, 4.0 + 2.0], [1.5 + 2.5, 3.2 + 0.8]] = [[4.0, 6.0], [4.0, 4.0]].",
+      "difficulty": "Intermediate",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s6-q10",
+      "question": "A bakery's weekend sales matrix X and weekday sales matrix Y satisfy X + Y = [[50, 34], [28, 42]] and X − Y = [[10, 6], [−4, 14]]. What is the value of entry y₂₁ (Row 2, Column 1 of Y)?",
+      "options": [
+        "12",
+        "32",
+        "16",
+        "−16"
+      ],
+      "correctIndex": 2,
+      "explanation": "Subtracting the second equation from the first gives 2Y = (X + Y) − (X − Y). For entry (2, 1), 2y₂₁ = 28 − (−4) = 32, so y₂₁ = 16.",
+      "difficulty": "Intermediate",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s6-q11",
+      "question": "A space agency processes telemetry using sensor matrix S (order 4 × 3), calibration matrix C (order 3 × 5), and scaling matrix K (order 5 × 2). What is the order of the product (S × C) × K, and how many elements does it contain?",
+      "options": [
+        "Order 2 × 4; 8 elements",
+        "Order 4 × 5; 20 elements",
+        "Order 3 × 5; 15 elements",
+        "Order 4 × 2; 8 elements"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiplying S (4 × 3) by C (3 × 5) yields a 4 × 5 matrix, and multiplying that by K (5 × 2) yields a 4 × 2 matrix. A 4 × 2 matrix contains 4 × 2 = 8 elements.",
+      "difficulty": "Intermediate",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s6-q12",
+      "question": "A nutritionist represents servings of oats, almonds, and yogurt in a breakfast bowl as Q = [[2, 1, 3]], and their protein content (in grams per serving) as P = [[5], [6], [8]]. What is the matrix product Q × P?",
+      "options": [
+        "[[40]]",
+        "[[10, 6, 24]]",
+        "[[10], [6], [24]]",
+        "[[38]]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiplying a 1 × 3 row matrix by a 3 × 1 column matrix yields a 1 × 1 matrix: [[2(5) + 1(6) + 3(8)]] = [[10 + 6 + 24]] = [[40]].",
+      "difficulty": "Intermediate",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s6-q13",
+      "question": "In a physics lab simulation, transformation matrix A = [[3, −2], [1, 4]] is multiplied by state matrix B = [[2, 5], [−1, 3]]. What is the product A × B?",
+      "options": [
+        "[[6, −10], [−1, 12]]",
+        "[[8, 9], [−2, 17]]",
+        "[[4, 9], [−2, 17]]",
+        "[[8, 21], [6, 17]]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using row-by-column multiplication: (1,1) = 3(2) + (−2)(−1) = 8; (1,2) = 3(5) + (−2)(3) = 9; (2,1) = 1(2) + 4(−1) = −2; (2,2) = 1(5) + 4(3) = 17. Thus A × B = [[8, 9], [−2, 17]].",
+      "difficulty": "Intermediate",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s6-q14",
+      "question": "A contractor multiplies material-quantity matrix M = [[2, k], [4, 1]] by unit-cost matrix C = [[5], [3]] (in hundreds of dollars) to obtain total project costs M × C = [[22], [23]]. What is the value of k?",
+      "options": [
+        "3",
+        "6",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "From Row 1 of M × C, 2(5) + k(3) = 22, which gives 10 + 3k = 22. Solving for k yields 3k = 12, so k = 4.",
+      "difficulty": "Intermediate",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s6-q15",
+      "question": "Two basketball players' made shots (2-pointers, 3-pointers, free throws) are recorded in S = [[5, 2, 4], [3, 4, 2]]. Matrix V = [[2, 1], [3, 1], [1, 1]] lists point values in Column 1 and ones in Column 2 (to count total shots). What is the product S × V?",
+      "options": [
+        "[[11, 20], [9, 20]]",
+        "[[20, 20], [11, 9]]",
+        "[[18, 11], [20, 9]]",
+        "[[20, 11], [20, 9]]"
+      ],
+      "correctIndex": 3,
+      "explanation": "For Player 1 (Row 1): points = 5(2) + 2(3) + 4(1) = 20 and total shots = 5 + 2 + 4 = 11. For Player 2 (Row 2): points = 3(2) + 4(3) + 2(1) = 20 and total shots = 3 + 4 + 2 = 9, giving [[20, 11], [20, 9]].",
+      "difficulty": "Intermediate",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s6-q16",
+      "question": "A warehouse robot executes two 2 × 2 movement matrices A = [[1, 2], [0, 1]] and B = [[1, 0], [3, 1]]. What is the difference matrix AB − BA?",
+      "options": [
+        "[[6, 0], [0, −6]]",
+        "[[0, 0], [0, 0]]",
+        "[[−6, 0], [0, 6]]",
+        "[[6, 4], [6, −6]]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Computing both products gives AB = [[7, 2], [3, 1]] and BA = [[1, 2], [3, 7]]. Subtracting entry by entry gives AB − BA = [[6, 0], [0, −6]].",
+      "difficulty": "Intermediate",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s6-q17",
+      "question": "Consider two statements about 2 × 2 signal-filtering matrices: Assertion (A): If A = [[2, −4], [1, −2]] and B = [[2, 6], [1, 3]], then A × B is the zero matrix O. Reason (R): For any two matrices A and B, if A × B = O, then either A = O or B = O. Which option is correct?",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true.",
+        "Both A and R are true, but R is not the correct explanation of A."
+      ],
+      "correctIndex": 1,
+      "explanation": "Direct multiplication confirms A × B = [[4 − 4, 12 − 12], [2 − 2, 6 − 6]] = [[0, 0], [0, 0]], so Assertion (A) is true. Reason (R) is false because, unlike real numbers, two non-zero matrices can multiply to give the zero matrix.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s6-q18",
+      "question": "In an economic transition model, A = [[2, 1], [0, 3]] and I is the 2 × 2 identity matrix. What is the value of the matrix expression A² − 5A + 6I?",
+      "options": [
+        "[[0, 6], [6, 0]]",
+        "[[0, −4], [0, 0]]",
+        "[[0, 0], [0, 0]]",
+        "[[−6, 0], [0, −6]]"
+      ],
+      "correctIndex": 2,
+      "explanation": "First find A² = [[2, 1], [0, 3]] × [[2, 1], [0, 3]] = [[4, 5], [0, 9]]. Then A² − 5A + 6I = [[4, 5], [0, 9]] − [[10, 5], [0, 15]] + [[6, 0], [0, 6]] = [[0, 0], [0, 0]].",
+      "difficulty": "Intermediate",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s6-q19",
+      "question": "A hospital stores patient counts per ward in matrix P (order 3 × 4) and daily supply needs per patient in matrix S (order 4 × 3). Which statement about the products P × S and S × P is correct?",
+      "options": [
+        "Only P × S is defined; S × P is undefined.",
+        "Both P × S and S × P are defined and have the same order 3 × 4.",
+        "Both P × S and S × P are defined and are always equal.",
+        "Both P × S (order 3 × 3) and S × P (order 4 × 4) are defined, and they can never be equal."
+      ],
+      "correctIndex": 3,
+      "explanation": "For P (3 × 4) and S (4 × 3), inner dimensions match in both orders: P × S has order 3 × 3 and S × P has order 4 × 4. Because matrices of different orders cannot be equal, P × S can never equal S × P.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s6-q20",
+      "question": "An optical mirror system is modeled by A = [[0, p], [p, 0]] with p > 0. If applying the system twice yields A² = 9I (where I is the 2 × 2 identity matrix), what is the value of p?",
+      "options": [
+        "3",
+        "9",
+        "4.5",
+        "81"
+      ],
+      "correctIndex": 0,
+      "explanation": "Computing A² = [[0, p], [p, 0]] × [[0, p], [p, 0]] gives [[p², 0], [0, p²]] = p²I. Equating p²I = 9I gives p² = 9, and since p > 0, p = 3.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s6-q21",
+      "question": "An investor divides 50,000 dollars between Bond A (6% annual interest) and Bond B (8% annual interest). Using P = [[x, 50000 − x]] and R = [[0.06], [0.08]], the total annual interest satisfies P × R = [[3600]]. How much was invested in Bond A?",
+      "options": [
+        "30,000 dollars",
+        "20,000 dollars",
+        "25,000 dollars",
+        "15,000 dollars"
+      ],
+      "correctIndex": 1,
+      "explanation": "From P × R = [[3600]], we get 0.06x + 0.08(50,000 − x) = 3,600, which simplifies to 4,000 − 0.02x = 3,600. Solving gives 0.02x = 400, so x = 20,000 dollars.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s6-q22",
+      "question": "A cafe's coffee and muffin sales across two branches are in Q = [[40, 30], [50, 20]]. Selling prices (in dollars) are S = [[4], [3]] and production costs (in dollars) are C = [[1.5], [1]]. What is the combined profit of both branches, found from Q × (S − C)?",
+      "options": [
+        "510 dollars",
+        "185 dollars",
+        "325 dollars",
+        "315 dollars"
+      ],
+      "correctIndex": 2,
+      "explanation": "The unit-profit matrix is S − C = [[4 − 1.5], [3 − 1]] = [[2.5], [2]]. Multiplying Q × (S − C) gives [[40(2.5) + 30(2)], [50(2.5) + 20(2)]] = [[160], [165]], so combined profit is 160 + 165 = 325 dollars.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s6-q23",
+      "question": "A delivery fleet tracks daily City and Highway distances (in km) for Van X and Van Y in D = [[50, 40], [30, 40]]. If energy cost per km (in cents) is E = [[8], [5]], what is the simplified ratio of Van X's daily energy cost to Van Y's daily energy cost?",
+      "options": [
+        "9 : 7",
+        "11 : 15",
+        "5 : 3",
+        "15 : 11"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiplying D × E gives daily energy costs: Van X = 50(8) + 40(5) = 600 cents and Van Y = 30(8) + 40(5) = 440 cents. Simplifying 600 : 440 by dividing by 40 gives 15 : 11.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s6-q24",
+      "question": "A laboratory prepares two saline mixtures satisfying [[2, 1], [1, 3]] × [[x], [y]] = [[11], [13]], where x and y are the required volumes (in mL) of Solution 1 and Solution 2. What is the total volume (x + y) of both solutions?",
+      "options": [
+        "7 mL",
+        "8 mL",
+        "6 mL",
+        "12 mL"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiplying out gives 2x + y = 11 and x + 3y = 13. Multiplying the first by 3 and subtracting the second gives 5x = 20, so x = 4 and y = 3; hence x + y = 7 mL.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s6-q25",
+      "question": "A bookstore records Fiction and Non-fiction book sales for Store North (Row 1) and Store South (Row 2) in Quarter 1 as Q₁ = [[30, 20], [15, 25]] and Quarter 2 as Q₂ = [[20, 30], [25, 15]]. If unit prices (in dollars) are P = [[12], [18]], what is Store North's total revenue across both quarters combined?",
+      "options": [
+        "1,200 dollars",
+        "1,500 dollars",
+        "720 dollars",
+        "2,700 dollars"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the distributive property, combined sales are Q₁ + Q₂ = [[50, 50], [40, 40]]. Store North's combined revenue (Row 1 multiplied by P) is 50(12) + 50(18) = 600 + 900 = 1,500 dollars.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s6-q26",
+      "question": "A swimming academy records lap counts (Freestyle, Backstroke, Breaststroke) for three swimmers in matrix L = [[12, 8, 10], [15, 6, 9], [18, 12, 6]] (Row 1 = Maya, Row 2 = Liam, Row 3 = Noah). What is the ratio of the element l₂₁ to the element l₃₂?",
+      "options": [
+        "5 : 4",
+        "4 : 5",
+        "8 : 9",
+        "5 : 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "In matrix L, l₂₁ (Row 2, Column 1) is 15 and l₃₂ (Row 3, Column 2) is 12. Dividing both by 3 simplifies the ratio 15 : 12 to 5 : 4.",
+      "difficulty": "Intermediate",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s6-q27",
+      "question": "A theater designer models ticket prices (in dollars) for a 2 × 3 seating block using matrix P = [pᵢⱼ], where pᵢⱼ = 10i² + 5j for row i and column j. What is the combined cost of one ticket at position (1, 3) and one ticket at position (2, 1)?",
+      "options": [
+        "50 dollars",
+        "55 dollars",
+        "70 dollars",
+        "95 dollars"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using pᵢⱼ = 10i² + 5j, we get p₁₃ = 10(1)² + 5(3) = 25 and p₂₁ = 10(2)² + 5(1) = 45. Their sum is 25 + 45 = 70 dollars.",
+      "difficulty": "Intermediate",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s6-q28",
+      "question": "A marine research vessel logs ocean salinity in a 3 × 2 matrix S = [[34.2, 35.0], [34.8, 35.4], [35.1, 35.6]] (rows = Depths 1, 2, 3; columns = Site A, Site B). If the data is written as the transpose matrix Sᵀ, what are the order of Sᵀ and its entry in Row 2, Column 3?",
+      "options": [
+        "Order 3 × 2; entry 35.6",
+        "Order 2 × 3; entry 35.6",
+        "Order 2 × 3; entry 35.1",
+        "Order 3 × 2; entry 35.4"
+      ],
+      "correctIndex": 1,
+      "explanation": "The transpose Sᵀ of a 3 × 2 matrix has order 2 × 3, swapping rows and columns. Its Row 2, Column 3 entry equals the Row 3, Column 2 entry of S, which is 35.6.",
+      "difficulty": "Intermediate",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s6-q29",
+      "question": "A smart-home dashboard records daily water usage (in litres) of a washing machine (Column 1) and dishwasher (Column 2) over 3 days as W = [[45, 15], [60, 12], [50, 18]]. Which column matrix D represents only the dishwasher's usage in millilitres (1 L = 1,000 mL)?",
+      "options": [
+        "[[15,000, 12,000, 18,000]]",
+        "[[45,000], [60,000], [50,000]]",
+        "[[1,500], [1,200], [1,800]]",
+        "[[15,000], [12,000], [18,000]]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Column 2 of W holds the dishwasher readings (15, 12, 18 litres). Multiplying by 1,000 mL/L and arranging them as a 3 × 1 column matrix gives [[15,000], [12,000], [18,000]].",
+      "difficulty": "Intermediate",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s6-q30",
+      "question": "A satellite attitude-control unit uses the 3 × 3 matrix M = [[5, 0, 0], [0, −2, 0], [0, 0, 0]]. Which classification accurately describes M?",
+      "options": [
+        "A diagonal matrix, because every entry outside the main diagonal is zero",
+        "Not a diagonal matrix, because one of the main diagonal entries is zero",
+        "A scalar matrix, because all non-diagonal entries are zero",
+        "An identity matrix, because it is a 3 × 3 square matrix with zeros off the diagonal"
+      ],
+      "correctIndex": 0,
+      "explanation": "A square matrix is a diagonal matrix whenever all off-diagonal entries (i ≠ j) are zero, regardless of whether any main-diagonal entry is zero. It is not a scalar or identity matrix because its diagonal entries are not all equal.",
+      "difficulty": "Intermediate",
+      "topicTag": "A Box of Numbers: What Is a Matrix?"
+    },
+    {
+      "id": "class-10-matrices-s6-q31",
+      "question": "Two quarterly profit-adjustment matrices (in thousand dollars) for a fintech firm are equal: [[a², 3b − 1], [c + 4, 8]] = [[9, 11], [2, 8]]. Given that a < 0, what is the value of a + b + c?",
+      "options": [
+        "5",
+        "−1",
+        "3",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Equating corresponding entries gives a² = 9 (so a = −3 since a < 0), 3b − 1 = 11 (so b = 4), and c + 4 = 2 (so c = −2). Thus, a + b + c = −3 + 4 − 2 = −1.",
+      "difficulty": "Intermediate",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s6-q32",
+      "question": "An airline's base fares (in dollars) for Economy and Business classes on two routes are given by F = [[180, 420], [260, 560]]. During a holiday sale, all fares are reduced by 15%, giving sale-price matrix S = 0.85F. What is the savings matrix D = F − S?",
+      "options": [
+        "[[153, 357], [221, 476]]",
+        "[[165, 405], [245, 545]]",
+        "[[27, 63], [39, 84]]",
+        "[[27, 63], [260, 560]]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since S = 0.85F, the savings matrix is D = F − 0.85F = 0.15F. Multiplying every entry of F by 0.15 yields [[27, 63], [39, 84]].",
+      "difficulty": "Intermediate",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s6-q33",
+      "question": "In a water-quality lab, mineral readings (in mg/L) satisfy the matrix equation 2X − A = B, where A = [[4, −2], [6, 10]] and B = [[12, 8], [−2, 6]]. What is the matrix X?",
+      "options": [
+        "[[4, 5], [−4, −2]]",
+        "[[16, 6], [4, 16]]",
+        "[[8, 3], [−4, 8]]",
+        "[[8, 3], [2, 8]]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rearranging gives 2X = B + A = [[12 + 4, 8 − 2], [−2 + 6, 6 + 10]] = [[16, 6], [4, 16]]. Dividing each entry by 2 gives X = [[8, 3], [2, 8]].",
+      "difficulty": "Intermediate",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s6-q34",
+      "question": "A wildlife sanctuary records bird sightings in Zone 1 as a 2 × 3 matrix P (2 seasons × 3 species) and in Zone 2 as a 3 × 2 matrix Q (3 species × 2 seasons). Which matrix operation is valid to compute the combined sightings for both zones?",
+      "options": [
+        "P + Qᵀ, because taking the transpose of Q gives a 2 × 3 matrix matching the order of P",
+        "P + Q, because both matrices contain 6 elements",
+        "P − Q, because subtraction only requires the same total number of entries",
+        "2P + 3Q, because scalar multiplication makes their orders equal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Matrix addition requires both matrices to have the exact same order. Since P is 2 × 3 and Q is 3 × 2, transposing Q produces Qᵀ of order 2 × 3, making P + Qᵀ valid.",
+      "difficulty": "Intermediate",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s6-q35",
+      "question": "A supermarket's opening stock (in kg) of Apples (Column 1) and Oranges (Column 2) at Branch 1 and Branch 2 is M = [[120, 90], [85, 110]], and closing stock is N = [[45, 30], [35, 50]]. Using S = M − N, what is the ratio of Apples sold at Branch 1 to Oranges sold at Branch 2?",
+      "options": [
+        "12 : 11",
+        "5 : 4",
+        "9 : 10",
+        "6 : 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "The sold-quantity matrix is S = M − N = [[120 − 45, 90 − 30], [85 − 35, 110 − 50]] = [[75, 60], [50, 60]]. The ratio of s₁₁ to s₂₂ is 75 : 60, which simplifies to 5 : 4.",
+      "difficulty": "Intermediate",
+      "topicTag": "Equality, Addition, and Subtraction of Matrices"
+    },
+    {
+      "id": "class-10-matrices-s6-q36",
+      "question": "A household runs three appliances for durations (in hours) given by T = [[4, 2, 5]], with power ratings (in watts) given by P = [[1,500], [2,000], [600]]. Using T × P, what is the total energy consumed in kilowatt-hours (1 kWh = 1,000 watt-hours)?",
+      "options": [
+        "13,000 kWh",
+        "130 kWh",
+        "13 kWh",
+        "11 kWh"
+      ],
+      "correctIndex": 2,
+      "explanation": "The matrix product T × P = [4(1,500) + 2(2,000) + 5(600)] = [13,000] watt-hours. Dividing by 1,000 converts this to 13 kWh.",
+      "difficulty": "Intermediate",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s6-q37",
+      "question": "A currency-hedging algorithm multiplies a position matrix P = [[2, −1], [3, 4]] by a rate-change matrix R = [[−2, 5], [1, −3]]. What is the product matrix P × R?",
+      "options": [
+        "[[−4, −5], [3, −12]]",
+        "[[−5, 7], [−2, 3]]",
+        "[[11, 22], [−7, −13]]",
+        "[[−5, 13], [−2, 3]]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiplying rows of P by columns of R gives: (1,1) = 2(−2) + (−1)(1) = −5, (1,2) = 2(5) + (−1)(−3) = 13, (2,1) = 3(−2) + 4(1) = −2, and (2,2) = 3(5) + 4(−3) = 3.",
+      "difficulty": "Intermediate",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s6-q38",
+      "question": "A bridge engineer checks structural load distribution using the matrix equation [[3, 2], [k, −1]] × [[4], [−5]] = [[2], [17]]. What is the value of k?",
+      "options": [
+        "3",
+        "−3",
+        "5.5",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiplying Row 2 of the first matrix by the column matrix gives 4k + (−1)(−5) = 17, so 4k + 5 = 17, which gives 4k = 12 and k = 3.",
+      "difficulty": "Intermediate",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s6-q39",
+      "question": "An airline models cargo weight using three matrices: route matrix A (order 5 × 3), capacity matrix B (order 3 × 2), and fuel-factor matrix C (order 2 × 4). What is the order of the product (A × B) × C?",
+      "options": [
+        "4 × 5",
+        "5 × 4",
+        "3 × 2",
+        "Undefined, because A and C have different orders"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiplying A (5 × 3) by B (3 × 2) yields a 5 × 2 matrix. Multiplying that 5 × 2 matrix by C (2 × 4) produces a final matrix of order 5 × 4.",
+      "difficulty": "Intermediate",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s6-q40",
+      "question": "Two cyclists consume Energy Gels (Col 1) and Protein Bars (Col 2) as recorded in Q = [[4, 2], [3, 5]] (Row 1 = Cyclist A, Row 2 = Cyclist B). Carbs (Col 1) and Protein (Col 2) per item (in grams) are in N = [[25, 0], [20, 10]]. Using Q × N, what is the ratio of Cyclist A's total carbohydrate intake to Cyclist B's total protein intake?",
+      "options": [
+        "4 : 5",
+        "2 : 5",
+        "14 : 5",
+        "5 : 14"
+      ],
+      "correctIndex": 2,
+      "explanation": "From Q × N, Cyclist A's carbohydrates = 4(25) + 2(20) = 140 g, and Cyclist B's protein = 3(0) + 5(10) = 50 g. The ratio 140 : 50 simplifies to 14 : 5.",
+      "difficulty": "Intermediate",
+      "topicTag": "Matrix Multiplication: Matching Rows with Columns"
+    },
+    {
+      "id": "class-10-matrices-s6-q41",
+      "question": "Two 2 × 2 robotic-arm calibration matrices are A = [[2, 1], [0, 3]] and B = [[4, k], [0, 5]]. For what value of k do the two matrices commute (AB = BA)?",
+      "options": [
+        "0",
+        "−1",
+        "9",
+        "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Computing both products gives AB = [[8, 2k + 5], [0, 15]] and BA = [[8, 4 + 3k], [0, 15]]. Setting 2k + 5 = 4 + 3k yields k = 1.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s6-q42",
+      "question": "In a digital audio filter, two non-zero matrices A = [[3, −6], [1, −2]] and B = [[2, 4], [m, 2]] are multiplied in series. If the combined filter silences the signal (AB = O, the 2 × 2 zero matrix), what is the value of m?",
+      "options": [
+        "1",
+        "0",
+        "−1",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Row 1, Column 1 entry of AB is 3(2) + (−6)(m) = 6 − 6m = 0, which gives m = 1. Substituting m = 1 also makes the Row 2, Column 1 entry 1(2) − 2(1) = 0, so AB = O.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s6-q43",
+      "question": "A quarterly financial model uses the matrix A = [[3, 1], [0, 2]] and the 2 × 2 identity matrix I. What is the value of A² − 5A + 6I?",
+      "options": [
+        "[[0, −4], [0, 0]]",
+        "[[0, 0], [0, 0]]",
+        "[[1, 0], [0, 1]]",
+        "[[6, 0], [0, 6]]"
+      ],
+      "correctIndex": 1,
+      "explanation": "First compute A² = [[9, 5], [0, 4]], 5A = [[15, 5], [0, 10]], and 6I = [[6, 0], [0, 6]]. Then A² − 5A + 6I = [[9 − 15 + 6, 5 − 5 + 0], [0, 4 − 10 + 6]] = [[0, 0], [0, 0]].",
+      "difficulty": "Intermediate",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s6-q44",
+      "question": "Consider two statements about any two 2 × 2 matrices A and B: Assertion (A): In general, (A + B)² = A² + AB + BA + B², rather than A² + 2AB + B². Reason (R): Matrix multiplication is not commutative in general, so AB and BA are not necessarily equal. Which option is correct?",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A",
+        "Both A and R are true, but R is not the correct explanation of A",
+        "A is true, but R is false",
+        "A is false, but R is true"
+      ],
+      "correctIndex": 0,
+      "explanation": "Expanding (A + B)(A + B) using the distributive law yields A² + AB + BA + B². Because AB ≠ BA in general, the middle terms cannot be combined into 2AB.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s6-q45",
+      "question": "A satellite imaging system uses a matrix M of order 2 × 3 and a matrix N of order 3 × 2. Which statement about the products MN and NM is true?",
+      "options": [
+        "Only MN is defined; NM is undefined",
+        "Both MN and NM are defined and have the same order",
+        "Both MN and NM are defined, with orders 2 × 2 and 3 × 3 respectively, so MN ≠ NM",
+        "Neither MN nor NM is defined because neither matrix is square"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since M is 2 × 3 and N is 3 × 2, MN has order 2 × 2 while NM has order 3 × 3. Because matrices of different orders cannot be equal, MN ≠ NM.",
+      "difficulty": "Intermediate",
+      "topicTag": "The Order Game: AB and BA, Identity and Zero"
+    },
+    {
+      "id": "class-10-matrices-s6-q46",
+      "question": "An electronics shop sells Headphones and Chargers at two outlets with weekly quantities Q = [[25, 40], [30, 50]] (Row 1 = Outlet 1, Row 2 = Outlet 2). Selling prices are S = [[60], [20]] and wholesale costs are C = [[42], [12]] (in dollars). Using Q(S − C), what is the weekly profit of Outlet 2?",
+      "options": [
+        "770 dollars",
+        "2,800 dollars",
+        "1,860 dollars",
+        "940 dollars"
+      ],
+      "correctIndex": 3,
+      "explanation": "The unit profit matrix is S − C = [[60 − 42], [20 − 12]] = [[18], [8]]. For Outlet 2 (Row 2 of Q), total profit is 30(18) + 50(8) = 540 + 400 = 940 dollars.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s6-q47",
+      "question": "A ferry sells Adult tickets (x dollars) and Child tickets (y dollars). Ticket sales on two trips satisfy [[3, 2], [2, 5]] × [[x], [y]] = [[80], [90]]. What is the price of one Adult ticket (x)?",
+      "options": [
+        "20 dollars",
+        "10 dollars",
+        "30 dollars",
+        "16 dollars"
+      ],
+      "correctIndex": 0,
+      "explanation": "The matrix equation yields 3x + 2y = 80 and 2x + 5y = 90. Eliminating y via 5(3x + 2y) − 2(2x + 5y) = 400 − 180 gives 11x = 220, so x = 20 dollars.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s6-q48",
+      "question": "A builder orders Steel and Cement (in tonnes) for two sites as Q = [[10, 20], [15, 30]], with base unit prices P = [[800], [120]] (dollars per tonne). If a 10% delivery surcharge applies (total cost = 1.1 × Q × P), what is the total cost for Site 1 (Row 1)?",
+      "options": [
+        "10,400 dollars",
+        "11,440 dollars",
+        "17,160 dollars",
+        "9,360 dollars"
+      ],
+      "correctIndex": 1,
+      "explanation": "Site 1's base cost from Q × P is 10(800) + 20(120) = 10,400 dollars. Applying the 10% delivery surcharge gives 1.1 × 10,400 = 11,440 dollars.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s6-q49",
+      "question": "A botanist applies two fertilizer blends (in kg) to two greenhouse plots as M = [[5, 3], [4, 6]], where the nitrogen fraction of each blend is N = [[0.20], [0.10]]. Using M × N, what is the ratio of nitrogen received by Plot 1 to nitrogen received by Plot 2?",
+      "options": [
+        "4 : 5",
+        "5 : 4",
+        "13 : 14",
+        "1 : 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Computing M × N gives Plot 1 nitrogen = 5(0.20) + 3(0.10) = 1.3 kg and Plot 2 nitrogen = 4(0.20) + 6(0.10) = 1.4 kg. The ratio 1.3 : 1.4 equals 13 : 14.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-matrices-s6-q50",
+      "question": "A town's microgrid generates Solar and Wind power (in MWh) across Morning (Row 1) and Afternoon (Row 2) shifts as G = [[120, 80], [150, 100]]. Because of 5% transmission losses, only 0.95G reaches consumers, who pay tariffs T = [[50], [40]] (dollars per MWh). What is the total revenue from the Morning shift?",
+      "options": [
+        "9,200 dollars",
+        "10,925 dollars",
+        "9,660 dollars",
+        "8,740 dollars"
+      ],
+      "correctIndex": 3,
+      "explanation": "Before loss, Morning shift revenue is 120(50) + 80(40) = 9,200 dollars. Accounting for the 5% transmission loss gives 0.95 × 9,200 = 8,740 dollars.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    }
+  ]
+}

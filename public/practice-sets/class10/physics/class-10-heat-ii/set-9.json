@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-heat-ii",
+  "chapterTitle": "Heat II: Phase Changes, Humidity and Dew Point",
+  "classGrade": 10,
+  "subject": "Physics",
+  "setNumber": 9,
+  "difficulty": "Advanced",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": "class-10-heat-ii-s9-q1",
+      "question": "A copper calorimeter of water equivalent 20 g contains 120 g of water at 25 °C. Into it, 50 g of ice at −20 °C is dropped and 10 g of steam at 100 °C is simultaneously passed into the mixture. Neglecting heat loss to the surroundings (c_water = 1 cal/(g·°C), c_ice = 0.5 cal/(g·°C), L_f = 80 cal/g, L_v = 540 cal/g), what is the final state of the contents inside the calorimeter?",
+      "options": [
+        "180 g of liquid water at 22 °C",
+        "180 g of liquid water at 27 °C",
+        "180 g of liquid water at 30 °C",
+        "15 g of unmelted ice and 165 g of water at 0 °C"
+      ],
+      "correctIndex": 1,
+      "explanation": "Steam releases 10 × 540 + 10 × 1 × (100 − T) = 6400 − 10T cal, while the ice, water, and calorimeter (water equivalent 20 + 120 = 140 g) absorb 50 × 0.5 × 20 + 50 × 80 + 50T + 140(T − 25) = 1000 + 190T cal; equating gives 200T = 5400, so T = 27 °C with 180 g of liquid water.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Tricky Phase-Change Calculations: Did All the Ice Melt?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q2",
+      "question": "A catering team drops 160 g of ice at −20 °C into an insulated flask containing 320 g of iced tea (thermal properties same as pure water) at 20 °C. Taking c_water = 4.2 J/(g·°C), c_ice = 2.1 J/(g·°C), and L_f = 336 J/g, what fraction of the original ice remains unmelted at thermal equilibrium?",
+      "options": [
+        "3/8 (37.5%)",
+        "1/2 (50%)",
+        "5/8 (62.5%)",
+        "3/4 (75%)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cooling 320 g of tea from 20 °C to 0 °C releases 320 × 4.2 × 20 = 26,880 J, of which 160 × 2.1 × 20 = 6,720 J warms the ice to 0 °C. The remaining 20,160 J melts 20,160 ÷ 336 = 60 g of ice, leaving 100 g ÷ 160 g = 5/8 (62.5%) unmelted.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Tricky Phase-Change Calculations: Did All the Ice Melt?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q3",
+      "question": "A 140 W laboratory heater warms 200 g of a solid substance initially at −20 °C inside a metal vessel of unknown heat capacity C_v (neglecting heat losses). The temperature increases linearly from −20 °C to 0 °C during 0–1.5 min, stays constant at 0 °C during 1.5–9.5 min, and increases linearly from 0 °C to 40 °C during 9.5–14.5 min. Given that the specific heat capacity of the liquid state is 4.2 J/(g·°C), what are the specific heat capacity of the solid (c_s) and the specific latent heat of fusion (L_f)?",
+      "options": [
+        "c_s = 2.1 J/(g·°C), L_f = 336 J/g",
+        "c_s = 3.15 J/(g·°C), L_f = 336 J/g",
+        "c_s = 2.52 J/(g·°C), L_f = 268.8 J/g",
+        "c_s = 2.1 J/(g·°C), L_f = 420 J/g"
+      ],
+      "correctIndex": 0,
+      "explanation": "In the liquid phase, 140 W × 300 s = 42,000 J raises temperature by 40 °C, giving total heat capacity (200 × 4.2 + C_v) = 1050 J/°C and vessel heat capacity C_v = 210 J/°C. In the solid phase, (200 c_s + 210) × 20 = 140 × 90 = 12,600 J gives c_s = 2.1 J/(g·°C), while melting uses 140 × 480 = 67,200 J = 200 L_f, giving L_f = 336 J/g (since ΔT = 0 during melting, the vessel absorbs no heat).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Tricky Phase-Change Calculations: Did All the Ice Melt?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q4",
+      "question": "An ice cube of mass m at −10 °C is dropped into an insulated beaker containing 200 g of water at 41 °C, and the equilibrium temperature is measured as 20 °C. A second identical ice cube (same mass m, at −10 °C) is then added to the beaker. Taking c_water = 4.2 J/(g·°C), c_ice = 2.1 J/(g·°C), and L_f = 336 J/g, what is the final equilibrium temperature?",
+      "options": [
+        "0 °C, with some ice remaining unmelted",
+        "2.5 °C",
+        "5.0 °C",
+        "7.5 °C"
+      ],
+      "correctIndex": 2,
+      "explanation": "From step 1, 200 × 4.2 × (41 − 20) = m × (2.1 × 10 + 336 + 4.2 × 20) gives m = 40 g. Adding a second 40 g cube to 240 g of water at 20 °C gives 240 × 4.2 × (20 − T) = 40 × (21 + 336 + 4.2T), which solves to 6(20 − T) = 85 + T, so T = 5.0 °C.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Tricky Phase-Change Calculations: Did All the Ice Melt?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q5",
+      "question": "Two identical insulated pots sit on identical burners supplying heat at the same steady rate: Pot X starts with 1.0 kg of crushed ice at 0 °C, and Pot Y starts with 1.0 kg of liquid water at 0 °C. After 2 minutes, the water in Pot Y reaches 40 °C. At that instant, the burners are switched off and the entire contents of Pot Y are poured into Pot X. Given L_f = 336 kJ/kg and c_water = 4.2 kJ/(kg·°C), what is the final equilibrium state of the mixture?",
+      "options": [
+        "1.5 kg of water and 0.5 kg of ice at 0 °C",
+        "2.0 kg of water at 20 °C",
+        "1.75 kg of water and 0.25 kg of ice at 0 °C",
+        "2.0 kg of water at 0 °C with no ice remaining"
+      ],
+      "correctIndex": 3,
+      "explanation": "In 2 minutes, each pot receives Q = 1 × 4.2 × 40 = 168 kJ, so Pot X melts 168 ÷ 336 = 0.5 kg of ice, leaving 0.5 kg ice + 0.5 kg water at 0 °C. When Pot Y (1 kg water at 40 °C) is poured in, cooling it to 0 °C releases exactly 168 kJ, which just melts the remaining 0.5 kg of ice to leave 2.0 kg of water at 0 °C.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Tricky Phase-Change Calculations: Did All the Ice Melt?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q6",
+      "question": "A pressure cooker has a steam vent of cross-sectional area 10 mm² (1.0 × 10⁻⁵ m²) sealed by an 80 g dead-weight valve. It is used at a mountain camp where outside atmospheric pressure is 0.70 × 10⁵ Pa (take g = 10 m/s²). If the boiling point of water increases by 2.5 °C for every 1.0 × 10⁴ Pa rise above 1.0 × 10⁵ Pa, at what maximum temperature will water boil inside the cooker before the valve lifts?",
+      "options": [
+        "112.5 °C",
+        "120.0 °C",
+        "94.5 °C",
+        "95.0 °C"
+      ],
+      "correctIndex": 0,
+      "explanation": "The weighted valve adds gauge pressure ΔP = mg ÷ A = (0.080 × 10) ÷ (1.0 × 10⁻⁵) = 0.80 × 10⁵ Pa, so total pressure inside the mountain cooker is 0.70 × 10⁵ + 0.80 × 10⁵ = 1.50 × 10⁵ Pa. Since this is 5.0 × 10⁴ Pa above 1.0 × 10⁵ Pa, the boiling point rises to 100 + 5.0 × 2.5 = 112.5 °C.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Pressure and Boiling: Cookers, Mountains, and Ice"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q7",
+      "question": "An 80 kg ice skater rests on a single blade whose contact patch with the ice is 20 cm long and 0.5 mm wide, on an ice rink kept at −2.0 °C. Given that ice's melting point drops by 0.0075 °C for every 1.0 × 10⁵ Pa of added pressure (g = 10 m/s²), what pressure does the blade exert, and can pressure-melting alone liquefy the ice at −2.0 °C?",
+      "options": [
+        "8.0 × 10⁶ Pa; melting point becomes −0.60 °C, so pressure alone melts the ice at −2.0 °C",
+        "8.0 × 10⁶ Pa; melting point becomes −0.60 °C, so pressure alone cannot melt the ice at −2.0 °C",
+        "8.0 × 10⁵ Pa; melting point becomes −0.06 °C, so pressure alone cannot melt the ice at −2.0 °C",
+        "8.0 × 10⁶ Pa; melting point becomes −6.0 °C, so pressure alone melts the ice at −2.0 °C"
+      ],
+      "correctIndex": 1,
+      "explanation": "The blade contact area is A = 0.20 m × 0.5 × 10⁻³ m = 1.0 × 10⁻⁴ m², giving gauge pressure ΔP = 800 ÷ 10⁻⁴ = 8.0 × 10⁶ Pa = 80 × 10⁵ Pa. This lowers the melting point by 80 × 0.0075 = 0.60 °C to −0.60 °C, which is still warmer than −2.0 °C, so pressure alone cannot melt the ice.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Pressure and Boiling: Cookers, Mountains, and Ice"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q8",
+      "question": "In a vacuum-freezing demonstration, 170 g of liquid water at 0 °C is placed inside an insulated chamber connected to a vacuum pump. As pressure falls, the water boils rapidly at 0 °C until all remaining liquid freezes into ice at 0 °C. Taking L_v = 2520 J/g (at 0 °C) and L_f = 336 J/g, what mass of ice is formed?",
+      "options": [
+        "20 g",
+        "85 g",
+        "147.3 g",
+        "150 g"
+      ],
+      "correctIndex": 3,
+      "explanation": "Because the chamber is insulated at constant 0 °C, all latent heat absorbed by the vaporising mass m_v must equal the latent heat released by the freezing mass (170 − m_v): 2520 m_v = 336(170 − m_v). Solving gives 15 m_v = 2(170 − m_v), so m_v = 20 g and the ice formed is 170 − 20 = 150 g.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Pressure and Boiling: Cookers, Mountains, and Ice"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q9",
+      "question": "At a high-altitude camp where atmospheric pressure is 0.58 × 10⁵ Pa and water boils at 85 °C, a cook wants to raise the boiling temperature of water so vegetables cook faster. Three actions are proposed:\nI. Turn the burner to maximum heat in an open pot.\nII. Cover the pot with a loose-fitting lid so steam escapes around the rim.\nIII. Cook in a sealed pressure cooker with a weighted safety valve.\nWhich action(s) can raise the water's boiling temperature above 85 °C?",
+      "options": [
+        "I and III only",
+        "II and III only",
+        "III only",
+        "I, II, and III"
+      ],
+      "correctIndex": 2,
+      "explanation": "In Actions I and II, steam escapes freely so pressure above the water stays at 0.58 × 10⁵ Pa and the boiling temperature remains pinned at 85 °C (Action I only speeds up vaporisation, while Action II merely reduces heat loss). Only Action III raises the pressure above local atmospheric pressure, elevating the boiling point above 85 °C.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Pressure and Boiling: Cookers, Mountains, and Ice"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q10",
+      "question": "During a 40-minute race, a runner generates 840 W of excess metabolic heat that must be removed solely by sweat evaporation (L_v = 2400 J/g at skin temperature) to keep body temperature constant. If 25% of the secreted sweat drips off the skin without evaporating, what total mass of sweat must the runner secrete during the race?",
+      "options": [
+        "0.63 kg",
+        "0.84 kg",
+        "1.05 kg",
+        "1.12 kg"
+      ],
+      "correctIndex": 3,
+      "explanation": "Total heat to dissipate in 40 min (2400 s) is Q = 840 × 2400 J, requiring m_evap = Q ÷ L_v = (840 × 2400) ÷ 2400 = 840 g of sweat to evaporate. Since only 75% of secreted sweat evaporates, total sweat secreted is 840 ÷ 0.75 = 1120 g = 1.12 kg.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Cooling by Evaporation: Clay Pot, Cooler, and Sweat"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q11",
+      "question": "A porous clay water pot holds 6.0 kg of water. Water seeps through the walls and evaporates from the outer surface at a steady rate of 0.35 g/s (L_v = 2400 J/g), while warm room air transfers heat into the pot at a steady rate of 210 W. Taking c_water = 4.2 J/(g·°C) and neglecting the pot's heat capacity, at what initial rate (in °C/min) does the water temperature drop?",
+      "options": [
+        "0.025 °C/min",
+        "1.5 °C/min",
+        "2.0 °C/min",
+        "2.5 °C/min"
+      ],
+      "correctIndex": 1,
+      "explanation": "Evaporation extracts heat at P_evap = 0.35 × 2400 = 840 W, while ambient air adds 210 W, leaving a net cooling power of 630 W. Dividing by the water's thermal capacity (6000 × 4.2 = 25,200 J/°C) gives 630 ÷ 25,200 = 0.025 °C/s, or 1.5 °C/min.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Cooling by Evaporation: Clay Pot, Cooler, and Sweat"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q12",
+      "question": "An evaporative air cooler provides strong cooling in an arid city at 42 °C and 15% relative humidity, yet fails to cool a room in a coastal city at 32 °C and 90% relative humidity despite identical fan and pump settings. Which statement accurately pairs the microscopic cooling mechanism with the macroscopic failure in the humid city?",
+      "options": [
+        "Evaporation stops completely whenever the air temperature is below 35 °C, regardless of relative humidity.",
+        "In humid air, water molecules absorb heat from the air when condensing on the wet pads, actively heating the room.",
+        "High-energy molecules escape and lower the remaining water's average kinetic energy; at 90% RH, return condensation nearly balances evaporation, causing minimal cooling while raising room humidity further.",
+        "Low-energy molecules evaporate first in dry air, whereas at 90% RH air molecules physically block water from wetting the cooler pads."
+      ],
+      "correctIndex": 2,
+      "explanation": "Evaporation cools the remaining water because only the fastest molecules overcome surface attractions to escape, lowering average kinetic energy. At 90% relative humidity, return condensation nearly equals evaporation, leaving minimal net cooling while pushing indoor humidity closer to 100%.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Cooling by Evaporation: Clay Pot, Cooler, and Sweat"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q13",
+      "question": "An evaporative cooler draws dry outdoor air at 40 °C at a mass flow rate of 0.40 kg/s and cools it to 25 °C before delivering it indoors. Assuming all heat required for evaporation comes solely from cooling the air stream (c_air = 1.0 J/(g·°C), L_v = 2400 J/g), what mass of water must the cooler's tank supply per hour?",
+      "options": [
+        "9.0 kg",
+        "15.0 kg",
+        "24.0 kg",
+        "37.8 kg"
+      ],
+      "correctIndex": 0,
+      "explanation": "The air stream loses heat at P = 400 g/s × 1.0 J/(g·°C) × (40 − 25) °C = 6000 W, which evaporates 6000 ÷ 2400 = 2.5 g/s of water. Over 1 hour (3600 s), the cooler consumes 2.5 × 3600 = 9000 g = 9.0 kg of water.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Cooling by Evaporation: Clay Pot, Cooler, and Sweat"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q14",
+      "question": "A sealed 50 m³ laboratory room is initially at 30 °C with 40% relative humidity. Saturation vapour densities are: 30 °C → 30.0 g/m³, 25 °C → 23.0 g/m³, 20 °C → 17.3 g/m³, 14 °C → 12.0 g/m³, and 10 °C → 9.4 g/m³. If an air conditioner cools the sealed room down to 10 °C, what are the dew point of the initial air and the total mass of water condensed?",
+      "options": [
+        "Dew point = 10 °C; 470 g condenses",
+        "Dew point = 14 °C; 130 g condenses",
+        "Dew point = 14 °C; 470 g condenses",
+        "Dew point = 20 °C; 395 g condenses"
+      ],
+      "correctIndex": 1,
+      "explanation": "At 30 °C and 40% RH, the initial vapour density is 0.40 × 30.0 = 12.0 g/m³, which matches saturation at 14 °C (the dew point). Cooling to 10 °C lowers saturation capacity to 9.4 g/m³, condensing (12.0 − 9.4) × 50 = 130 g of water.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Humidity and Dew Point: How Much Water Is in the Air?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q15",
+      "question": "In an air-handling duct, 50 m³ of air at 10 °C and 100% relative humidity mixes thoroughly with 50 m³ of air at 30 °C and 90% relative humidity, reaching a final mixture temperature of 20 °C. Using saturation vapour densities of 9.4 g/m³ (10 °C), 17.3 g/m³ (20 °C), and 30.0 g/m³ (30 °C), what is the final relative humidity and how much fog condenses?",
+      "options": [
+        "RH = 95%, and no fog forms",
+        "RH = 105%, and no fog forms",
+        "RH = 100%, and 90 g of water condenses as fog",
+        "RH = 91%, and 45 g of water condenses as fog"
+      ],
+      "correctIndex": 2,
+      "explanation": "Stream A brings 50 × 9.4 = 470 g of vapour and Stream B brings 50 × (0.90 × 30.0) = 1350 g, giving 1820 g in 100 m³. Because 20 °C air holds at most 100 × 17.3 = 1730 g, 90 g condenses into fog droplets and the final relative humidity is 100%.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Humidity and Dew Point: How Much Water Is in the Air?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q16",
+      "question": "A sealed, rigid glass greenhouse (with no evaporation or condensation) starts at 15 °C with 80% relative humidity and a dew point of 11.5 °C. By noon, sunlight warms the air inside to 30 °C. Given saturation vapour densities of 12.8 g/m³ at 15 °C and 30.0 g/m³ at 30 °C, what are the absolute humidity, relative humidity, and dew point at noon?",
+      "options": [
+        "Absolute humidity = 10.24 g/m³, RH ≈ 34%, dew point = 11.5 °C",
+        "Absolute humidity = 10.24 g/m³, RH ≈ 34%, dew point = 26.5 °C",
+        "Absolute humidity = 24.0 g/m³, RH = 80%, dew point = 26.5 °C",
+        "Absolute humidity = 10.24 g/m³, RH = 80%, dew point = 11.5 °C"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because the greenhouse is sealed with no moisture added or removed, absolute humidity stays fixed at 0.80 × 12.8 = 10.24 g/m³ and the dew point stays at 11.5 °C. At 30 °C, saturation capacity rises to 30.0 g/m³, dropping RH to 10.24 ÷ 30.0 ≈ 34%.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Humidity and Dew Point: How Much Water Is in the Air?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q17",
+      "question": "Moist air at 25 °C and 40% relative humidity is pumped into a compressor cylinder and compressed slowly at constant 25 °C until its volume shrinks to one-third of its original volume. What happens to the relative humidity and water vapour inside the cylinder?",
+      "options": [
+        "RH stays 40% because temperature is constant, and no water condenses.",
+        "RH reaches 120% without condensing because the gas was not cooled below its dew point.",
+        "RH reaches 100%, and 1/5 (20%) of the original water vapour condenses into liquid water.",
+        "RH reaches 100%, and 1/6 (≈ 16.7%) of the original water vapour condenses into liquid water."
+      ],
+      "correctIndex": 3,
+      "explanation": "Compressing moist air to one-third its volume at constant 25 °C tries to triple vapour concentration to 3 × 40% = 120% of saturation. Since vapour density cannot exceed 100% saturation at 25 °C, RH caps at 100% and (120 − 100) ÷ 120 = 1/6 (≈ 16.7%) of the original vapour condenses.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Humidity and Dew Point: How Much Water Is in the Air?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q18",
+      "question": "Grass blades cool overnight under three different autumn conditions:\n• Night 1 (clear, calm): dew point is 4 °C, grass cools to 2 °C.\n• Night 2 (heavy overcast clouds): dew point is 4 °C, grass cools to 6 °C.\n• Night 3 (clear, calm): dew/frost point is −2 °C, grass cools to −4 °C.\nWhich outcome correctly predicts what forms on the grass on Nights 1, 2, and 3?",
+      "options": [
+        "Night 1: dew; Night 2: neither dew nor frost; Night 3: frost",
+        "Night 1: dew; Night 2: dew; Night 3: frost",
+        "Night 1: neither dew nor frost; Night 2: dew; Night 3: dew",
+        "Night 1: frost; Night 2: neither dew nor frost; Night 3: frost"
+      ],
+      "correctIndex": 0,
+      "explanation": "On Night 1, grass (2 °C) cools below the dew point (4 °C) above 0 °C, forming liquid dew; on Night 2, cloud cover traps infrared heat so grass (6 °C) stays above 4 °C and stays dry. On Night 3, grass (−4 °C) cools below the sub-zero frost point (−2 °C), so vapour deposits directly as frost.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Dew, Fog, Clouds, and Rain: The Weather of Humidity"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q19",
+      "question": "A parcel of air at ground level (0 m) has a temperature of 28 °C and a dew point of 16 °C. As it rises, its temperature drops by 1.0 °C per 100 m of ascent, while its dew point drops by 0.2 °C per 100 m due to expansion. At what altitude does the rising parcel reach 100% relative humidity to form a cloud base?",
+      "options": [
+        "1000 m",
+        "1200 m",
+        "1500 m",
+        "2000 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let h be altitude in hundreds of metres: the parcel temperature is 28 − 1.0h and its dew point is 16 − 0.2h. Saturation (cloud base) occurs when 28 − 1.0h = 16 − 0.2h, giving 0.8h = 12, so h = 15 (1500 m, where both equal 13 °C).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Dew, Fog, Clouds, and Rain: The Weather of Humidity"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q20",
+      "question": "During a cloudburst over a rectangular district measuring 5.0 km × 4.0 km, 3.0 cm of rain falls evenly. Given that liquid water has density 1000 kg/m³ and the latent heat of condensation in the cloud is 2.4 × 10⁶ J/kg, what total thermal energy was released into the atmosphere when this water vapour condensed?",
+      "options": [
+        "1.44 × 10¹² J",
+        "2.02 × 10¹⁴ J",
+        "1.44 × 10¹⁶ J",
+        "1.44 × 10¹⁵ J"
+      ],
+      "correctIndex": 3,
+      "explanation": "The rainwater volume is V = (5000 m) × (4000 m) × (0.030 m) = 6.0 × 10⁵ m³, corresponding to a mass of 6.0 × 10⁸ kg. Condensation releases Q = m L_v = (6.0 × 10⁸) × (2.4 × 10⁶) = 1.44 × 10¹⁵ J.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Dew, Fog, Clouds, and Rain: The Weather of Humidity"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q21",
+      "question": "Consider two distinct fog observations:\n• Event 2: Warm, humid air blows steadily across a cold coastal ocean current, creating thick fog even in brisk wind.\n• Event 3: On a calm −5 °C morning, wisps of visible \"steam\" rise above an unfrozen lake whose surface is at 8 °C.\nWhich physical explanation accurately describes Events 2 and 3?",
+      "options": [
+        "Event 2 occurs when cold ocean water warms the air above its dew point; Event 3 occurs because the lake surface boils at −5 °C.",
+        "Event 2 occurs when warm moist air cools below its dew point over the cold ocean; Event 3 occurs when vapour from the 8 °C lake mixes with −5 °C air and saturates it, condensing into droplets.",
+        "Event 2 occurs because strong wind increases ocean evaporation; Event 3 occurs when −5 °C air condenses directly onto the 8 °C lake.",
+        "Both Event 2 and Event 3 are caused solely by radiative cooling of the water surface to outer space."
+      ],
+      "correctIndex": 1,
+      "explanation": "Event 2 is advection fog, formed when warm moist air cools below its dew point while flowing over cold water. Event 3 is steam (evaporation) fog, formed when vapour evaporating from the 8 °C lake mixes with −5 °C air, saturating the cold air and condensing into visible droplets.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Dew, Fog, Clouds, and Rain: The Weather of Humidity"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q22",
+      "question": "Two runners maintain the same pace and both have a skin temperature of 34 °C, each needing to shed 700 W of metabolic heat. Runner A runs at 35 °C and 20% relative humidity; Runner B runs at 35 °C and 90% relative humidity. Why does Runner B face a far higher risk of heat exhaustion despite sweating heavily?",
+      "options": [
+        "Because 35 °C air is warmer than 34 °C skin, conduction warms both runners; high RH (90%) severely restricts net sweat evaporation, so sweat drips off without removing L_v per gram.",
+        "At 90% relative humidity, sweat has a lower specific latent heat of vaporisation L_v, so each evaporated gram removes less heat.",
+        "At 90% relative humidity, moist air blocks sweat glands from secreting water onto the skin surface.",
+        "At 35 °C and 90% RH, the dew point exceeds 37 °C, causing atmospheric vapour to condense continuously onto the runner and heat the body."
+      ],
+      "correctIndex": 0,
+      "explanation": "With air (35 °C) warmer than skin (34 °C), conduction and convection add heat rather than removing it, making sweat evaporation the sole cooling path. At 90% RH, near-saturation sharply slows net evaporation, so sweat drips off without absorbing L_v per gram from the body.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice, Weather, and Chapter Summary"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q23",
+      "question": "An electric kettle rated at 1680 W (100% thermal efficiency) holds 500 g of crushed ice at −12 °C at sea level and is left switched on for exactly 5 minutes. Taking c_ice = 2.1 J/(g·°C), c_water = 4.2 J/(g·°C), L_f = 336 J/g, and L_v = 2268 J/g, what mass of liquid water remains in the kettle after 5 minutes?",
+      "options": [
+        "50 g",
+        "444.4 g",
+        "455.6 g",
+        "450 g"
+      ],
+      "correctIndex": 3,
+      "explanation": "The kettle supplies 1680 × 300 = 504,000 J. Reaching water at 100 °C takes 500(2.1×12 + 336 + 4.2×100) = 390,600 J, leaving 113,400 J to boil away 113,400 ÷ 2268 = 50 g and leave 450 g of water.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice, Weather, and Chapter Summary"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q24",
+      "question": "A chilled 300 g bottle of water at 4 °C warms noticeably faster on a humid 30 °C day (dew point 24 °C) than on a dry 30 °C day (dew point 8 °C). If 2.1 g of water vapour condenses onto the bottle during the first few minutes on the humid day (L_v = 2400 J/g, c_water = 4.2 J/(g·°C)), what temperature change does this condensation alone cause in the 300 g of water (neglecting the bottle wall's heat capacity)?",
+      "options": [
+        "4.0 °C drop, because moisture on the bottle evaporates and cools the drink",
+        "4.0 °C rise, because condensation releases latent heat of vaporisation directly to the bottle",
+        "0.56 °C rise, because condensation releases only the latent heat of fusion (336 J/g)",
+        "0 °C change, because droplets come from 30 °C air and remain on the outside"
+      ],
+      "correctIndex": 1,
+      "explanation": "Condensing 2.1 g of vapour releases Q = 2.1 × 2400 = 5040 J directly into the bottle rather than cooling it. Raising 300 g of water (capacity 300 × 4.2 = 1260 J/°C) by this heat produces a temperature rise of 5040 ÷ 1260 = 4.0 °C.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice, Weather, and Chapter Summary"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q25",
+      "question": "At a mountain weather station where atmospheric pressure is 0.60 × 10⁵ Pa and water boils at 86 °C, a technician heats 200 g of ice initially at −10 °C in an open beaker using a 420 W heater (100% efficiency). Using c_ice = 2.1 J/(g·°C), c_water = 4.2 J/(g·°C), L_f = 336 J/g, and L_v = 2310 J/g at 86 °C, how long does it take from switch-on until half the water (100 g) has boiled away?",
+      "options": [
+        "732 s",
+        "920 s",
+        "1442 s",
+        "892 s"
+      ],
+      "correctIndex": 3,
+      "explanation": "The four stages require Q = 200(2.1×10) + 200(336) + 200(4.2×86) + 100(2310) = 4,200 + 67,200 + 72,240 + 231,000 = 374,640 J. At 420 W, total time is 374,640 ÷ 420 = 892 s.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice, Weather, and Chapter Summary"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q26",
+      "question": "In a dairy pasteurisation test, 40 g of steam at 100 °C is bubbled into a well-insulated thermos holding 200 g of liquid water and 160 g of ice in equilibrium at 0 °C. Taking c_water = 4.2 J/(g·°C), L_f = 336 J/g, and L_v = 2268 J/g, what is the final equilibrium state inside the thermos?",
+      "options": [
+        "400 g of liquid water at 22 °C",
+        "400 g of liquid water at 32 °C",
+        "360 g of liquid water at 35.6 °C",
+        "360 g of liquid water and 40 g of steam at 100 °C"
+      ],
+      "correctIndex": 1,
+      "explanation": "Heat needed to melt 160 g of ice is 160 × 336 = 53,760 J. Condensing 40 g of steam at 100 °C and cooling that water to 0 °C releases 40 × (2268 + 4.2 × 100) = 107,520 J, leaving 53,760 J to warm all 400 g of water by 53,760 ÷ (400 × 4.2) = 32 °C.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Tricky Phase-Change Calculations: Did All the Ice Melt?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q27",
+      "question": "A researcher places a 140 g aluminium calorimeter (specific heat 0.90 J/(g·°C)) holding 300 g of water at 20 °C inside an insulating jacket, then drops in 100 g of deep-frozen ice at temperature T_i. After stirring, equilibrium is reached at 0 °C with 30 g of ice left unmelted. Taking c_ice = 2.1 J/(g·°C), c_water = 4.2 J/(g·°C), and L_f = 336 J/g, what was T_i?",
+      "options": [
+        "−8 °C",
+        "−10 °C",
+        "−20 °C",
+        "−28.6 °C"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cooling 300 g of water and 140 g of aluminium from 20 °C to 0 °C releases (300 × 4.2 + 140 × 0.90) × 20 = 27,720 J. Melting 70 g of ice absorbs 70 × 336 = 23,520 J, leaving 4,200 J to warm all 100 g of ice from T_i to 0 °C, so 100 × 2.1 × (−T_i) = 4,200 J and T_i = −20 °C.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Tricky Phase-Change Calculations: Did All the Ice Melt?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q28",
+      "question": "A 400 g solid sample of naphthalene initially at 30 °C is warmed in an insulated crucible by a constant-power heater. A data logger records 80 °C (start of melting) at t = 125 s, complete melting at t = 375 s, and 110 °C at t = 465 s. If solid naphthalene has specific heat 1.4 J/(g·°C), what are its specific latent heat of fusion L_f and liquid specific heat c_liquid?",
+      "options": [
+        "L_f = 140 J/g and c_liquid = 1.68 J/(g·°C)",
+        "L_f = 210 J/g and c_liquid = 1.68 J/(g·°C)",
+        "L_f = 140 J/g and c_liquid = 1.17 J/(g·°C)",
+        "L_f = 210 J/g and c_liquid = 1.40 J/(g·°C)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Heating the solid by ΔT = 50 °C in 125 s gives heater power P = (400 × 1.4 × 50) ÷ 125 = 224 W. Melting lasts 375 − 125 = 250 s, so L_f = (224 × 250) ÷ 400 = 140 J/g; heating the liquid by 30 °C lasts 465 − 375 = 90 s, giving c_liquid = (224 × 90) ÷ (400 × 30) = 1.68 J/(g·°C).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Tricky Phase-Change Calculations: Did All the Ice Melt?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q29",
+      "question": "A 600 g aluminium block (specific heat 0.90 J/(g·°C)) cooled to −90 °C is dropped into an insulated vessel holding 100 g of liquid water at 0 °C. Taking c_ice = 2.1 J/(g·°C), c_water = 4.2 J/(g·°C), and L_f = 336 J/g, what is the final equilibrium state?",
+      "options": [
+        "A mixture of ice and liquid water at 0 °C",
+        "100 g of ice and the aluminium block at −15.6 °C",
+        "100 g of ice and the aluminium block at −64.8 °C",
+        "100 g of ice and the aluminium block at −20 °C"
+      ],
+      "correctIndex": 3,
+      "explanation": "Warming 600 g of aluminium from −90 °C to 0 °C requires 600 × 0.90 × 90 = 48,600 J, which exceeds the 100 × 336 = 33,600 J released when all 100 g of water freezes at 0 °C. The remaining 15,000 J cools the 100 g of ice and 600 g of aluminium together below 0 °C: T_f = −15,000 ÷ (540 + 100 × 2.1) = −20 °C.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Tricky Phase-Change Calculations: Did All the Ice Melt?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q30",
+      "question": "A hospital steam steriliser operates with pure saturated steam at 121 °C and an absolute chamber pressure of 2.05 × 10⁵ Pa. Its chamber door has an area of 0.12 m², and the hospital is at an altitude where outside atmospheric pressure is 0.85 × 10⁵ Pa. What net outward force acts on the door, and why does water inside open trays boil at 121 °C instead of 100 °C?",
+      "options": [
+        "24.6 kN; water boils only when its vapour pressure reaches the chamber's 2.05 × 10⁵ Pa pressure",
+        "14.4 kN; water boils only when its vapour pressure reaches the chamber's 2.05 × 10⁵ Pa pressure",
+        "14.4 kN; higher pressure increases water's specific heat capacity so more energy is needed to boil",
+        "12.5 kN; higher pressure stops water molecules from escaping until their kinetic energy exceeds 100 °C"
+      ],
+      "correctIndex": 1,
+      "explanation": "The net outward force depends on the pressure difference across the door: F = (P_in − P_out) × A = (2.05 × 10⁵ − 0.85 × 10⁵) × 0.12 = 14,400 N = 14.4 kN. Water boils only when its saturation vapour pressure equals the surrounding chamber pressure of 2.05 × 10⁵ Pa, which happens at 121 °C.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Pressure and Boiling: Cookers, Mountains, and Ice"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q31",
+      "question": "A student draws 20 mL of warm water at 60 °C into a large syringe, expels all air, seals the nozzle tightly, and quickly pulls the plunger back. The water immediately boils vigorously while a temperature probe inside it drops from 60 °C toward 45 °C. Which statement correctly explains both observations?",
+      "options": [
+        "Pulling the plunger lowers the pressure above the water below its saturation vapour pressure at 60 °C, causing boiling; the latent heat of vaporisation comes from the remaining water, cooling it.",
+        "Pulling the plunger lets dissolved air escape, carrying away sensible heat while the water's boiling point remains 100 °C.",
+        "Lowering the pressure reduces the water's specific heat capacity, and the excess thermal energy leaves as work done on the plunger.",
+        "Giving the water more room raises its vapour pressure to 1.01 × 10⁵ Pa, and the expanding steam draws heat solely from the plastic barrel."
+      ],
+      "correctIndex": 0,
+      "explanation": "Expanding the space above the water drops the ambient pressure below the saturation vapour pressure of water at 60 °C, causing rapid boiling. Because no external heat is supplied, the latent heat of vaporisation is drawn from the internal energy of the remaining water, lowering its temperature.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Pressure and Boiling: Cookers, Mountains, and Ice"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q32",
+      "question": "Two identical ice blocks at 0 °C rest on supports in a 0 °C cold room. A thin copper wire and a thin nylon fishing line of identical diameter are each draped over a block and loaded with 5.0 kg masses at both ends. After 30 minutes, what is observed and why?",
+      "options": [
+        "Both wires cut through at the same rate because the pressure under each wire depends only on the hanging load and wire diameter.",
+        "The nylon line cuts faster because it traps frictional heat at the ice contact while copper conducts heat away into the room.",
+        "The copper wire cuts deeply through the block leaving solid ice behind it, whereas the nylon line barely penetrates because it poorly conducts latent heat from the refreezing water above to the ice below.",
+        "Neither wire enters the ice because 10 kg cannot generate enough pressure to lower the melting point of ice below 0 °C."
+      ],
+      "correctIndex": 2,
+      "explanation": "High pressure beneath both wires lowers ice's melting point below 0 °C, so ice melts underneath and refreezes above where pressure returns to normal. Continuous cutting requires the latent heat released on refreezing above the wire to conduct through the wire to melt the ice below, which copper does readily while insulating nylon cannot.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Pressure and Boiling: Cookers, Mountains, and Ice"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q33",
+      "question": "A 2.0 L rigid, insulated steel vessel holds 1.0 kg of liquid water and 1.0 L of pure water vapour (no air) in equilibrium at 100 °C and 1.01 × 10⁵ Pa. An internal 1000 W heater supplies 420 kJ over 420 s. Taking L_v = 2.26 × 10⁶ J/kg, how do the vessel's final temperature T_final and mass of newly evaporated water compare with heating 1.0 kg of water by 420 kJ in an open pot at 1.01 × 10⁵ Pa?",
+      "options": [
+        "T_final stays at 100 °C and 186 g of water evaporates, because a boiling liquid-vapour mixture cannot exceed 100 °C.",
+        "T_final rises above 100 °C only after all 1.0 kg of liquid water has turned into steam.",
+        "T_final drops slightly below 100 °C because compressed steam in the fixed headspace absorbs energy as mechanical work.",
+        "T_final rises well above 100 °C and far less than 186 g of water evaporates, because rising vapour pressure continuously raises the boiling point."
+      ],
+      "correctIndex": 3,
+      "explanation": "In an open pot at 100 °C, 420 kJ boils off 420,000 ÷ 2,260,000 ≈ 0.186 kg (186 g) at constant 100 °C. In the rigid sealed vessel, even a few grams of extra steam sharply increase the pressure in the fixed 1.0 L headspace, continuously raising the boiling point so most of the 420 kJ heats the water far above 100 °C while far less than 186 g evaporates.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Pressure and Boiling: Cookers, Mountains, and Ice"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q34",
+      "question": "In an industrial cooling tower, 2000 kg of warm condenser water enters at 40 °C and is cooled to 28 °C solely by evaporating a small fraction m of the water into dry air (neglecting sensible heat transfer to the air). Taking c_water = 4.2 kJ/(kg·°C) and L_v = 2400 kJ/kg, what mass m of water evaporates?",
+      "options": [
+        "20.6 kg",
+        "41.1 kg",
+        "131 kg",
+        "4.1 kg"
+      ],
+      "correctIndex": 1,
+      "explanation": "If m kg of water evaporates, the latent heat removed is m × 2400 kJ, cooling the remaining (2000 − m) kg by 12 °C: 2400 m = (2000 − m) × 4.2 × 12 = (2000 − m) × 50.4, so 2450.4 m = 100,800 and m ≈ 41.1 kg.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Cooling by Evaporation: Clay Pot, Cooler, and Sweat"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q35",
+      "question": "Two identical mugs each contain 250 g of hot coffee at 80 °C in a cool room. Mug B is sealed with a thin, light lid so no steam escapes, and cools to 70 °C in 8 minutes. Mug A is left uncovered, and over the same 8 minutes loses 5.0 g of water by evaporation. Assuming both mugs lose the same heat by conduction and radiation, taking c = 4.2 J/(g·°C) and L_v = 2310 J/g, and neglecting the 2% change in Mug A's heat capacity, which temperature is closest to Mug A's temperature after 8 minutes?",
+      "options": [
+        "70 °C",
+        "69 °C",
+        "59 °C",
+        "49 °C"
+      ],
+      "correctIndex": 2,
+      "explanation": "From Mug B, non-evaporative heat loss is 250 × 4.2 × (80 − 70) = 10,500 J (10 °C drop). Mug A also loses 5.0 × 2310 = 11,550 J by evaporation, giving an extra drop of 11,550 ÷ (250 × 4.2) = 11 °C and a final temperature of 80 − 10 − 11 = 59 °C.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Cooling by Evaporation: Clay Pot, Cooler, and Sweat"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q36",
+      "question": "At a coastal weather station, two identical thermometers hang in a steady breeze. The dry-bulb thermometer reads 32 °C. The second thermometer, whose bulb is wrapped in a moist cotton wick, drops quickly to 24 °C and stays steady at 24 °C even though water keeps evaporating from the wick. Why does its temperature stop falling at 24 °C?",
+      "options": [
+        "The rate of sensible heat flowing into the bulb from the 32 °C air equals the rate of latent heat removed by ongoing evaporation.",
+        "Evaporation from the wet wick has completely stopped because the air touching the wick has cooled to 24 °C.",
+        "The air in the coastal breeze has reached 100% relative humidity at 32 °C, halting further cooling.",
+        "The specific latent heat of water increases sharply at 24 °C until evaporation stops absorbing energy."
+      ],
+      "correctIndex": 0,
+      "explanation": "Once the wet bulb cools below 32 °C, warmer air transfers sensible heat into it by conduction and convection. At 24 °C, steady state is reached when the rate of sensible heat gained from the 32 °C air exactly equals the rate of latent heat removed by ongoing evaporation.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Cooling by Evaporation: Clay Pot, Cooler, and Sweat"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q37",
+      "question": "On a dry afternoon (42 °C, 15% relative humidity), a cyclist with a skin temperature of 35 °C rides into a steady headwind. Even though the 42 °C air is 7 °C warmer than their skin, faster airflow helps cool the sweating cyclist rather than overheating them. Why?",
+      "options": [
+        "Moving air expands slightly around the cyclist, cooling the air itself below 35 °C before it contacts the skin.",
+        "Sweat reduces the specific heat capacity of the skin so the 42 °C air transfers less heat per degree difference.",
+        "Wind lowers the air's temperature near the skin to the dew point, stopping heat flow from the air into the body.",
+        "Wind sweeps away the humid air layer next to the skin, speeding up sweat evaporation whose large latent heat removal outweighs the faster heat gain from the 42 °C air."
+      ],
+      "correctIndex": 3,
+      "explanation": "Wind sweeps away the humid boundary layer over the skin and replaces it with dry 15% RH air, accelerating sweat evaporation. Because water's latent heat of vaporisation is very large, this extra evaporative heat removal outweighs the increased convective heat gain from the 42 °C air.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Cooling by Evaporation: Clay Pot, Cooler, and Sweat"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q38",
+      "question": "A rigid, sealed 100 m³ test chamber contains air at 30 °C and 50% relative humidity. Saturation vapour density is 30.4 g/m³ at 30 °C and 9.4 g/m³ at 10 °C. The entire chamber is cooled to 10 °C, all condensed liquid water is drained off, the drain valve is closed, and the chamber is reheated back to 30 °C. How much water drains off and what is the final relative humidity?",
+      "options": [
+        "580 g of water drains; final RH at 30 °C is 100%",
+        "580 g of water drains; final RH at 30 °C is 31%",
+        "2100 g of water drains; final RH at 30 °C is 31%",
+        "1520 g of water drains; final RH at 30 °C is 50%"
+      ],
+      "correctIndex": 1,
+      "explanation": "Initial vapour density at 30 °C and 50% RH is 0.50 × 30.4 = 15.2 g/m³. Cooling the rigid 100 m³ chamber to 10 °C caps vapour density at 9.4 g/m³, condensing 100 × (15.2 − 9.4) = 580 g; after reheating to 30 °C with 9.4 g/m³ remaining, RH = (9.4 ÷ 30.4) × 100% ≈ 31%.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Humidity and Dew Point: How Much Water Is in the Air?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q39",
+      "question": "On a winter morning, City P has outdoor air at 5 °C and 80% relative humidity (saturation vapour density 6.8 g/m³), while City Q has air at 25 °C and 40% relative humidity (saturation vapour density 23.0 g/m³). Which comparison between the two air samples is true?",
+      "options": [
+        "City Q's air holds more water vapour per cubic metre (9.2 g/m³ vs 5.4 g/m³) and has a higher dew point than City P's air.",
+        "City P's air holds more water vapour per cubic metre because its relative humidity is twice that of City Q.",
+        "Both cities have the same dew point because 80% × 5 °C equals 40% × 10 °C.",
+        "When City P's air is brought indoors and warmed to 25 °C without adding moisture, its relative humidity rises above 80%."
+      ],
+      "correctIndex": 0,
+      "explanation": "Actual vapour density is 0.80 × 6.8 = 5.44 g/m³ in City P and 0.40 × 23.0 = 9.20 g/m³ in City Q. Thus City Q holds more water vapour per cubic metre and has a higher dew point despite its lower relative humidity.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Humidity and Dew Point: How Much Water Is in the Air?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q40",
+      "question": "In a metrology laboratory, room air is at 30 °C with 75% relative humidity. Saturation vapour pressure of water is 1.71 kPa at 15 °C, 2.34 kPa at 20 °C, 3.17 kPa at 25 °C, and 4.24 kPa at 30 °C. A polished brass mirror in the room is slowly cooled until mist first forms on it. What is the room's actual water vapour pressure, and closest to what mirror temperature does mist first appear?",
+      "options": [
+        "3.18 kPa; mist first appears near 22.5 °C",
+        "1.06 kPa; mist first appears near 10 °C",
+        "3.18 kPa; mist first appears near 25 °C",
+        "4.24 kPa; mist first appears near 30 °C"
+      ],
+      "correctIndex": 2,
+      "explanation": "At 30 °C, 75% RH gives an actual vapour pressure of 0.75 × 4.24 = 3.18 kPa. Mist appears at the dew point, where saturation vapour pressure matches 3.18 kPa, which from the table is essentially 25 °C (3.17 kPa).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Humidity and Dew Point: How Much Water Is in the Air?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q41",
+      "question": "A rigid, sealed 4.0 m³ chamber initially holds dry air (0% RH) at 25 °C, where water's saturation vapour density is 23.0 g/m³. An open shallow dish containing 120 g of liquid water at 25 °C is placed inside, and the chamber is sealed and left at 25 °C until equilibrium is reached. Later, the sealed chamber is heated to 35 °C (saturation vapour density 39.6 g/m³) and reaches equilibrium again. What is the state inside the chamber at 25 °C and then at 35 °C?",
+      "options": [
+        "At 25 °C: all 120 g evaporates (130% RH); at 35 °C: RH drops to 76%",
+        "At 25 °C: 0 g evaporates because 25 °C is below 100 °C; at 35 °C: 0 g evaporates",
+        "At 25 °C: 28 g of liquid remains (100% RH); at 35 °C: RH stays 100% with liquid still present",
+        "At 25 °C: 28 g of liquid remains (100% RH); at 35 °C: all liquid evaporates and RH ≈ 76%"
+      ],
+      "correctIndex": 3,
+      "explanation": "At 25 °C, 4.0 m³ holds at most 4.0 × 23.0 = 92 g of vapour, so 92 g evaporates (100% RH) and 120 − 92 = 28 g remains liquid. At 35 °C, max capacity rises to 4.0 × 39.6 = 158.4 g (> 120 g), so all remaining liquid evaporates and RH = (120 ÷ 158.4) × 100% ≈ 76%.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Humidity and Dew Point: How Much Water Is in the Air?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q42",
+      "question": "Two sealed glass jars kept at a steady 25 °C contain liquid water and air at equilibrium. Jar 1 has volume 1.0 L, 50 mL of water, and a water surface area of 10 cm². Jar 2 has volume 3.0 L, 200 mL of water, and a water surface area of 90 cm². Compare the equilibrium water vapour pressures (P₁, P₂) and the evaporation rates per unit area in the two jars.",
+      "options": [
+        "P₁ = P₂, and the evaporation rate per unit area is equal in both jars (Jar 2 has 9 times the total evaporation and condensation rates).",
+        "P₂ > P₁ because Jar 2 has 9 times the surface area and 4 times the water mass to supply vapour.",
+        "P₁ > P₂ because Jar 1 has one-third the air volume, concentrating the vapour to a higher pressure.",
+        "P₁ = P₂, but the evaporation rate per unit area is 9 times larger in Jar 2."
+      ],
+      "correctIndex": 0,
+      "explanation": "At equilibrium at the same temperature, saturation vapour pressure depends only on temperature, so P₁ = P₂ (100% RH in both). The evaporation rate per unit area depends on temperature and is equal in both jars, while Jar 2's total evaporation and condensation rates are both 9 times larger.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Humidity and Dew Point: How Much Water Is in the Air?"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q43",
+      "question": "As a thunderstorm cumulus cloud forms, 1.5 × 10⁶ kg of water vapour condenses into liquid droplets (L_v = 2.5 × 10⁶ J/kg). If all of this latent heat transfers into 1.5 × 10⁹ kg of surrounding air (specific heat 1000 J/(kg·°C)), how much heat is exchanged and how does the air temperature change?",
+      "options": [
+        "3.75 × 10¹² J is absorbed, cooling the air by 2.5 °C",
+        "3.75 × 10¹² J is released, warming the air by 2.5 °C",
+        "5.04 × 10¹¹ J is released, warming the air by 0.34 °C",
+        "3.75 × 10⁹ J is released, warming the air by 0.0025 °C"
+      ],
+      "correctIndex": 1,
+      "explanation": "Condensing 1.5 × 10⁶ kg of vapour releases Q = m L_v = 1.5 × 10⁶ × 2.5 × 10⁶ = 3.75 × 10¹² J into the air. Warming 1.5 × 10⁹ kg of air raises its temperature by ΔT = (3.75 × 10¹²) ÷ (1.5 × 10⁹ × 1000) = 2.5 °C.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Dew, Fog, Clouds, and Rain: The Weather of Humidity"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q44",
+      "question": "Saturated air at sea level (0 m) with temperature 20 °C and 100% relative humidity is forced up a 2000 m mountain range. Because condensation releases latent heat, the rising air cools at 6.0 °C per 1000 m and sheds its excess water as rain. On the leeward side, the now-dry air descends back to 0 m, warming at 10.0 °C per 1000 m. What are its temperature and relative humidity at 0 m on the leeward side?",
+      "options": [
+        "20 °C; 100% relative humidity because descending returns it to sea level",
+        "12 °C; higher relative humidity because it lost thermal energy at the ridge",
+        "28 °C; much lower relative humidity than on the windward side",
+        "28 °C; 100% relative humidity because warmer air holds more moisture to stay saturated"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ascending 2000 m while saturated cools the air by 2 × 6.0 = 12 °C to 8 °C at the ridge; descending 2000 m as dry air warms it by 2 × 10.0 = 20 °C to 28 °C. Because it lost moisture as rain and is now warmer, its relative humidity is far lower than 100%.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Dew, Fog, Clouds, and Rain: The Weather of Humidity"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q45",
+      "question": "At dusk, two valleys both have air at 6 °C, but Valley X has a dew point of +2 °C while Valley Y has a dew (frost) point of −3 °C. Overnight under clear, calm skies, grass cools to +1 °C in Valley X and to −4 °C in Valley Y. What forms on the grass in each valley, and how?",
+      "options": [
+        "Valley X forms liquid dew; Valley Y first forms liquid dew at 0 °C which then freezes into frost at −4 °C.",
+        "Neither valley forms dew or frost because the daytime air temperature is above 0 °C in both.",
+        "Valley X stays dry because +1 °C is above freezing; Valley Y forms liquid dew at −3 °C.",
+        "Valley X forms liquid dew; Valley Y forms frost directly from vapour to ice because no condensation occurs as the grass passes 0 °C."
+      ],
+      "correctIndex": 3,
+      "explanation": "In Valley X, cooling to +1 °C drops below the +2 °C dew point while above 0 °C, forming liquid dew. In Valley Y, the air is unsaturated at 0 °C (since its dew/frost point is −3 °C), so no liquid dew forms; cooling to −4 °C triggers direct vapour-to-ice deposition as frost.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Dew, Fog, Clouds, and Rain: The Weather of Humidity"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q46",
+      "question": "A typical cloud droplet has diameter 20 μm (2.0 × 10⁻⁵ m), whereas a medium raindrop has diameter 2.0 mm (2.0 × 10⁻³ m). About how many cloud droplets must coalesce to form one such raindrop, and why can clouds stay suspended while rain falls?",
+      "options": [
+        "10⁶ droplets; cloud droplets have negligible fall speed easily balanced by gentle updrafts, while a raindrop's weight grows faster than its drag area (r³ vs r²).",
+        "10⁴ droplets; cloud droplets float because liquid cloud droplets are less dense than dry air.",
+        "10² droplets; cloud droplets stay aloft by electrostatic repulsion until lightning discharges the cloud.",
+        "10⁶ droplets; cloud droplets remain invisible gaseous vapour until they freeze into raindrops."
+      ],
+      "correctIndex": 0,
+      "explanation": "Diameter ratio is (2.0 × 10⁻³) ÷ (2.0 × 10⁻⁵) = 100, so volume ratio is 100³ = 10⁶ droplets. Tiny cloud droplets have such small fall speeds that gentle updrafts keep them aloft, whereas coalesced raindrops have weight scaling as r³ against drag area scaling as r² and fall fast.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Dew, Fog, Clouds, and Rain: The Weather of Humidity"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q47",
+      "question": "At a high-altitude mountaineering base where pure water boils at 85 °C, a 1200 W electric heater (100% efficiency) heats an insulated pot holding 400 g of ice at −20 °C for 6.0 minutes (360 s). Taking c_ice = 2.1 J/(g·°C), c_water = 4.2 J/(g·°C), L_f = 336 J/g, and L_v = 2300 J/g at 85 °C, how much liquid water remains in the pot after 6.0 minutes?",
+      "options": [
+        "351 g",
+        "340 g",
+        "333 g",
+        "60 g"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total energy supplied is 1200 × 360 = 432,000 J. Reaching the local 85 °C boiling point takes 400 × (2.1 × 20 + 336 + 4.2 × 85) = 294,000 J, leaving 138,000 J to boil off 138,000 ÷ 2300 = 60 g; thus 400 − 60 = 340 g of liquid water remains.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice, Weather, and Chapter Summary"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q48",
+      "question": "A sealed 40 m³ exercise chamber starts at 25 °C and 45% relative humidity (saturation vapour density 23.0 g/m³). An athlete exercises inside for 20 minutes (1200 s), removing 736 W of metabolic heat purely by evaporating sweat (L_v = 2400 J/g) while wall cooling keeps the air at 25 °C. How much sweat evaporates, and what is the room's new relative humidity?",
+      "options": [
+        "368 g of sweat; RH remains 45% because room temperature is held constant at 25 °C",
+        "6.1 g of sweat; RH rises to 46%",
+        "368 g of sweat; RH rises to 85%",
+        "368 g of sweat; RH hits 100% and water condenses on the walls"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sweat mass evaporated is (736 × 1200) ÷ 2400 = 368 g. The 40 m³ room initially held 40 × 0.45 × 23.0 = 414 g of vapour out of a 40 × 23.0 = 920 g maximum, so adding 368 g gives 782 g and RH = (782 ÷ 920) × 100% = 85%.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice, Weather, and Chapter Summary"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q49",
+      "question": "A 750 g copper kettle (specific heat 0.40 J/(g·°C)) holding 1.0 kg of water at 20 °C is placed on a gas burner consuming fuel at a steady input rate of 1500 W. After 8.0 minutes (480 s), 80 g of water has boiled away at 100 °C. Taking c_water = 4.2 J/(g·°C) and L_v = 2250 J/g, what is the overall thermal efficiency of the stove-kettle system?",
+      "options": [
+        "25%",
+        "50%",
+        "70%",
+        "75%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Fuel input in 480 s is 1500 × 480 = 720 kJ. Heating kettle + water from 20 °C to 100 °C takes (750 × 0.40 + 1000 × 4.2) × 80 = 360 kJ, and boiling 80 g takes 80 × 2250 = 180 kJ, giving 540 kJ useful heat and efficiency = 540 ÷ 720 = 75%.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice, Weather, and Chapter Summary"
+    },
+    {
+      "id": "class-10-heat-ii-s9-q50",
+      "question": "An insulated container is split by an impermeable copper wall into Chambers A and B. Chamber A holds 180 g of water and 80 g of ice at 0 °C. Chamber B, kept at a constant pressure of 1.01 × 10⁵ Pa by a frictionless weighted piston, holds 80 g of steam at 100 °C. Heat conducts across the wall until thermal equilibrium is reached. Taking c_water = 4.2 J/(g·°C), L_f = 336 J/g, and L_v = 2268 J/g, what is the final equilibrium state?",
+      "options": [
+        "Both chambers settle at 131.8 °C with all ice melted and all steam condensed.",
+        "Both chambers settle at 100 °C with 260 g of water in A and 80 g of condensed water in B.",
+        "Both chambers settle at 100 °C with 260 g of water in A, and 45.2 g of water plus 34.8 g of steam in B.",
+        "Both chambers settle at 100 °C with 260 g of water in A, and 60 g of water plus 20 g of steam in B."
+      ],
+      "correctIndex": 3,
+      "explanation": "Chamber A needs 80 × 336 + 260 × 4.2 × 100 = 136,080 J to melt all ice and warm to 100 °C. Chamber B can release up to 80 × 2268 = 181,440 J at 100 °C, so A reaches 100 °C and heat transfer stops when 136,080 ÷ 2268 = 60 g of steam has condensed, leaving 20 g of steam in B.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 6: Putting It All Together: Practice, Weather, and Chapter Summary"
+    }
+  ]
+}

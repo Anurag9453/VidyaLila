@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-trigonometry-ii",
+  "chapterTitle": "Trigonometry II",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 9,
+  "difficulty": "Advanced",
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": "class-10-trigonometry-ii-s9-q1",
+      "question": "A structural vibration analyst simplifies the damping ratio R(θ) = (tan θ + sec θ − 1)/(tan θ − sec θ + 1) − (sin θ − 2sin³θ)/(2cos³θ − cos θ) for an acute tilt angle θ (0° < θ < 90°, θ ≠ 45°). Which expression is identically equal to R(θ)?",
+      "options": [
+        "sec θ",
+        "tan θ",
+        "sec θ + tan θ",
+        "csc θ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Replacing 1 with sec²θ − tan²θ in the first fraction gives tan θ + sec θ, while factoring sin θ and cos θ in the second fraction cancels cos²θ − sin²θ (for θ ≠ 45°) to leave tan θ. Subtracting gives (tan θ + sec θ) − tan θ = sec θ.",
+      "difficulty": "Advanced",
+      "topicTag": "Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q2",
+      "question": "During robotic arm calibration for an acute joint angle θ (0° < θ < 90°), four engineers propose simplified replacements for T(θ) = (sec⁴θ − tan⁴θ − 2tan²θ)/(csc²θ − cot²θ) + (sin⁴θ + cos⁴θ − 1)/(sin²θ cos²θ). Testing with spot-checks reveals that only one replacement is a true identity. Which expression equals T(θ)?",
+      "options": [
+        "1",
+        "2tan²θ − 1",
+        "−1",
+        "1 − 2sin²θ"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using sec⁴θ − tan⁴θ = (sec²θ − tan²θ)(sec²θ + tan²θ) = 1 + 2tan²θ and csc²θ − cot²θ = 1, the first term equals 1. Since sin⁴θ + cos⁴θ = 1 − 2sin²θ cos²θ, the second term simplifies to −2, giving T(θ) = 1 − 2 = −1 (verified at θ = 30° and θ = 45°).",
+      "difficulty": "Advanced",
+      "topicTag": "Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q3",
+      "question": "An acoustic engineer models the phase-shift gain of a curved speaker array for an acute angle θ (0° < θ < 90°, θ ≠ 45°) as G(θ) = cos²θ/(1 − tan θ) + sin³θ/(sin θ − cos θ). Which simplified expression is identically equal to G(θ)?",
+      "options": [
+        "sin θ + cos θ",
+        "1 + sin θ cos θ",
+        "1 − sin θ cos θ",
+        "sec θ csc θ − 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rewriting tan θ = sin θ/cos θ converts the first term to cos³θ/(cos θ − sin θ), so combining both fractions yields (cos³θ − sin³θ)/(cos θ − sin θ). Factoring the difference of cubes cancels (cos θ − sin θ), leaving cos²θ + cos θ sin θ + sin²θ = 1 + sin θ cos θ.",
+      "difficulty": "Advanced",
+      "topicTag": "Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q4",
+      "question": "During bridge-cable load modeling for an acute angle θ (0° < θ < 90°), a junior engineer writes two equations:\nClaim I: (1 + cot θ − csc θ)(1 + tan θ + sec θ) = 2\nClaim II: √[(sec θ − 1)/(sec θ + 1)] + √[(sec θ + 1)/(sec θ − 1)] = 2 sec θ\nSpot-checking at θ = 30° leads to which correct conclusion?",
+      "options": [
+        "Both Claim I and Claim II are valid identities for all acute θ.",
+        "Claim I is a valid identity, while Claim II is false because the true sum equals 2 csc θ.",
+        "Claim I is false because the true product equals 2 tan θ, while Claim II is a valid identity.",
+        "Both Claim I and Claim II are false; Claim I equals 2 sin θ cos θ and Claim II equals 2 cot θ."
+      ],
+      "correctIndex": 1,
+      "explanation": "Converting Claim I to sine and cosine gives [(sin θ + cos θ)² − 1]/(sin θ cos θ) = 2, which holds at θ = 30°. For Claim II, rationalizing gives 2 sec θ/tan θ = 2 csc θ, which equals 4 at θ = 30°, whereas 2 sec 30° = 4/√3, disproving Claim II.",
+      "difficulty": "Advanced",
+      "topicTag": "Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q5",
+      "question": "In an AC power-factor analysis at phase angle θ (0° < θ < 90°), the net harmonic error is E(θ) = [3(sin⁴θ + cos⁴θ) − 2(sin⁶θ + cos⁶θ)] + [sec⁶θ − tan⁶θ − 3sec²θ tan²θ]. What constant value does E(θ) always equal?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using sin⁴θ + cos⁴θ = 1 − 2sin²θ cos²θ and sin⁶θ + cos⁶θ = 1 − 3sin²θ cos²θ, the first bracket simplifies to 3 − 6sin²θ cos²θ − 2 + 6sin²θ cos²θ = 1. Using a³ − b³ = (a − b)³ + 3ab(a − b) with sec²θ − tan²θ = 1, the second bracket also equals 1, giving E(θ) = 1 + 1 = 2.",
+      "difficulty": "Advanced",
+      "topicTag": "Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q6",
+      "question": "A harbor crane controller records an acute boom angle θ (0° < θ < 90°) satisfying sin θ + sin²θ + sin³θ = 1. What is the exact value of cos⁶θ − 4cos⁴θ + 8cos²θ?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rearranging gives sin θ(1 + sin²θ) = 1 − sin²θ = cos²θ, and squaring both sides yields sin²θ(1 + sin²θ)² = cos⁴θ. Substituting sin²θ = 1 − cos²θ with x = cos²θ gives (1 − x)(2 − x)² = x², which simplifies to x³ − 4x² + 8x = 4.",
+      "difficulty": "Advanced",
+      "topicTag": "Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q7",
+      "question": "A drone's laser rangefinder logs two calibration values x and y (in meters) at an acute tilt angle θ (0° < θ < 90°) satisfying x sin θ − y cos θ = 0 and x sin³θ + y cos³θ = 15 sin θ cos θ. What is the exact value of x² + y²?",
+      "options": [
+        "15",
+        "30",
+        "450",
+        "225"
+      ],
+      "correctIndex": 3,
+      "explanation": "Substituting y cos θ = x sin θ into the first equation gives x sin³θ + x sin θ cos²θ = 15 sin θ cos θ, so x sin θ(sin²θ + cos²θ) = 15 sin θ cos θ, yielding x = 15 cos θ and y = 15 sin θ. Hence x² + y² = 225(cos²θ + sin²θ) = 225.",
+      "difficulty": "Advanced",
+      "topicTag": "Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q8",
+      "question": "A solar tracker operates at an acute elevation angle θ (0° < θ < 90°) satisfying 8 sin θ + 15 cos θ = 17. What is the exact value of tan θ + cot θ?",
+      "options": [
+        "120/289",
+        "289/120",
+        "23/17",
+        "17/8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Isolating 8 sin θ = 17 − 15 cos θ and squaring gives 64(1 − cos²θ) = 289 − 510 cos θ + 225 cos²θ, which factors as (17 cos θ − 15)² = 0, so cos θ = 15/17 and sin θ = 8/17. Therefore, tan θ + cot θ = 8/15 + 15/8 = (64 + 225)/120 = 289/120.",
+      "difficulty": "Advanced",
+      "topicTag": "Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q9",
+      "question": "A chemical dosing pump regulates a valve angle θ (0° < θ < 90°) so that tan θ + cot θ = 3. What is the exact value of tan³θ + cot³θ + sec²θ + csc²θ?",
+      "options": [
+        "25",
+        "29",
+        "36",
+        "27"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using the cubes identity, tan³θ + cot³θ = (tan θ + cot θ)³ − 3 tan θ cot θ(tan θ + cot θ) = 27 − 9 = 18. Also, sec²θ + csc²θ = 2 + tan²θ + cot²θ = 2 + (tan θ + cot θ)² − 2 = 9, so the total sum is 18 + 9 = 27.",
+      "difficulty": "Advanced",
+      "topicTag": "Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q10",
+      "question": "In a prism refraction experiment, two acute angles α and β satisfy sin(α + 2β) = √3/2 and cos(2α − β) = 1/√2, with 0° < 2α − β < 90° and 0° < α + 2β < 90°. What is the exact value of tan(α + β) + sin(2β)?",
+      "options": [
+        "3/2",
+        "(1 + √3)/2",
+        "1/2",
+        "(2 + √2)/2"
+      ],
+      "correctIndex": 0,
+      "explanation": "The given acute bounds yield α + 2β = 60° and 2α − β = 45°, which solve simultaneously to α = 30° and β = 15°. Thus α + β = 45° and 2β = 30°, giving tan 45° + sin 30° = 1 + 1/2 = 3/2.",
+      "difficulty": "Advanced",
+      "topicTag": "Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q11",
+      "question": "A surveyor measures the angle of elevation to the top of a vertical wind turbine tower from point P on level ground as 30°. Walking 40√3 m directly toward the tower's base to point Q, the angle of elevation becomes 60°. If a maintenance platform sits at one-third of the tower's height directly above the base, what is the straight-line distance from Q to the platform?",
+      "options": [
+        "20 m",
+        "40 m",
+        "20√3 m",
+        "60 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Letting Q be distance x from the base and tower height h = x√3, the 30° reading gives x + 40√3 = h√3 = 3x, so x = 20√3 m and h = 60 m. The platform sits at 60/3 = 20 m above the base, so the line-of-sight distance from Q is √[(20√3)² + 20²] = √1600 = 40 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q12",
+      "question": "Two tracking stations A and B lie on opposite sides of a vertical weather balloon's ground projection on a flat desert plain, 112 m apart. At a given instant, the balloon's angles of elevation from A and B are α and β respectively, where tan α = 3/4 and tan β = 5/12. What is the height of the balloon above the plain?",
+      "options": [
+        "24 m",
+        "36 m",
+        "42 m",
+        "30 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "For a balloon of height h between opposite stations A and B, the horizontal distance is AB = h(cot α + cot β) = h(4/3 + 12/5) = 56h/15. Setting 56h/15 = 112 gives h = 30 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q13",
+      "question": "From point P on level ground, the angles of elevation to the bottom and top of a vertical telecommunications mast mounted on a building are 30° and 60° respectively. From point Q, located 30 m farther from the building along the same line, the angle of elevation to the top of the mast is 45°. What is the height of the mast alone?",
+      "options": [
+        "15(√3 + 1) m",
+        "15(3 − √3) m",
+        "10(3 + √3) m",
+        "30(√3 − 1) m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Letting P be x meters from the base, building height B = x/√3 and total height B + M = x√3 from P, while from Q we have B + M = x + 30. Equating x√3 = x + 30 gives x = 15(√3 + 1) m, and M = x√3 − x/√3 = 2x/√3 = 10(3 + √3) m.",
+      "difficulty": "Advanced",
+      "topicTag": "Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q14",
+      "question": "Two ground-level security cameras sit along a straight stadium walkway at distances 16 m and 36 m from the base of a vertical floodlight pole, and their angles of elevation to the pole's top are complementary. A spotlight mounted halfway up the pole shines directly onto the closer camera. What is the straight-line distance from the spotlight to the closer camera?",
+      "options": [
+        "20 m",
+        "24 m",
+        "12 m",
+        "26 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because the elevation angles from distances 16 m and 36 m are complementary, the pole height is h = √(16 × 36) = 24 m. The spotlight sits at height 24/2 = 12 m, so its straight-line distance to the closer camera (16 m from the base) is √(12² + 16²) = 20 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q15",
+      "question": "From a viewing deck 10 m above level ground, an aerospace engineer measures the angle of elevation to a vertical rocket's nosecone as 60° and the angle of depression to the base of the launch pad as 30°. A straight safety cable connects the viewing deck to the exact midpoint of the rocket's height. What is the length of this safety cable?",
+      "options": [
+        "10√3 m",
+        "30 m",
+        "40 m",
+        "20 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "From the 10 m deck, the 30° depression gives horizontal distance d = 10 cot 30° = 10√3 m, and the 60° elevation gives height above the deck = 10√3 tan 60° = 30 m, making the rocket 40 m tall. Its midpoint sits 20 m above the ground (10 m above the deck), so the cable length is √[(10√3)² + 10²] = 20 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q16",
+      "question": "A coastal radar operator atop a vertical cliff 50√3 m above sea level tracks a speedboat heading straight toward the cliff base at constant speed. Initially, its angle of depression is 30°; exactly 20 seconds later, its angle of depression is 60°. What is the boat's speed in km/h, and how many more seconds will it take to reach the base?",
+      "options": [
+        "15 km/h and 10 s",
+        "18 km/h and 10 s",
+        "18 km/h and 20 s",
+        "36 km/h and 5 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "At 30° and 60° depression from height 50√3 m, the boat's distances from the base are d₁ = 50√3 × √3 = 150 m and d₂ = 50√3/√3 = 50 m. Covering 100 m in 20 s gives speed 5 m/s = 18 km/h, so the remaining 50 m takes 50 ÷ 5 = 10 s.",
+      "difficulty": "Advanced",
+      "topicTag": "Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q17",
+      "question": "From a mountain radar tower 300√3 m above a straight valley track, an operator observes a high-speed rail test train approaching at an angle of depression of 30°. After 40 seconds of constant-speed travel, the train has passed beneath the tower and is receding on the opposite side at an angle of depression of 60°. What is the train's speed in km/h?",
+      "options": [
+        "54 km/h",
+        "72 km/h",
+        "108 km/h",
+        "144 km/h"
+      ],
+      "correctIndex": 2,
+      "explanation": "On opposite sides of the tower, the approaching distance at 30° is 300√3 × √3 = 900 m and the receding distance at 60° is 300√3/√3 = 300 m. Thus the train covers 900 + 300 = 1200 m in 40 s, giving a speed of 30 m/s = 30 × (18/5) = 108 km/h.",
+      "difficulty": "Advanced",
+      "topicTag": "Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q18",
+      "question": "From the top of a 90 m tall lighthouse, the angles of depression to two anchored research buoys A and B due east are 45° and 30° respectively. A patrol boat travels straight from B to A in 30 seconds and continues at the same speed directly toward the lighthouse base. How long does the second leg from A to the base take?",
+      "options": [
+        "15(√3 + 1) s",
+        "15(√3 − 1) s",
+        "30(√3 − 1) s",
+        "30√3 s"
+      ],
+      "correctIndex": 0,
+      "explanation": "Distances from the lighthouse base are d_A = 90 cot 45° = 90 m and d_B = 90 cot 30° = 90√3 m, so AB = 90(√3 − 1) m. Since speed is constant, the time for the 90 m leg is 30 × [90 / (90(√3 − 1))] = 30/(√3 − 1) = 15(√3 + 1) s.",
+      "difficulty": "Advanced",
+      "topicTag": "Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q19",
+      "question": "A surveyor stands on an observation balcony 40 m above a calm, flat lake. She measures the angle of elevation to a drone hovering over the lake as 30°, and the angle of depression to the drone's reflection in the water as 60°. What is the height of the drone above the lake's surface?",
+      "options": [
+        "60 m",
+        "80 m",
+        "100 m",
+        "120 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "If the drone is H meters above the lake, its reflection lies H meters below the surface, giving vertical differences (H − 40) m up and (H + 40) m down from the 40 m balcony. Equating horizontal distance d = (H − 40)√3 = (H + 40)/√3 yields 3H − 120 = H + 40, so H = 80 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q20",
+      "question": "From the top of a vertical bridge tower 120 m above a straight road, an analyst observes two trucks P and Q on opposite sides approaching the tower at speeds of 15 m/s and 10 m/s respectively. At 14:00, their angles of depression are 30° and 45°. What is the distance between the two trucks 6 seconds later?",
+      "options": [
+        "30(4√3 + 1) m",
+        "30(4√3 − 3) m",
+        "30(4√3 − 1) m",
+        "30(4√3 − 5) m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Initially, P and Q are at distances 120√3 m and 120 m on opposite sides, making their initial separation 120√3 + 120 m. In 6 s they close the gap by (15 + 10) × 6 = 150 m, leaving 120√3 + 120 − 150 = 120√3 − 30 = 30(4√3 − 1) m.",
+      "difficulty": "Advanced",
+      "topicTag": "Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q21",
+      "question": "On level ground, a vertical radio tower casts a shadow that is 40√3 m longer when the Sun's elevation is 30° than when it is 60°. A 100 m guy-wire runs straight from the top of the tower to the ground, making an angle θ with the horizontal. What is the exact value of sec θ + tan θ?",
+      "options": [
+        "7/5",
+        "3",
+        "1/2",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Shadow difference h(cot 30° − cot 60°) = 40√3 gives h(2/√3) = 40√3, so tower height h = 60 m. In the right triangle formed by the 100 m guy-wire, sin θ = 60/100 = 3/5 and cos θ = 80/100 = 4/5, yielding sec θ + tan θ = 5/4 + 3/4 = 2.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q22",
+      "question": "A 27 m vertical utility pole snaps cleanly at height h above level ground without detaching, and its upper portion bends down so the tip touches the ground at an acute angle θ satisfying sec θ + tan θ = 3. At what height h above the ground did the pole snap?",
+      "options": [
+        "12 m",
+        "15 m",
+        "9 m",
+        "13.5 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pairing sec θ + tan θ = 3 with its reciprocal sec θ − tan θ = 1/3 gives 2 sec θ = 10/3 (cos θ = 3/5) and 2 tan θ = 8/3 (sin θ = 4/5). For vertical stub h and broken slant length 27 − h, sin θ = h/(27 − h) = 4/5 gives 5h = 108 − 4h, so h = 12 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q23",
+      "question": "On a racing sailboat, two steel guy-ropes of lengths 13 m and 15 m run from the top of a vertical mast to deck cleats 14 m apart on opposite sides of the mast base, making acute angles α and β with the deck respectively. What is the exact value of (sec α + tan α) + (sec β + tan β)?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "56/15"
+      ],
+      "correctIndex": 1,
+      "explanation": "Setting x² + h² = 13² and (14 − x)² + h² = 15² gives 196 − 28x = 56, so x = 5 m, 14 − x = 9 m, and mast height h = 12 m. Hence sec α + tan α = 13/5 + 12/5 = 5 and sec β + tan β = 15/9 + 12/9 = 3, giving a total sum of 8.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q24",
+      "question": "A smart motorized window blind tilts its slats to an acute angle θ (0° < θ < 90°), where light transmission is T = a cos θ + b sin θ and glare index is G = a sin θ − b cos θ. With a = 24 and b = 7, a sensor reads T = 15. What is the exact value of the glare index G?",
+      "options": [
+        "20",
+        "18",
+        "10",
+        "25"
+      ],
+      "correctIndex": 0,
+      "explanation": "Squaring and adding gives T² + G² = (a² + b²)(cos²θ + sin²θ) = 24² + 7² = 625. With T = 15, we get G² = 625 − 225 = 400; since 24 cos θ + 7 sin θ = 15 occurs around θ ≈ 69°, 24 sin θ − 7 cos θ is positive, so G = 20.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q25",
+      "question": "A drone ascends vertically at constant speed from point B on level ground. From point A, 120 m away from B, an observer records the drone's angle of elevation as θ₁ after 10 seconds, where 2 cos²θ₁ + 3 sin θ₁ = 3 (0° < θ₁ < 90°). Continuing at the same speed, how many additional seconds does the drone take to reach an angle of elevation θ₂ = 90° − θ₁?",
+      "options": [
+        "10 s",
+        "10√3 s",
+        "30 s",
+        "20 s"
+      ],
+      "correctIndex": 3,
+      "explanation": "Substituting cos²θ₁ = 1 − sin²θ₁ into 2 cos²θ₁ + 3 sin θ₁ = 3 gives 2 sin²θ₁ − 3 sin θ₁ + 1 = 0, so sin θ₁ = 1/2 and θ₁ = 30° (since θ₁ < 90°). At θ₁ = 30°, height h₁ = 120 tan 30° = 40√3 m (reached in 10 s), and at θ₂ = 60°, height h₂ = 120 tan 60° = 120√3 m = 3h₁, so the additional 2h₁ rise takes 20 s.",
+      "difficulty": "Advanced",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q26",
+      "question": "An optical polarizer transmits an intensity ratio modeled at an acute angle θ (0° < θ < 90°) by I(θ) = [4(sin⁶θ + cos⁶θ) − 6(sin⁴θ + cos⁴θ) + 5] ÷ (sec²θ + cosec²θ − tan²θ − cot²θ). What is the constant value of I(θ)?",
+      "options": [
+        "1",
+        "3/2",
+        "2",
+        "5/2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using sin⁶θ + cos⁶θ = 1 − 3 sin²θ cos²θ and sin⁴θ + cos⁴θ = 1 − 2 sin²θ cos²θ, the numerator simplifies to 4(1 − 3 sin²θ cos²θ) − 6(1 − 2 sin²θ cos²θ) + 5 = 3. Grouping the denominator as (sec²θ − tan²θ) + (cosec²θ − cot²θ) = 1 + 1 = 2 gives I(θ) = 3/2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q27",
+      "question": "During calibration of an optical gimbal for an acute angle θ (0° < θ < 90°), a technician simplifies E(θ) = √[(sec θ − 1)/(sec θ + 1)] + √[(sec θ + 1)/(sec θ − 1)] and claims E(θ) = 2 sec θ. A colleague tests θ = 45°, gets 2√2 on both sides, and approves the formula. Which statement accurately evaluates the claim and spot-check?",
+      "options": [
+        "Both the simplified formula and the spot-check are valid because θ = 45° verifies the identity cleanly.",
+        "The formula is false, which a spot-check at θ = 30° exposes (E(30°) = 4/√3 whereas 2 sec 30° = 4); the true simplified form is 2 cot θ.",
+        "The formula is false, which a spot-check at θ = 30° exposes (E(30°) = 4 whereas 2 sec 30° = 4/√3); the true simplified form is 2 cosec θ.",
+        "The formula holds for all 0° < θ < 90° except θ = 45°, where sec²θ − 1 changes sign."
+      ],
+      "correctIndex": 2,
+      "explanation": "Because sec θ > 1 for 0° < θ < 90°, combining the two radicals gives [(sec θ − 1) + (sec θ + 1)] ÷ √(sec²θ − 1) = 2 sec θ ÷ tan θ = 2 cosec θ. Testing θ = 45° misses the error because sec 45° = cosec 45°, whereas at θ = 30°, E(30°) = 4 while 2 sec 30° = 4/√3.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q28",
+      "question": "A solar-panel wind-load calculator evaluates L(θ) = [(1 + tan θ + cot θ)(sin θ − cos θ)] ÷ (sec³θ − cosec³θ) for an acute tilt angle θ (0° < θ < 90°, θ ≠ 45°). Which simplified expression is identically equal to L(θ)?",
+      "options": [
+        "sin²θ cos²θ",
+        "sin θ cos θ",
+        "sin³θ cos³θ",
+        "sec²θ cosec²θ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rewriting the numerator in sine and cosine gives [(sin θ cos θ + sin²θ + cos²θ)(sin θ − cos θ)] ÷ (sin θ cos θ) = (sin³θ − cos³θ) ÷ (sin θ cos θ). Since the denominator equals (sin³θ − cos³θ) ÷ (sin³θ cos³θ), dividing cancels (sin³θ − cos³θ) and leaves sin²θ cos²θ.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q29",
+      "question": "In a phased-array radar sidelobe model for an acute angle θ (0° < θ < 90°, θ ≠ 45°), the gain factor is M(θ) = [tan θ ÷ (1 − cot θ)] + [cot θ ÷ (1 − tan θ)]. Which expression equals M(θ)?",
+      "options": [
+        "1 + sin θ cos θ",
+        "1 − sec θ cosec θ",
+        "sec θ cosec θ − 1",
+        "1 + sec θ cosec θ"
+      ],
+      "correctIndex": 3,
+      "explanation": "Converting to sine and cosine gives [sin²θ ÷ (cos θ(sin θ − cos θ))] + [cos²θ ÷ (sin θ(cos θ − sin θ))] = (sin³θ − cos³θ) ÷ [sin θ cos θ(sin θ − cos θ)]. Factoring the difference of cubes cancels (sin θ − cos θ), leaving (sin²θ + sin θ cos θ + cos²θ) ÷ (sin θ cos θ) = 1 + sec θ cosec θ.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 1: Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q30",
+      "question": "In an AC impedance tuner operating at phase angle θ (0° < θ < 90°), the matching factor satisfies (cosec θ − 1)/(cosec θ + 1) + (cosec θ + 1)/(cosec θ − 1) = a sec²θ + b for constants a and b. What is the value of a − b?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Combining the fractions over (cosec²θ − 1) = cot²θ yields 2(cosec²θ + 1) ÷ cot²θ = 2(cot²θ + 2) ÷ cot²θ = 2 + 4 tan²θ. Substituting tan²θ = sec²θ − 1 gives 4 sec²θ − 2, so a = 4, b = −2, and a − b = 4 − (−2) = 6.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q31",
+      "question": "In a laser-interferometer calibration at acute angle θ (0° < θ < 90°), the alignment parameter satisfies sec θ + tan θ = √5. What is the exact value of (cosec²θ + sec²θ) ÷ (cosec²θ − sec²θ)?",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "11"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using sec²θ − tan²θ = 1 with sec θ + tan θ = √5 gives sec θ − tan θ = 1/√5; adding yields 2 sec θ = 6/√5, so cos²θ = 5/9 and sin²θ = 4/9. Substituting cosec²θ = 9/4 and sec²θ = 9/5 into (cosec²θ + sec²θ) ÷ (cosec²θ − sec²θ) gives (45 + 36) ÷ (45 − 36) = 9.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q32",
+      "question": "A hydraulic lift platform tilts at an acute angle θ (0° < θ < 90°) such that (sin θ + cos θ)/(sin θ − cos θ) + (sin θ − cos θ)/(sin θ + cos θ) = 10/3. What is the value of tan θ?",
+      "options": [
+        "1/2",
+        "2",
+        "3/2",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Letting u = (sin θ + cos θ) ÷ (sin θ − cos θ) gives u + 1/u = 10/3, so u = 3 or u = 1/3. Dividing numerator and denominator by cos θ gives (tan θ + 1)/(tan θ − 1) = 3, which yields tan θ = 2 (whereas u = 1/3 gives tan θ = −2, impossible for acute θ).",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q33",
+      "question": "In a mechanical suspension linkage evaluated at an acute angle θ (0° < θ < 90°), two dimensionless stroke ratios are p = cosec θ − sin θ and q = sec θ − cos θ. Which θ-independent equation relates p and q?",
+      "options": [
+        "p²q²(p² + q² + 3) = 1",
+        "p²q²(p² + q² + 1) = 1",
+        "p²q²(p² + q² − 3) = 1",
+        "(p² + q²)(p²q² + 3) = 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Expressing in sine and cosine gives p = cos²θ ÷ sin θ and q = sin²θ ÷ cos θ, so pq = sin θ cos θ. Then p²q²(p² + q² + 3) = sin²θ cos²θ · [(cos⁶θ + sin⁶θ + 3 sin²θ cos²θ) ÷ (sin²θ cos²θ)] = 1, since sin⁶θ + cos⁶θ = 1 − 3 sin²θ cos²θ.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q34",
+      "question": "In a wind-turbine blade pitch test at acute angle θ (0° < θ < 90°), the lift and drag components satisfy sin θ − cos θ = 1/√2. What is the exact value of sec³θ − cosec³θ?",
+      "options": [
+        "16√2",
+        "24√2",
+        "28√2",
+        "40√2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Squaring sin θ − cos θ = 1/√2 gives 1 − 2 sin θ cos θ = 1/2, so sin θ cos θ = 1/4, sec θ cosec θ = 4, and sec θ − cosec θ = (sin θ − cos θ) ÷ (sin θ cos θ) = 2√2. Applying the cubes identity gives sec³θ − cosec³θ = (2√2)³ + 3(4)(2√2) = 16√2 + 24√2 = 40√2.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 2: Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q35",
+      "question": "In a dual-axis solar mirror array with acute tilt angles α and β (0° < α, β < 90°), the alignment slopes satisfy tan α + tan β = 2 and cot α + cot β = 3. What is the exact value of cosec²α + cosec²β?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "11"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since cot α + cot β = (tan α + tan β) ÷ (tan α tan β), substituting the given sums yields 3 = 2 ÷ (tan α tan β), so tan α tan β = 2/3 and cot α cot β = 3/2. Then cosec²α + cosec²β = (1 + cot²α) + (1 + cot²β) = 2 + (cot α + cot β)² − 2 cot α cot β = 2 + 9 − 3 = 8.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q36",
+      "question": "Two vertical communication masts A and B stand on opposite sides of a flat courtyard. From a point P on the line joining their bases, the angles of elevation to the tops of A and B are 60° and 30°, respectively. From the top of mast B, the angle of elevation to the top of mast A is 30°. If mast A is 20√3 m taller than mast B, what is the sum of the heights of the two masts?",
+      "options": [
+        "30√3 m",
+        "40√3 m",
+        "50√3 m",
+        "60√3 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "From the top of mast B, (h_A − h_B) ÷ W = tan 30° = 1/√3, so the courtyard width is W = 20√3 × √3 = 60 m. Setting AP = x and PB = 60 − x gives x√3 − (60 − x)/√3 = 20√3, yielding 4x = 120 or x = 30 m; hence h_A = 30√3 m, h_B = 10√3 m, and h_A + h_B = 40√3 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q37",
+      "question": "A vertical lighthouse of height H is topped by a beacon mast of height h. From point P on level ground, the angle of elevation to the bottom of the beacon mast is 30° and to its top is 45°. Moving 20 m straight toward the lighthouse to point Q increases the angle of elevation of the beacon mast's top to 60°. What is the height h of the beacon mast?",
+      "options": [
+        "20 m",
+        "10 m",
+        "10√3 m",
+        "20(√3 − 1) m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let d be the horizontal distance from Q to the lighthouse base, so P is at distance d + 20. Equating the total height H + h from P and Q gives d + 20 = d√3, so d = 10(√3 + 1) m and H + h = 10(√3 + 3) m; subtracting H = (d + 20)/√3 = 10(1 + √3) m yields h = 20 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q38",
+      "question": "A vertical radio mast OT stands at corner O of a horizontal rectangular sports field. From point A, due east of O, the angle of elevation to the top T is 45°. A surveyor walks 40 m due north from A to point B, where the angle of elevation to T is 30°. What is the height of the radio mast?",
+      "options": [
+        "20 m",
+        "20√2 m",
+        "20√3 m",
+        "40 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let h be the height of the mast OT. From △OAT (angle 45°), OA = h; from △OBT (angle 30°), OB = h√3. Since OA is east and AB is north (∠OAB = 90°), Pythagoras gives (h√3)² = h² + 40², so 2h² = 1600 and h = 20√2 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q39",
+      "question": "From point P on level ground, the angle of elevation to the top T of a vertical microwave tower BT is θ. After walking 50 m directly toward the tower base B to point Q, the angle of elevation doubles to 2θ. If Q is 14 m from base B, what is the value of tan θ?",
+      "options": [
+        "3/4",
+        "4/5",
+        "7/24",
+        "24/7"
+      ],
+      "correctIndex": 0,
+      "explanation": "In △TPQ, the exterior angle ∠TQB = 2θ equals ∠TPQ + ∠PTQ, so ∠PTQ = θ and △TPQ is isosceles with TQ = PQ = 50 m. By Pythagoras in right △TBQ, BT = √(50² − 14²) = 48 m, giving tan θ = BT ÷ PB = 48 ÷ (50 + 14) = 3/4.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q40",
+      "question": "Two vertical towers AB (18 m tall) and CD (24 m tall) stand on level ground. A point P on the straight segment BD joining their bases divides BD in the ratio BP : PD = 1 : 3. If the angles of elevation from P to the tops A and C are complementary, what is the distance BD between the two towers?",
+      "options": [
+        "24 m",
+        "36 m",
+        "48 m",
+        "54 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let BP = k and PD = 3k, so BD = 4k. Since the angles of elevation α and β are complementary, tan α · tan β = 1, giving (18/k)(24/3k) = 1, so k² = 144 and k = 12 m; thus BD = 4(12) = 48 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 3: Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q41",
+      "question": "From a dam observation deck 60√3 m above a straight canal, a lock keeper observes two patrol boats on the same side of the dam, both heading directly away from it. At t = 0, Boat A (speed 15 m/s) has an angle of depression of 60°, while Boat B (speed 9 m/s) has an angle of depression of 30°. After how many seconds will Boat A overtake Boat B?",
+      "options": [
+        "10 s",
+        "15 s",
+        "20 s",
+        "30 s"
+      ],
+      "correctIndex": 2,
+      "explanation": "At t = 0, Boat A is 60√3 cot 60° = 60 m from the dam and Boat B is 60√3 cot 30° = 180 m from the dam, giving an initial gap of 120 m. Since both move away, the closing speed is 15 − 9 = 6 m/s, so Boat A overtakes Boat B in 120 ÷ 6 = 20 s.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q42",
+      "question": "An exterior glass elevator descends down a vertical hotel tower at a constant speed. At t = 0, when it leaves the roof, the angle of depression from the elevator to a plaza fountain is 60°. After descending for 32 s, the angle of depression to the fountain becomes 30°. How many more seconds will it take the elevator to reach ground level?",
+      "options": [
+        "16 s",
+        "16√3 s",
+        "24 s",
+        "32 s"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let d be the horizontal distance from the tower base to the fountain and H be the tower height. At 60° depression, H = d tan 60° = d√3; at 30°, the height is h = d tan 30° = H/3, so descending 2H/3 takes 32 s, and the remaining H/3 to ground level takes 32 ÷ 2 = 16 s.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q43",
+      "question": "A coast-guard patrol drone flies horizontally at 24 m/s at a constant altitude of 240 m above calm sea level. Passing directly above a lighthouse L, its camera measures the angle of depression to a stationary buoy B directly ahead as 30°. The drone continues straight past B until the angle of depression looking back to B is 45°. What is the total time elapsed between the two sightings?",
+      "options": [
+        "10(√3 − 1) s",
+        "10(√3 + 1) s",
+        "10√3 s",
+        "20√3 s"
+      ],
+      "correctIndex": 1,
+      "explanation": "At the first sighting above L, the horizontal distance to buoy B is 240 cot 30° = 240√3 m; at the second sighting past B, the horizontal distance beyond B is 240 cot 45° = 240 m. The total horizontal distance flown is 240(√3 + 1) m, taking 240(√3 + 1) ÷ 24 = 10(√3 + 1) s.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q44",
+      "question": "A river ferry has a still-water speed of 15 m/s in a straight river flowing at 3 m/s directly away from a canyon bridge. An observer atop the bridge tower tracks the ferry between two buoys whose angles of depression from the tower top are 60° and 30°. If the upstream return trip between the same two buoys takes 5 s longer than the downstream trip, what is the height of the bridge tower above the river?",
+      "options": [
+        "45√3 m",
+        "60√3 m",
+        "180√3 m",
+        "90√3 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "The downstream and upstream speeds are 15 + 3 = 18 m/s and 15 − 3 = 12 m/s, so if d is the distance between buoys, d/12 − d/18 = 5 gives d = 180 m. Since d = H(cot 30° − cot 60°) = 2H/√3 = 180 m, the bridge tower height is H = 90√3 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q45",
+      "question": "A vertical lighthouse LT is 50 m tall. A patrol boat starts at anchor at point A, due south of the lighthouse base L, where the angle of depression from the top T is 45°. The boat then sails due east at a constant speed of 10 m/s until its angle of depression from T becomes 30°. How many seconds does this journey take?",
+      "options": [
+        "5(√3 − 1) s",
+        "5√3 s",
+        "10 s",
+        "5√2 s"
+      ],
+      "correctIndex": 3,
+      "explanation": "From lighthouse base L, the initial southward distance is LA = 50 cot 45° = 50 m, and the final distance is LB = 50 cot 30° = 50√3 m. Because the boat travels due east (perpendicular to LA), Pythagoras gives AB = √(LB² − LA²) = √(7500 − 2500) = 50√2 m, so the time taken at 10 m/s is 5√2 s.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 4: Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q46",
+      "question": "On a sunny plaza, a vertical obelisk casts a shadow that just reaches the base of a vertical garden wall when the Sun's elevation is 60°. Later, when the Sun's elevation drops to 30°, the obelisk's shadow climbs 16 m up the vertical face of the same wall. What is the height of the obelisk?",
+      "options": [
+        "20 m",
+        "24 m",
+        "32 m",
+        "16√3 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Let H be the obelisk height and d be its distance to the wall. At 60°, d = H cot 60° = H/√3; at 30°, the full ground shadow would be H√3, so the horizontal portion blocked beyond the wall is H√3 − H/√3 = 2H/√3, climbing (2H/√3) tan 30° = 2H/3 = 16 m up the wall, which yields H = 24 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q47",
+      "question": "A 25 m drawbridge leaf is hinged at a pier 12 m above the water surface and lifted to an acute angle θ (0° < θ < 90°) above the horizontal. Its hydraulic controller sets θ to satisfy 10 cos θ − 4 sec θ = 3. How high is the raised tip of the drawbridge above the water surface?",
+      "options": [
+        "15 m",
+        "20 m",
+        "27 m",
+        "32 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiplying 10 cos θ − 4 sec θ = 3 by cos θ gives 10 cos²θ − 3 cos θ − 4 = 0, which factors as (5 cos θ − 4)(2 cos θ + 1) = 0. Since θ is acute, cos θ = 4/5 and sin θ = 3/5, so the raised tip rises 25 × (3/5) = 15 m above the hinge, reaching 12 + 15 = 27 m above the water.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q48",
+      "question": "A vertical lightning rod BC is mounted atop a vertical observation tower AB (A on level ground, AB = 30 m). From a point P on level ground, the angles of elevation to B and C are α and β (0° < α < β < 90°), satisfying cosec α + cot α = 3 and sec β + tan β = 5. What is the height BC of the lightning rod?",
+      "options": [
+        "48 m",
+        "72 m",
+        "96 m",
+        "66 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "From cosec α + cot α = 3 and cosec²α − cot²α = 1, we get cosec α − cot α = 1/3, so cot α = 4/3 and PA = 30 × (4/3) = 40 m. Similarly, sec β + tan β = 5 gives sec β − tan β = 1/5, so tan β = 12/5, AC = 40 × (12/5) = 96 m, and the rod height is BC = 96 − 30 = 66 m.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q49",
+      "question": "A research glider descends along a straight path toward a touchdown point T on a flat runway at a constant glide angle of 30° below the horizontal and a constant speed of 20 m/s. At t = 0, an observer A standing on the runway 300 m ahead of T (between T and the point directly below the glider) measures the glider's angle of elevation as 60°. How many seconds after t = 0 will the glider touch down at T?",
+      "options": [
+        "15√3 s",
+        "15 s",
+        "30 s",
+        "7.5√3 s"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let S be the glider's position at t = 0 and T the touchdown point. In △SAT, ∠STA = 30° and the exterior angle ∠SAG = 60° imply ∠TSA = 30°, so SA = AT = 300 m, giving altitude h = 300 sin 60° = 150√3 m; thus the descent path ST = h ÷ sin 30° = 300√3 m takes 300√3 ÷ 20 = 15√3 s.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s9-q50",
+      "question": "In a signal-processing phase modulator operating at an acute angle θ (0° < θ < 90°), the channel gain satisfies cos⁴θ/9 + sin⁴θ/16 = 1/25. What is the exact value of sec θ + tan θ?",
+      "options": [
+        "2",
+        "5/3",
+        "7/3",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiplying by 25 and writing 1 = (cos²θ + sin²θ)² turns cos⁴θ/9 + sin⁴θ/16 = 1/25 into (16/9)cos⁴θ − 2 cos²θ sin²θ + (9/16)sin⁴θ = 0, or [(4/3)cos²θ − (3/4)sin²θ]² = 0. Hence tan θ = 4/3 (so sec θ = 5/3), giving sec θ + tan θ = 5/3 + 4/3 = 3.",
+      "difficulty": "Advanced",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    }
+  ]
+}

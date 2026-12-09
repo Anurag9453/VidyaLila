@@ -1,0 +1,711 @@
+{
+  "slug": "class-10-trigonometry-ii",
+  "chapterTitle": "Trigonometry II",
+  "classGrade": 10,
+  "subject": "Mathematics",
+  "setNumber": 4,
+  "difficulty": "Intermediate",
+  "durationMinutes": 50,
+  "questions": [
+    {
+      "id": "class-10-trigonometry-ii-s4-q1",
+      "question": "A home solar installer tests whether the shortcut formula secθ − cosθ = tanθ holds for any roof tilt θ by spot-checking θ = 60°. What values do the left-hand side (LHS) and right-hand side (RHS) give, proving the claim false?",
+      "options": [
+        "LHS = 1.5, RHS = √3",
+        "LHS = 1.5, RHS = 1/√3",
+        "LHS = 0.5, RHS = √3",
+        "LHS = 1.5, RHS = 1.5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Substituting θ = 60° gives LHS = sec 60° − cos 60° = 2 − 0.5 = 1.5, whereas RHS = tan 60° = √3 (≈ 1.732), so the spot-check proves the shortcut false.",
+      "difficulty": "Intermediate",
+      "topicTag": "Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q2",
+      "question": "In an automated factory, a robotic arm's horizontal force factor is modelled by (cosecθ − cotθ)² for a joint angle 0° < θ < 90°. Which simplified expression is identical to this factor?",
+      "options": [
+        "(1 + cosθ) / (1 − cosθ)",
+        "(1 − cosθ) / (1 + cosθ)",
+        "(1 − sinθ) / (1 + sinθ)",
+        "1 − cos²θ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Convert to sine and cosine: (1/sinθ − cosθ/sinθ)² = (1 − cosθ)² / sin²θ = (1 − cosθ)² / (1 − cos²θ) = (1 − cosθ) / (1 + cosθ).",
+      "difficulty": "Intermediate",
+      "topicTag": "Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q3",
+      "question": "A medical imaging engineer simplifies the coil-sensitivity expression cosθ / (1 + sinθ) + (1 + sinθ) / cosθ (where 0° < θ < 90°) to calibrate an MRI table tilt θ. Which expression is always equivalent?",
+      "options": [
+        "2 cosecθ",
+        "2 cosθ",
+        "2 secθ",
+        "secθ + tanθ"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using a common denominator gives [cos²θ + (1 + sinθ)²] / [cosθ(1 + sinθ)] = (cos²θ + sin²θ + 1 + 2sinθ) / [cosθ(1 + sinθ)] = 2(1 + sinθ) / [cosθ(1 + sinθ)] = 2 secθ.",
+      "difficulty": "Intermediate",
+      "topicTag": "Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q4",
+      "question": "An environmental engineer models a tidal-wave energy sensor's damping ratio as √[(1 − sinθ) / (1 + sinθ)] for 0° < θ < 90°. Which expression is equivalent to this ratio?",
+      "options": [
+        "secθ + tanθ",
+        "cosecθ − cotθ",
+        "secθ − tanθ",
+        "cosθ − sinθ"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiply numerator and denominator inside the square root by (1 − sinθ) to get √[(1 − sinθ)² / (1 − sin²θ)] = (1 − sinθ) / cosθ = secθ − tanθ (since 1 − sinθ > 0 and cosθ > 0 for 0° < θ < 90°).",
+      "difficulty": "Intermediate",
+      "topicTag": "Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q5",
+      "question": "Read the Assertion and Reason regarding a homeowner checking a pergola-roof formula: Assertion (A): The equation tan²θ + 1 = sec²θ holds at θ = 45°, so checking θ = 45° alone proves it is an identity. Reason (R): Substituting a single angle can disprove a false claim, but cannot prove an identity for all valid angles. Choose the correct option.",
+      "options": [
+        "Both A and R are true, and R is the correct explanation of A.",
+        "Both A and R are true, but R is not the correct explanation of A.",
+        "A is true, but R is false.",
+        "A is false, but R is true."
+      ],
+      "correctIndex": 3,
+      "explanation": "Assertion (A) is false because verifying one angle never proves an identity for all valid angles; Reason (R) is true because a single counterexample disproves a claim, while proving an identity requires general algebraic steps.",
+      "difficulty": "Intermediate",
+      "topicTag": "Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q6",
+      "question": "On a factory conveyor ramp inclined at angle θ, load-sensor readings satisfy sinθ + cosθ = 7/5 (0° ≤ θ ≤ 90°). What is the value of sinθ × cosθ?",
+      "options": [
+        "12/25",
+        "24/25",
+        "7/25",
+        "13/25"
+      ],
+      "correctIndex": 0,
+      "explanation": "Squaring both sides gives sin²θ + cos²θ + 2sinθ cosθ = 49/25. Since sin²θ + cos²θ = 1, we get 2sinθ cosθ = 24/25, so sinθ cosθ = 12/25.",
+      "difficulty": "Intermediate",
+      "topicTag": "Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q7",
+      "question": "While adjusting an articulated surgical lamp at angle θ (0° < θ < 90°), a technician finds that secθ + tanθ = 4. What is the value of cosθ?",
+      "options": [
+        "15/17",
+        "8/17",
+        "1/4",
+        "17/8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using sec²θ − tan²θ = 1 gives (secθ + tanθ)(secθ − tanθ) = 1, so secθ − tanθ = 1/4. Adding this to secθ + tanθ = 4 gives 2secθ = 17/4, so secθ = 17/8 and cosθ = 8/17.",
+      "difficulty": "Intermediate",
+      "topicTag": "Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q8",
+      "question": "An HVAC technician models airflow efficiency across an air-conditioner louver angle θ using tanθ + cotθ = 3. What is the value of tan³θ + cot³θ?",
+      "options": [
+        "27",
+        "24",
+        "18",
+        "9"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using a³ + b³ = (a + b)³ − 3ab(a + b) with a = tanθ, b = cotθ, and tanθ × cotθ = 1 gives tan³θ + cot³θ = 3³ − 3(1)(3) = 27 − 9 = 18.",
+      "difficulty": "Intermediate",
+      "topicTag": "Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q9",
+      "question": "An environmental probe records river-current components x = 3 secθ and y = 4 tanθ as a buoy tilts through angle θ. Which relation between x and y is independent of θ?",
+      "options": [
+        "x²/9 + y²/16 = 1",
+        "x²/3 − y²/4 = 1",
+        "y²/16 − x²/9 = 1",
+        "x²/9 − y²/16 = 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "From x = 3 secθ and y = 4 tanθ, we have secθ = x/3 and tanθ = y/4. Substituting into sec²θ − tan²θ = 1 eliminates θ and gives x²/9 − y²/16 = 1.",
+      "difficulty": "Intermediate",
+      "topicTag": "Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q10",
+      "question": "A builder designs a home entrance wheelchair ramp at angle θ (0° < θ < 90°) satisfying 2sin²θ − 3sinθ + 1 = 0, with θ ≠ 90°. What angle θ must the builder use?",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "15°"
+      ],
+      "correctIndex": 0,
+      "explanation": "Factoring gives (2sinθ − 1)(sinθ − 1) = 0, so sinθ = 1/2 or sinθ = 1. Since θ ≠ 90°, sinθ = 1/2, which gives θ = 30°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q11",
+      "question": "Two wildlife photographers stand on opposite sides of a 60 m tall redwood tree along a straight trail. From ground level, their cameras measure angles of elevation of 30° and 60° to the treetop. How far apart are the two photographers?",
+      "options": [
+        "40√3 m",
+        "80√3 m",
+        "60√3 m",
+        "120√3 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "The horizontal distances on opposite sides are 60 / tan 30° = 60√3 m and 60 / tan 60° = 20√3 m. Adding them gives a total separation of 60√3 + 20√3 = 80√3 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q12",
+      "question": "An environmental inspector walks straight toward a vertical factory chimney on level ground. At point A, the angle of elevation of the chimney top is 30°. After walking 40 m closer to point B, it becomes 60°. Neglecting eye height, what is the height of the chimney?",
+      "options": [
+        "40√3 m",
+        "20 m",
+        "20√3 m",
+        "40/√3 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Let chimney height be h and the closer distance be x. Then x = h / tan 60° = h/√3, and x + 40 = h / tan 30° = h√3. Subtracting gives h√3 − h/√3 = 40, so 2h/√3 = 40 and h = 20√3 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q13",
+      "question": "A vertical radio antenna stands on the roof of a 24 m tall hospital building. From a point on level ground, the angle of elevation of the antenna's base is 30° and that of its top is 45°. What is the height of the antenna?",
+      "options": [
+        "24(√3 + 1) m",
+        "24√3 m",
+        "24(√3 − 1)/2 m",
+        "24(√3 − 1) m"
+      ],
+      "correctIndex": 3,
+      "explanation": "Horizontal distance to the hospital is d = 24 / tan 30° = 24√3 m. Total height to the antenna top is H = d × tan 45° = 24√3 m, so the antenna height is 24√3 − 24 = 24(√3 − 1) m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q14",
+      "question": "A 10 m tall solar water-heater mast stands vertically on the flat roof of a house. From a garden point, the angles of elevation of the base and top of the mast are 45° and 60° respectively. What is the height of the house?",
+      "options": [
+        "5(√3 + 1) m",
+        "5(√3 − 1) m",
+        "10(√3 + 1) m",
+        "10(√3 − 1) m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let house height be h; since the base angle is 45°, the horizontal distance is d = h. For the top, (h + 10) / h = tan 60° = √3, giving h(√3 − 1) = 10, so h = 10 / (√3 − 1) = 5(√3 + 1) m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q15",
+      "question": "Two weather-monitoring drones hover vertically one above the other at the same horizontal distance from a ground radar dish. The angles of elevation are 30° for the lower drone and 60° for the upper drone. If the lower drone is at an altitude of 300 m, what is the vertical distance between the two drones?",
+      "options": [
+        "300√3 m",
+        "600 m",
+        "900 m",
+        "300 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Horizontal distance from the radar is d = 300 / tan 30° = 300√3 m. The upper drone's altitude is H = d × tan 60° = 300√3 × √3 = 900 m, so the vertical separation is 900 − 300 = 600 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q16",
+      "question": "A marine biologist on a 90 m high coastal cliff observes a research boat approaching the cliff directly. Its angle of depression changes from 30° to 60° in 2 minutes. What is the speed of the boat?",
+      "options": [
+        "60√3 m/min",
+        "45√3 m/min",
+        "30√3 m/min",
+        "15√3 m/min"
+      ],
+      "correctIndex": 2,
+      "explanation": "The boat moves from distance 90 / tan 30° = 90√3 m to 90 / tan 60° = 30√3 m, covering 60√3 m in 2 minutes. Its speed is 60√3 ÷ 2 = 30√3 m/min.",
+      "difficulty": "Intermediate",
+      "topicTag": "Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q17",
+      "question": "From a bridge 15 m above a calm canal, a surveyor measures the angles of depression of two points on opposite banks directly across from each other as 30° and 45°. What is the width of the canal?",
+      "options": [
+        "15(√3 − 1) m",
+        "15√3 m",
+        "30 m",
+        "15(√3 + 1) m"
+      ],
+      "correctIndex": 3,
+      "explanation": "Since the banks are on opposite sides of the bridge point, the width is 15 / tan 30° + 15 / tan 45° = 15√3 + 15 = 15(√3 + 1) m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q18",
+      "question": "From the roof of a 60 m tall hospital tower, a safety engineer measures the angle of depression of the top of a nearby residential block as 30° and the angle of depression of its base as 60°. What is the height of the residential block?",
+      "options": [
+        "40 m",
+        "20 m",
+        "30 m",
+        "20√3 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Horizontal distance between buildings is d = 60 / tan 60° = 20√3 m. The height difference is 60 − h = d × tan 30° = 20√3 × (1/√3) = 20 m, so the residential block is 60 − 20 = 40 m tall.",
+      "difficulty": "Intermediate",
+      "topicTag": "Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q19",
+      "question": "From the top of a 60 m port control tower, an operator tracks an automated cargo carrier moving straight toward the tower at a uniform speed. Its angle of depression changes from 30° to 60° in 12 seconds. How many more seconds will the carrier take to reach the base of the tower?",
+      "options": [
+        "4 seconds",
+        "6 seconds",
+        "8 seconds",
+        "12 seconds"
+      ],
+      "correctIndex": 1,
+      "explanation": "Initial distance is 60√3 m and second distance is 20√3 m, so the carrier covers 40√3 m in 12 seconds. The remaining 20√3 m is half as far, taking 12 ÷ 2 = 6 seconds at uniform speed.",
+      "difficulty": "Intermediate",
+      "topicTag": "Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q20",
+      "question": "An environmental drone hovers 120 m above a calm lake and spots two water-quality buoys on the same side along a straight line at angles of depression of 45° and 60°. What is the distance between the two buoys?",
+      "options": [
+        "40(3 + √3) m",
+        "40(√3 − 1) m",
+        "40(3 − √3) m",
+        "120(√3 − 1) m"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since both buoys are on the same side, their horizontal distances from directly below the drone are 120 / tan 45° = 120 m and 120 / tan 60° = 40√3 m. The gap between them is 120 − 40√3 = 40(3 − √3) m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q21",
+      "question": "A homeowner secures a vertical garden antenna mast with two taut guy-ropes anchored to the same ground peg. The lower rope, attached 6 m up the mast, makes a 30° angle with the level ground, while the upper rope from the mast's top makes a 60° angle with the ground. What is the length of the upper guy-rope?",
+      "options": [
+        "12 m",
+        "18 m",
+        "6√3 m",
+        "12√3 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "The peg's distance from the mast base is d = 6 / tan 30° = 6√3 m. For the upper guy-rope making 60° with the ground, cos 60° = d / L, so L = 6√3 / (1/2) = 12√3 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q22",
+      "question": "In a solar farm, a vertical pyranometer pole casts a shadow on level ground that is 10√3 m shorter when the Sun's altitude is 60° than when it is 30°. What is the height of the pole?",
+      "options": [
+        "15 m",
+        "15√3 m",
+        "10 m",
+        "30 m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let pole height be h. The shadow lengths are h / tan 30° = h√3 and h / tan 60° = h/√3. Setting h√3 − h/√3 = 10√3 gives 2h/√3 = 10√3, so 2h = 30 and h = 15 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q23",
+      "question": "During calibration of a warehouse crane boom at tilt angle θ (0° < θ < 90°), its load factors satisfy cosθ / (1 − sinθ) + cosθ / (1 + sinθ) = 4. What is the tilt angle θ?",
+      "options": [
+        "30°",
+        "60°",
+        "45°",
+        "75°"
+      ],
+      "correctIndex": 1,
+      "explanation": "Combining the fractions gives cosθ[(1 + sinθ) + (1 − sinθ)] / (1 − sin²θ) = 2cosθ / cos²θ = 2/cosθ = 4, so cosθ = 1/2 and θ = 60°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q24",
+      "question": "A medical-supply drone flies horizontally at a constant altitude of 300√3 m. A clinic worker sees its angle of elevation change from 60° to 30° over 10 seconds as it flies directly away. What is the drone's flight speed?",
+      "options": [
+        "30 m/s",
+        "30√3 m/s",
+        "60 m/s",
+        "90 m/s"
+      ],
+      "correctIndex": 2,
+      "explanation": "Horizontal distance changes from 300√3 / tan 60° = 300 m to 300√3 / tan 30° = 900 m. The drone flies 900 − 300 = 600 m in 10 seconds, giving a speed of 60 m/s.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q25",
+      "question": "A window-cleaning ladder leans against a vertical house wall making an angle θ with the level patio such that 3tan²θ − 1 = 0 (0° < θ < 90°). If the foot of the ladder is 3√3 m from the wall, how long is the ladder?",
+      "options": [
+        "3 m",
+        "3√3 m",
+        "12 m",
+        "6 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "Solving 3tan²θ − 1 = 0 for 0° < θ < 90° gives tanθ = 1/√3, so θ = 30°. Using cos 30° = (3√3) / L gives L = (3√3) / (√3/2) = 6 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q26",
+      "question": "While checking a domestic rainwater-gutter slope model for acute angles θ (0° < θ < 90°), a technician writes down four simplified trigonometric claims. Which claim is FALSE?",
+      "options": [
+        "√(sec²θ + cosec²θ) = tanθ + cotθ",
+        "sin⁴θ − cos⁴θ = 2sin²θ − 1",
+        "(secθ + tanθ)(1 − sinθ) = cosθ",
+        "√(tan²θ + cot²θ) = tanθ + cotθ"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using a spot-check at θ = 45°, √(tan²45° + cot²45°) = √(1 + 1) = √2, whereas tan45° + cot45° = 1 + 1 = 2; the missing cross-term +2·tanθ·cotθ = +2 means √(tan²θ + cot²θ) ≠ tanθ + cotθ.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q27",
+      "question": "In an industrial wind-turbine blade stress test at pitch angle θ (0° < θ < 90°, θ ≠ 45°), the torque factor is modelled by (sinθ − 2sin³θ) ÷ (2cos³θ − cosθ). Which single trigonometric ratio equals this expression?",
+      "options": [
+        "cotθ",
+        "tanθ",
+        "secθ",
+        "sinθ·cosθ"
+      ],
+      "correctIndex": 1,
+      "explanation": "Factoring sinθ from the numerator and cosθ from the denominator gives [sinθ(1 − 2sin²θ)] ÷ [cosθ(2cos²θ − 1)]. Substituting 1 = sin²θ + cos²θ turns both bracketed factors into (cos²θ − sin²θ), which cancel to leave sinθ/cosθ = tanθ.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q28",
+      "question": "A medical MRI cooling-coil calibration uses the impedance factor [tanθ ÷ (1 − cotθ)] + [cotθ ÷ (1 − tanθ)] for an angle θ (0° < θ < 90°, θ ≠ 45°). Which expression is identically equal to this factor?",
+      "options": [
+        "1 + secθ·cosecθ",
+        "tanθ + cotθ",
+        "1 − secθ·cosecθ",
+        "secθ + cosecθ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Converting to sinθ and cosθ gives [sin²θ ÷ (cosθ(sinθ − cosθ))] − [cos²θ ÷ (sinθ(sinθ − cosθ))] = (sin³θ − cos³θ) ÷ [sinθ·cosθ(sinθ − cosθ)]. Factoring the difference of cubes cancels (sinθ − cosθ) and leaves (sin²θ + sinθ·cosθ + cos²θ) ÷ (sinθ·cosθ) = 1 + secθ·cosecθ.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q29",
+      "question": "An environmental engineer wants to prove the solar-panel efficiency identity (1 + tan²θ) ÷ (1 + cot²θ) = tan²θ for 0° < θ < 90°. What is the mathematically valid first step?",
+      "options": [
+        "Replace 1 + tan²θ with sec²θ and 1 + cot²θ with cosec²θ, then rewrite in terms of sinθ and cosθ",
+        "Cancel the 1s in the numerator and denominator to obtain tan²θ ÷ cot²θ",
+        "Square both sides of the equation first to remove the denominator",
+        "Substitute θ = 45° to confirm both sides equal 1, completing the proof"
+      ],
+      "correctIndex": 0,
+      "explanation": "Applying the Pythagorean identities 1 + tan²θ = sec²θ and 1 + cot²θ = cosec²θ directly gives sec²θ ÷ cosec²θ = (1/cos²θ) ÷ (1/sin²θ) = sin²θ/cos²θ = tan²θ. Cancelling the 1s or checking a single angle does not constitute a valid proof.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q30",
+      "question": "In a domestic washing-machine drum sensor, the vibration-damping term at tilt angle θ (0° < θ < 90°) is (cosecθ − sinθ)(secθ − cosθ). Which expression is identically equal to this product?",
+      "options": [
+        "tanθ + cotθ",
+        "secθ + cosecθ",
+        "1 ÷ (tanθ + cotθ)",
+        "1 ÷ (secθ + cosecθ)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Writing in terms of sinθ and cosθ gives [(1 − sin²θ)/sinθ] × [(1 − cos²θ)/cosθ] = (cos²θ/sinθ) × (sin²θ/cosθ) = sinθ·cosθ. Dividing numerator and denominator by sin²θ + cos²θ = 1 yields 1 ÷ (tanθ + cotθ).",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 1: Methods for Proving Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q31",
+      "question": "In an industrial robotic welding arm, the joint angle θ (0° < θ < 90°) satisfies cosecθ + cotθ = 5. What is the value of cosθ?",
+      "options": [
+        "5/13",
+        "12/13",
+        "5/12",
+        "13/12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using the hidden identity cosec²θ − cot²θ = 1 gives (cosecθ + cotθ)(cosecθ − cotθ) = 1, so cosecθ − cotθ = 1/5. Adding both equations gives 2cosecθ = 26/5, so sinθ = 5/13 and cosθ = √(1 − (5/13)²) = 12/13.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q32",
+      "question": "During calibration of a domestic smart-thermostat rotary damper at angle θ (0° < θ < 90°), two sensor outputs satisfy 3sinθ + 5cosθ = 5. What is the value of 5sinθ − 3cosθ?",
+      "options": [
+        "2",
+        "4",
+        "√34",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Squaring and adding gives (3sinθ + 5cosθ)² + (5sinθ − 3cosθ)² = (9 + 25)(sin²θ + cos²θ) = 34, so (5sinθ − 3cosθ)² = 34 − 25 = 9. Since 5sinθ − 3cosθ = −3 would force cosθ = 1 (θ = 0°, outside 0° < θ < 90°), we obtain 5sinθ − 3cosθ = 3.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q33",
+      "question": "A medical ventilator valve opens to angle θ (0° < θ < 90°), where the pressure-flow ratio satisfies secθ + cosθ = 5/2. What is the value of sec³θ + cos³θ?",
+      "options": [
+        "65/8",
+        "125/8",
+        "185/8",
+        "101/8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Using a³ + b³ = (a + b)³ − 3ab(a + b) with a = secθ and b = cosθ, note that secθ·cosθ = 1. Hence sec³θ + cos³θ = (5/2)³ − 3(1)(5/2) = 125/8 − 60/8 = 65/8.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q34",
+      "question": "An environmental monitoring buoy records wave displacements x = 2sinθ + 3cosθ and y = 2cosθ − 3sinθ as the wave phase θ varies. Which equation relates x and y independently of θ?",
+      "options": [
+        "x² − y² = 5",
+        "x² + y² = 5",
+        "9x² + 4y² = 36",
+        "x² + y² = 13"
+      ],
+      "correctIndex": 3,
+      "explanation": "Squaring both equations and adding cancels the cross-terms ±12sinθ·cosθ: x² + y² = (4 + 9)sin²θ + (9 + 4)cos²θ = 13(sin²θ + cos²θ) = 13.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q35",
+      "question": "A domestic solar-panel tracker tilts at angle θ (0° < θ < 90°) satisfying [cosθ ÷ (1 − sinθ)] + [cosθ ÷ (1 + sinθ)] = 4. What is the tilt angle θ?",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "75°"
+      ],
+      "correctIndex": 2,
+      "explanation": "Combining the fractions gives cosθ[(1 + sinθ) + (1 − sinθ)] ÷ (1 − sin²θ) = 2cosθ ÷ cos²θ = 2/cosθ = 4. Thus cosθ = 1/2, which for 0° < θ < 90° gives θ = 60°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 2: Tricky Identities and Conditional Identities"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q36",
+      "question": "In an industrial solar park, two vertical floodlight poles of equal height stand opposite each other on either side of an 80 m wide service road. From a ground sensor on the road between them, the angles of elevation of their tops are 60° and 30°. What is the height of each pole?",
+      "options": [
+        "20 m",
+        "20√3 m",
+        "40 m",
+        "40√3 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "If h is each pole's height and x is the sensor's distance to the closer pole, then x = h/tan60° = h/√3 and 80 − x = h/tan30° = h√3. Adding gives 80 = h(√3 + 1/√3) = 4h/√3, so h = 20√3 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q37",
+      "question": "In an environmental wetland reserve, two ground-level acoustic sensors A and B are placed 40 m apart on the same side of a vertical observation tower along a straight line from its base. The angles of elevation of the tower's top from A and B are 30° and 45°, respectively. What is the height of the tower?",
+      "options": [
+        "20(√3 + 1) m",
+        "20(√3 − 1) m",
+        "40(√3 − 1) m",
+        "40(√3 + 1) m"
+      ],
+      "correctIndex": 0,
+      "explanation": "Let h be the tower height; from sensor B (45°), the base distance is x = h/tan45° = h. From sensor A (30°), tan30° = h/(h + 40), giving h + 40 = h√3, so h = 40/(√3 − 1) = 20(√3 + 1) m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q38",
+      "question": "In a domestic wind-energy trial, the angles of elevation of the top of a vertical wind turbine mast from two ground sensors at distances 16 m and 36 m from its base, on the same side in a straight line, are complementary. What is the height of the turbine mast?",
+      "options": [
+        "20 m",
+        "24 m",
+        "26 m",
+        "28 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "For tower height h, tanθ = h/16 and tan(90° − θ) = cotθ = h/36. Multiplying gives tanθ·cotθ = 1 = h²/(16 × 36), so h² = 576 and h = 24 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q39",
+      "question": "Two environmental air-quality monitors stand on level ground on opposite sides of a vertical factory smokestack, 100 m apart along a straight line through its base. The angles of elevation of the top of the smokestack from the two monitors are 45° and 60°. What is the height of the smokestack?",
+      "options": [
+        "50(√3 − 1) m",
+        "50(√3 + 1) m",
+        "100(3 − √3) m",
+        "50(3 − √3) m"
+      ],
+      "correctIndex": 3,
+      "explanation": "If h is the smokestack height, the horizontal distances to the monitors are h/tan45° = h and h/tan60° = h/√3. Thus h + h/√3 = 100, giving h = 100√3/(√3 + 1) = 50(3 − √3) m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q40",
+      "question": "From a domestic apartment balcony 15 m above level street ground, a resident looks across at a vertical solar-panel tower. The angle of elevation of the tower's top is 60° and the angle of depression of its base is 30°. What is the total height of the tower?",
+      "options": [
+        "30 m",
+        "45 m",
+        "45√3 m",
+        "60 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "From the depression of the base, the horizontal street width is d = 15/tan30° = 15√3 m. The tower's height above the balcony is d·tan60° = (15√3)√3 = 45 m, making the total tower height 15 + 45 = 60 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 3: Observing from Two Positions: Two-Angle Problems"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q41",
+      "question": "From the top of a 75√3 m tall wildfire watchtower, a ranger tracks a response vehicle driving straight toward the tower's base on a level road. Its angle of depression changes from 30° to 60° in 15 seconds. What is the speed of the vehicle in km/h?",
+      "options": [
+        "18 km/h",
+        "36 km/h",
+        "54 km/h",
+        "72 km/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "The vehicle's horizontal distance changes from (75√3)/tan30° = 225 m to (75√3)/tan60° = 75 m, covering 150 m in 15 s. Its speed is 150/15 = 10 m/s = 10 × (18/5) = 36 km/h.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q42",
+      "question": "From the roof of a vertical industrial cooling tower, a camera tracks an autonomous inspection cart moving at uniform speed directly toward the base on level ground. The angle of depression changes from 30° to 60° in 8 minutes. How much more time will the cart take to reach the base from the 60° position?",
+      "options": [
+        "2 minutes",
+        "6 minutes",
+        "8 minutes",
+        "4 minutes"
+      ],
+      "correctIndex": 3,
+      "explanation": "If the tower height is h, the cart moves from h√3 to h/√3 (a distance of 2h/√3) in 8 minutes. The remaining distance to the base is h/√3, which is half as far and therefore takes 8 ÷ 2 = 4 minutes at uniform speed.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q43",
+      "question": "From the rooftop of a 75 m tall medical research centre, an engineer measures the angles of depression of the top and bottom of a nearby backup-generator shed as 30° and 60°, respectively. What is the height of the generator shed?",
+      "options": [
+        "25 m",
+        "25√3 m",
+        "50 m",
+        "50√3 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "The horizontal distance between the buildings is d = 75/tan60° = 25√3 m. From the 30° depression to the shed's top, the height difference is 75 − h = d·tan30° = 25√3 ÷ √3 = 25 m, so the shed's height is h = 75 − 25 = 50 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q44",
+      "question": "A domestic rooftop security camera is mounted 8√3 m above a flat driveway. It detects a delivery parcel resting on the driveway at a horizontal distance of 24 m from the wall directly below the camera. What is the angle of depression of the parcel from the camera?",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "15°"
+      ],
+      "correctIndex": 0,
+      "explanation": "By alternate interior angles, the angle of depression θ from the horizontal satisfies tanθ = (height) ÷ (horizontal distance) = (8√3)/24 = √3/3 = 1/√3, so θ = 30°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q45",
+      "question": "A forest-fire lookout drone hovers above a straight level firebreak road. The angles of depression of two emergency water tanks on opposite sides of the drone along the road are 45° and 30°. If the two tanks are 100(√3 + 1) m apart, at what altitude is the drone hovering?",
+      "options": [
+        "50 m",
+        "100√3 m",
+        "100(√3 − 1) m",
+        "100 m"
+      ],
+      "correctIndex": 3,
+      "explanation": "For drone altitude h, the distances from the point directly below the drone to the two tanks are h/tan45° = h and h/tan30° = h√3. Their separation is h(√3 + 1) = 100(√3 + 1), giving h = 100 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 4: Looking Down, On the Move: Depression, Speed, and Time"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q46",
+      "question": "In an environmental courtyard, a vertical air-sensor pole of height 12 m casts a shadow 4√3 m long on level ground in the afternoon. What is the sun's angle of elevation at that moment, and by how much does the shadow lengthen when the elevation drops to 30°?",
+      "options": [
+        "30°, lengthens by 8√3 m",
+        "60°, lengthens by 8√3 m",
+        "60°, lengthens by 12√3 m",
+        "45°, lengthens by 4√3 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "Initially tanθ = 12/(4√3) = √3, so θ = 60°. When the sun's elevation drops to 30°, the shadow length becomes 12/tan30° = 12√3 m, which is 12√3 − 4√3 = 8√3 m longer.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q47",
+      "question": "During a storm near a domestic garden, a vertical lightning-rod mast snaps without detaching so its tip touches the level ground 9 m from the base at an angle of 30° with the ground. What was the original total height of the mast?",
+      "options": [
+        "3√3 m",
+        "6√3 m",
+        "9√3 m",
+        "12√3 m"
+      ],
+      "correctIndex": 2,
+      "explanation": "The standing lower section has height h₁ = 9·tan30° = 3√3 m, and the bent upper section has length L = 9/cos30° = 18/√3 = 6√3 m. The original height of the mast is 3√3 + 6√3 = 9√3 m.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q48",
+      "question": "A medical X-ray gantry tilts at an acute angle θ (0° < θ < 90°) satisfying sec²θ + cosec²θ = 4. What is the tilt angle θ?",
+      "options": [
+        "15°",
+        "30°",
+        "60°",
+        "45°"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using sec²θ = 1 + tan²θ and cosec²θ = 1 + cot²θ turns the equation into 2 + tan²θ + cot²θ = 4, so tan²θ − 2 + cot²θ = (tanθ − cotθ)² = 0. Thus tanθ = cotθ = 1, giving θ = 45°.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q49",
+      "question": "On an industrial construction site, an observer stands on level ground 60 m away from a vertical crane shaft. A steel beam is hoisted vertically up the shaft at constant speed, and its angle of elevation from the observer increases from 30° to 60° in 10 seconds. At what speed is the beam being hoisted?",
+      "options": [
+        "4√3 m/s",
+        "2√3 m/s",
+        "6√3 m/s",
+        "8√3 m/s"
+      ],
+      "correctIndex": 0,
+      "explanation": "The beam rises from h₁ = 60·tan30° = 20√3 m to h₂ = 60·tan60° = 60√3 m, a vertical distance of 40√3 m in 10 s. Its hoisting speed is 40√3 ÷ 10 = 4√3 m/s.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    },
+    {
+      "id": "class-10-trigonometry-ii-s4-q50",
+      "question": "During calibration of an environmental solar collector, an engineer logs four readings: Reading 1 (θ = 30°): sinθ + cosθ = (1 + √3)/2; Reading 2 (θ = 45°): secθ·cosecθ = 2; Reading 3 (θ = 60°): tan²θ − sec²θ = 1; Reading 4 (θ = 60°): cosec²θ − cot²θ = 1. Which reading contains a mathematical error?",
+      "options": [
+        "Reading 1",
+        "Reading 2",
+        "Reading 3",
+        "Reading 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Pythagorean identity is sec²θ − tan²θ = 1, so tan²θ − sec²θ = −1; at θ = 60°, tan²60° − sec²60° = 3 − 4 = −1, not +1. All other three readings are exact.",
+      "difficulty": "Intermediate",
+      "topicTag": "Topic 5: Putting It All Together: Word Problems, Practice, and Chapter Summary"
+    }
+  ]
+}
